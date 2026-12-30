@@ -336,6 +336,31 @@ struct SpotifyTests {
         #expect(SpotifyService.challenge(for: "dBjftJeZ4CVP-mB92K27uhbUJU1p1r_wW1gFWFOEjXk") == "E9Melhoa2OwvFrEMTJguCHaoeK1t8URWbuGJSstw-cM")
     }
 
+    /// A callback that doesn't bring back the sign-in's own `state` is refused, and its code is never sent.
+    @MainActor @Test func aSpotifyCallbackNobodyAskedForIsRefused() async throws {
+        let sent = LockedBox(0)
+        let spotify = SpotifyService { _ in
+            sent.withLock { $0 += 1 }
+            return (Data(#"{"access_token":"a","refresh_token":"b","expires_in":3600}"#.utf8), 200)
+        }
+        let had = spotify.clientID
+        spotify.clientID = "test-client"
+        defer {
+            spotify.disconnect()
+            spotify.clientID = had
+        }
+        for reply in ["code=theirs", "code=theirs&state=wrong"] {
+            _ = try #require(spotify.makeAuthorizeURL())
+            let callback = try #require(URL(string: "\(SpotifyService.redirectURI)?\(reply)"))
+            await #expect(throws: SpotifyService.Failure.self) { try await spotify.completeAuthorization(callback) }
+        }
+        #expect(sent.withLock { $0 } == 0)
+        let page = try #require(spotify.makeAuthorizeURL())
+        let state = try #require(URLComponents(url: page, resolvingAgainstBaseURL: false)?.queryItems?.first { $0.name == "state" }?.value)
+        try await spotify.completeAuthorization(try #require(URL(string: "\(SpotifyService.redirectURI)?code=mine&state=\(state)")))
+        #expect(sent.withLock { $0 } == 1)
+    }
+
     /// The Spotify screen: it appears (one poller), you sign in (the poll starts, still one poller), it goes: nothing
     /// is left polling.
     @MainActor @Test func signingInDoesNotLeaveThePollRunning() {

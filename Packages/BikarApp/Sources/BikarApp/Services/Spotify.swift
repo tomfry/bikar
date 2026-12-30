@@ -66,7 +66,8 @@ public final class SpotifyService {
         get { UserDefaults.standard.string(forKey: Self.lastContextKey) }
         set { UserDefaults.standard.set(newValue, forKey: Self.lastContextKey) }
     }
-    @ObservationIgnored private var verifier: String?
+    /// The sign-in under way: its PKCE verifier, and the `state` its callback must bring back.
+    @ObservationIgnored private var pending: (verifier: String, state: String)?
     @ObservationIgnored private var poller: Task<Void, Never>?
     @ObservationIgnored private var pollers = 0
 
@@ -102,7 +103,8 @@ public final class SpotifyService {
         guard !clientID.isEmpty else { return nil }
         let chars = Array("ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789-._~")
         let v = String((0..<64).map { _ in chars.randomElement()! })
-        verifier = v
+        let state = StravaService.newState()
+        pending = (v, state)
         var c = URLComponents(string: "https://accounts.spotify.com/authorize")!
         c.queryItems = [
             .init(name: "client_id", value: clientID),
@@ -111,6 +113,7 @@ public final class SpotifyService {
             .init(name: "scope", value: Self.scopes),
             .init(name: "code_challenge_method", value: "S256"),
             .init(name: "code_challenge", value: Self.challenge(for: v)),
+            .init(name: "state", value: state),
         ]
         return c.url
     }
@@ -123,11 +126,15 @@ public final class SpotifyService {
 
     public func completeAuthorization(_ callback: URL) async throws {
         let items = URLComponents(url: callback, resolvingAgainstBaseURL: false)?.queryItems ?? []
-        guard let code = items.first(where: { $0.name == "code" })?.value, let v = verifier else {
+        guard let code = items.first(where: { $0.name == "code" })?.value, let pending else {
             throw Failure.http(0, items.first(where: { $0.name == "error" })?.value ?? tr("No sign-in code"))
         }
-        try await token(["grant_type": "authorization_code", "code": code, "redirect_uri": Self.redirectURI, "code_verifier": v])
-        verifier = nil
+        self.pending = nil
+        // Another sign-in's callback, or one nobody asked for: its code goes nowhere.
+        guard StravaService.isReply(callback, to: Self.redirectURI, state: pending.state) else {
+            throw Failure.http(0, tr("Tap Connect to start again."))
+        }
+        try await token(["grant_type": "authorization_code", "code": code, "redirect_uri": Self.redirectURI, "code_verifier": pending.verifier])
     }
 
     public func disconnect() {

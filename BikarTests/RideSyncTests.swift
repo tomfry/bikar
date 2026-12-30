@@ -135,6 +135,78 @@ import BikarCore
         mac.sync.refresh()
         #expect(mac.history.rides.first?.stravaActivityID == 4242)
     }
+
+    // MARK: Heart rate never goes to iCloud (App Review Guideline 5.1.3)
+
+    /// A ride with heart rate all through it.
+    private func rideWithHeartRate(seconds: Int = 1) -> (RideRecord, [RideSample]) {
+        var (r, _) = ride()
+        r.avgHR = 141
+        r.maxHR = 172
+        return (r, (1...seconds).map { RideSample(t: Double($0), p: 200, c: 90, hr: 141, v: 9, d: 9 * Double($0), e: 0, tw: 200) })
+    }
+
+    private func heartRateFiles(_ store: Store) -> [String] {
+        store.files.filter { RideSync.Shared.hasHeartRate($0.value.data) }.map(\.key)
+    }
+
+    @Test func heartRateStaysOnTheDeviceThatRecordedIt() throws {
+        let store = Store()
+        let mac = try device(store), phone = try device(store)
+        let (r, s) = rideWithHeartRate()
+        phone.history.add(r, samples: s)
+        mac.sync.refresh()
+        #expect(store.files.count == 2)
+        #expect(heartRateFiles(store).isEmpty)
+        #expect(mac.history.rides.first?.avgHR == nil)
+        #expect(mac.history.samples(for: r.id).map(\.p) == [200], "everything else goes")
+        // The other device changes the ride: the phone takes the change and keeps its heart rate.
+        mac.history.setStravaActivity(r.id, activity: 4242)
+        phone.sync.refresh()
+        mac.history.setStravaActivity(r.id, activity: 4243)
+        phone.sync.refresh()
+        let own = try #require(phone.history.rides.first)
+        #expect(own.stravaActivityID == 4243)
+        #expect(own.avgHR == 141 && own.maxHR == 172)
+        #expect(phone.history.samples(for: r.id).map(\.hr) == [141])
+        #expect(heartRateFiles(store).isEmpty)
+    }
+
+    @Test func copiesFromEarlierVersionsLoseTheirHeartRateAndTheDeviceKeepsIt() async throws {
+        let store = Store()
+        // More files than a refresh looks through at once.
+        let rides = (0..<RideSync.filesAtOnce).map { _ in rideWithHeartRate(seconds: 3) }
+        for (r, s) in rides {
+            store.files[RideSync.Name.record(r.id)] = (try JSONEncoder().encode(r), store.tick())
+            store.files[RideSync.Name.samples(r.id)] = (try JSONEncoder().encode(s), store.tick())
+        }
+        #expect(heartRateFiles(store).count == rides.count * 2)
+        let phone = try device(store)
+        for _ in 0..<100 where !heartRateFiles(store).isEmpty { try await Task.sleep(for: .milliseconds(100)) }
+        #expect(heartRateFiles(store).isEmpty)
+        #expect(store.files.count == rides.count * 2)
+        phone.sync.refresh()
+        for (r, _) in rides {
+            #expect(phone.history.rides.first { $0.id == r.id }?.maxHR == 172)
+            #expect(phone.history.samples(for: r.id).map(\.hr) == [141, 141, 141])
+        }
+    }
+
+    @Test func aCopyThatHasntDownloadedIsLeftUntilItHas() throws {
+        let store = Store()
+        let (r, s) = rideWithHeartRate()
+        store.files[RideSync.Name.record(r.id)] = (try JSONEncoder().encode(r), store.tick())
+        store.files[RideSync.Name.samples(r.id)] = (try JSONEncoder().encode(s), store.tick())
+        let phone = try device(store, ready: false)
+        phone.cloud.notDownloaded = [RideSync.Name.samples(r.id)]
+        phone.cloud.isReady = true
+        phone.sync.refresh()
+        #expect(heartRateFiles(store) == [RideSync.Name.samples(r.id)])
+        phone.cloud.notDownloaded = []
+        phone.sync.refresh()
+        #expect(heartRateFiles(store).isEmpty)
+        #expect(phone.history.samples(for: r.id).map(\.hr) == [141])
+    }
 }
 
 /// What a phone keeps from the network (NetworkService): lap records on maps it knows, recent and the size of real

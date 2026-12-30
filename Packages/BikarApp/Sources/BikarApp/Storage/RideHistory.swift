@@ -113,7 +113,8 @@ extension ProgressStore.RideFacts {
 }
 
 /// Saved rides, one JSON file per ride plus a separate file of per-second samples.
-/// They follow you to your other devices through iCloud Drive (`RideSync`, RideHistorySync.swift).
+/// They follow you to your other devices, without their heart rate, through iCloud Drive (`RideSync`,
+/// RideHistorySync.swift).
 @MainActor @Observable
 public final class RideHistory {
     public private(set) var rides: [RideRecord] = []
@@ -215,10 +216,16 @@ public final class RideHistory {
         (try? Data(contentsOf: url(id)), try? Data(contentsOf: samplesURL(id)))
     }
 
-    /// A ride from another device, or a newer copy of one this device has. Not copied back up.
-    func receive(_ record: RideRecord, samples: Data?) {
+    /// A ride from another device, or a newer copy of one this device has. Not copied back up. Copies come without heart
+    /// rate (`RideSync.Shared`), so what this device has of it stays, and so do its samples, which never change.
+    func receive(_ copy: RideRecord, samples: Data?) {
+        var record = copy
+        if let own = rides.first(where: { $0.id == copy.id }) {
+            record.avgHR = copy.avgHR ?? own.avgHR
+            record.maxHR = copy.maxHR ?? own.maxHR
+        }
         try? JSONEncoder().encode(record).write(to: url(record.id), options: .atomic)
-        if let samples { receiveSamples(samples, for: record.id) }
+        if let samples, !hasSamples(record.id) { receiveSamples(samples, for: record.id) }
         rides.removeAll { $0.id == record.id }
         rides.insert(record, at: rides.firstIndex { $0.date < record.date } ?? rides.endIndex)
     }

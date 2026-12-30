@@ -16,6 +16,10 @@ import Foundation
 // - A record that changes later (a Strava upload adds its activity id) is copied up again, and the other
 //   devices take the newer copy.
 //
+// - Heart rate never goes up: Apple doesn't allow personal health information in iCloud (App Review Guideline 5.1.3).
+//   It stays on the device that recorded it, and in Apple Health if you save rides there. Copies an earlier version put
+//   in the container with heart rate in them are written again without it.
+//
 // Without an iCloud account, or in a build without the iCloud container entitlement, none of this runs and
 // rides stay on the device.
 
@@ -49,12 +53,19 @@ import Foundation
     /// launches, so a change made on another device while this one was closed (a Strava upload) is still read.
     private static let seenKey = "bikar.rides.seen"
     private var seen: [String: Date] = [:]
+    /// When each file was last found to have no heart rate in it, so each is read once for it (`removeHeartRate`).
+    private static let cleanKey = "bikar.rides.withoutHeartRate"
+    private var clean: [String: Date] = [:]
+    /// How many files a refresh looks through for heart rate: an hour's samples are a few hundred kilobytes, read on the
+    /// main thread. The rest follow a moment later.
+    static let filesAtOnce = 8
 
     init(cloud: RideCloud, defaults: UserDefaults = .standard) {
         self.cloud = cloud
         self.defaults = defaults
         let stored = defaults.dictionary(forKey: Self.seenKey) as? [String: Double] ?? [:]
         seen = stored.mapValues { Date(timeIntervalSince1970: $0) }
+        clean = (defaults.dictionary(forKey: Self.cleanKey) as? [String: Double] ?? [:]).mapValues { Date(timeIntervalSince1970: $0) }
     }
 
     private var pending: [String] {
@@ -82,8 +93,8 @@ import Foundation
         guard let history else { return }
         guard cloud.files()[Name.deleted(id)] == nil else { return }
         let local = history.localFiles(id)
-        if let record = local.record { cloud.write(record, Name.record(id)) }
-        if let samples = local.samples { cloud.write(samples, Name.samples(id)) }
+        if let record = local.record.flatMap(Shared.record) { cloud.write(record, Name.record(id)) }
+        if let samples = local.samples.flatMap(Shared.samples) { cloud.write(samples, Name.samples(id)) }
     }
 
     /// A ride was deleted on this device.
@@ -143,6 +154,61 @@ import Foundation
             for ride in history.rides where files[Name.record(ride.id)] == nil && files[Name.deleted(ride.id)] == nil {
                 upload(ride.id)
             }
+        }
+
+        removeHeartRate(files)
+    }
+
+    /// Writes copies that have heart rate in them (from an earlier version) again without it. This device has taken what
+    /// they hold by now, so its own copy keeps it.
+    private func removeHeartRate(_ files: [String: Date]) {
+        let before = clean
+        clean = clean.filter { files[$0.key] != nil }
+        var looked = 0
+        for (name, changed) in files where clean[name] != changed {
+            let isSamples = name.hasSuffix(Name.samplesSuffix)
+            guard let id = Name.id(name, suffix: isSamples ? Name.samplesSuffix : Name.recordSuffix),
+                  files[Name.deleted(id)] == nil, let history, history.has(id), !isSamples || history.hasSamples(id) else { continue }
+            guard looked < Self.filesAtOnce else {
+                Task { [weak self] in
+                    try? await Task.sleep(for: .milliseconds(500))
+                    guard let self, self.cloud.isReady else { return }
+                    self.removeHeartRate(self.cloud.files())
+                }
+                break
+            }
+            // Not downloaded yet: the listing changes when it is.
+            guard let data = cloud.read(name) else { continue }
+            looked += 1
+            if Shared.hasHeartRate(data) {
+                if let without = isSamples ? Shared.samples(data) : Shared.record(data) { cloud.write(without, name) }
+            } else {
+                clean[name] = changed
+            }
+        }
+        if clean != before { defaults.set(clean.mapValues(\.timeIntervalSince1970), forKey: Self.cleanKey) }
+    }
+
+    /// A ride's files as they go to iCloud: everything but heart rate.
+    enum Shared {
+        static func record(_ data: Data) -> Data? {
+            guard hasHeartRate(data) else { return data }
+            guard var record = try? JSONDecoder().decode(RideRecord.self, from: data) else { return nil }
+            record.avgHR = nil
+            record.maxHR = nil
+            return try? JSONEncoder().encode(record)
+        }
+
+        static func samples(_ data: Data) -> Data? {
+            guard hasHeartRate(data) else { return data }
+            guard var samples = try? JSONDecoder().decode([RideSample].self, from: data) else { return nil }
+            for i in samples.indices { samples[i].hr = nil }
+            return try? JSONEncoder().encode(samples)
+        }
+
+        /// Whether a file names heart rate at all: a field with no value isn't written.
+        static func hasHeartRate(_ data: Data) -> Bool {
+            ["\"hr\"", "\"avgHR\"", "\"maxHR\""].contains { data.range(of: Data($0.utf8)) != nil }
         }
     }
 
