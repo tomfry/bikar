@@ -33,7 +33,11 @@ final class MapHidingTests: XCTestCase {
         let o = try XCTUnwrap(JSONSerialization.jsonObject(with: json) as? [String: Any])
         XCTAssertEqual(o["maps"] as? [String], [mapA])
         XCTAssertNotNil(o["mapsSignature"])
-        XCTAssertEqual(JSONWire.decode(HideList.self, json), l)
+        // (All but the maintainer's note, which is theirs alone and never sent.)
+        XCTAssertFalse(String(decoding: json, as: UTF8.self).contains("spam"))
+        var sent = l
+        sent.entries[0].note = nil
+        XCTAssertEqual(JSONWire.decode(HideList.self, json), sent)
 
         // Maps changed after signing aren't taken (the entries still are: their signature is their own).
         var added = l

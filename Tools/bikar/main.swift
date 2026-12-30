@@ -384,7 +384,7 @@ func loadMaintainer() -> Curve25519.Signing.PrivateKey {
     return key
 }
 
-func loadHideList() -> HideList? { (try? Data(contentsOf: hideListFile)).flatMap { JSONWire.decode(HideList.self, $0) } }
+func loadHideList() -> HideList? { (try? Data(contentsOf: hideListFile)).flatMap(HideRequest.read) }
 
 func hide() {
     do {

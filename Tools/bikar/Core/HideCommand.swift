@@ -28,7 +28,7 @@ struct HideRequest {
 
     /// Adds it to the list in `file` (a new list if there's none) and signs the next version. Returns the list and its size.
     func add(to file: URL, by maintainer: Identity) throws -> (list: HideList, bytes: Int) {
-        let held = (try? Data(contentsOf: file)).flatMap { JSONWire.decode(HideList.self, $0) }
+        let held = (try? Data(contentsOf: file)).flatMap(Self.read)
         // A list that's there but won't read stops here: starting a fresh one would go back to v1, and every app holding the
         // newer list would ignore it (and its entries would be lost).
         if held == nil, FileManager.default.fileExists(atPath: file.path) {
@@ -37,8 +37,13 @@ struct HideRequest {
         // The next version, signed: the entries as every version checks them, the maps (2.3) with a signature of their own.
         let list = (held ?? HideList(version: 0, issued: 0, entries: [], signature: "", maintainer: maintainer.publicKey.hex))
             .next(adding: entry, maps: map.map { [$0] } ?? [], by: maintainer)
-        let json = JSONWire.encode(list)
-        try json.write(to: file, options: .atomic)
-        return (list, json.count)
+        // Your own copy keeps your notes; what's sent (its size is what counts) leaves them out.
+        let keep = JSONEncoder()
+        keep.outputFormatting = [.sortedKeys]
+        try keep.encode(list).write(to: file, options: .atomic)
+        return (list, JSONWire.encode(list).count)
     }
+
+    /// The list as kept on this Mac, its notes with it.
+    static func read(_ data: Data) -> HideList? { try? JSONDecoder().decode(HideList.self, from: data) }
 }
