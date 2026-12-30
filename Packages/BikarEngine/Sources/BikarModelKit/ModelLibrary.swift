@@ -526,14 +526,14 @@ public enum ModelLibrary {
     // MARK: Sizes
 
     /// An extent, its lowest corner and its highest.
-    public typealias Box = (lo: SIMD3<Float>, hi: SIMD3<Float>)
-    private static let boxCache = OSAllocatedUnfairLock<[String: Box]>(initialState: [:])
+    public typealias Extent = (lo: SIMD3<Float>, hi: SIMD3<Float>)
+    private static let extentCache = OSAllocatedUnfairLock<[String: Extent]>(initialState: [:])
 
     /// The model `ref`'s extent in its own frame (`Model.bounds`), measured once however many copies ask.
-    public static func box(_ ref: String) -> Box? {
-        if let known = boxCache.withLock({ $0[ref] }) { return known }
+    public static func extent(_ ref: String) -> Extent? {
+        if let known = extentCache.withLock({ $0[ref] }) { return known }
         guard let made = model(ref)?.bounds else { return nil }
-        boxCache.withLock { $0[ref] = made }
+        extentCache.withLock { $0[ref] = made }
         return made
     }
 
@@ -546,7 +546,7 @@ public enum ModelLibrary {
         cache.withLock { $0.removeAll() }
         materialCache.withLock { $0.removeAll() }
         geometryCache.withLock { $0.removeAll() }
-        boxCache.withLock { $0.removeAll() }
+        extentCache.withLock { $0.removeAll() }
         Task { @MainActor in tintCache.removeAll() }
         for hook in releaseHooks.withLock({ Array($0.values) }) { hook() }
     }
