@@ -328,7 +328,7 @@ public struct MapProps: Sendable, Equatable {
 /// props.json places like one model (`"scene": "<name>"`). Each piece is a model at a spot in the scene's own frame
 /// (metres: x to the right and y towards the back when the scene faces north, as a model's x and z), turned and sized,
 /// standing on the ground under its own spot (or, `"flat": true`, at the scene's own height, for a piece that sits on
-/// another), `lift` above it; `tint` sets its tint materials' colours.
+/// another; or, `"slope": true`, leaning with the ground, for a piece on wheels), `lift` above it; `tint` sets its tint materials' colours.
 ///
 /// ```json
 /// { "pieces": [
@@ -345,6 +345,8 @@ public struct PropScene: Sendable, Equatable {
         public var scale: Double = 1
         public var lift: Double = 0
         public var flat = false
+        /// Leans with the ground under it, so that its wheels both stand on a slope; never with `flat`.
+        public var slope = false
         /// Tint materials' colours, linear.
         public var tint: [String: SIMD3<Float>] = [:]
         /// The lowest graphics level that draws it (`"from"`); nil, every level.
@@ -403,6 +405,8 @@ public struct PropScene: Sendable, Equatable {
             p.lift = try f.number("lift", default: 0)
             guard abs(p.lift) <= 500 else { throw MapDecodeError(path: f.at("lift"), message: "lift is within 500 m") }
             p.flat = try f.bool("flat", default: false)
+            p.slope = try f.bool("slope", default: false)
+            guard !(p.flat && p.slope) else { throw MapDecodeError(path: f.at("slope"), message: "a piece is flat or leans with the slope, not both") }
             if let t = f.value("tint") {
                 guard case .object(let colours) = t else { throw MapDecodeError(path: f.at("tint"), message: "tint is { \"paint\": \"#rrggbb\" }") }
                 for (name, c) in colours {
@@ -416,7 +420,7 @@ public struct PropScene: Sendable, Equatable {
                 guard case .string(let name) = v, let level = levels[name] else { throw MapDecodeError(path: f.at("from"), message: "from is \"balanced\", \"spectacular\" or \"ultra\", the lowest graphics level that draws the piece") }
                 p.from = level
             }
-            if let extra = f.unknownKeys().first { throw MapDecodeError(path: f.at(extra), message: "isn't a field of a piece (model, at, yaw, scale, lift, flat, tint, from)") }
+            if let extra = f.unknownKeys().first { throw MapDecodeError(path: f.at(extra), message: "isn't a field of a piece (model, at, yaw, scale, lift, flat, slope, tint, from)") }
             out.pieces.append(p)
         }
         return out

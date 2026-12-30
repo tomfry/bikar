@@ -226,6 +226,26 @@ final class MapLife: @unchecked Sendable {
 
     /// One mover's copies, worked out off the main thread.
     struct Built: Sendable {
+        /// The height a flock's rings (`rings`, laid out round the origin) go round at to keep its lowest bird, at the
+        /// bottom of its bob, clear of every roof of the city's under them; as low as you like where there's none.
+        private static func overRoofs(_ w: WorldModel, at p: SIMD2<Float>, flock: FlockBook.Flock, rings: [MeshData]) -> Float {
+            guard let city = w.city else { return -.greatestFiniteMagnitude }
+            let room: Float = 3
+            var reach: Float = 0, low = Float.greatestFiniteMagnitude
+            for (m, rg) in zip(rings, flock.rings) {
+                for v in m.positions { reach = max(reach, simd_length(SIMD2(v.x, v.z))); low = min(low, v.y + rg.lift - abs(flock.bob)) }
+            }
+            var top = -Float.greatestFiniteMagnitude
+            for b in city.buildings {
+                // (Quickly past those nowhere near, before its walls are measured.)
+                guard let first = b.ring.first, simd_distance(first, p) < reach + 400 else { continue }
+                let poly = GroundPolygon(b.ring)
+                guard poly.contains(p) || poly.edgeDistance(p) < reach + room else { continue }
+                top = max(top, (b.ring.map { w.ground($0.x, $0.y).h }.max() ?? 0) + max(b.height, b.carries))
+            }
+            return top + room - low
+        }
+
         struct Copy: Sendable {
             var name: String
             /// Its meshes (`meshes`): lit, glowing, swaying and fluttering, textured; shared by a mover's copies of a colour.
@@ -364,11 +384,12 @@ final class MapLife: @unchecked Sendable {
                 guard let flock = Flocks.base.flocks[f.flock] else { continue }
                 let p = W(f.at)
                 guard w.keeps(p) else { continue }
-                let base = y(f.height, over: [p])
+                let laid = flock.rings.indices.map { Flocks.ring(flock, $0, radius: Float(f.radius), seed: f.seed &+ UInt64($0)) }
+                let base = max(y(f.height, over: [p]), Self.overRoofs(w, at: p, flock: flock, rings: laid))
                 for (k, rg) in flock.rings.enumerated() {
                     // A negative period circles the other way. A map's `slower` that leaves next to none is left out.
                     let slowed = rg.period + f.slower, turn = abs(slowed) < 1 ? rg.period : slowed
-                    let m = Flocks.ring(flock, k, radius: Float(f.radius), seed: f.seed &+ UInt64(k))
+                    let m = laid[k]
                     triangles += m.indices.count / 3
                     rings.append(RingCopy(name: (f.name ?? "flock-\(i)") + "-\(k)", mesh: m, at: SIMD3(p.x, base + rg.lift, p.y),
                                           period: turn, phase: f.phase, bob: flock.bob, sight: k == 0 ? f.name : nil))

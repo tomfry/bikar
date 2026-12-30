@@ -576,13 +576,14 @@ public enum MapPlacements {
                 let dx: Float = lx * cs + lz * sn, dz: Float = lz * cs - lx * sn
                 let q = c.at + SIMD2<Float>(dx, dz)
                 let y = (p.flat ? base : w.ground(q.x, q.y).h + c.lift) + Float(p.lift) * c.scale
-                let t = simd_float4x4.place(SIMD3(q.x, y, q.y), yaw: c.yaw - Float(p.yaw * .pi / 180), scale: c.scale * Float(p.scale))
-                let r = ref(p.model, content)
+                let r = ref(p.model, content), yaw = c.yaw - Float(p.yaw * .pi / 180), scale = c.scale * Float(p.scale)
+                let t = p.slope ? SlopeSeating.lean(r, at: q, yaw: yaw, scale: scale, lift: c.lift + Float(p.lift) * c.scale) { w.ground($0, $1).h }
+                    : simd_float4x4.place(SIMD3(q.x, y, q.y), yaw: yaw, scale: scale)
                 if moving.contains(r) {
                     if !side.far { handed?(RouteDressing.Chunk.Moving(model: r, transform: t, tints: p.tint)) }
                     continue
                 }
-                if p.flat {
+                if p.flat || p.slope {
                     put(r, at: q, t, tints: p.tint, into: &sink, w, fit, draw, side)
                 } else {
                     stand(r, at: q, yaw: c.yaw - Float(p.yaw * .pi / 180), scale: c.scale * Float(p.scale), lift: c.lift + Float(p.lift) * c.scale, tints: p.tint,

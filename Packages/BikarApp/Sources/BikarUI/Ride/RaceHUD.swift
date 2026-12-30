@@ -41,33 +41,31 @@ struct ToastStack: View {
 
 // MARK: - Segments
 
-/// Live timer on a KOM or sprint, against your best and the fastest rival; then the result for a moment.
+/// Live timer on a KOM or sprint you have a time on, against that best; then the result for a moment. A first time up
+/// one has nothing to race, and the road ahead's card says how far there is to go, so only its result is shown.
 struct SegmentCard: View {
     let engine: RideEngine
     var compact = false
 
     var body: some View {
-        if let a = engine.activeSegment, engine.phase == .racing || (engine.phase == .riding && engine.mode == .justRide) {
+        if let a = engine.activeSegment, engine.phase == .racing || (engine.phase == .riding && engine.mode == .justRide),
+           let pb = engine.segmentBestTime(a.seg.id) {
             let t = max(engine.segmentClock - a.startTime, 0)
             let kom = a.seg.kind == .kom
             let color = kom ? Theme.orange : Theme.lime
-            let pb = engine.segmentBestTime(a.seg.id)
             HStack(spacing: 10) {
                 Image(systemName: kom ? "mountain.2.fill" : "bolt.fill").font(.system(size: 18, weight: .black)).foregroundStyle(color)
                 VStack(alignment: .leading, spacing: 1) {
                     Text(kom ? tr("KOM · \(a.seg.name.uppercased())", comment: "Segment card: a timed climb (King of the Mountains), then its name. Short.")
                              : tr("SPRINT · \(a.seg.name.uppercased())", comment: "Segment card: a timed sprint, then its name. Short.")).font(Theme.mono(compact ? 10 : 11, .heavy)).foregroundStyle(color).lineLimit(2)
-                    Text(pb.map { tr("PB \(Format.clock($0))", comment: "Segment card: your personal best (PB) time on this climb or sprint. Short.") }
-                         ?? tr("No time yet · set one", comment: "Segment card: you have no time on this climb or sprint yet."))
+                    Text(tr("PB \(Format.clock(pb))", comment: "Segment card: your personal best (PB) time on this climb or sprint. Short."))
                         .font(Theme.body(11, .medium)).foregroundStyle(Theme.glassLabel).lineLimit(2)
                 }
                 Spacer(minLength: 4)
                 VStack(alignment: .trailing, spacing: 0) {
                     Text(Format.clock(t)).font(Theme.mono(compact ? 20 : 24, .black)).monospacedDigit().foregroundStyle(.white)
-                    if let pb {
-                        let diff = t - pb
-                        Text(diff <= 0 ? "ON PACE" : "+\(Int(diff))s").font(Theme.mono(9, .heavy)).foregroundStyle(diff <= 0 ? Theme.lime : Theme.magenta)
-                    }
+                    let diff = t - pb
+                    Text(diff <= 0 ? "ON PACE" : "+\(Int(diff))s").font(Theme.mono(9, .heavy)).foregroundStyle(diff <= 0 ? Theme.lime : Theme.magenta)
                 }
             }
             .padding(.horizontal, 12).padding(.vertical, 8)

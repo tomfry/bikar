@@ -3,6 +3,9 @@
 #
 # The network (Packages/BikarNetwork) and the content (Content) are submodules, repositories of their own. This workflow
 # holds no token, so both have to be readable without signing in; the first job checks that and says so if one isn't.
+#
+# The Mac jobs go two at a time, each pair after the one before whatever it found: GitHub has few Macs free at once, and
+# cancels a job that has waited 15 minutes for one.
 name: CI
 
 permissions:
@@ -81,7 +84,8 @@ jobs:
 
   server:
     name: Bikar Server and the bikar tool
-    needs: submodules
+    needs: [submodules, shared]
+    if: ${{ !cancelled() && needs.submodules.result == 'success' }}
     runs-on: macos-26
     timeout-minutes: 45
     steps:
@@ -109,7 +113,8 @@ jobs:
 
   maps:
     name: Bikar Maps
-    needs: submodules
+    needs: [submodules, packages]
+    if: ${{ !cancelled() && needs.submodules.result == 'success' }}
     runs-on: macos-26
     timeout-minutes: 60
     steps:
@@ -129,7 +134,8 @@ jobs:
 
   catalyst:
     name: Bikar for the Mac (Catalyst)
-    needs: submodules
+    needs: [submodules, maps]
+    if: ${{ !cancelled() && needs.submodules.result == 'success' }}
     runs-on: macos-26
     timeout-minutes: 60
     steps:
@@ -149,7 +155,8 @@ jobs:
 
   app:
     name: App unit tests (iPhone simulator)
-    needs: submodules
+    needs: [submodules, server]
+    if: ${{ !cancelled() && needs.submodules.result == 'success' }}
     runs-on: macos-26
     timeout-minutes: 60
     steps:

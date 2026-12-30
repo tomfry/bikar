@@ -3134,9 +3134,6 @@
 /* Shown in the ride screen: gears. It can wrap onto another line. */
 "ERG mode. Switch to gears" = "Mode ERG. Ganti ke GEARS";
 
-/* Segment card: you have no time on this climb or sprint yet. */
-"No time yet · set one" = "Belum ada waktu · buat satu";
-
 /* Shown in the ride screen in a race. A short label in capitals. Keep it about as short as the English. */
 "ON PACE" = "SESUAI TARGET";
 

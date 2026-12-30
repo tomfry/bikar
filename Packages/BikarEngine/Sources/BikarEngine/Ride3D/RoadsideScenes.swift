@@ -244,7 +244,8 @@ enum RoadsideScenes {
             let y = (p.flat ? y0 : ground(q.x, q.y)) + Float(p.lift)
             let far = site.roadDist + lx - hw > Float(content.book.farDetail)
             let r = ref(p.model, content)
-            let t = simd_float4x4.place(V3(q.x, y, q.y), yaw: site.yaw - Float(p.yaw * .pi / 180), scale: Float(p.scale))
+            let t = p.slope ? SlopeSeating.lean(r, at: q, yaw: site.yaw - Float(p.yaw * .pi / 180), scale: Float(p.scale), lift: Float(p.lift), ground: ground)
+                : simd_float4x4.place(V3(q.x, y, q.y), yaw: site.yaw - Float(p.yaw * .pi / 180), scale: Float(p.scale))
             if moving.contains(r) {
                 ch.moving.append(RouteDressing.Chunk.Moving(model: r, transform: t, tints: p.tint))
                 continue
@@ -257,7 +258,7 @@ enum RoadsideScenes {
                 ch.village.put(ref, t, tints: own.tints, builds: own.builds, ground: ground, level: level, footings: footings, fronts: !far, farOnly: far, light: light, still: true, quiet: quiet)
             }
             // Its buildings by their front doors (`HouseSeating`): a piece that is a house, or a yard's in its one model.
-            let house = p.flat ? (y: y, seat: nil, facts: nil) : HouseSeating.height(r, at: q, yaw: yaw, scale: k, w)
+            let house = p.flat || p.slope ? (y: y, seat: nil, facts: nil) : HouseSeating.height(r, at: q, yaw: yaw, scale: k, w)
             if let seat = house.seat, let facts = house.facts {
                 let look = HouseStyles.placed(r, w, at: V3(q.x, seat.y, q.y))
                 put(r, .place(V3(q.x, seat.y + Float(p.lift), q.y), yaw: yaw, scale: k), tints: p.tint, look: look, level: seat.y)

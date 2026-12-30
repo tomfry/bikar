@@ -963,7 +963,8 @@ a model (`"scene": "<name>"`, with `at`, `along` or `scatter`, `yaw`, `scale`, `
 - `at`: the piece's spot in the scene's own frame, in metres: x to the right and y towards the back when the scene
   faces north (as a model's x and z). `yaw` (degrees clockwise) and `scale` turn and size the piece in the scene.
 - Each piece stands on the ground under its own spot, `lift` above it; `"flat": true` stands it at the height of the
-  ground at the scene's middle instead (for a piece that sits on another).
+  ground at the scene's middle instead (for a piece that sits on another); `"slope": true` leans it with the ground
+  under it instead, so both ends of a parked car, van or scooter have their wheels on a slope.
 - `tint` sets the piece's tint materials' colours (`paint`, `clothes`…).
 - `from` is the lowest graphics level that draws the piece, `balanced`, `spectacular` or `ultra` (every level draws it
   without one): mark a scene's extras (the second car, half the flock) so it stays light on older devices. What it's
@@ -1230,7 +1231,8 @@ Every list is optional; Velora's (`Content/Maps/velora/life.json`) is a full exa
     turn; `scale` sizes it; `routes` (map.json's ids) puts it only on those courses; `name` is what the screenshot
     camera calls it (`-bikar-sight <name>`).
 - **Flocks** (`flocks`): one of Bikar's flocks (`gulls`: `Base/flocks.json`, its rings, birds and bob) wheeling over
-  `at`, `height` as a mover's, `radius` metres across; `slower` adds seconds to each ring's turn, `phase` (0–1) and
+  `at`, `height` as a mover's, `radius` metres across; over a city it rises clear of the roofs under it
+  (keep it off bridges and landmarks yourself); `slower` adds seconds to each ring's turn, `phase` (0–1) and
   `seed` make one flock unlike the next.
 - **Placed copies that move** (`moving`): every copy of `model` the map places (props.json, scenes, the roadside's
   scenes) moves where it stands, each in its own time: `pop` (`depth` metres down out of sight for `hidden`, a share

@@ -3134,9 +3134,6 @@
 /* Shown in the ride screen: gears. It can wrap onto another line. */
 "ERG mode. Switch to gears" = "ERG பயன்முறை. GEARS-க்கு மாறு";
 
-/* Segment card: you have no time on this climb or sprint yet. */
-"No time yet · set one" = "இன்னும் நேரம் இல்லை · ஒன்றை அமையுங்கள்";
-
 /* Shown in the ride screen in a race. A short label in capitals. Keep it about as short as the English. */
 "ON PACE" = "சரியான வேகம்";
 

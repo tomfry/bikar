@@ -24,9 +24,10 @@ struct NameTagFrame: Sendable {
 @MainActor final class NameTagOverlay: UIView {
     private var layers: [ObjectIdentifier: CALayer] = [:]
     private var images: [ObjectIdentifier: UIImage] = [:]
-    /// How much of each tag shows, nearer ones being in its way or not (0-1), on its way there.
+    /// How much of each tag shows, whether it stands and nearer ones are in its way (0-1), on its way there.
     private var clear: [ObjectIdentifier: CGFloat] = [:]
     private var crowded = Set<ObjectIdentifier>()
+    private var standing = Set<ObjectIdentifier>()
     private var last: CFTimeInterval = 0
 
     /// A tag is a sign over the rider's head, as big as it is in the world close to, and no smaller than its name can be
@@ -66,6 +67,11 @@ struct NameTagFrame: Sendable {
         }
     }
 
+    /// Whether a tag stands, from how much of it its place would show (`clear`, 0-1: less right beside the camera and far
+    /// off) and whether it stood before (`was`). It's all there or gone, but for the fifth of a second in between: a
+    /// rider who keeps level with the camera doesn't ride along under half a name.
+    static func stands(_ clear: CGFloat, was: Bool) -> Bool { clear > (was ? 0.35 : 0.65) }
+
     override init(frame: CGRect) {
         super.init(frame: frame)
         isUserInteractionEnabled = false
@@ -90,12 +96,16 @@ struct NameTagFrame: Sendable {
                 Self.place(label.centre, picture: image.size, focal: focal, in: bounds.size).map { (label, ObjectIdentifier(rider), image, $0) }
             }
         }
-        let covered = Self.covered(tags.map(\.3.frame), was: tags.map { crowded.contains($0.1) },
-                                   panels: panels.map { convert($0, from: nil) })
-        crowded = Set(zip(tags, covered).compactMap { $1 ? $0.1 : nil })
-        for ((label, id, image, place), covered) in zip(tags, covered) {
+        standing = Set(tags.compactMap { label, id, _, place in
+            Self.stands(CGFloat(label.opacity) * place.opacity, was: standing.contains(id)) ? id : nil
+        })
+        // (One that doesn't stand is in no other's way.)
+        let up = tags.filter { standing.contains($0.1) }
+        let hidden = Self.covered(up.map(\.3.frame), was: up.map { crowded.contains($0.1) }, panels: panels.map { convert($0, from: nil) })
+        crowded = Set(zip(up, hidden).compactMap { $1 ? $0.1 : nil })
+        for (label, id, image, place) in tags {
             guard let cg = image.cgImage else { continue }
-            let to: CGFloat = covered ? 0 : 1, from = clear[id] ?? to
+            let to: CGFloat = standing.contains(id) && !crowded.contains(id) ? 1 : 0, from = clear[id] ?? to
             let share = from < to ? min(from + step, to) : max(from - step, to)
             clear[id] = share
             let layer = layers[id] ?? {
@@ -115,7 +125,7 @@ struct NameTagFrame: Sendable {
             layer.bounds = CGRect(origin: .zero, size: place.frame.size)
             layer.position = CGPoint(x: place.frame.midX, y: place.frame.midY)
             layer.zPosition = 1 / CGFloat(-label.centre.z)
-            layer.opacity = label.opacity * Float(place.opacity * share)
+            layer.opacity = Float(share)
             layer.isHidden = false
             shown.insert(id)
         }

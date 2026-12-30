@@ -3134,9 +3134,6 @@
 /* Shown in the ride screen: gears. It can wrap onto another line. */
 "ERG mode. Switch to gears" = "ERG મોડ. GEARS પર જાઓ";
 
-/* Segment card: you have no time on this climb or sprint yet. */
-"No time yet · set one" = "હજી સમય નથી · એક સેટ કરો";
-
 /* Shown in the ride screen in a race. A short label in capitals. Keep it about as short as the English. */
 "ON PACE" = "પેસ પર";
 

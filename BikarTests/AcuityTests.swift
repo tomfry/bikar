@@ -278,5 +278,10 @@ struct AcuityTests {
         // One that's hidden hides nothing itself.
         let third = front.offsetBy(dx: 58, dy: 0)
         #expect(NameTagOverlay.covered([front, front.offsetBy(dx: 30, dy: 0), third], was: [false, false, false]) == [false, true, false])
+        // Beside the camera, or far off, a tag is there or gone, and doesn't flicker between the two.
+        #expect(!NameTagOverlay.stands(0.5, was: false))
+        #expect(NameTagOverlay.stands(0.5, was: true))
+        #expect(NameTagOverlay.stands(1, was: false))
+        #expect(!NameTagOverlay.stands(0.2, was: true))
     }
 }

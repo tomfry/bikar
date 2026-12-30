@@ -3134,9 +3134,6 @@
 /* Shown in the ride screen: gears. It can wrap onto another line. */
 "ERG mode. Switch to gears" = "ERG mode. Switch to gears";
 
-/* Segment card: you have no time on this climb or sprint yet. */
-"No time yet · set one" = "No time yet · set one";
-
 /* Shown in the ride screen in a race. A short label in capitals. Keep it about as short as the English. */
 "ON PACE" = "ON PACE";
 
