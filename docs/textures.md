@@ -423,14 +423,15 @@ for the scenes, `VillageExport.swift` for the houses, `ModelExport`, `BridgeBake
 `Tools/models/city_*.py`), so a `usemtl` edit made by hand is lost the next time a bake runs. The names live in rules
 files instead, `Tools/textures/surfaces-<group>.json`, and `Tools/textures/apply_surfaces.py` writes them into the OBJ
 files: each face a model's rule matches (by its colour, its part, the way it faces, the shape of the piece it's part
-of, where it is) takes the rule's material. Run it after any bake.
+of, where it is) takes the rule's material. Run it on the models you've
+just baked. Many of the others have been worked on by hand since, so writing them all needs `--all`, and undoes that.
 
 ```
-python3 -I Tools/textures/apply_surfaces.py                   apply every surfaces-*.json to Bikar's models and the packs'
+python3 -I Tools/textures/apply_surfaces.py --only scene-well     apply the rules to the models named (those you've just baked)
 python3 -I Tools/textures/apply_surfaces.py --check           exit 1 if a file isn't as the rules make it
 python3 -I Tools/textures/apply_surfaces.py --explain scene-well   each part's colours and pieces, and what they become
 python3 -I Tools/textures/apply_surfaces.py --explain london:tower-bridge
-python3 -I Tools/textures/test_apply_surfaces.py              its tests (fixtures, and --check on Bikar's models; CI runs them)
+python3 -I Tools/textures/test_apply_surfaces.py              its tests (CI runs them)
 ```
 
 - **Only `usemtl` lines change:** an existing one renamed, or a new one inserted where the material changes. The

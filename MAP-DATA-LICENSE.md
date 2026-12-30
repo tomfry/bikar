@@ -13,7 +13,9 @@ the database are licensed under the [Database Contents License](https://opendata
 - `Content/Cities/Richmond/` (`richmond.json` and the rest of the folder)
 - `Content/Maps/london/` and `Content/Maps/richmond/`: the maps' own files made from that data
 - `Content/community/maps/box-hill/` and `Content/community/maps/cheddar-gorge/`, and the same maps packed in `Content/ExampleMaps/`
-- `BikarMapsTests/Fixtures/osm-*.json` and the tests' other samples of OpenStreetMap's data
+- `Tools/models/gen/source/cheddar-gorge/osm-*.obj.gz`: Cheddar Gorge's buildings, before their models were made
+- `BikarMapsTests/Fixtures/osm-*.json`, `BikarUITests/Fixtures/gallery/box-hill.bikarwad` and the tests' other samples of
+  OpenStreetMap's data
 - Map files exported from them (`bikar map export london`, `bikar map export richmond`), which carry
   `"license": "ODbL-1.0"` and their credits
 
@@ -28,10 +30,11 @@ The same files also hold heights and trees from public sector sources, used unde
 - Contains public sector information licensed under the Open Government Licence v3.0: Environment Agency LIDAR (ground
   heights and tree canopy) and Greater London Authority tree data.
   Box Hill's and Cheddar Gorge's heights are Environment Agency LIDAR too.
+  © Environment Agency copyright and/or database right.
 - Produced using Copernicus data and information funded by the European Union: EU-DEM heights.
 
 Cheddar Gorge's heights beyond the LIDAR are from [Terrain Tiles](https://registry.opendata.aws/terrain-tiles/) (AWS Open
-Data).
+Data), whose sources ask for [their own credits](https://github.com/tilezen/joerd/blob/master/docs/attribution.md).
 
 ## Everything else
 

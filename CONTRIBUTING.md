@@ -118,10 +118,10 @@ Add `TEST_RUNNER_BIKAR_RACE_HARDER=50` to tap the effort + button 50 times in th
 than their category, to see a promotion), or `TEST_RUNNER_BIKAR_RACE_QUICK=1` for a one-lap private race 40 s after
 launch instead of the calendar's next race.
 
-For the women's and age rankings, give the simulator's rider a year of birth and gender in **Rider**, then run
+For the age rankings, give the simulator's rider a year of birth in **Rider**, then run
 `testRankingsInARace` the same way with `TEST_RUNNER_BIKAR_RANK_SHOTS=/tmp/rank` (and the race's start): it switches
-the live standings to Women and to your age band, then the results, and saves the ride. `TEST_RUNNER_BIKAR_RACE_QUICK=1`
-rides a private race instead, `TEST_RUNNER_BIKAR_RANK_PRESELECT=women` starts on the women's ranking and
+the live standings to your age band, then the results, and saves the ride. `TEST_RUNNER_BIKAR_RACE_QUICK=1`
+rides a private race instead, `TEST_RUNNER_BIKAR_RANK_PRESELECT=age` starts on your age band's ranking and
 `TEST_RUNNER_BIKAR_RANK_LIVE_ONLY=1` stops after the live standings. `testRankingsInASavedRide` opens the latest ride
 from history and switches its results.
 
@@ -136,7 +136,7 @@ from history and switches its results.
 | `-bikar-mp-quickrace` | A one-lap private scratch race starting in 40 s |
 | `-bikar-mp-practice` | A practice race against fill bots your device runs, with the coach, starting in 75 s |
 | `-bikar-mp-event` | Join the calendar's next open race |
-| `-bikar-mp-ranking <women\|age>` | Show the standings and results as the women's or your age band's ranking to begin with |
+| `-bikar-mp-ranking age` | Show the standings and results as your age band's ranking to begin with |
 
 ## Tests
 

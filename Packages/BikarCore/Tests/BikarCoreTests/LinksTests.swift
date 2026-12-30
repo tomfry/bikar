@@ -8,7 +8,7 @@ import XCTest
 /// Apple Health (Links/HealthRide.swift).
 final class LinksTests: XCTestCase {
     /// A made-up key: the shape of a real one, belonging to nobody.
-    private let key = "3k9xq2m7v8p1zt5w6r4y0n"
+    private let key = "madeupkeymadeupkey1234"
     private var credentials: IntervalsICU.Credentials { IntervalsICU.Credentials(apiKey: key, athleteID: "i123456")! }
 
     // MARK: Credentials

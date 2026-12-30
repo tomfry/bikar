@@ -91,7 +91,7 @@ struct MapSubmitSheet: View {
                 .overlay(RoundedRectangle(cornerRadius: 12).strokeBorder(Theme.cyan.opacity(0.35)))
                 .onChange(of: note) { if note.count > MapSubmission.maxNote { note = String(note.prefix(MapSubmission.maxNote)) } }
                 .accessibilityIdentifier("submitNote")
-            Text("Bikar sends the map's file (\(size)) and your note to bikar.app, where they're kept privately for review. Nothing about you goes with them.",
+            Text("Bikar sends the map's file (\(size)) and your note to bikar.app, where they're kept privately for review. The map's author name goes with them, but none of your rides or settings do.",
                  comment: "Submit to gallery: what's sent. %@ is the map file's size.")
                 .font(Theme.body(11, .medium)).foregroundStyle(Theme.dim).fixedSize(horizontal: false, vertical: true)
             GalleryButton(title: step == .sending ? tr("Sending…", comment: "Submit to gallery: while it sends. Under 20 characters.")

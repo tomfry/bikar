@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Tests apply_surfaces.py on a fixture (fixtures/fence.obj, its far version, and fixtures/surfaces-fixture.json):
 it renames the faces the rules say, touches only `usemtl` lines, changes nothing the second time, and refuses rules
-that would rename their own output or a tint. Then it checks Bikar's own models are as the repo's rules make them.
+that would rename their own output or a tint. Then it checks the tool won't write all of Bikar's own models unasked.
 
     python3 -I Tools/textures/test_apply_surfaces.py
 """
@@ -264,9 +264,17 @@ class FormatTests(unittest.TestCase):
 
 
 class BikarModelsTests(unittest.TestCase):
-    def test_bikars_models_are_as_the_rules_make_them(self):
-        r = run("--check", "--quiet")
-        self.assertEqual(r.returncode, 0, r.stdout + r.stderr)
+    def test_bikars_models_arent_all_written_by_accident(self):
+        # Many have been worked on by hand since their rules were written.
+        r = run()
+        self.assertEqual(r.returncode, 2)
+        self.assertIn("--only", r.stderr)
+
+    def test_the_rules_name_models_bikar_has(self):
+        # --check reads every rule and finds its models: 2 is a rule that's wrong or names no model, 1 a file that's
+        # been worked on since.
+        r = run("--check", "--quiet", "--only", "scene-well", "london:tower-bridge")
+        self.assertIn(r.returncode, (0, 1), r.stdout + r.stderr)
 
 
 if __name__ == "__main__":

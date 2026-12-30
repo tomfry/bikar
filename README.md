@@ -17,6 +17,12 @@ Licence: [Apache 2.0](LICENSE), with the OpenStreetMap-derived map data under th
 [MAP-DATA-LICENSE.md](MAP-DATA-LICENSE.md)). Please read the [code of conduct](CODE_OF_CONDUCT.md), and report security
 problems privately ([SECURITY.md](SECURITY.md)).
 
+**Ride safely.** Bikar isn't medical advice. Some workouts, the ramp test above all, ask for everything you've got: check
+with a doctor before hard exercise if you have a health condition or aren't sure, and stop if you feel unwell.
+
+Bikar is independent. It isn't affiliated with or endorsed by the companies whose trainers, apps and services it names or
+works with; their names and trademarks belong to them.
+
 ## Try it
 
 [Download the Mac apps](https://www.bikar.app/downloads) or [build from source](CONTRIBUTING.md).
@@ -41,7 +47,7 @@ The switch at the top of the home screen chooses how you ride:
 - **Solo.** What kind of ride comes first, right under the switch (see [Solo rides](#solo-rides)): Just ride, Race or
   Workout. Then the route, the light and weather, and (in a race) your rivals. The bike and heart-rate strap share
   one card; your threshold (FTP) is at the top of Settings.
-- **With others.** You ride with other people over a peer-to-peer network, with no servers and no accounts, on
+- **With others.** You ride with other people over a peer-to-peer network, with no central game server and no accounts, on
   every map: Velora's twenty, London's five and Richmond Park. Riders find each other through the calendar, which favours the
   London Loop and the Lakeside Loop; every built-in route can be ridden together (`MapLibrary.multiplayerIDs`), so a
   route added to a pack is one more.

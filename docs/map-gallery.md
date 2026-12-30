@@ -136,7 +136,7 @@ people.
    map against the rules: it checks out, a route of 5 km or more, and at most 4 MB. It then sends the `.bikarwad` and a
    short note (500 characters) to the submission function on bikar.app. The function checks the file is the map it says,
    limits how often (5 a day from one place, 200 a day in all), and keeps it privately in File Manager's
-   `/bikar/submissions/`. The rider gets a ticket. Nothing about the rider goes with it: no identity, no settings, no
+   `/bikar/submissions/`. The rider gets a ticket. The map's author name, the note and the app's version go with it; nothing else about the rider does: no rider ID, no settings, no
    rides, and the function never keeps the address the request came from. The app reads the function's address from the
    status file's `helpers.gallery`, which must be under `https://www.bikar.app/hs/serverless/`.
 2. **By email.** Send the file to support@bikar.app. The app offers this for a map over 4 MB, when the function can't

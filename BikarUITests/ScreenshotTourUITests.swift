@@ -270,12 +270,9 @@ final class ScreenshotTourUITests: XCTestCase {
             swipes += 1
         }
         if picker.exists {
-            picker.buttons["Women"].tap()
-            sleep(2)
-            shot("9-summary-results-women")
             picker.buttons.element(boundBy: picker.buttons.count - 1).tap()
             sleep(2)
-            shot("10-summary-results-age")
+            shot("9-summary-results-age")
         }
         app.terminate()
     }
@@ -306,12 +303,9 @@ final class ScreenshotTourUITests: XCTestCase {
         }
         guard picker.exists else { return }
         shot("12-saved-results-race")
-        picker.buttons["Women"].tap()
-        sleep(2)
-        shot("13-saved-results-women")
         picker.buttons.element(boundBy: picker.buttons.count - 1).tap()
         sleep(2)
-        shot("14-saved-results-age")
+        shot("13-saved-results-age")
         app.terminate()
     }
 }

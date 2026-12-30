@@ -13,7 +13,7 @@ import Testing
 @Suite(.serialized)
 struct LinksAppTests {
     /// A made-up key of the right shape, belonging to nobody.
-    static let key = "3k9xq2m7v8p1zt5w6r4y0n"
+    static let key = "madeupkeymadeupkey1234"
 
     /// intervals.icu as recorded: athlete i123456 with the made-up key, everything else refused.
     static func recorded(seen: LockedBox<[URLRequest]>? = nil) -> IntervalsICU.Transport {

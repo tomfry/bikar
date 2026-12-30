@@ -1,8 +1,8 @@
 # The ledger: what Bikar keeps for good
 
-Bikar has no servers of its own, but some things should outlast a ride: how many people have ridden each course, the
+Bikar has no central server, but some things should outlast a ride: how many people have ridden each course, the
 stars a map was given, who won which race, the fastest laps. The ledger keeps them. Riders' devices write records and
-sign them; volunteers' **archive servers** (Bikar Server, `bikar node`) keep copies of everyone's and copy each other's;
+sign them; **archive servers** (Bikar Server, `bikar node`, `bikar-relay`), run by volunteers and one by the project, keep copies of everyone's and copy each other's;
 and a server the maintainer trusts adds them up once a day and signs the totals, which every device can check.
 
 It's part of the protocol from version 2.6. The network's half is in BikarNet

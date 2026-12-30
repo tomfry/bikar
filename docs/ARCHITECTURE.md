@@ -291,7 +291,7 @@ Anything that must match across phones is data or a pure function:
 - race IDs, the calendar and private codes;
 - the ride leader, from its trace;
 - scoring, from signed crossings;
-- the women's and age rankings within a race (`RaceRankings`), from the standings and what riders' cards say.
+- the age rankings within a race (`RaceRankings`), from the standings and what riders' cards say.
 
 Rendering and scenery are free to differ between versions. Bump `MapLap.rulesVersion` when a change would move a
 gradient or a banner.

@@ -50,6 +50,13 @@ OpenBikeControl (https://openbikecontrol.org)
   MIT License. The open standard for handlebar controllers that Bikar reads
   (Packages/BikarTrainers/Sources/BikarTrainers/Shifters.swift).
 
+Trademarks
+----------
+
+Bikar is an independent project. It isn't affiliated with or endorsed by the
+companies whose trainers, apps and services it names or works with. Their
+names and trademarks belong to their owners.
+
 Map data
 --------
 
@@ -59,7 +66,10 @@ OpenStreetMap (https://www.openstreetmap.org/copyright)
   buildings, bridges, parks, water and trees (Content/Cities/London,
   Content/Cities/Richmond, Content/Maps/london, Content/Maps/richmond); for
   the community maps Box Hill and Cheddar Gorge (Content/community/maps, and
-  packed in Content/ExampleMaps); and for some of the tests' fixtures.
+  packed in Content/ExampleMaps), with the buildings Cheddar Gorge's models
+  start from (Tools/models/gen/source/cheddar-gorge/osm-*.obj.gz); and for
+  some of the tests' fixtures (BikarMapsTests/Fixtures,
+  BikarUITests/Fixtures/gallery/box-hill.bikarwad).
 
 EU-DEM (Copernicus Land Monitoring Service)
   Produced using Copernicus data and information funded by the European Union.
@@ -100,6 +110,8 @@ https://creativecommons.org/licenses/by/3.0/) or CC0.
 Tools/models/adapt.py adapts them: posed, recoloured, coloured from their
 textures, scaled and simplified into Bikar's levels of detail. Each one's
 source is in Tools/models/adapted.json and at the top of its files.
+Some of these models have since been made again by Bikar's own scripts; the
+top of each file says how it's made now. Every maker stays credited here.
 
 "Cow frame test" by Nyilonelycompany
   https://sketchfab.com/3d-models/cow-frame-test-c5782e43dcf442718a25b49bed00f582

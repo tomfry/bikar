@@ -39,7 +39,7 @@ settings:
     # Team and bundle id come from Config/Local.xcconfig (not shared); see Config/Local.xcconfig.example.
     DEVELOPMENT_TEAM: $(BIKAR_TEAM)
     CODE_SIGN_STYLE: Automatic
-    MARKETING_VERSION: "0.9.12"
+    MARKETING_VERSION: "0.9.13"
     CURRENT_PROJECT_VERSION: "1"
 targets:
   Bikar:
@@ -99,6 +99,8 @@ targets:
             rel="${z#$res/}"
             if [ -d "$(dirname "$src/$rel")" ] && [ ! -f "$src/${rel%z}" ]; then rm "$z"; fi
           done
+          # A map's own tools (the scripts that draw its pictures) aren't part of it.
+          find "$res/Maps" -type d -name tools -prune -exec rm -rf {} +
     info:
       path: Bikar/Info.plist
       properties:

@@ -10,7 +10,10 @@ inserted where the material changes. The vertices, the faces, their order and ev
 were. A rules file may also give the materials its names take (`$materials`), which the tool writes into the library's
 materials.json. Running it twice changes nothing.
 
-    python3 -I Tools/textures/apply_surfaces.py                 apply every surfaces-*.json to Bikar's models
+Many of Bikar's models and materials have been worked on by hand since their rules were written, and those files are the
+truth. So name the models you've just baked (`--only`): writing every model at once would undo that work, and needs `--all`.
+
+    python3 -I Tools/textures/apply_surfaces.py --only scene-well    apply the rules to the models named
     python3 -I Tools/textures/apply_surfaces.py --check         say which files the rules would change (exit 1 if any)
     python3 -I Tools/textures/apply_surfaces.py --explain scene-well    each part's colours and what they become
     python3 -I Tools/textures/apply_surfaces.py --explain london:tower-bridge
@@ -844,10 +847,15 @@ def main(argv=None):
                                                  "Content/Maps, or none with --models)")
     ap.add_argument("--materials", default=None, help="Bikar's own materials.json (default: beside --models)")
     ap.add_argument("--only", nargs="+", metavar="MODEL", help="just these models (`scene-well`, `london:tower-bridge`)")
+    ap.add_argument("--all", action="store_true", help="write every model the rules name, over any later work by hand")
     ap.add_argument("--check", action="store_true", help="write nothing; exit 1 if any file isn't as the rules make it")
     ap.add_argument("--explain", metavar="MODEL", help="list a model's parts and colours, and what each becomes")
     ap.add_argument("--quiet", action="store_true")
     args = ap.parse_args(argv)
+
+    if args.models == BASE_MODELS and not (args.only or args.all or args.check or args.explain):
+        print("error: name the models with --only (or --all, which undoes later work by hand on them)", file=sys.stderr)
+        return 2
 
     paths = args.rules or sorted(glob.glob(os.path.join(HERE, "surfaces-*.json")))
     paths = [p if os.path.exists(p) else os.path.join(HERE, p) for p in paths]

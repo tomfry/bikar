@@ -13,7 +13,7 @@ final class NodeKindTests: XCTestCase {
 
     func testANodeSaysWhatRunsIt() throws {
         XCTAssertEqual(node("Ash's Mac", "server").nodeKind, "server")
-        XCTAssertEqual(node("Oracle London", "relay").nodeKind, "relay", "a renamed relay")
+        XCTAssertEqual(node("Example Relay", "relay").nodeKind, "relay", "a renamed relay")
         XCTAssertEqual(node("Bikar node 3F2A", "tool").nodeKind, "tool")
         // Before 2.7: by the default names.
         XCTAssertEqual(node("Bikar relay 3F2A").nodeKind, "relay")

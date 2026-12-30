@@ -6,7 +6,7 @@ riders, not just you. Thank you for reporting one privately first.
 ## Reporting a vulnerability
 
 Report it through GitHub's private vulnerability reporting: the **Security** tab of this repository, then
-**Report a vulnerability**. Please don't open a public issue, pull request or discussion about it until it's fixed.
+**Report a vulnerability**. If you can't use that, email support@bikar.app with "Security" in the subject. Please don't open a public issue, pull request or discussion about it until it's fixed.
 
 Include what you can:
 
