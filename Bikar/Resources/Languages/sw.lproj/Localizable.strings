@@ -1331,8 +1331,8 @@
 /* Strava: %@ says what went wrong with Bikar's sign-in helper. */
 "Bikar's Strava sign-in: %@" = "Kuingia kwa Strava kwa Bikar: %@";
 
-/* Shown in Strava. Any length. */
-"Bikar's Strava connection is full until Strava lets more riders connect. You can connect with your own Strava API app instead." = "Muunganisho wa Bikar na Strava umejaa hadi Strava iruhusu waendeshaji zaidi kuunganisha. Unaweza kuunganisha kwa programu yako mwenyewe ya Strava API badala yake.";
+/* Strava: every place Strava gives Bikar is taken. 'Export ride' and .FIT are on a ride's results. */
+"Bikar's places on Strava are full for now. You can still put a ride on Strava: tap .FIT under Export ride on its results, then upload the file at strava.com/upload." = "Nafasi za Bikar kwenye Strava zimejaa kwa sasa. Bado unaweza kuweka safari kwenye Strava: gusa .FIT chini ya “Hamisha safari” kwenye matokeo yake, kisha pakia faili kwenye strava.com/upload.";
 
 /* Strava: follows Bikar's Strava sign-in: … (the sign-in helper). */
 "it isn't answering. Check your connection and try again." = "haijibu. Angalia muunganisho wako na ujaribu tena.";
@@ -4422,16 +4422,22 @@
 "YOUR SPOTIFY APP" = "PROGRAMU YAKO YA SPOTIFY";
 
 /* Shown in Settings. It can wrap onto another line. */
-"Spotify needs a free developer app of your own. It's one-time." = "Spotify inahitaji programu yako mwenyewe ya msanidi, ya bure. Ni mara moja tu.";
+"You need Spotify Premium. Spotify asks each rider to make a small app of their own on its website, once. Or skip this: play music in any app, and it carries on while you ride." = "Unahitaji Spotify Premium. Spotify humtaka kila mwendeshaji atengeneze programu yake ndogo kwenye tovuti yake, mara moja tu. Au ruka hili: cheza muziki kwenye programu yoyote, nao utaendelea unapoendesha.";
 
 /* Shown in Settings. A link. It can wrap onto another line. */
 "Open developer.spotify.com/dashboard" = "Fungua developer.spotify.com/dashboard";
 
-/* Shown in Settings. %@ is `SpotifyService.redirectURI`. It can wrap onto another line. */
-"Create an app: any name, tick **Web API**, and add the Redirect URI `%@`." = "Unda programu: jina lolote, weka alama kwenye **Web API**, na uongeze Redirect URI `%@`.";
+/* Spotify set-up: 'Create app' is a button on Spotify's website (in English). */
+"Sign in and choose **Create app**. Any name and description will do." = "Ingia na uchague **Create app**. Jina na maelezo yoyote yanafaa.";
+
+/* Spotify set-up: 'Redirect URI' and 'Web API' are on Spotify's website (in English). */
+"Paste this as the Redirect URI. If it asks which APIs you'll use, choose **Web API**. Then save." = "Bandika hii kama Redirect URI. Ukiulizwa utatumia API zipi, chagua **Web API**. Kisha hifadhi.";
+
+/* Spotify set-up: the button that copies the address to paste on Spotify's website. */
+"Copy the Redirect URI" = "Nakili Redirect URI";
 
 /* Shown in Settings. It can wrap onto another line. */
-"Copy the Client ID here and connect. No secret is needed." = "Nakili Client ID hapa na uunganishe. Hakuna siri inayohitajika.";
+"Open the app's **Settings** on Spotify's website, copy its Client ID, paste it here and connect. No secret is needed." = "Fungua **Settings** za programu kwenye tovuti ya Spotify, nakili Client ID yake, ibandike hapa kisha uunganishe. Hakuna siri inayohitajika.";
 
 /* Shown in Settings. The hint in an empty text field. Keep it about as short as the English. */
 "Client ID" = "Client ID";
@@ -4490,6 +4496,9 @@
 /* Shown in Settings. Keep it about as short as the English. */
 "Opening Strava…" = "Inafungua Strava…";
 
+/* Strava settings: under Connect with Strava. 'Export ride' and .FIT are on a ride's results. */
+"Strava limits how many riders can connect to Bikar for now. If it says the limit is reached, you can still put a ride on Strava: tap .FIT under Export ride on its results, then upload the file at strava.com/upload." = "Kwa sasa Strava inaweka kikomo cha waendeshaji wanaoweza kuunganishwa na Bikar. Ikisema kikomo kimefikiwa, bado unaweza kuweka safari kwenye Strava: gusa .FIT chini ya “Hamisha safari” kwenye matokeo yake, kisha pakia faili kwenye strava.com/upload.";
+
 /* Shown in Settings. Any length. */
 "Strava opens so you can sign in and say yes. Bikar's sign-in helper on bikar.app finishes the sign-in; your rides themselves go straight to Strava." = "Strava hufunguka ili uingie na ukubali. Msaidizi wa kuingia wa Bikar kwenye bikar.app hukamilisha kuingia; safari zako zenyewe huenda moja kwa moja kwa Strava.";
 
@@ -4500,7 +4509,7 @@
 "YOUR OWN STRAVA APP" = "PROGRAMU YAKO YA STRAVA";
 
 /* Shown in Settings. It can wrap onto another line. */
-"Strava needs a free API app of your own. It's one-time and takes two minutes." = "Strava inahitaji programu yako mwenyewe ya API, ya bure. Ni mara moja tu na inachukua dakika mbili.";
+"For riders with a paid Strava subscription: Strava asks for one before it lets you make an API app. You only set it up once." = "Kwa waendeshaji wenye usajili wa kulipia wa Strava: Strava huuhitaji kabla ya kukuruhusu kutengeneza programu ya API. Unaiweka mara moja tu.";
 
 /* Shown in Settings. A link. It can wrap onto another line. */
 "Open strava.com/settings/api" = "Fungua strava.com/settings/api";

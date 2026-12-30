@@ -1331,8 +1331,8 @@
 /* Strava: %@ says what went wrong with Bikar's sign-in helper. */
 "Bikar's Strava sign-in: %@" = "BikarのStravaサインイン：%@";
 
-/* Shown in Strava. Any length. */
-"Bikar's Strava connection is full until Strava lets more riders connect. You can connect with your own Strava API app instead." = "Stravaが接続できるライダー数を増やすまで、BikarのStrava接続は満員です。代わりに自分のStrava APIアプリで接続できます。";
+/* Strava: every place Strava gives Bikar is taken. 'Export ride' and .FIT are on a ride's results. */
+"Bikar's places on Strava are full for now. You can still put a ride on Strava: tap .FIT under Export ride on its results, then upload the file at strava.com/upload." = "Stravaで接続できるBikarの枠は現在いっぱいです。それでもライドをStravaに載せられます。結果画面の「ライドを書き出す」の下にある.FITをタップし、strava.com/uploadでファイルをアップロードしてください。";
 
 /* Strava: follows Bikar's Strava sign-in: … (the sign-in helper). */
 "it isn't answering. Check your connection and try again." = "応答がありません。接続を確認して、もう一度お試しください。";
@@ -4422,16 +4422,22 @@
 "YOUR SPOTIFY APP" = "あなたのSPOTIFYアプリ";
 
 /* Shown in Settings. It can wrap onto another line. */
-"Spotify needs a free developer app of your own. It's one-time." = "Spotifyには自分用の無料の開発者アプリが必要です。設定は一度だけです。";
+"You need Spotify Premium. Spotify asks each rider to make a small app of their own on its website, once. Or skip this: play music in any app, and it carries on while you ride." = "Spotify Premiumが必要です。Spotifyでは、ライダーごとに自分用の小さなアプリをSpotifyのサイトで一度だけ作る必要があります。省略してもかまいません。どのアプリで音楽を流しても、ライド中に再生が続きます。";
 
 /* Shown in Settings. A link. It can wrap onto another line. */
 "Open developer.spotify.com/dashboard" = "developer.spotify.com/dashboardを開く";
 
-/* Shown in Settings. %@ is `SpotifyService.redirectURI`. It can wrap onto another line. */
-"Create an app: any name, tick **Web API**, and add the Redirect URI `%@`." = "アプリを作成します。名前は自由で、**Web API**にチェックを入れ、リダイレクトURI `%@` を追加してください。";
+/* Spotify set-up: 'Create app' is a button on Spotify's website (in English). */
+"Sign in and choose **Create app**. Any name and description will do." = "サインインして**Create app**を選びます。名前と説明は何でもかまいません。";
+
+/* Spotify set-up: 'Redirect URI' and 'Web API' are on Spotify's website (in English). */
+"Paste this as the Redirect URI. If it asks which APIs you'll use, choose **Web API**. Then save." = "これをRedirect URIに貼り付けます。使用するAPIを聞かれたら**Web API**を選び、保存します。";
+
+/* Spotify set-up: the button that copies the address to paste on Spotify's website. */
+"Copy the Redirect URI" = "Redirect URIをコピー";
 
 /* Shown in Settings. It can wrap onto another line. */
-"Copy the Client ID here and connect. No secret is needed." = "クライアントIDをここにコピーして接続します。シークレットは不要です。";
+"Open the app's **Settings** on Spotify's website, copy its Client ID, paste it here and connect. No secret is needed." = "Spotifyのサイトでアプリの**Settings**を開き、Client IDをコピーしてここに貼り付け、接続します。シークレットは不要です。";
 
 /* Shown in Settings. The hint in an empty text field. Keep it about as short as the English. */
 "Client ID" = "クライアントID";
@@ -4490,6 +4496,9 @@
 /* Shown in Settings. Keep it about as short as the English. */
 "Opening Strava…" = "Stravaを開いています…";
 
+/* Strava settings: under Connect with Strava. 'Export ride' and .FIT are on a ride's results. */
+"Strava limits how many riders can connect to Bikar for now. If it says the limit is reached, you can still put a ride on Strava: tap .FIT under Export ride on its results, then upload the file at strava.com/upload." = "Stravaは現在、Bikarに接続できるライダーの数を制限しています。上限に達したと表示されても、ライドをStravaに載せられます。結果画面の「ライドを書き出す」の下にある.FITをタップし、strava.com/uploadでファイルをアップロードしてください。";
+
 /* Shown in Settings. Any length. */
 "Strava opens so you can sign in and say yes. Bikar's sign-in helper on bikar.app finishes the sign-in; your rides themselves go straight to Strava." = "Stravaが開くので、サインインして許可してください。サインインはbikar.appにあるBikarのサインイン補助が完了させ、ライド自体はStravaに直接送られます。";
 
@@ -4500,7 +4509,7 @@
 "YOUR OWN STRAVA APP" = "自分のSTRAVAアプリ";
 
 /* Shown in Settings. It can wrap onto another line. */
-"Strava needs a free API app of your own. It's one-time and takes two minutes." = "Stravaには自分用の無料APIアプリが必要です。設定は一度だけで、2分で終わります。";
+"For riders with a paid Strava subscription: Strava asks for one before it lets you make an API app. You only set it up once." = "Stravaの有料サブスクリプションに加入しているライダー向けです。StravaでAPIアプリを作るには加入が必要です。設定は一度だけです。";
 
 /* Shown in Settings. A link. It can wrap onto another line. */
 "Open strava.com/settings/api" = "strava.com/settings/apiを開く";

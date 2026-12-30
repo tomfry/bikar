@@ -1331,8 +1331,8 @@
 /* Strava: %@ says what went wrong with Bikar's sign-in helper. */
 "Bikar's Strava sign-in: %@" = "Log masuk Strava Bikar: %@";
 
-/* Shown in Strava. Any length. */
-"Bikar's Strava connection is full until Strava lets more riders connect. You can connect with your own Strava API app instead." = "Sambungan Strava Bikar penuh sehingga Strava membenarkan lebih ramai penunggang bersambung. Anda boleh bersambung dengan aplikasi API Strava anda sendiri.";
+/* Strava: every place Strava gives Bikar is taken. 'Export ride' and .FIT are on a ride's results. */
+"Bikar's places on Strava are full for now. You can still put a ride on Strava: tap .FIT under Export ride on its results, then upload the file at strava.com/upload." = "Tempat Bikar di Strava sudah penuh buat masa ini. Anda masih boleh meletakkan kayuhan di Strava: ketik .FIT di bawah “Eksport kayuhan” pada keputusannya, kemudian muat naik fail itu di strava.com/upload.";
 
 /* Strava: follows Bikar's Strava sign-in: … (the sign-in helper). */
 "it isn't answering. Check your connection and try again." = "ia tidak menjawab. Semak sambungan anda dan cuba lagi.";
@@ -4422,16 +4422,22 @@
 "YOUR SPOTIFY APP" = "APLIKASI SPOTIFY ANDA";
 
 /* Shown in Settings. It can wrap onto another line. */
-"Spotify needs a free developer app of your own. It's one-time." = "Spotify memerlukan aplikasi pembangun percuma anda sendiri. Hanya sekali.";
+"You need Spotify Premium. Spotify asks each rider to make a small app of their own on its website, once. Or skip this: play music in any app, and it carries on while you ride." = "Anda perlukan Spotify Premium. Spotify meminta setiap penunggang membuat aplikasi kecil sendiri di laman webnya, sekali sahaja. Atau langkau: mainkan muzik dalam mana-mana aplikasi dan ia terus dimainkan semasa anda mengayuh.";
 
 /* Shown in Settings. A link. It can wrap onto another line. */
 "Open developer.spotify.com/dashboard" = "Buka developer.spotify.com/dashboard";
 
-/* Shown in Settings. %@ is `SpotifyService.redirectURI`. It can wrap onto another line. */
-"Create an app: any name, tick **Web API**, and add the Redirect URI `%@`." = "Cipta aplikasi: apa-apa nama, tandakan **Web API**, dan tambah Redirect URI `%@`.";
+/* Spotify set-up: 'Create app' is a button on Spotify's website (in English). */
+"Sign in and choose **Create app**. Any name and description will do." = "Log masuk dan pilih **Create app**. Apa-apa nama dan penerangan pun boleh.";
+
+/* Spotify set-up: 'Redirect URI' and 'Web API' are on Spotify's website (in English). */
+"Paste this as the Redirect URI. If it asks which APIs you'll use, choose **Web API**. Then save." = "Tampalkan ini sebagai Redirect URI. Jika ditanya API mana yang akan digunakan, pilih **Web API**. Kemudian simpan.";
+
+/* Spotify set-up: the button that copies the address to paste on Spotify's website. */
+"Copy the Redirect URI" = "Salin Redirect URI";
 
 /* Shown in Settings. It can wrap onto another line. */
-"Copy the Client ID here and connect. No secret is needed." = "Salin Client ID ke sini dan sambung. Tiada secret diperlukan.";
+"Open the app's **Settings** on Spotify's website, copy its Client ID, paste it here and connect. No secret is needed." = "Buka **Settings** aplikasi itu di laman web Spotify, salin Client ID, tampalkannya di sini dan sambung. Tiada secret diperlukan.";
 
 /* Shown in Settings. The hint in an empty text field. Keep it about as short as the English. */
 "Client ID" = "Client ID";
@@ -4490,6 +4496,9 @@
 /* Shown in Settings. Keep it about as short as the English. */
 "Opening Strava…" = "Membuka Strava…";
 
+/* Strava settings: under Connect with Strava. 'Export ride' and .FIT are on a ride's results. */
+"Strava limits how many riders can connect to Bikar for now. If it says the limit is reached, you can still put a ride on Strava: tap .FIT under Export ride on its results, then upload the file at strava.com/upload." = "Buat masa ini Strava mengehadkan bilangan penunggang yang boleh bersambung ke Bikar. Jika had dikatakan sudah dicapai, anda masih boleh meletakkan kayuhan di Strava: ketik .FIT di bawah “Eksport kayuhan” pada keputusannya, kemudian muat naik fail itu di strava.com/upload.";
+
 /* Shown in Settings. Any length. */
 "Strava opens so you can sign in and say yes. Bikar's sign-in helper on bikar.app finishes the sign-in; your rides themselves go straight to Strava." = "Strava dibuka supaya anda boleh log masuk dan bersetuju. Pembantu log masuk Bikar di bikar.app menyelesaikan log masuk; kayuhan anda sendiri dihantar terus ke Strava.";
 
@@ -4500,7 +4509,7 @@
 "YOUR OWN STRAVA APP" = "APLIKASI STRAVA ANDA SENDIRI";
 
 /* Shown in Settings. It can wrap onto another line. */
-"Strava needs a free API app of your own. It's one-time and takes two minutes." = "Strava memerlukan aplikasi API percuma anda sendiri. Hanya sekali dan mengambil masa dua minit.";
+"For riders with a paid Strava subscription: Strava asks for one before it lets you make an API app. You only set it up once." = "Untuk penunggang dengan langganan Strava berbayar: Strava memerlukannya sebelum anda boleh membuat aplikasi API. Anda hanya perlu menyediakannya sekali.";
 
 /* Shown in Settings. A link. It can wrap onto another line. */
 "Open strava.com/settings/api" = "Buka strava.com/settings/api";

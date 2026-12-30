@@ -47,7 +47,7 @@ public final class StravaService {
             case .uploadError(let e): e
             case .timedOut: tr("Strava is still processing the ride. It should appear shortly.")
             case .helper(let why): tr("Bikar's Strava sign-in: \(why)", comment: "Strava: %@ says what went wrong with Bikar's sign-in helper.")
-            case .full: tr("Bikar's Strava connection is full until Strava lets more riders connect. You can connect with your own Strava API app instead.")
+            case .full: tr("Bikar's places on Strava are full for now. You can still put a ride on Strava: tap .FIT under Export ride on its results, then upload the file at strava.com/upload.", comment: "Strava: every place Strava gives Bikar is taken. 'Export ride' and .FIT are on a ride's results.")
             }
         }
     }
@@ -347,7 +347,8 @@ public final class StravaService {
     nonisolated static func failure(_ status: Int, _ data: Data, route: Route) -> Failure {
         let refused = refusal(data)
         let message = refused?.message ?? String(data: data.prefix(300), encoding: .utf8) ?? ""
-        if message.lowercased().contains("limit"), message.lowercased().contains("athlete") { return .full }
+        let words = message.lowercased()
+        if words.contains("athlete"), ["limit", "too many", "exceed"].contains(where: words.contains) { return .full }
         guard case .helper = route else { return .http(status, message) }
         switch refused?.from {
         case "strava": return .http(status, message)

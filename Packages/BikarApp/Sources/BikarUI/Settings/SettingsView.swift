@@ -799,6 +799,8 @@ struct SpotifySettingsView: View {
     @State private var busy = false
     @State private var message: String?
 
+    @State private var copied = false
+
     private static let spotifyGreen = Color(hex: 0x1DB954)
 
     var body: some View {
@@ -819,11 +821,25 @@ struct SpotifySettingsView: View {
                 } else {
                     VStack(alignment: .leading, spacing: 14) {
                         Text("YOUR SPOTIFY APP").font(Theme.mono(12, .black)).labelTracking(2).foregroundStyle(Theme.neon)
-                        Text("Spotify needs a free developer app of your own. It's one-time.")
+                        Text("You need Spotify Premium. Spotify asks each rider to make a small app of their own on its website, once. Or skip this: play music in any app, and it carries on while you ride.")
                             .font(Theme.body(14, .medium)).foregroundStyle(.white).fixedSize(horizontal: false, vertical: true)
                         ServiceStep(1) { Link("Open developer.spotify.com/dashboard", destination: URL(string: "https://developer.spotify.com/dashboard")!).foregroundStyle(Theme.cyan) }
-                        ServiceStep(2) { Text("Create an app: any name, tick **Web API**, and add the Redirect URI `\(SpotifyService.redirectURI)`.") }
-                        ServiceStep(3) { Text("Copy the Client ID here and connect. No secret is needed.") }
+                        ServiceStep(2) { Text("Sign in and choose **Create app**. Any name and description will do.", comment: "Spotify set-up: 'Create app' is a button on Spotify's website (in English).") }
+                        ServiceStep(3) {
+                            VStack(alignment: .leading, spacing: 8) {
+                                Text("Paste this as the Redirect URI. If it asks which APIs you'll use, choose **Web API**. Then save.", comment: "Spotify set-up: 'Redirect URI' and 'Web API' are on Spotify's website (in English).")
+                                Button {
+                                    UIPasteboard.general.string = SpotifyService.redirectURI
+                                    copied = true
+                                } label: {
+                                    Label { Text(verbatim: SpotifyService.redirectURI) } icon: { Image(systemName: copied ? "checkmark" : "doc.on.doc") }
+                                        .font(Theme.mono(12, .bold)).foregroundStyle(copied ? Theme.lime : Theme.cyan)
+                                }
+                                .buttonStyle(.plain)
+                                .accessibilityLabel(tr("Copy the Redirect URI", comment: "Spotify set-up: the button that copies the address to paste on Spotify's website."))
+                            }
+                        }
+                        ServiceStep(4) { Text("Open the app's **Settings** on Spotify's website, copy its Client ID, paste it here and connect. No secret is needed.") }
                         ServiceField { TextField("Client ID", text: $clientID).textInputAutocapitalization(.never).autocorrectionDisabled() }
                         ServiceButton(title: tr("Connect Spotify"), busyTitle: tr("Opening Spotify…"), symbol: "link", color: Self.spotifyGreen,
                                       busy: busy, enabled: !clientID.isEmpty) { Task { await connect() } }
@@ -917,6 +933,9 @@ struct StravaSettingsView: View {
                                       busy: busy, enabled: true) { Task { await connect() } }
                             .accessibilityIdentifier("stravaConnect")
                         ServiceError(message: $message)
+                        Text("Strava limits how many riders can connect to Bikar for now. If it says the limit is reached, you can still put a ride on Strava: tap .FIT under Export ride on its results, then upload the file at strava.com/upload.",
+                             comment: "Strava settings: under Connect with Strava. 'Export ride' and .FIT are on a ride's results.")
+                            .font(Theme.body(12, .medium)).foregroundStyle(Theme.dim).fixedSize(horizontal: false, vertical: true)
                         Text("Strava opens so you can sign in and say yes. Bikar's sign-in helper on bikar.app finishes the sign-in; your rides themselves go straight to Strava.")
                             .font(Theme.body(12, .medium)).foregroundStyle(Theme.dim).fixedSize(horizontal: false, vertical: true)
                         Button { ownApp = true; message = nil } label: {
@@ -928,7 +947,7 @@ struct StravaSettingsView: View {
                 } else {
                     VStack(alignment: .leading, spacing: 14) {
                         Text("YOUR OWN STRAVA APP").font(Theme.mono(12, .black)).labelTracking(2).foregroundStyle(Theme.neon)
-                        Text("Strava needs a free API app of your own. It's one-time and takes two minutes.")
+                        Text("For riders with a paid Strava subscription: Strava asks for one before it lets you make an API app. You only set it up once.")
                             .font(Theme.body(14, .medium)).foregroundStyle(.white).fixedSize(horizontal: false, vertical: true)
                         ServiceStep(1) { Link("Open strava.com/settings/api", destination: URL(string: "https://www.strava.com/settings/api")!).foregroundStyle(Theme.cyan) }
                         ServiceStep(2) { Text("Create an app: any name and website, and set **Authorization Callback Domain** to `localhost`.") }

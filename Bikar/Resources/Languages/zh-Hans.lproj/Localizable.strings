@@ -1331,8 +1331,8 @@
 /* Strava: %@ says what went wrong with Bikar's sign-in helper. */
 "Bikar's Strava sign-in: %@" = "Bikar 的 Strava 登录：%@";
 
-/* Shown in Strava. Any length. */
-"Bikar's Strava connection is full until Strava lets more riders connect. You can connect with your own Strava API app instead." = "在 Strava 允许更多骑手连接之前，Bikar 的 Strava 连接已满。你可以改用自己的 Strava API 应用连接。";
+/* Strava: every place Strava gives Bikar is taken. 'Export ride' and .FIT are on a ride's results. */
+"Bikar's places on Strava are full for now. You can still put a ride on Strava: tap .FIT under Export ride on its results, then upload the file at strava.com/upload." = "Bikar 在 Strava 的名额目前已满。你仍可将骑行放到 Strava：在骑行结果的“导出骑行”下轻点 .FIT，然后在 strava.com/upload 上传该文件。";
 
 /* Strava: follows Bikar's Strava sign-in: … (the sign-in helper). */
 "it isn't answering. Check your connection and try again." = "没有响应。请检查网络连接后重试。";
@@ -4422,16 +4422,22 @@
 "YOUR SPOTIFY APP" = "你的 SPOTIFY 应用";
 
 /* Shown in Settings. It can wrap onto another line. */
-"Spotify needs a free developer app of your own. It's one-time." = "Spotify 需要你自己的免费开发者应用。只需设置一次。";
+"You need Spotify Premium. Spotify asks each rider to make a small app of their own on its website, once. Or skip this: play music in any app, and it carries on while you ride." = "你需要 Spotify Premium。Spotify 要求每位骑手在其网站上创建一个自己的小应用，只需一次。也可以跳过：用任意应用播放音乐，骑行时会继续播放。";
 
 /* Shown in Settings. A link. It can wrap onto another line. */
 "Open developer.spotify.com/dashboard" = "打开 developer.spotify.com/dashboard";
 
-/* Shown in Settings. %@ is `SpotifyService.redirectURI`. It can wrap onto another line. */
-"Create an app: any name, tick **Web API**, and add the Redirect URI `%@`." = "创建一个应用：名字随意，勾选 **Web API**，并添加重定向 URI `%@`。";
+/* Spotify set-up: 'Create app' is a button on Spotify's website (in English). */
+"Sign in and choose **Create app**. Any name and description will do." = "登录并选择 **Create app**。名称和描述可随意填写。";
+
+/* Spotify set-up: 'Redirect URI' and 'Web API' are on Spotify's website (in English). */
+"Paste this as the Redirect URI. If it asks which APIs you'll use, choose **Web API**. Then save." = "将此内容粘贴为 Redirect URI。如果询问要使用哪些 API，请选择 **Web API**，然后保存。";
+
+/* Spotify set-up: the button that copies the address to paste on Spotify's website. */
+"Copy the Redirect URI" = "拷贝 Redirect URI";
 
 /* Shown in Settings. It can wrap onto another line. */
-"Copy the Client ID here and connect. No secret is needed." = "把客户端 ID 复制到这里并连接。不需要密钥。";
+"Open the app's **Settings** on Spotify's website, copy its Client ID, paste it here and connect. No secret is needed." = "在 Spotify 网站打开该应用的 **Settings**，拷贝 Client ID，粘贴到这里并连接。无需密钥。";
 
 /* Shown in Settings. The hint in an empty text field. Keep it about as short as the English. */
 "Client ID" = "客户端 ID";
@@ -4490,6 +4496,9 @@
 /* Shown in Settings. Keep it about as short as the English. */
 "Opening Strava…" = "正在打开 Strava…";
 
+/* Strava settings: under Connect with Strava. 'Export ride' and .FIT are on a ride's results. */
+"Strava limits how many riders can connect to Bikar for now. If it says the limit is reached, you can still put a ride on Strava: tap .FIT under Export ride on its results, then upload the file at strava.com/upload." = "Strava 目前限制可连接 Bikar 的骑手人数。如果提示已达上限，你仍可将骑行放到 Strava：在骑行结果的“导出骑行”下轻点 .FIT，然后在 strava.com/upload 上传该文件。";
+
 /* Shown in Settings. Any length. */
 "Strava opens so you can sign in and say yes. Bikar's sign-in helper on bikar.app finishes the sign-in; your rides themselves go straight to Strava." = "Strava 会打开，让你登录并同意。bikar.app 上的 Bikar 登录助手会完成登录；你的骑行本身会直接发送到 Strava。";
 
@@ -4500,7 +4509,7 @@
 "YOUR OWN STRAVA APP" = "你自己的 STRAVA 应用";
 
 /* Shown in Settings. It can wrap onto another line. */
-"Strava needs a free API app of your own. It's one-time and takes two minutes." = "Strava 需要你自己的免费 API 应用。只需设置一次，两分钟就好。";
+"For riders with a paid Strava subscription: Strava asks for one before it lets you make an API app. You only set it up once." = "适合拥有 Strava 付费订阅的骑手：Strava 要求先订阅才能创建 API 应用。只需设置一次。";
 
 /* Shown in Settings. A link. It can wrap onto another line. */
 "Open strava.com/settings/api" = "打开 strava.com/settings/api";

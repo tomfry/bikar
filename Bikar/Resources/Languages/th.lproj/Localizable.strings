@@ -1331,8 +1331,8 @@
 /* Strava: %@ says what went wrong with Bikar's sign-in helper. */
 "Bikar's Strava sign-in: %@" = "การลงชื่อเข้า Strava ของ Bikar: %@";
 
-/* Shown in Strava. Any length. */
-"Bikar's Strava connection is full until Strava lets more riders connect. You can connect with your own Strava API app instead." = "การเชื่อมต่อ Strava ของ Bikar เต็มแล้วจนกว่า Strava จะให้นักปั่นเชื่อมต่อเพิ่ม คุณเชื่อมต่อด้วยแอป Strava API ของคุณเองแทนได้";
+/* Strava: every place Strava gives Bikar is taken. 'Export ride' and .FIT are on a ride's results. */
+"Bikar's places on Strava are full for now. You can still put a ride on Strava: tap .FIT under Export ride on its results, then upload the file at strava.com/upload." = "ตอนนี้ที่สำหรับ Bikar บน Strava เต็มแล้ว คุณยังนำการปั่นขึ้น Strava ได้: แตะ .FIT ใต้ “ส่งออกการปั่น” ในหน้าผลการปั่น แล้วอัปโหลดไฟล์ที่ strava.com/upload";
 
 /* Strava: follows Bikar's Strava sign-in: … (the sign-in helper). */
 "it isn't answering. Check your connection and try again." = "ไม่ตอบสนอง ตรวจการเชื่อมต่อแล้วลองใหม่";
@@ -4422,16 +4422,22 @@
 "YOUR SPOTIFY APP" = "แอป SPOTIFY ของคุณ";
 
 /* Shown in Settings. It can wrap onto another line. */
-"Spotify needs a free developer app of your own. It's one-time." = "Spotify ต้องใช้แอปนักพัฒนาฟรีของคุณเอง ทำครั้งเดียว";
+"You need Spotify Premium. Spotify asks each rider to make a small app of their own on its website, once. Or skip this: play music in any app, and it carries on while you ride." = "คุณต้องมี Spotify Premium โดย Spotify ให้นักปั่นแต่ละคนสร้างแอปเล็ก ๆ ของตัวเองบนเว็บไซต์เพียงครั้งเดียว หรือข้ามไปก็ได้: เปิดเพลงในแอปใดก็ได้ แล้วเพลงจะเล่นต่อระหว่างปั่น";
 
 /* Shown in Settings. A link. It can wrap onto another line. */
 "Open developer.spotify.com/dashboard" = "เปิด developer.spotify.com/dashboard";
 
-/* Shown in Settings. %@ is `SpotifyService.redirectURI`. It can wrap onto another line. */
-"Create an app: any name, tick **Web API**, and add the Redirect URI `%@`." = "สร้างแอป: ตั้งชื่ออะไรก็ได้ ติ๊ก **Web API** และเพิ่ม Redirect URI `%@`";
+/* Spotify set-up: 'Create app' is a button on Spotify's website (in English). */
+"Sign in and choose **Create app**. Any name and description will do." = "ลงชื่อเข้าใช้แล้วเลือก **Create app** ใช้ชื่อและคำอธิบายอะไรก็ได้";
+
+/* Spotify set-up: 'Redirect URI' and 'Web API' are on Spotify's website (in English). */
+"Paste this as the Redirect URI. If it asks which APIs you'll use, choose **Web API**. Then save." = "วางข้อความนี้ในช่อง Redirect URI หากถามว่าจะใช้ API ใด ให้เลือก **Web API** แล้วบันทึก";
+
+/* Spotify set-up: the button that copies the address to paste on Spotify's website. */
+"Copy the Redirect URI" = "คัดลอก Redirect URI";
 
 /* Shown in Settings. It can wrap onto another line. */
-"Copy the Client ID here and connect. No secret is needed." = "คัดลอก Client ID มาที่นี่แล้วเชื่อมต่อ ไม่ต้องใช้ secret";
+"Open the app's **Settings** on Spotify's website, copy its Client ID, paste it here and connect. No secret is needed." = "เปิด **Settings** ของแอปบนเว็บไซต์ Spotify คัดลอก Client ID มาวางที่นี่ แล้วเชื่อมต่อ ไม่ต้องใช้ secret";
 
 /* Shown in Settings. The hint in an empty text field. Keep it about as short as the English. */
 "Client ID" = "Client ID";
@@ -4490,6 +4496,9 @@
 /* Shown in Settings. Keep it about as short as the English. */
 "Opening Strava…" = "กำลังเปิด Strava…";
 
+/* Strava settings: under Connect with Strava. 'Export ride' and .FIT are on a ride's results. */
+"Strava limits how many riders can connect to Bikar for now. If it says the limit is reached, you can still put a ride on Strava: tap .FIT under Export ride on its results, then upload the file at strava.com/upload." = "ตอนนี้ Strava จำกัดจำนวนนักปั่นที่เชื่อมต่อกับ Bikar ได้ หากแจ้งว่าถึงขีดจำกัดแล้ว คุณยังนำการปั่นขึ้น Strava ได้: แตะ .FIT ใต้ “ส่งออกการปั่น” ในหน้าผลการปั่น แล้วอัปโหลดไฟล์ที่ strava.com/upload";
+
 /* Shown in Settings. Any length. */
 "Strava opens so you can sign in and say yes. Bikar's sign-in helper on bikar.app finishes the sign-in; your rides themselves go straight to Strava." = "Strava จะเปิดขึ้นให้คุณลงชื่อเข้าและกดยอมรับ ตัวช่วยลงชื่อเข้าของ Bikar บน bikar.app จะทำให้เสร็จ ส่วนการปั่นของคุณไปที่ Strava โดยตรง";
 
@@ -4500,7 +4509,7 @@
 "YOUR OWN STRAVA APP" = "แอป STRAVA ของคุณเอง";
 
 /* Shown in Settings. It can wrap onto another line. */
-"Strava needs a free API app of your own. It's one-time and takes two minutes." = "Strava ต้องใช้แอป API ฟรีของคุณเอง ทำครั้งเดียวและใช้เวลาสองนาที";
+"For riders with a paid Strava subscription: Strava asks for one before it lets you make an API app. You only set it up once." = "สำหรับนักปั่นที่สมัครสมาชิก Strava แบบเสียเงิน: Strava กำหนดให้ต้องสมัครก่อนจึงจะสร้างแอป API ได้ ตั้งค่าเพียงครั้งเดียว";
 
 /* Shown in Settings. A link. It can wrap onto another line. */
 "Open strava.com/settings/api" = "เปิด strava.com/settings/api";

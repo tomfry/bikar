@@ -1331,8 +1331,8 @@
 /* Strava: %@ says what went wrong with Bikar's sign-in helper. */
 "Bikar's Strava sign-in: %@" = "Bikar'ın Strava girişi: %@";
 
-/* Shown in Strava. Any length. */
-"Bikar's Strava connection is full until Strava lets more riders connect. You can connect with your own Strava API app instead." = "Bikar'ın Strava bağlantısı, Strava daha fazla bisikletçinin bağlanmasına izin verene kadar dolu. Bunun yerine kendi Strava API uygulamanla bağlanabilirsin.";
+/* Strava: every place Strava gives Bikar is taken. 'Export ride' and .FIT are on a ride's results. */
+"Bikar's places on Strava are full for now. You can still put a ride on Strava: tap .FIT under Export ride on its results, then upload the file at strava.com/upload." = "Bikar'ın Strava'daki yerleri şimdilik dolu. Sürüşünü yine de Strava'ya ekleyebilirsin: sonuçlarında “Sürüşü dışa aktar” altındaki .FIT'e dokun, sonra dosyayı strava.com/upload adresine yükle.";
 
 /* Strava: follows Bikar's Strava sign-in: … (the sign-in helper). */
 "it isn't answering. Check your connection and try again." = "yanıt vermiyor. Bağlantını kontrol et ve tekrar dene.";
@@ -4422,16 +4422,22 @@
 "YOUR SPOTIFY APP" = "SPOTIFY UYGULAMAN";
 
 /* Shown in Settings. It can wrap onto another line. */
-"Spotify needs a free developer app of your own. It's one-time." = "Spotify'ın sana ait ücretsiz bir geliştirici uygulamasına ihtiyacı var. Tek seferlik.";
+"You need Spotify Premium. Spotify asks each rider to make a small app of their own on its website, once. Or skip this: play music in any app, and it carries on while you ride." = "Spotify Premium gerekir. Spotify, her sürücünün web sitesinde bir kez kendi küçük uygulamasını oluşturmasını istiyor. Ya da bunu atla: herhangi bir uygulamada müzik çal, sürerken çalmaya devam eder.";
 
 /* Shown in Settings. A link. It can wrap onto another line. */
 "Open developer.spotify.com/dashboard" = "developer.spotify.com/dashboard adresini aç";
 
-/* Shown in Settings. %@ is `SpotifyService.redirectURI`. It can wrap onto another line. */
-"Create an app: any name, tick **Web API**, and add the Redirect URI `%@`." = "Bir uygulama oluştur: herhangi bir ad, **Web API**'yi işaretle ve Redirect URI olarak `%@` ekle.";
+/* Spotify set-up: 'Create app' is a button on Spotify's website (in English). */
+"Sign in and choose **Create app**. Any name and description will do." = "Giriş yap ve **Create app** seçeneğini seç. Ad ve açıklama ne olursa olur.";
+
+/* Spotify set-up: 'Redirect URI' and 'Web API' are on Spotify's website (in English). */
+"Paste this as the Redirect URI. If it asks which APIs you'll use, choose **Web API**. Then save." = "Bunu Redirect URI olarak yapıştır. Hangi API'leri kullanacağını sorarsa **Web API** seç. Sonra kaydet.";
+
+/* Spotify set-up: the button that copies the address to paste on Spotify's website. */
+"Copy the Redirect URI" = "Redirect URI'yi kopyala";
 
 /* Shown in Settings. It can wrap onto another line. */
-"Copy the Client ID here and connect. No secret is needed." = "Client ID'yi buraya kopyala ve bağlan. Secret gerekmez.";
+"Open the app's **Settings** on Spotify's website, copy its Client ID, paste it here and connect. No secret is needed." = "Spotify'ın web sitesinde uygulamanın **Settings** bölümünü aç, Client ID'yi kopyala, buraya yapıştır ve bağlan. Gizli anahtar gerekmez.";
 
 /* Shown in Settings. The hint in an empty text field. Keep it about as short as the English. */
 "Client ID" = "Client ID";
@@ -4490,6 +4496,9 @@
 /* Shown in Settings. Keep it about as short as the English. */
 "Opening Strava…" = "Strava açılıyor…";
 
+/* Strava settings: under Connect with Strava. 'Export ride' and .FIT are on a ride's results. */
+"Strava limits how many riders can connect to Bikar for now. If it says the limit is reached, you can still put a ride on Strava: tap .FIT under Export ride on its results, then upload the file at strava.com/upload." = "Strava şimdilik Bikar'a bağlanabilecek sürücü sayısını sınırlıyor. Sınıra ulaşıldığını söylerse sürüşünü yine de Strava'ya ekleyebilirsin: sonuçlarında “Sürüşü dışa aktar” altındaki .FIT'e dokun, sonra dosyayı strava.com/upload adresine yükle.";
+
 /* Shown in Settings. Any length. */
 "Strava opens so you can sign in and say yes. Bikar's sign-in helper on bikar.app finishes the sign-in; your rides themselves go straight to Strava." = "Giriş yapıp onay vermen için Strava açılır. Girişi bikar.app'teki Bikar giriş yardımcısı tamamlar; sürüşlerin ise doğrudan Strava'ya gider.";
 
@@ -4500,7 +4509,7 @@
 "YOUR OWN STRAVA APP" = "KENDİ STRAVA UYGULAMAN";
 
 /* Shown in Settings. It can wrap onto another line. */
-"Strava needs a free API app of your own. It's one-time and takes two minutes." = "Strava'nın sana ait ücretsiz bir API uygulamasına ihtiyacı var. Tek seferlik ve iki dakika sürer.";
+"For riders with a paid Strava subscription: Strava asks for one before it lets you make an API app. You only set it up once." = "Ücretli Strava aboneliği olan sürücüler için: Strava, API uygulaması oluşturmadan önce bunu istiyor. Yalnızca bir kez ayarlarsın.";
 
 /* Shown in Settings. A link. It can wrap onto another line. */
 "Open strava.com/settings/api" = "strava.com/settings/api adresini aç";

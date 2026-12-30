@@ -1331,8 +1331,8 @@
 /* Strava: %@ says what went wrong with Bikar's sign-in helper. */
 "Bikar's Strava sign-in: %@" = "Inicio de sesión de Bikar en Strava: %@";
 
-/* Shown in Strava. Any length. */
-"Bikar's Strava connection is full until Strava lets more riders connect. You can connect with your own Strava API app instead." = "La conexión de Bikar con Strava está llena hasta que Strava deje conectarse a más ciclistas. Puedes conectarte con tu propia app de la API de Strava.";
+/* Strava: every place Strava gives Bikar is taken. 'Export ride' and .FIT are on a ride's results. */
+"Bikar's places on Strava are full for now. You can still put a ride on Strava: tap .FIT under Export ride on its results, then upload the file at strava.com/upload." = "Las plazas de Bikar en Strava están completas por ahora. Aun así puedes llevar una salida a Strava: toca .FIT en «Exportar salida», en sus resultados, y sube el archivo en strava.com/upload.";
 
 /* Strava: follows Bikar's Strava sign-in: … (the sign-in helper). */
 "it isn't answering. Check your connection and try again." = "no responde. Comprueba tu conexión y vuelve a intentarlo.";
@@ -4422,16 +4422,22 @@
 "YOUR SPOTIFY APP" = "TU APP DE SPOTIFY";
 
 /* Shown in Settings. It can wrap onto another line. */
-"Spotify needs a free developer app of your own. It's one-time." = "Spotify necesita una app de desarrollador gratuita propia. Solo hay que hacerlo una vez.";
+"You need Spotify Premium. Spotify asks each rider to make a small app of their own on its website, once. Or skip this: play music in any app, and it carries on while you ride." = "Necesitas Spotify Premium. Spotify pide a cada ciclista que cree una pequeña app propia en su web, una sola vez. O sáltatelo: pon música en cualquier app y seguirá sonando mientras pedaleas.";
 
 /* Shown in Settings. A link. It can wrap onto another line. */
 "Open developer.spotify.com/dashboard" = "Abre developer.spotify.com/dashboard";
 
-/* Shown in Settings. %@ is `SpotifyService.redirectURI`. It can wrap onto another line. */
-"Create an app: any name, tick **Web API**, and add the Redirect URI `%@`." = "Crea una app: cualquier nombre, marca **Web API** y añade la Redirect URI `%@`.";
+/* Spotify set-up: 'Create app' is a button on Spotify's website (in English). */
+"Sign in and choose **Create app**. Any name and description will do." = "Inicia sesión y elige **Create app**. Sirve cualquier nombre y descripción.";
+
+/* Spotify set-up: 'Redirect URI' and 'Web API' are on Spotify's website (in English). */
+"Paste this as the Redirect URI. If it asks which APIs you'll use, choose **Web API**. Then save." = "Pega esto como Redirect URI. Si pregunta qué API vas a usar, elige **Web API**. Luego guarda.";
+
+/* Spotify set-up: the button that copies the address to paste on Spotify's website. */
+"Copy the Redirect URI" = "Copiar la Redirect URI";
 
 /* Shown in Settings. It can wrap onto another line. */
-"Copy the Client ID here and connect. No secret is needed." = "Copia aquí el Client ID y conecta. No hace falta ningún secret.";
+"Open the app's **Settings** on Spotify's website, copy its Client ID, paste it here and connect. No secret is needed." = "Abre **Settings** de la app en la web de Spotify, copia su Client ID, pégalo aquí y conecta. No hace falta ningún secreto.";
 
 /* Shown in Settings. The hint in an empty text field. Keep it about as short as the English. */
 "Client ID" = "Client ID";
@@ -4490,6 +4496,9 @@
 /* Shown in Settings. Keep it about as short as the English. */
 "Opening Strava…" = "Abriendo Strava…";
 
+/* Strava settings: under Connect with Strava. 'Export ride' and .FIT are on a ride's results. */
+"Strava limits how many riders can connect to Bikar for now. If it says the limit is reached, you can still put a ride on Strava: tap .FIT under Export ride on its results, then upload the file at strava.com/upload." = "Por ahora, Strava limita cuántos ciclistas pueden conectarse a Bikar. Si dice que se ha alcanzado el límite, aun así puedes llevar una salida a Strava: toca .FIT en «Exportar salida», en sus resultados, y sube el archivo en strava.com/upload.";
+
 /* Shown in Settings. Any length. */
 "Strava opens so you can sign in and say yes. Bikar's sign-in helper on bikar.app finishes the sign-in; your rides themselves go straight to Strava." = "Strava se abre para que inicies sesión y aceptes. El asistente de inicio de sesión de Bikar en bikar.app termina el proceso; tus salidas van directamente a Strava.";
 
@@ -4500,7 +4509,7 @@
 "YOUR OWN STRAVA APP" = "TU PROPIA APP DE STRAVA";
 
 /* Shown in Settings. It can wrap onto another line. */
-"Strava needs a free API app of your own. It's one-time and takes two minutes." = "Strava necesita una app de API gratuita propia. Solo se hace una vez y lleva dos minutos.";
+"For riders with a paid Strava subscription: Strava asks for one before it lets you make an API app. You only set it up once." = "Para ciclistas con suscripción de pago a Strava: Strava la exige para poder crear una app de API. Solo se configura una vez.";
 
 /* Shown in Settings. A link. It can wrap onto another line. */
 "Open strava.com/settings/api" = "Abre strava.com/settings/api";

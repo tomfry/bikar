@@ -1331,8 +1331,8 @@
 /* Strava: %@ says what went wrong with Bikar's sign-in helper. */
 "Bikar's Strava sign-in: %@" = "Bikar Strava సైన్-ఇన్: %@";
 
-/* Shown in Strava. Any length. */
-"Bikar's Strava connection is full until Strava lets more riders connect. You can connect with your own Strava API app instead." = "Strava ఎక్కువ రైడర్లను కనెక్ట్ అవ్వనిచ్చే వరకు Bikar Strava కనెక్షన్ నిండిపోయింది. బదులుగా మీ సొంత Strava API యాప్‌తో కనెక్ట్ కావచ్చు.";
+/* Strava: every place Strava gives Bikar is taken. 'Export ride' and .FIT are on a ride's results. */
+"Bikar's places on Strava are full for now. You can still put a ride on Strava: tap .FIT under Export ride on its results, then upload the file at strava.com/upload." = "Strava లో Bikar కు ఉన్న చోట్లన్నీ ప్రస్తుతానికి నిండిపోయాయి. అయినా రైడ్‌ను Strava లో పెట్టవచ్చు: దాని ఫలితాల్లో “రైడ్ ఎక్స్‌పోర్ట్” కింద .FIT నొక్కి, strava.com/upload లో ఫైల్‌ను అప్‌లోడ్ చేయండి.";
 
 /* Strava: follows Bikar's Strava sign-in: … (the sign-in helper). */
 "it isn't answering. Check your connection and try again." = "అది స్పందించడం లేదు. మీ కనెక్షన్ చెక్ చేసి మళ్లీ ప్రయత్నించండి.";
@@ -4422,16 +4422,22 @@
 "YOUR SPOTIFY APP" = "మీ Spotify యాప్";
 
 /* Shown in Settings. It can wrap onto another line. */
-"Spotify needs a free developer app of your own. It's one-time." = "Spotify కి మీ సొంత ఉచిత డెవలపర్ యాప్ కావాలి. ఇది ఒక్కసారే.";
+"You need Spotify Premium. Spotify asks each rider to make a small app of their own on its website, once. Or skip this: play music in any app, and it carries on while you ride." = "మీకు Spotify Premium కావాలి. ప్రతి రైడర్ తన సొంత చిన్న యాప్‌ను Spotify వెబ్‌సైట్‌లో ఒకసారి తయారు చేసుకోవాలి. లేదా దీన్ని వదిలేయండి: ఏ యాప్‌లోనైనా సంగీతం పెట్టండి, రైడ్ చేస్తున్నప్పుడు అది కొనసాగుతుంది.";
 
 /* Shown in Settings. A link. It can wrap onto another line. */
 "Open developer.spotify.com/dashboard" = "developer.spotify.com/dashboard తెరవండి";
 
-/* Shown in Settings. %@ is `SpotifyService.redirectURI`. It can wrap onto another line. */
-"Create an app: any name, tick **Web API**, and add the Redirect URI `%@`." = "ఒక యాప్ తయారు చేయండి: ఏ పేరైనా, **Web API** టిక్ చేసి, Redirect URI `%@` జోడించండి.";
+/* Spotify set-up: 'Create app' is a button on Spotify's website (in English). */
+"Sign in and choose **Create app**. Any name and description will do." = "సైన్ ఇన్ చేసి **Create app** ఎంచుకోండి. ఏ పేరు, వివరణ అయినా సరే.";
+
+/* Spotify set-up: 'Redirect URI' and 'Web API' are on Spotify's website (in English). */
+"Paste this as the Redirect URI. If it asks which APIs you'll use, choose **Web API**. Then save." = "దీన్ని Redirect URI గా పేస్ట్ చేయండి. ఏ APIలు వాడతారని అడిగితే **Web API** ఎంచుకోండి. తర్వాత సేవ్ చేయండి.";
+
+/* Spotify set-up: the button that copies the address to paste on Spotify's website. */
+"Copy the Redirect URI" = "Redirect URI కాపీ చేయండి";
 
 /* Shown in Settings. It can wrap onto another line. */
-"Copy the Client ID here and connect. No secret is needed." = "Client ID ని ఇక్కడ కాపీ చేసి కనెక్ట్ చేయండి. Secret అవసరం లేదు.";
+"Open the app's **Settings** on Spotify's website, copy its Client ID, paste it here and connect. No secret is needed." = "Spotify వెబ్‌సైట్‌లో యాప్ **Settings** తెరిచి, దాని Client ID కాపీ చేసి, ఇక్కడ పేస్ట్ చేసి కనెక్ట్ అవ్వండి. సీక్రెట్ అవసరం లేదు.";
 
 /* Shown in Settings. The hint in an empty text field. Keep it about as short as the English. */
 "Client ID" = "Client ID";
@@ -4490,6 +4496,9 @@
 /* Shown in Settings. Keep it about as short as the English. */
 "Opening Strava…" = "Strava తెరుస్తోంది…";
 
+/* Strava settings: under Connect with Strava. 'Export ride' and .FIT are on a ride's results. */
+"Strava limits how many riders can connect to Bikar for now. If it says the limit is reached, you can still put a ride on Strava: tap .FIT under Export ride on its results, then upload the file at strava.com/upload." = "ఎంతమంది రైడర్లు Bikar కు కనెక్ట్ కావచ్చో Strava ప్రస్తుతం పరిమితం చేస్తోంది. పరిమితి చేరిందని చెప్పినా, రైడ్‌ను Strava లో పెట్టవచ్చు: దాని ఫలితాల్లో “రైడ్ ఎక్స్‌పోర్ట్” కింద .FIT నొక్కి, strava.com/upload లో ఫైల్‌ను అప్‌లోడ్ చేయండి.";
+
 /* Shown in Settings. Any length. */
 "Strava opens so you can sign in and say yes. Bikar's sign-in helper on bikar.app finishes the sign-in; your rides themselves go straight to Strava." = "మీరు సైన్ ఇన్ చేసి అనుమతి ఇవ్వడానికి Strava తెరుచుకుంటుంది. bikar.app లోని Bikar సైన్-ఇన్ హెల్పర్ సైన్-ఇన్‌ను పూర్తి చేస్తుంది; మీ రైడ్‌లు మాత్రం నేరుగా Strava కి వెళ్తాయి.";
 
@@ -4500,7 +4509,7 @@
 "YOUR OWN STRAVA APP" = "మీ సొంత Strava యాప్";
 
 /* Shown in Settings. It can wrap onto another line. */
-"Strava needs a free API app of your own. It's one-time and takes two minutes." = "Strava కి మీ సొంత ఉచిత API యాప్ కావాలి. ఇది ఒక్కసారే, రెండు నిమిషాలు పడుతుంది.";
+"For riders with a paid Strava subscription: Strava asks for one before it lets you make an API app. You only set it up once." = "Strava చెల్లింపు సభ్యత్వం ఉన్న రైడర్ల కోసం: API యాప్ చేయనిచ్చే ముందు Strava దాన్ని అడుగుతుంది. ఒక్కసారి సెటప్ చేస్తే చాలు.";
 
 /* Shown in Settings. A link. It can wrap onto another line. */
 "Open strava.com/settings/api" = "strava.com/settings/api తెరవండి";

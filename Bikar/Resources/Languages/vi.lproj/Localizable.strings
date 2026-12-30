@@ -1331,8 +1331,8 @@
 /* Strava: %@ says what went wrong with Bikar's sign-in helper. */
 "Bikar's Strava sign-in: %@" = "Đăng nhập Strava của Bikar: %@";
 
-/* Shown in Strava. Any length. */
-"Bikar's Strava connection is full until Strava lets more riders connect. You can connect with your own Strava API app instead." = "Kết nối Strava của Bikar đã đầy cho tới khi Strava cho thêm tay đua kết nối. Bạn có thể kết nối bằng ứng dụng Strava API của riêng bạn.";
+/* Strava: every place Strava gives Bikar is taken. 'Export ride' and .FIT are on a ride's results. */
+"Bikar's places on Strava are full for now. You can still put a ride on Strava: tap .FIT under Export ride on its results, then upload the file at strava.com/upload." = "Các chỗ của Bikar trên Strava hiện đã đầy. Bạn vẫn có thể đưa buổi đạp lên Strava: chạm .FIT dưới “Xuất buổi đạp” trong kết quả, rồi tải tệp lên tại strava.com/upload.";
 
 /* Strava: follows Bikar's Strava sign-in: … (the sign-in helper). */
 "it isn't answering. Check your connection and try again." = "không phản hồi. Hãy kiểm tra kết nối và thử lại.";
@@ -4422,16 +4422,22 @@
 "YOUR SPOTIFY APP" = "ỨNG DỤNG SPOTIFY CỦA BẠN";
 
 /* Shown in Settings. It can wrap onto another line. */
-"Spotify needs a free developer app of your own. It's one-time." = "Spotify cần một ứng dụng nhà phát triển miễn phí của riêng bạn. Chỉ cần một lần.";
+"You need Spotify Premium. Spotify asks each rider to make a small app of their own on its website, once. Or skip this: play music in any app, and it carries on while you ride." = "Bạn cần Spotify Premium. Spotify yêu cầu mỗi người tự tạo một ứng dụng nhỏ trên trang web của họ, chỉ một lần. Hoặc bỏ qua bước này: phát nhạc trong ứng dụng bất kỳ, nhạc vẫn tiếp tục khi bạn đạp.";
 
 /* Shown in Settings. A link. It can wrap onto another line. */
 "Open developer.spotify.com/dashboard" = "Mở developer.spotify.com/dashboard";
 
-/* Shown in Settings. %@ is `SpotifyService.redirectURI`. It can wrap onto another line. */
-"Create an app: any name, tick **Web API**, and add the Redirect URI `%@`." = "Tạo một ứng dụng: tên gì cũng được, đánh dấu **Web API**, và thêm Redirect URI `%@`.";
+/* Spotify set-up: 'Create app' is a button on Spotify's website (in English). */
+"Sign in and choose **Create app**. Any name and description will do." = "Đăng nhập và chọn **Create app**. Tên và mô tả nào cũng được.";
+
+/* Spotify set-up: 'Redirect URI' and 'Web API' are on Spotify's website (in English). */
+"Paste this as the Redirect URI. If it asks which APIs you'll use, choose **Web API**. Then save." = "Dán nội dung này vào Redirect URI. Nếu được hỏi sẽ dùng API nào, hãy chọn **Web API**. Rồi lưu lại.";
+
+/* Spotify set-up: the button that copies the address to paste on Spotify's website. */
+"Copy the Redirect URI" = "Sao chép Redirect URI";
 
 /* Shown in Settings. It can wrap onto another line. */
-"Copy the Client ID here and connect. No secret is needed." = "Sao chép Client ID vào đây và kết nối. Không cần secret.";
+"Open the app's **Settings** on Spotify's website, copy its Client ID, paste it here and connect. No secret is needed." = "Mở **Settings** của ứng dụng trên trang web Spotify, sao chép Client ID, dán vào đây rồi kết nối. Không cần mã bí mật.";
 
 /* Shown in Settings. The hint in an empty text field. Keep it about as short as the English. */
 "Client ID" = "Client ID";
@@ -4490,6 +4496,9 @@
 /* Shown in Settings. Keep it about as short as the English. */
 "Opening Strava…" = "Đang mở Strava…";
 
+/* Strava settings: under Connect with Strava. 'Export ride' and .FIT are on a ride's results. */
+"Strava limits how many riders can connect to Bikar for now. If it says the limit is reached, you can still put a ride on Strava: tap .FIT under Export ride on its results, then upload the file at strava.com/upload." = "Hiện Strava giới hạn số người có thể kết nối với Bikar. Nếu Strava báo đã đạt giới hạn, bạn vẫn có thể đưa buổi đạp lên Strava: chạm .FIT dưới “Xuất buổi đạp” trong kết quả, rồi tải tệp lên tại strava.com/upload.";
+
 /* Shown in Settings. Any length. */
 "Strava opens so you can sign in and say yes. Bikar's sign-in helper on bikar.app finishes the sign-in; your rides themselves go straight to Strava." = "Strava mở ra để bạn đăng nhập và đồng ý. Trình trợ giúp đăng nhập của Bikar trên bikar.app hoàn tất việc đăng nhập; chính các buổi đạp của bạn đi thẳng tới Strava.";
 
@@ -4500,7 +4509,7 @@
 "YOUR OWN STRAVA APP" = "ỨNG DỤNG STRAVA CỦA RIÊNG BẠN";
 
 /* Shown in Settings. It can wrap onto another line. */
-"Strava needs a free API app of your own. It's one-time and takes two minutes." = "Strava cần một ứng dụng API miễn phí của riêng bạn. Chỉ một lần và mất hai phút.";
+"For riders with a paid Strava subscription: Strava asks for one before it lets you make an API app. You only set it up once." = "Dành cho người có gói Strava trả phí: Strava yêu cầu gói này trước khi cho bạn tạo ứng dụng API. Bạn chỉ cần thiết lập một lần.";
 
 /* Shown in Settings. A link. It can wrap onto another line. */
 "Open strava.com/settings/api" = "Mở strava.com/settings/api";

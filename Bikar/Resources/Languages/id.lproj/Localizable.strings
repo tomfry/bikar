@@ -1331,8 +1331,8 @@
 /* Strava: %@ says what went wrong with Bikar's sign-in helper. */
 "Bikar's Strava sign-in: %@" = "Masuk Strava Bikar: %@";
 
-/* Shown in Strava. Any length. */
-"Bikar's Strava connection is full until Strava lets more riders connect. You can connect with your own Strava API app instead." = "Koneksi Strava Bikar penuh sampai Strava mengizinkan lebih banyak pesepeda terhubung. Kamu bisa terhubung dengan app API Strava-mu sendiri sebagai gantinya.";
+/* Strava: every place Strava gives Bikar is taken. 'Export ride' and .FIT are on a ride's results. */
+"Bikar's places on Strava are full for now. You can still put a ride on Strava: tap .FIT under Export ride on its results, then upload the file at strava.com/upload." = "Tempat Bikar di Strava sedang penuh. Kamu tetap bisa memasukkan gowes ke Strava: ketuk .FIT di bawah “Ekspor gowes” pada hasilnya, lalu unggah filenya di strava.com/upload.";
 
 /* Strava: follows Bikar's Strava sign-in: … (the sign-in helper). */
 "it isn't answering. Check your connection and try again." = "tidak merespons. Periksa koneksimu dan coba lagi.";
@@ -4422,16 +4422,22 @@
 "YOUR SPOTIFY APP" = "APP SPOTIFY-MU";
 
 /* Shown in Settings. It can wrap onto another line. */
-"Spotify needs a free developer app of your own. It's one-time." = "Spotify butuh app developer gratis milikmu sendiri. Cukup sekali.";
+"You need Spotify Premium. Spotify asks each rider to make a small app of their own on its website, once. Or skip this: play music in any app, and it carries on while you ride." = "Kamu perlu Spotify Premium. Spotify meminta setiap pesepeda membuat aplikasi kecil sendiri di situsnya, sekali saja. Atau lewati saja: putar musik di aplikasi apa pun, dan musiknya terus berjalan saat kamu gowes.";
 
 /* Shown in Settings. A link. It can wrap onto another line. */
 "Open developer.spotify.com/dashboard" = "Buka developer.spotify.com/dashboard";
 
-/* Shown in Settings. %@ is `SpotifyService.redirectURI`. It can wrap onto another line. */
-"Create an app: any name, tick **Web API**, and add the Redirect URI `%@`." = "Buat app: nama apa saja, centang **Web API**, dan tambahkan Redirect URI `%@`.";
+/* Spotify set-up: 'Create app' is a button on Spotify's website (in English). */
+"Sign in and choose **Create app**. Any name and description will do." = "Masuk dan pilih **Create app**. Nama dan deskripsi apa pun boleh.";
+
+/* Spotify set-up: 'Redirect URI' and 'Web API' are on Spotify's website (in English). */
+"Paste this as the Redirect URI. If it asks which APIs you'll use, choose **Web API**. Then save." = "Tempelkan ini sebagai Redirect URI. Jika ditanya API mana yang akan dipakai, pilih **Web API**. Lalu simpan.";
+
+/* Spotify set-up: the button that copies the address to paste on Spotify's website. */
+"Copy the Redirect URI" = "Salin Redirect URI";
 
 /* Shown in Settings. It can wrap onto another line. */
-"Copy the Client ID here and connect. No secret is needed." = "Salin Client ID ke sini lalu hubungkan. Tidak perlu secret.";
+"Open the app's **Settings** on Spotify's website, copy its Client ID, paste it here and connect. No secret is needed." = "Buka **Settings** aplikasi itu di situs Spotify, salin Client ID-nya, tempelkan di sini, lalu hubungkan. Tidak perlu secret.";
 
 /* Shown in Settings. The hint in an empty text field. Keep it about as short as the English. */
 "Client ID" = "Client ID";
@@ -4490,6 +4496,9 @@
 /* Shown in Settings. Keep it about as short as the English. */
 "Opening Strava…" = "Membuka Strava…";
 
+/* Strava settings: under Connect with Strava. 'Export ride' and .FIT are on a ride's results. */
+"Strava limits how many riders can connect to Bikar for now. If it says the limit is reached, you can still put a ride on Strava: tap .FIT under Export ride on its results, then upload the file at strava.com/upload." = "Untuk saat ini Strava membatasi jumlah pesepeda yang bisa terhubung ke Bikar. Jika muncul pesan batas tercapai, kamu tetap bisa memasukkan gowes ke Strava: ketuk .FIT di bawah “Ekspor gowes” pada hasilnya, lalu unggah filenya di strava.com/upload.";
+
 /* Shown in Settings. Any length. */
 "Strava opens so you can sign in and say yes. Bikar's sign-in helper on bikar.app finishes the sign-in; your rides themselves go straight to Strava." = "Strava terbuka agar kamu bisa masuk dan menyetujui. Pembantu masuk Bikar di bikar.app menyelesaikan proses masuk; gowesmu sendiri langsung dikirim ke Strava.";
 
@@ -4500,7 +4509,7 @@
 "YOUR OWN STRAVA APP" = "APP STRAVA MILIKMU";
 
 /* Shown in Settings. It can wrap onto another line. */
-"Strava needs a free API app of your own. It's one-time and takes two minutes." = "Strava butuh app API gratis milikmu sendiri. Cukup sekali dan hanya dua menit.";
+"For riders with a paid Strava subscription: Strava asks for one before it lets you make an API app. You only set it up once." = "Untuk pesepeda dengan langganan Strava berbayar: Strava mensyaratkannya sebelum kamu bisa membuat aplikasi API. Pengaturannya cukup sekali.";
 
 /* Shown in Settings. A link. It can wrap onto another line. */
 "Open strava.com/settings/api" = "Buka strava.com/settings/api";

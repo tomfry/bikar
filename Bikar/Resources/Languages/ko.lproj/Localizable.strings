@@ -1331,8 +1331,8 @@
 /* Strava: %@ says what went wrong with Bikar's sign-in helper. */
 "Bikar's Strava sign-in: %@" = "Bikar의 Strava 로그인: %@";
 
-/* Shown in Strava. Any length. */
-"Bikar's Strava connection is full until Strava lets more riders connect. You can connect with your own Strava API app instead." = "Strava가 더 많은 라이더의 연결을 허용할 때까지 Bikar의 Strava 연결이 꽉 찼어요. 대신 자신의 Strava API 앱으로 연결할 수 있어요.";
+/* Strava: every place Strava gives Bikar is taken. 'Export ride' and .FIT are on a ride's results. */
+"Bikar's places on Strava are full for now. You can still put a ride on Strava: tap .FIT under Export ride on its results, then upload the file at strava.com/upload." = "현재 Strava에서 Bikar에 허용된 자리가 모두 찼습니다. 그래도 라이딩을 Strava에 올릴 수 있습니다. 라이딩 결과의 ‘라이딩 내보내기’ 아래에서 .FIT을 탭한 다음 strava.com/upload에서 파일을 업로드하세요.";
 
 /* Strava: follows Bikar's Strava sign-in: … (the sign-in helper). */
 "it isn't answering. Check your connection and try again." = "응답이 없어요. 연결을 확인하고 다시 시도하세요.";
@@ -4422,16 +4422,22 @@
 "YOUR SPOTIFY APP" = "내 SPOTIFY 앱";
 
 /* Shown in Settings. It can wrap onto another line. */
-"Spotify needs a free developer app of your own. It's one-time." = "Spotify에는 나만의 무료 개발자 앱이 필요해요. 한 번만 하면 돼요.";
+"You need Spotify Premium. Spotify asks each rider to make a small app of their own on its website, once. Or skip this: play music in any app, and it carries on while you ride." = "Spotify Premium이 필요합니다. Spotify는 라이더마다 웹사이트에서 자신만의 작은 앱을 한 번 만들도록 합니다. 건너뛰어도 됩니다. 아무 앱에서나 음악을 틀면 라이딩 중에도 계속 재생됩니다.";
 
 /* Shown in Settings. A link. It can wrap onto another line. */
 "Open developer.spotify.com/dashboard" = "developer.spotify.com/dashboard 열기";
 
-/* Shown in Settings. %@ is `SpotifyService.redirectURI`. It can wrap onto another line. */
-"Create an app: any name, tick **Web API**, and add the Redirect URI `%@`." = "앱을 만드세요. 이름은 아무거나, **Web API**를 체크하고 리디렉션 URI `%@`를 추가하세요.";
+/* Spotify set-up: 'Create app' is a button on Spotify's website (in English). */
+"Sign in and choose **Create app**. Any name and description will do." = "로그인하고 **Create app**을 선택하세요. 이름과 설명은 무엇이든 괜찮습니다.";
+
+/* Spotify set-up: 'Redirect URI' and 'Web API' are on Spotify's website (in English). */
+"Paste this as the Redirect URI. If it asks which APIs you'll use, choose **Web API**. Then save." = "이것을 Redirect URI에 붙여 넣으세요. 어떤 API를 사용할지 물으면 **Web API**를 선택하세요. 그런 다음 저장하세요.";
+
+/* Spotify set-up: the button that copies the address to paste on Spotify's website. */
+"Copy the Redirect URI" = "Redirect URI 복사";
 
 /* Shown in Settings. It can wrap onto another line. */
-"Copy the Client ID here and connect. No secret is needed." = "클라이언트 ID를 여기에 복사하고 연결하세요. 시크릿은 필요 없어요.";
+"Open the app's **Settings** on Spotify's website, copy its Client ID, paste it here and connect. No secret is needed." = "Spotify 웹사이트에서 앱의 **Settings**를 열고 Client ID를 복사해 여기에 붙여 넣은 다음 연결하세요. 시크릿은 필요 없습니다.";
 
 /* Shown in Settings. The hint in an empty text field. Keep it about as short as the English. */
 "Client ID" = "클라이언트 ID";
@@ -4490,6 +4496,9 @@
 /* Shown in Settings. Keep it about as short as the English. */
 "Opening Strava…" = "Strava 여는 중…";
 
+/* Strava settings: under Connect with Strava. 'Export ride' and .FIT are on a ride's results. */
+"Strava limits how many riders can connect to Bikar for now. If it says the limit is reached, you can still put a ride on Strava: tap .FIT under Export ride on its results, then upload the file at strava.com/upload." = "현재 Strava는 Bikar에 연결할 수 있는 라이더 수를 제한합니다. 한도에 도달했다고 나와도 라이딩을 Strava에 올릴 수 있습니다. 라이딩 결과의 ‘라이딩 내보내기’ 아래에서 .FIT을 탭한 다음 strava.com/upload에서 파일을 업로드하세요.";
+
 /* Shown in Settings. Any length. */
 "Strava opens so you can sign in and say yes. Bikar's sign-in helper on bikar.app finishes the sign-in; your rides themselves go straight to Strava." = "Strava가 열리면 로그인하고 허용하세요. bikar.app에 있는 Bikar 로그인 도우미가 로그인을 마무리하고, 라이딩 자체는 Strava로 바로 가요.";
 
@@ -4500,7 +4509,7 @@
 "YOUR OWN STRAVA APP" = "내 STRAVA 앱";
 
 /* Shown in Settings. It can wrap onto another line. */
-"Strava needs a free API app of your own. It's one-time and takes two minutes." = "Strava에는 나만의 무료 API 앱이 필요해요. 한 번만 하면 되고 2분이면 돼요.";
+"For riders with a paid Strava subscription: Strava asks for one before it lets you make an API app. You only set it up once." = "Strava 유료 구독자를 위한 방법입니다. Strava에서 API 앱을 만들려면 구독이 필요합니다. 설정은 한 번만 하면 됩니다.";
 
 /* Shown in Settings. A link. It can wrap onto another line. */
 "Open strava.com/settings/api" = "strava.com/settings/api 열기";

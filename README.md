@@ -438,7 +438,9 @@ address. With your own Strava API app (below), sign-in goes straight to Strava a
    An upload cut off on the way (no signal, the app closed) is tried again the next times Bikar opens, for a week; Strava
    says if it has the ride already, so it never goes up twice.
 
-The shared app takes 10 athletes until Strava approves more. A rider can tap **Use your own Strava API app instead**:
+The shared app takes 10 athletes until Strava approves more. After that, a rider can still save any ride's `.fit` file
+(**Export ride** on its results) and upload it at strava.com/upload. One with a paid Strava subscription, which Strava asks
+for before it lets anyone make an API app, can tap **Use your own Strava API app instead**:
 strava.com/settings/api → create an app with **Authorization Callback Domain** `localhost`, then paste its Client ID
 and Secret, which stay in the Keychain and talk to Strava directly. Sign-ins made that way keep refreshing with that
 app. `.env` (never committed) holds `STRAVA_CLIENT_ID` and `STRAVA_CLIENT_SECRET` only to set the helper's secrets;
@@ -462,7 +464,8 @@ results screen saves a `.fit` file (or a `.tcx`) for any training app; import it
 
 ### Spotify (control it mid-ride)
 
-1. developer.spotify.com/dashboard → create an app, tick Web API, add Redirect URI `bikar://spotify-callback`.
+1. With a Spotify Premium account: developer.spotify.com/dashboard → **Create app**, any name, Redirect URI
+   `bikar://spotify-callback`, Web API if it asks. Its Client ID is under the app's **Settings**.
 2. Bikar → Settings → Music: choose Spotify, paste the Client ID, Connect (PKCE, no secret stored).
 3. A mini player appears on the home and ride screens: play/pause, skip, and a playlist picker that opens over the
    ride without stopping it. On the ride screen the ⌄ button shrinks it to a small bubble (art, play/pause, skip) so

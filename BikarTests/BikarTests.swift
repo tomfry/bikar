@@ -188,6 +188,7 @@ struct SettingsAndSharingTests {
         let full = Data(#"{"from":"strava","message":"Limit of connected athletes exceeded","errors":[]}"#.utf8)
         #expect(says(403, full, helper).contains("full"))
         #expect(says(403, full, own).contains("full"))
+        #expect(says(403, Data(#"{"from":"strava","message":"Too many athletes"}"#.utf8), helper).contains("full"))
         #expect(says(503, itself, helper) == "Bikar's Strava sign-in: This helper has no Strava app set up.")
         #expect(says(404, page, helper) == "Bikar's Strava sign-in: it isn't answering (404). Try again shortly.")
         #expect(says(400, strava, helper) == "Strava said 400: Bad Request")
