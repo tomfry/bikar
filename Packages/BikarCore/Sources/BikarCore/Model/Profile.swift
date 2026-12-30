@@ -407,6 +407,9 @@ public enum LaunchFlags {
     public static let demoIdle = arguments.contains("-bikar-demo-idle")
     /// Screenshots (the website's): the ride's picture alone, none of its panels over it (`-bikar-clean`).
     public static let clean = arguments.contains("-bikar-clean")
+    /// Screenshots with words over them (the App Store's): the ride without its bottom row, the buttons and the road's profile
+    /// (`-bikar-no-controls`).
+    public static let noControls = arguments.contains("-bikar-no-controls")
     /// Screenshots: the demo bike's frame-rate readout (bottom right) left off (`-bikar-no-fps`).
     public static let noFPS = arguments.contains("-bikar-no-fps")
     /// Screenshots, with the clock held (`-bikar-timescale 0`): everyone's been sprinting this many seconds (`-bikar-sprint 5`: down on the

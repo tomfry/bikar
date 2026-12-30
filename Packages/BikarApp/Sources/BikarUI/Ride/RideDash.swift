@@ -67,7 +67,7 @@ struct RideDash<Player: View>: View {
                 .frame(width: size.side)
             }
             .frame(minHeight: 0, maxHeight: .infinity)
-            controls(size)
+            if !LaunchFlags.noControls { controls(size) }
         }
         .padding(.horizontal, size.margin)
         .padding(.vertical, size.kind == .side ? 6 : 12)
