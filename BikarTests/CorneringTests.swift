@@ -242,7 +242,7 @@ final class CorneringTests: XCTestCase {
                     let rider = f.pos + f.right * lane
                     if rig.begin(.chase, rider: rider) { roll = 0 }
                     let (eye, look) = rig.chase(rider: rider, behind: back.pos + back.right * lane, ahead: on.pos + on.right * lane,
-                                                tangent: f.forward, indoor: 0, bob: 0, halfTall: tall, dt: dt)
+                                                tangent: f.forward, indoor: 0, halfTall: tall, dt: dt)
                     roll += (rig.lead * 0.46 * sstep(1, 7, Float(speed)) - roll) * Float(1 - exp(-dt * 4))
                     guard s >= from else { continue }
                     let ahead = simd_normalize(look - eye), up = simd_quatf(angle: roll, axis: ahead).act(SIMD3(0, 1, 0))

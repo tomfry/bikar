@@ -604,7 +604,7 @@ struct RideCameraRigTests {
             let rider = point(0)
             _ = rig.begin(.chase, rider: rider)
             let (eye, aim) = rig.chase(rider: rider, behind: point(-RideFraming.chase(halfTall: 0.374).back), ahead: point(12),
-                                        tangent: SIMD3(-sin(angle), 0, -cos(angle)), indoor: 0, bob: 0, halfTall: 0.374, dt: dt)
+                                        tangent: SIMD3(-sin(angle), 0, -cos(angle)), indoor: 0, halfTall: 0.374, dt: dt)
             let view = simd_normalize(aim - eye)
             let flat = simd_normalize(SIMD3(view.x, 0, view.z))
             if let last { #expect(simd_distance(flat, last) < 3.7 / Float(hz)) }
@@ -630,7 +630,7 @@ struct RideCameraRigTests {
         var eye = SIMD3<Float>.zero, aim = eye
         for _ in 0...(hz * seconds) {
             (eye, aim) = rig.chase(rider: .zero, behind: SIMD3(0, -slope * back, back), ahead: SIMD3(0, slope * 12, -12),
-                                   tangent: SIMD3(0, 0, -1), indoor: indoor, bob: 0, halfTall: halfTall, dt: 1 / Double(hz))
+                                   tangent: SIMD3(0, 0, -1), indoor: indoor, halfTall: halfTall, dt: 1 / Double(hz))
         }
         let view = simd_normalize(aim - eye), up = simd_cross(SIMD3(1, 0, 0), view)
         func down(_ d: SIMD3<Float>) -> Float { 0.5 - simd_dot(d, up) / simd_dot(d, view) / (2 * halfTall) }
@@ -688,7 +688,7 @@ struct RideCameraRigTests {
         for i in 0..<240 {
             let slope: Float = i < 60 ? 0.16 : -0.16
             let (eye, aim) = rig.chase(rider: .zero, behind: SIMD3(0, -slope * back, back), ahead: SIMD3(0, 0, -12),
-                                       tangent: SIMD3(0, 0, -1), indoor: 0, bob: 0, halfTall: 0.374, dt: 1.0 / 60)
+                                       tangent: SIMD3(0, 0, -1), indoor: 0, halfTall: 0.374, dt: 1.0 / 60)
             let v = simd_normalize(aim - eye), pitch = asin(v.y)
             if let last { #expect(abs(pitch - last) * 60 < 0.7) }
             last = pitch

@@ -241,9 +241,25 @@ public struct RouteMap: Sendable {
         return (-1, d - shift)
     }
 
+    /// Behind the start line, and past a road's end, the road runs straight on. (Stopped at its end, a road has no way of its
+    /// own there, and the camera, which looks along it, swung. Nor is it a lap's last metres, before its first lap: some
+    /// come back to their line from another road.)
     func point(_ d: Double, in course: Course) -> SIMD3<Float> {
-        let p = place(d, in: course)
-        return line(p.line).point(p.s)
+        if d < 0 {
+            let from = main.point(0)
+            return from + Self.way(from, main.point(1)) * Float(d)
+        }
+        let p = place(d, in: course), road = line(p.line)
+        if !wraps, p.line < 0, road.length > 1, p.s > road.length {
+            let to = road.point(road.length)
+            return to + Self.way(road.point(road.length - 1), to) * Float(p.s - road.length)
+        }
+        return road.point(p.s)
+    }
+
+    private static func way(_ a: SIMD3<Float>, _ b: SIMD3<Float>) -> SIMD3<Float> {
+        let d = b - a, l = simd_length(d)
+        return l > 1e-4 ? d / l : SIMD3(0, 0, -1)
     }
 
     /// Position plus forward (following the slope) and right vectors.

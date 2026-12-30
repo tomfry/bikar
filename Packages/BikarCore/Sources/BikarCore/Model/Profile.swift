@@ -242,6 +242,8 @@ public struct AppSettings: Codable, Equatable, Sendable {
     public var dayCycle = true
     /// On a map that dresses its rider (theme.json's `youWear`), ride in its kit; off keeps your own.
     public var mapKit = true
+    /// The camera behind you drifts back a little as you speed up and closes in as you slow; off keeps it at one distance.
+    public var cameraDrift = true
     /// Save every ride to Apple Health as a cycling workout, once the rider has let Bikar (iPhone and iPad only).
     public var healthAutoSave = true
     /// Upload every ride to intervals.icu, once the rider has connected it with their API key.
@@ -279,6 +281,7 @@ public struct AppSettings: Codable, Equatable, Sendable {
         graphicsAutomatic = try c.decodeIfPresent(Bool.self, forKey: .graphicsAutomatic) ?? (graphics == GraphicsQuality.recommended)
         dayCycle = try c.decodeIfPresent(Bool.self, forKey: .dayCycle) ?? d.dayCycle
         mapKit = try c.decodeIfPresent(Bool.self, forKey: .mapKit) ?? d.mapKit
+        cameraDrift = try c.decodeIfPresent(Bool.self, forKey: .cameraDrift) ?? d.cameraDrift
         healthAutoSave = try c.decodeIfPresent(Bool.self, forKey: .healthAutoSave) ?? d.healthAutoSave
         intervalsAutoUpload = try c.decodeIfPresent(Bool.self, forKey: .intervalsAutoUpload) ?? d.intervalsAutoUpload
         trainingPeaksAutoUpload = try c.decodeIfPresent(Bool.self, forKey: .trainingPeaksAutoUpload) ?? d.trainingPeaksAutoUpload

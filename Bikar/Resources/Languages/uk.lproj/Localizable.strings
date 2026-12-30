@@ -2250,7 +2250,7 @@
 "What it is, what you'd like them to know, and how to reach you if you'd like an answer" = "Що це, що ви хотіли б їм повідомити і як з вами звʼязатися, якщо чекаєте на відповідь";
 
 /* Submit to gallery: what's sent. %@ is the map file's size. */
-"Bikar sends the map's file (%@) and your note to bikar.app, where they're kept privately for review. Nothing about you goes with them." = "Bikar надсилає файл карти (%@) і вашу примітку на bikar.app, де вони зберігаються приватно для перевірки. Жодних даних про вас разом із ними не передається.";
+"Bikar sends the map's file (%@) and your note to bikar.app, where they're kept privately for review. The map's author name goes with them, but none of your rides or settings do." = "Bikar надсилає файл карти (%@) і вашу примітку на bikar.app, де вони зберігаються приватно для перевірки. Разом із ними передається ім'я автора карти, але не ваші заїзди й не налаштування.";
 
 /* Submit to gallery: while it sends. Under 20 characters. */
 "Sending…" = "Надсилання…";
@@ -4195,6 +4195,9 @@
 
 /* Shown in Settings. Keep it about as short as the English. */
 "Ride in the map's kit" = "Їхати в екіпіруванні карти";
+
+/* Settings › Riding: the camera behind you drifts back a little as you speed up and closes in as you slow. Short. */
+"Camera moves with your speed" = "Камера стежить за швидкістю";
 
 /* Settings › Riding, and the ride screen's button for VoiceOver: how much data rides show (Simple, Standard, Everything). Short. */
 "Data on screen" = "Дані на екрані";

@@ -49,6 +49,7 @@ struct SettingsView: View {
                     ToggleRow(tr("Auto-pause when you stop pedalling"), isOn: $app.settings.autoPause, color: Theme.yellow)
                     ChoiceRow(tr("Time of day"), options: [(true, tr("Changes as you ride")), (false, tr("Fixed", comment: "Settings › Riding › Time of day: the time of day doesn't change. Short."))], selection: $app.settings.dayCycle, color: Theme.yellow)
                     ToggleRow(tr("Ride in the map's kit"), isOn: $app.settings.mapKit, color: Theme.yellow)
+                    ToggleRow(tr("Camera moves with your speed", comment: "Settings › Riding: the camera behind you drifts back a little as you speed up and closes in as you slow. Short."), isOn: $app.settings.cameraDrift, color: Theme.yellow)
                     ChoiceRow(tr("Data on screen", comment: "Settings › Riding, and the ride screen's button for VoiceOver: how much data rides show (Simple, Standard, Everything). Short."),
                               options: HUDLevel.allCases.map { ($0, $0.title) }, selection: $hudLevel, color: Theme.yellow)
                 }

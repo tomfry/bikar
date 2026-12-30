@@ -2250,7 +2250,7 @@
 "What it is, what you'd like them to know, and how to reach you if you'd like an answer" = "Ne olduğu, bilmelerini istediklerin ve yanıt istersen sana nasıl ulaşılacağı";
 
 /* Submit to gallery: what's sent. %@ is the map file's size. */
-"Bikar sends the map's file (%@) and your note to bikar.app, where they're kept privately for review. Nothing about you goes with them." = "Bikar haritanın dosyasını (%@) ve notunu bikar.app'e gönderir; orada inceleme için gizli tutulurlar. Seninle ilgili hiçbir şey onlarla gitmez.";
+"Bikar sends the map's file (%@) and your note to bikar.app, where they're kept privately for review. The map's author name goes with them, but none of your rides or settings do." = "Bikar haritanın dosyasını (%@) ve notunu bikar.app'e gönderir; orada inceleme için gizli tutulurlar. Haritayı yapanın adı da gider, ama sürüşlerin veya ayarların gitmez.";
 
 /* Submit to gallery: while it sends. Under 20 characters. */
 "Sending…" = "Gönderiliyor…";
@@ -4195,6 +4195,9 @@
 
 /* Shown in Settings. Keep it about as short as the English. */
 "Ride in the map's kit" = "Haritanın kıyafetiyle sür";
+
+/* Settings › Riding: the camera behind you drifts back a little as you speed up and closes in as you slow. Short. */
+"Camera moves with your speed" = "Kamera hızına göre hareket eder";
 
 /* Settings › Riding, and the ride screen's button for VoiceOver: how much data rides show (Simple, Standard, Everything). Short. */
 "Data on screen" = "Ekrandaki veriler";

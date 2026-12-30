@@ -2250,7 +2250,7 @@
 "What it is, what you'd like them to know, and how to reach you if you'd like an answer" = "它是什么、你想让他们知道什么，以及如果你想得到回复，怎样联系你";
 
 /* Submit to gallery: what's sent. %@ is the map file's size. */
-"Bikar sends the map's file (%@) and your note to bikar.app, where they're kept privately for review. Nothing about you goes with them." = "Bikar 会把地图文件（%@）和你的备注发送到 bikar.app，私下保存以供审阅。不会附带任何关于你的信息。";
+"Bikar sends the map's file (%@) and your note to bikar.app, where they're kept privately for review. The map's author name goes with them, but none of your rides or settings do." = "Bikar 会把地图文件（%@）和你的备注发送到 bikar.app，私下保存以供审阅。地图作者的名字会一并发送，但不包括你的骑行记录或设置。";
 
 /* Submit to gallery: while it sends. Under 20 characters. */
 "Sending…" = "正在发送…";
@@ -4195,6 +4195,9 @@
 
 /* Shown in Settings. Keep it about as short as the English. */
 "Ride in the map's kit" = "穿地图的装备骑行";
+
+/* Settings › Riding: the camera behind you drifts back a little as you speed up and closes in as you slow. Short. */
+"Camera moves with your speed" = "镜头随速度移动";
 
 /* Settings › Riding, and the ride screen's button for VoiceOver: how much data rides show (Simple, Standard, Everything). Short. */
 "Data on screen" = "屏幕数据";

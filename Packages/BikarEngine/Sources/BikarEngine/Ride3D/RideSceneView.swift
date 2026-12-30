@@ -36,6 +36,11 @@ struct RideCameraRig {
     private var direction: SIMD3<Float>?
     private(set) var rise: Float = 0
     private(set) var lead: Float = 0
+    /// Whether the chase view has been put in its place, so what it follows is eased from there.
+    private var placed = false
+    /// The speed the camera has caught up with, and how far back that leaves it (`drift`).
+    private var followed: Float?
+    private var drifted: Float = 0
     /// The road's slope under the rider (metres a metre, up positive), as the camera tilts with it.
     private var slope: Float?
     private var sideAngle: Float?
@@ -85,9 +90,10 @@ struct RideCameraRig {
 
     /// The rider stays within a few degrees of the middle, side to side, even when the exit is across the hairpin. Up and
     /// down, the camera is tilted for the horizon (`RideFraming`), not at the rider. `halfTall` is the tangent of half the
-    /// view's angle top to bottom. Heights are relative to the axle line.
+    /// view's angle top to bottom. Heights are relative to the axle line. `held` (0…1): how far it keeps from turning towards
+    /// the road ahead unless that's a real bend, as a ride starts. `back`: how much further behind you it is (`drift`).
     mutating func chase(rider: SIMD3<Float>, behind: SIMD3<Float>, ahead: SIMD3<Float>,
-                        tangent: SIMD3<Float>, indoor: Float, bob: Float, halfTall: Float, dt: Double) -> (SIMD3<Float>, SIMD3<Float>) {
+                        tangent: SIMD3<Float>, indoor: Float, held: Float = 0, back: Float = 0, halfTall: Float, dt: Double) -> (SIMD3<Float>, SIMD3<Float>) {
         let framing = RideFraming.chase(halfTall: halfTall)
         let length = framing.back - Self.indoorCloser * indoor
         let aim = Self.bearing(rider - behind, tangent: tangent, limit: 0.52)
@@ -98,13 +104,32 @@ struct RideCameraRig {
         let eased = slope.map { $0 + (grade - $0) * Float(1 - exp(-dt * 3)) } ?? grade
         slope = eased
         let k = Float(1 - exp(-dt * 7))
-        lead += (simd_dot(exit, side) * 0.155 - lead) * k
+        let turn = simd_dot(exit, side), still = Self.stillTurn * held
+        let turned = (abs(turn) > still ? turn - (turn > 0 ? still : -still) : 0) * 0.155
+        lead = placed ? lead + (turned - lead) * k : turned
+        placed = true
         rise += ((behind.y - rider.y).clamped(-0.65, 1.6) - rise) * Float(1 - exp(-dt * 4))   // (gentler: over a crest the view tips, never drops)
-        let y = max(1.45, framing.height - 0.3 * indoor + (rise > 0 ? rise * 0.8 : rise) + bob)
-        let eye = rider - f * length + SIMD3(0, y, 0)
-        let tilt = framing.tilt(eye: y - bob, length: length, slope: eased, halfTall: halfTall)
-        return (eye, rider + side * (lead * length) + SIMD3(0, y - bob - tilt * length, 0))
+        let y = max(1.45, framing.height - 0.3 * indoor + (rise > 0 ? rise * 0.8 : rise))
+        let reach = length + back
+        let eye = rider - f * reach + SIMD3(0, y, 0)
+        let tilt = framing.tilt(eye: y, length: reach, slope: eased, halfTall: halfTall)
+        return (eye, rider + side * (lead * reach) + SIMD3(0, y - tilt * reach, 0))
     }
+
+    /// How much further behind you the camera is (metres) while you speed up, or nearer while you slow: it follows your speed
+    /// a moment late, as if on a soft spring that never bounces. A sprint leaves it some 20 cm back, of nearly 6 m.
+    mutating func drift(speed: Double, on: Bool, dt: Double) -> Float {
+        let v = Float(speed), known = followed ?? v
+        followed = known + (v - known) * Float(1 - exp(-dt / 1.4))
+        let target = on ? ((v - followed!) * 0.15).clamped(-0.3, 0.45) : 0
+        drifted += (target - drifted) * Float(1 - exp(-dt / 0.6))
+        return drifted
+    }
+
+    /// How far round the road ahead may go before the view turns towards it as a ride starts (the sine of the angle: 9°), and
+    /// how long that lasts: all of it for the first seconds you're moving, gone by the last.
+    static let stillTurn: Float = 0.16
+    static let stillFor: ClosedRange<Float> = 4...8
 
     /// How much closer the chase camera comes indoors (metres).
     static let indoorCloser: Float = 1.25
@@ -221,8 +246,10 @@ struct CameraControl: Sendable, Equatable {
     var street = false
     /// A camera placed by hand (Bikar Maps' Street View): it overrides every other.
     var free: FreeCamera? = nil
-    /// Reduce Motion: the camera doesn't bob with the pedals, roll into bends or widen its view with speed.
+    /// Reduce Motion: the camera doesn't roll into bends or widen its view with speed.
     var calm = false
+    /// The camera drifts back a little as you speed up, and closes in as you slow (Settings; never with Reduce Motion).
+    var drifts = true
 }
 
 /// A camera placed by hand: where it is, the point it looks at, and its view top to bottom (degrees).
@@ -1600,6 +1627,7 @@ public final class RideScene: NSObject {
         }
         control.mode = status.cameraMode
         control.calm = UIAccessibility.isReduceMotionEnabled
+        control.drifts = feed.settings.cameraDrift && !control.calm
         control.street = status.streetView
         control.free = status.freeCamera
         updateSky(now: now)
@@ -1625,7 +1653,8 @@ public final class RideScene: NSObject {
         }
         if let v = view {
             let w = Float(v.bounds.width), h = Float(v.bounds.height)
-            renderer.hooks.withLock { $0.landscape = w > h; $0.aspect = max(w, h) / max(min(w, h), 1) }
+            let rate = (v as? BudgetedSCNView)?.drawnFramesPerSecond ?? v.preferredFramesPerSecond
+            renderer.hooks.withLock { $0.landscape = w > h; $0.framesPerSecond = rate; $0.aspect = max(w, h) / max(min(w, h), 1) }
         }
         let cam = renderer.cameraOut.withLock { $0 }
         terrain.update(camera: cam.pos, forward: cam.forward, now: now)
@@ -1865,6 +1894,8 @@ final class SceneRenderer: NSObject, SCNSceneRendererDelegate, @unchecked Sendab
         /// A workout's gantry where its next stage begins.
         var gantry: WorkoutGantryRig?
         var landscape = false
+        /// The frames a second asked of the view.
+        var framesPerSecond = 60
         /// The view's long side over its short side.
         var aspect: Float = 1.5
     }
@@ -1899,9 +1930,9 @@ final class SceneRenderer: NSObject, SCNSceneRendererDelegate, @unchecked Sendab
     private var smooth: [Double]
     private var lastTime: Double = 0
     private var cameraRig = RideCameraRig()
-    /// The chase camera's pedalling bob, as an angle that advances with cadence (never computed from the clock:
-    /// a cadence reading that changes by a single rpm would throw the phase anywhere and jolt the camera).
-    private var bobPhase: Double = 0
+    /// The time things are drawn at, in even steps, and how long you've been riding (seconds, to a minute).
+    private var clock = FrameClock()
+    private var ridden: Float = 0
     private var lean: Float = 0
     /// Eased side-camera distance in a cutting.
     private var sideOut: Float = 5.25
@@ -1986,6 +2017,9 @@ final class SceneRenderer: NSObject, SCNSceneRendererDelegate, @unchecked Sendab
     private var paceFrames = 0, paceLate = 0, paceVeryLate = 0
     private var paceDrawSum: Double = 0, paceDrawMax: Double = 0, paceGapMax: Double = 0
 
+    /// How far apart SceneKit says frames are, and how far things were moved on: each one's most and least (seconds).
+    private var paceTimes = SIMD2(1.0, 0), paceMoves = SIMD2(1.0, 0)
+
     private func pace(begin: Bool) {
         let now = CACurrentMediaTime()
         if begin {
@@ -2003,9 +2037,10 @@ final class SceneRenderer: NSObject, SCNSceneRendererDelegate, @unchecked Sendab
             paceDrawSum += draw
             paceDrawMax = max(paceDrawMax, draw)
             if now - paceReport > 5, paceFrames > 0 {
-                print(String(format: "[pace] %d frames: %d late (>25 ms), %d very late (>42 ms), longest gap %.0f ms; drawing %.1f ms average, %.1f ms longest; qos %d",
+                print(String(format: "[pace] %d frames: %d late (>25 ms), %d very late (>42 ms), longest gap %.0f ms; drawing %.1f ms average, %.1f ms longest; qos %d; times %.1f to %.1f ms apart, moved on %.1f to %.1f ms",
                              paceFrames, paceLate, paceVeryLate, paceGapMax * 1000, paceDrawSum / Double(paceFrames) * 1000, paceDrawMax * 1000,
-                             Int(qos_class_self().rawValue)))
+                             Int(qos_class_self().rawValue), paceTimes.x * 1000, paceTimes.y * 1000, paceMoves.x * 1000, paceMoves.y * 1000))
+                (paceTimes, paceMoves) = (SIMD2(1, 0), SIMD2(1, 0))
                 paceReport = now
                 paceFrames = 0; paceLate = 0; paceVeryLate = 0; paceDrawSum = 0; paceDrawMax = 0; paceGapMax = 0
             }
@@ -2079,7 +2114,6 @@ final class SceneRenderer: NSObject, SCNSceneRendererDelegate, @unchecked Sendab
 
     private func frame(_ time: Double) {
         let gap = max(0, time - lastTime)
-        let dt = lastTime == 0 ? 1.0 / 60 : min(gap, 0.1)
         if lastTime > 0 {
             meterWorst = max(meterWorst, gap)
             if gap > 0.025 { late60 += 1 }
@@ -2103,9 +2137,17 @@ final class SceneRenderer: NSObject, SCNSceneRendererDelegate, @unchecked Sendab
             fpsFrames = 0
             fpsWindowStart = time
         }
-        let now = ProcessInfo.processInfo.systemUptime
         let s = state.withLock { $0 }
         drawn = hooks.withLock { $0 }
+        // (SceneKit's time is the device's uptime; were it ever another clock's, uptime it is.)
+        let uptime = ProcessInfo.processInfo.systemUptime
+        let dt = clock.tick(abs(time - uptime) < 0.25 ? time : uptime, step: 1 / Double(max(drawn.framesPerSecond, 1)))
+        let now = clock.now
+        if LaunchFlags.perf {
+            paceTimes = SIMD2(min(paceTimes.x, gap), max(paceTimes.y, gap))
+            paceMoves = SIMD2(min(paceMoves.x, dt), max(paceMoves.y, dt))
+        }
+        if s.running, s.you.speed > 0.5 { ridden = min(ridden + Float(dt), 60) }
         let route = world.route
         let moving = s.running
 
@@ -2167,7 +2209,7 @@ final class SceneRenderer: NSObject, SCNSceneRendererDelegate, @unchecked Sendab
         let placed = route.place(d, in: s.course)
         setIndoor(placed)
         let (cam, look) = camera(s.camera, yf: yf, track: { route.frame(d + $0, in: s.course) }, now: now, dt: dt,
-                                 moving: moving, cadence: s.you.cadence, speed: s.you.speed, lane: youLane)
+                                 moving: moving, speed: s.you.speed, lane: youLane)
         finishFrame(s, cam: cam, look: look, yf: yf, placed: placed, now: now, dt: dt)
     }
 
@@ -2269,7 +2311,7 @@ final class SceneRenderer: NSObject, SCNSceneRendererDelegate, @unchecked Sendab
         let placed = (line: line, s: line < 0 ? ys.truncatingRemainder(dividingBy: max(route.main.length, 1)) : ys)
         setIndoor(placed)
         let (cam, look) = camera(s.camera, yf: yf, track: { route.frame(line: line, s: ys + $0) }, now: now, dt: dt,
-                                 moving: moving, cadence: s.you.cadence, speed: s.you.speed, lane: yourLane)
+                                 moving: moving, speed: s.you.speed, lane: yourLane)
         finishFrame(s, cam: cam, look: look, yf: yf, placed: placed, now: now, dt: dt)
     }
 
@@ -2414,7 +2456,7 @@ final class SceneRenderer: NSObject, SCNSceneRendererDelegate, @unchecked Sendab
     /// The camera for the chosen view, then your own orbit, tilt and zoom on top of it.
     private func camera(_ ctl: CameraControl, yf: (pos: SIMD3<Float>, forward: SIMD3<Float>, right: SIMD3<Float>),
                         track: (Double) -> (pos: SIMD3<Float>, forward: SIMD3<Float>, right: SIMD3<Float>),
-                        now: Double, dt: Double, moving: Bool, cadence: Double, speed: Double, lane: Float? = nil) -> (SIMD3<Float>, SIMD3<Float>) {
+                        now: Double, dt: Double, moving: Bool, speed: Double, lane: Float? = nil) -> (SIMD3<Float>, SIMD3<Float>) {
         var youLane = lane ?? self.youLane
         var cam: SIMD3<Float>, look: SIMD3<Float>
         var rider = yf.pos + yf.right * youLane
@@ -2425,7 +2467,6 @@ final class SceneRenderer: NSObject, SCNSceneRendererDelegate, @unchecked Sendab
         } else if cameraRig.begin(ctl.mode, rider: rider) {
             lean = 0
             sideOut = 5.25
-            bobPhase = 0
         }
         // A camera placed by hand (Bikar Maps' Street View) goes exactly where it's put.
         if let free = ctl.free { return (free.eye, free.look) }
@@ -2613,14 +2654,12 @@ final class SceneRenderer: NSObject, SCNSceneRendererDelegate, @unchecked Sendab
             let halfTall = rideHalfTall
             let back = track(Double(RideCameraRig.indoorCloser * indoor.weight - RideFraming.chase(halfTall: halfTall).back))
             let ahead = track(7 + 0.35 * min(max(speed, 0), 16))
-            if moving {
-                bobPhase += dt * cadence / 60 * 2 * .pi
-                bobPhase.formTruncatingRemainder(dividingBy: 2 * .pi)
-            }
-            let bob = moving && !ctl.calm ? Float(sin(bobPhase) * 0.018) : 0
+            let still = 1 - sstep(RideCameraRig.stillFor.lowerBound, RideCameraRig.stillFor.upperBound, ridden)
+            // (Not off the line, nor indoors, where there's no room.)
+            let drift = cameraRig.drift(speed: moving ? speed : 0, on: ctl.drifts, dt: dt) * (1 - still) * (1 - indoor.weight)
             (cam, look) = cameraRig.chase(rider: rider, behind: back.pos + back.right * youLane,
                                          ahead: ahead.pos + ahead.right * youLane, tangent: yf.forward,
-                                         indoor: indoor.weight, bob: bob, halfTall: halfTall, dt: dt)
+                                         indoor: indoor.weight, held: still, back: drift, halfTall: halfTall, dt: dt)
             // The same filtered curve drives both turn anticipation and roll.
             let leanTarget = ctl.calm ? 0 : cameraRig.lead * 0.46 * sstep(1, 7, Float(speed))
             lean += (leanTarget - lean) * Float(1 - exp(-dt * 4))

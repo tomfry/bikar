@@ -2250,7 +2250,7 @@
 "What it is, what you'd like them to know, and how to reach you if you'd like an answer" = "Wat het is, wat ze moeten weten, en hoe ze je kunnen bereiken als je een antwoord wilt";
 
 /* Submit to gallery: what's sent. %@ is the map file's size. */
-"Bikar sends the map's file (%@) and your note to bikar.app, where they're kept privately for review. Nothing about you goes with them." = "Bikar stuurt het kaartbestand (%@) en je notitie naar bikar.app, waar ze privé worden bewaard voor beoordeling. Er gaat niets over jou mee.";
+"Bikar sends the map's file (%@) and your note to bikar.app, where they're kept privately for review. The map's author name goes with them, but none of your rides or settings do." = "Bikar stuurt het kaartbestand (%@) en je notitie naar bikar.app, waar ze privé worden bewaard voor beoordeling. De naam van de kaartmaker gaat mee, maar geen van je ritten of instellingen.";
 
 /* Submit to gallery: while it sends. Under 20 characters. */
 "Sending…" = "Versturen…";
@@ -4195,6 +4195,9 @@
 
 /* Shown in Settings. Keep it about as short as the English. */
 "Ride in the map's kit" = "Rijd in het tenue van de kaart";
+
+/* Settings › Riding: the camera behind you drifts back a little as you speed up and closes in as you slow. Short. */
+"Camera moves with your speed" = "Camera beweegt mee met je snelheid";
 
 /* Settings › Riding, and the ride screen's button for VoiceOver: how much data rides show (Simple, Standard, Everything). Short. */
 "Data on screen" = "Gegevens op het scherm";

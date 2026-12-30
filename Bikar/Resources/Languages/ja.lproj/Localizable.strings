@@ -2250,7 +2250,7 @@
 "What it is, what you'd like them to know, and how to reach you if you'd like an answer" = "どんなマップか、伝えたいこと、返事がほしい場合の連絡先";
 
 /* Submit to gallery: what's sent. %@ is the map file's size. */
-"Bikar sends the map's file (%@) and your note to bikar.app, where they're kept privately for review. Nothing about you goes with them." = "Bikarはマップのファイル（%@）とメモをbikar.appに送り、レビューのため非公開で保管します。あなたについての情報は一切送られません。";
+"Bikar sends the map's file (%@) and your note to bikar.app, where they're kept privately for review. The map's author name goes with them, but none of your rides or settings do." = "Bikarはマップのファイル（%@）とメモをbikar.appに送り、レビューのため非公開で保管します。マップの作者名も送られますが、ライドや設定は送られません。";
 
 /* Submit to gallery: while it sends. Under 20 characters. */
 "Sending…" = "送信中…";
@@ -4195,6 +4195,9 @@
 
 /* Shown in Settings. Keep it about as short as the English. */
 "Ride in the map's kit" = "マップのキットで走る";
+
+/* Settings › Riding: the camera behind you drifts back a little as you speed up and closes in as you slow. Short. */
+"Camera moves with your speed" = "速度に合わせてカメラが動く";
 
 /* Settings › Riding, and the ride screen's button for VoiceOver: how much data rides show (Simple, Standard, Everything). Short. */
 "Data on screen" = "画面のデータ";

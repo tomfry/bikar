@@ -2250,7 +2250,7 @@
 "What it is, what you'd like them to know, and how to reach you if you'd like an answer" = "Ni nini, ungependa wajue nini, na jinsi ya kukufikia ikiwa ungependa jibu";
 
 /* Submit to gallery: what's sent. %@ is the map file's size. */
-"Bikar sends the map's file (%@) and your note to bikar.app, where they're kept privately for review. Nothing about you goes with them." = "Bikar inatuma faili la ramani (%@) na ujumbe wako kwa bikar.app, ambapo vinahifadhiwa kwa faragha ili kukaguliwa. Hakuna kitu kukuhusu kinachoenda navyo.";
+"Bikar sends the map's file (%@) and your note to bikar.app, where they're kept privately for review. The map's author name goes with them, but none of your rides or settings do." = "Bikar inatuma faili la ramani (%@) na ujumbe wako kwa bikar.app, ambapo vinahifadhiwa kwa faragha ili kukaguliwa. Jina la mtengenezaji wa ramani huenda navyo, lakini si safari zako wala mipangilio yako.";
 
 /* Submit to gallery: while it sends. Under 20 characters. */
 "Sending…" = "Inatuma…";
@@ -4195,6 +4195,9 @@
 
 /* Shown in Settings. Keep it about as short as the English. */
 "Ride in the map's kit" = "Endesha ukiwa na mavazi ya ramani";
+
+/* Settings › Riding: the camera behind you drifts back a little as you speed up and closes in as you slow. Short. */
+"Camera moves with your speed" = "Kamera husogea kulingana na kasi yako";
 
 /* Settings › Riding, and the ride screen's button for VoiceOver: how much data rides show (Simple, Standard, Everything). Short. */
 "Data on screen" = "Data kwenye skrini";

@@ -2250,7 +2250,7 @@
 "What it is, what you'd like them to know, and how to reach you if you'd like an answer" = "Nó là gì, bạn muốn họ biết gì, và cách liên hệ với bạn nếu bạn muốn được trả lời";
 
 /* Submit to gallery: what's sent. %@ is the map file's size. */
-"Bikar sends the map's file (%@) and your note to bikar.app, where they're kept privately for review. Nothing about you goes with them." = "Bikar gửi tệp bản đồ (%@) và ghi chú của bạn tới bikar.app, nơi chúng được giữ kín để duyệt. Không có thông tin gì về bạn đi kèm.";
+"Bikar sends the map's file (%@) and your note to bikar.app, where they're kept privately for review. The map's author name goes with them, but none of your rides or settings do." = "Bikar gửi tệp bản đồ (%@) và ghi chú của bạn tới bikar.app, nơi chúng được giữ kín để duyệt. Tên người tạo bản đồ được gửi kèm, nhưng không có buổi đạp hay cài đặt nào của bạn.";
 
 /* Submit to gallery: while it sends. Under 20 characters. */
 "Sending…" = "Đang gửi…";
@@ -4195,6 +4195,9 @@
 
 /* Shown in Settings. Keep it about as short as the English. */
 "Ride in the map's kit" = "Đạp trong trang phục của bản đồ";
+
+/* Settings › Riding: the camera behind you drifts back a little as you speed up and closes in as you slow. Short. */
+"Camera moves with your speed" = "Camera di chuyển theo tốc độ";
 
 /* Settings › Riding, and the ride screen's button for VoiceOver: how much data rides show (Simple, Standard, Everything). Short. */
 "Data on screen" = "Dữ liệu trên màn hình";

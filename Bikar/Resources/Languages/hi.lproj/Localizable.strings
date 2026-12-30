@@ -2250,7 +2250,7 @@
 "What it is, what you'd like them to know, and how to reach you if you'd like an answer" = "यह क्या है, आप उन्हें क्या बताना चाहते हैं, और जवाब चाहिए तो आपसे कैसे संपर्क करें";
 
 /* Submit to gallery: what's sent. %@ is the map file's size. */
-"Bikar sends the map's file (%@) and your note to bikar.app, where they're kept privately for review. Nothing about you goes with them." = "Bikar मैप की फ़ाइल (%@) और आपका नोट bikar.app को भेजता है, जहाँ रिव्यू के लिए इन्हें निजी रखा जाता है। आपके बारे में कुछ भी इनके साथ नहीं जाता।";
+"Bikar sends the map's file (%@) and your note to bikar.app, where they're kept privately for review. The map's author name goes with them, but none of your rides or settings do." = "Bikar मैप की फ़ाइल (%@) और आपका नोट bikar.app को भेजता है, जहाँ रिव्यू के लिए इन्हें निजी रखा जाता है। मैप बनाने वाले का नाम इनके साथ जाता है, लेकिन आपकी कोई राइड या सेटिंग नहीं।";
 
 /* Submit to gallery: while it sends. Under 20 characters. */
 "Sending…" = "भेज रहे हैं…";
@@ -4195,6 +4195,9 @@
 
 /* Shown in Settings. Keep it about as short as the English. */
 "Ride in the map's kit" = "मैप की किट में राइड करें";
+
+/* Settings › Riding: the camera behind you drifts back a little as you speed up and closes in as you slow. Short. */
+"Camera moves with your speed" = "कैमरा आपकी रफ़्तार के साथ चले";
 
 /* Settings › Riding, and the ride screen's button for VoiceOver: how much data rides show (Simple, Standard, Everything). Short. */
 "Data on screen" = "स्क्रीन पर डेटा";

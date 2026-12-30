@@ -2250,7 +2250,7 @@
 "What it is, what you'd like them to know, and how to reach you if you'd like an answer" = "இது என்ன, அவர்கள் எதை அறிய வேண்டும், பதில் வேண்டுமெனில் உங்களை எப்படித் தொடர்புகொள்வது";
 
 /* Submit to gallery: what's sent. %@ is the map file's size. */
-"Bikar sends the map's file (%@) and your note to bikar.app, where they're kept privately for review. Nothing about you goes with them." = "Bikar மேப்பின் கோப்பையும் (%@) உங்கள் குறிப்பையும் bikar.app-க்கு அனுப்பும்; மதிப்பாய்வுக்காக அவை அங்கே தனிப்பட்ட முறையில் வைக்கப்படும். உங்களைப் பற்றி எதுவும் அவற்றுடன் செல்லாது.";
+"Bikar sends the map's file (%@) and your note to bikar.app, where they're kept privately for review. The map's author name goes with them, but none of your rides or settings do." = "Bikar மேப்பின் கோப்பையும் (%@) உங்கள் குறிப்பையும் bikar.app-க்கு அனுப்பும்; மதிப்பாய்வுக்காக அவை அங்கே தனிப்பட்ட முறையில் வைக்கப்படும். மேப்பை உருவாக்கியவரின் பெயர் அவற்றுடன் செல்லும்; உங்கள் ரைடுகளோ அமைப்புகளோ செல்லாது.";
 
 /* Submit to gallery: while it sends. Under 20 characters. */
 "Sending…" = "அனுப்புகிறது…";
@@ -4195,6 +4195,9 @@
 
 /* Shown in Settings. Keep it about as short as the English. */
 "Ride in the map's kit" = "மேப்பின் கிட்டில் ஓட்டு";
+
+/* Settings › Riding: the camera behind you drifts back a little as you speed up and closes in as you slow. Short. */
+"Camera moves with your speed" = "உங்கள் வேகத்துடன் கேமரா நகரும்";
 
 /* Settings › Riding, and the ride screen's button for VoiceOver: how much data rides show (Simple, Standard, Everything). Short. */
 "Data on screen" = "திரையில் தரவு";

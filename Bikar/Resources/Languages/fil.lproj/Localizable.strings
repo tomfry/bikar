@@ -2250,7 +2250,7 @@
 "What it is, what you'd like them to know, and how to reach you if you'd like an answer" = "Ano ito, ano ang gusto mong malaman nila, at paano ka maaabot kung gusto mo ng sagot";
 
 /* Submit to gallery: what's sent. %@ is the map file's size. */
-"Bikar sends the map's file (%@) and your note to bikar.app, where they're kept privately for review. Nothing about you goes with them." = "Ipapadala ng Bikar ang file ng map (%@) at ang tala mo sa bikar.app, kung saan pribado itong itatago para sa review. Walang kasamang anumang tungkol sa iyo.";
+"Bikar sends the map's file (%@) and your note to bikar.app, where they're kept privately for review. The map's author name goes with them, but none of your rides or settings do." = "Ipapadala ng Bikar ang file ng map (%@) at ang tala mo sa bikar.app, kung saan pribado itong itatago para sa review. Kasama ang pangalan ng gumawa ng map, pero hindi ang mga ride o setting mo.";
 
 /* Submit to gallery: while it sends. Under 20 characters. */
 "Sending…" = "Ipinapadala…";
@@ -4195,6 +4195,9 @@
 
 /* Shown in Settings. Keep it about as short as the English. */
 "Ride in the map's kit" = "Isuot ang kit ng map";
+
+/* Settings › Riding: the camera behind you drifts back a little as you speed up and closes in as you slow. Short. */
+"Camera moves with your speed" = "Gumagalaw ang camera ayon sa bilis mo";
 
 /* Settings › Riding, and the ride screen's button for VoiceOver: how much data rides show (Simple, Standard, Everything). Short. */
 "Data on screen" = "Data sa screen";

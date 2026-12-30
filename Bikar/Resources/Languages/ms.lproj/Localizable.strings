@@ -2250,7 +2250,7 @@
 "What it is, what you'd like them to know, and how to reach you if you'd like an answer" = "Apa itu, apa yang anda mahu mereka tahu, dan cara menghubungi anda jika anda mahukan jawapan";
 
 /* Submit to gallery: what's sent. %@ is the map file's size. */
-"Bikar sends the map's file (%@) and your note to bikar.app, where they're kept privately for review. Nothing about you goes with them." = "Bikar menghantar fail peta (%@) dan nota anda ke bikar.app, di mana ia disimpan secara peribadi untuk diulas. Tiada maklumat tentang anda dihantar bersamanya.";
+"Bikar sends the map's file (%@) and your note to bikar.app, where they're kept privately for review. The map's author name goes with them, but none of your rides or settings do." = "Bikar menghantar fail peta (%@) dan nota anda ke bikar.app, di mana ia disimpan secara peribadi untuk diulas. Nama pembuat peta dihantar bersamanya, tetapi bukan kayuhan atau tetapan anda.";
 
 /* Submit to gallery: while it sends. Under 20 characters. */
 "Sending…" = "Menghantar…";
@@ -4195,6 +4195,9 @@
 
 /* Shown in Settings. Keep it about as short as the English. */
 "Ride in the map's kit" = "Berkayuh dengan kit peta";
+
+/* Settings › Riding: the camera behind you drifts back a little as you speed up and closes in as you slow. Short. */
+"Camera moves with your speed" = "Kamera bergerak ikut kelajuan anda";
 
 /* Settings › Riding, and the ride screen's button for VoiceOver: how much data rides show (Simple, Standard, Everything). Short. */
 "Data on screen" = "Data pada skrin";

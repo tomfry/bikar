@@ -2250,7 +2250,7 @@
 "What it is, what you'd like them to know, and how to reach you if you'd like an answer" = "چیست، چه می‌خواهید بدانند، و اگر پاسخ می‌خواهید چطور به شما برسند";
 
 /* Submit to gallery: what's sent. %@ is the map file's size. */
-"Bikar sends the map's file (%@) and your note to bikar.app, where they're kept privately for review. Nothing about you goes with them." = "Bikar فایل نقشه (%@) و یادداشت شما را به bikar.app می‌فرستد، جایی که برای بازبینی به‌صورت خصوصی نگه داشته می‌شوند. هیچ چیزی دربارهٔ شما همراهشان نمی‌رود.";
+"Bikar sends the map's file (%@) and your note to bikar.app, where they're kept privately for review. The map's author name goes with them, but none of your rides or settings do." = "Bikar فایل نقشه (%@) و یادداشت شما را به bikar.app می‌فرستد، جایی که برای بازبینی به‌صورت خصوصی نگه داشته می‌شوند. نام سازندهٔ نقشه همراهشان می‌رود، اما هیچ‌یک از رکاب‌زنی‌ها یا تنظیمات شما نه.";
 
 /* Submit to gallery: while it sends. Under 20 characters. */
 "Sending…" = "در حال ارسال…";
@@ -4195,6 +4195,9 @@
 
 /* Shown in Settings. Keep it about as short as the English. */
 "Ride in the map's kit" = "رکاب‌زنی با کیت نقشه";
+
+/* Settings › Riding: the camera behind you drifts back a little as you speed up and closes in as you slow. Short. */
+"Camera moves with your speed" = "دوربین با سرعت شما حرکت می‌کند";
 
 /* Settings › Riding, and the ride screen's button for VoiceOver: how much data rides show (Simple, Standard, Everything). Short. */
 "Data on screen" = "داده‌های روی صفحه";
