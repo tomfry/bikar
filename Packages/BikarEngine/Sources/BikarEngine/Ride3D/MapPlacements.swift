@@ -570,6 +570,7 @@ public enum MapPlacements {
             let base = w.ground(c.at.x, c.at.y).h + c.lift
             let cs = cos(c.yaw), sn = sin(c.yaw)
             let level = RoadsideScenes.level
+            lazy var drawn = Landmarks.CityBuild.DrawnGround(w)
             for p in scene.pieces where p.drawn(on: level) {
                 // The piece's spot in the scene's frame (x right, y back), turned and sized with the scene.
                 let lx: Float = Float(p.at.x) * c.scale, lz: Float = Float(p.at.y) * c.scale
@@ -577,7 +578,7 @@ public enum MapPlacements {
                 let q = c.at + SIMD2<Float>(dx, dz)
                 let y = (p.flat ? base : w.ground(q.x, q.y).h + c.lift) + Float(p.lift) * c.scale
                 let r = ref(p.model, content), yaw = c.yaw - Float(p.yaw * .pi / 180), scale = c.scale * Float(p.scale)
-                let t = p.slope ? SlopeSeating.lean(r, at: q, yaw: yaw, scale: scale, lift: c.lift + Float(p.lift) * c.scale) { w.ground($0, $1).h }
+                let t = p.slope ? SlopeSeating.lean(r, at: q, yaw: yaw, scale: scale, lift: c.lift + Float(p.lift) * c.scale) { drawn.at(SIMD2($0, $1)) }
                     : simd_float4x4.place(SIMD3(q.x, y, q.y), yaw: yaw, scale: scale)
                 if moving.contains(r) {
                     if !side.far { handed?(RouteDressing.Chunk.Moving(model: r, transform: t, tints: p.tint)) }

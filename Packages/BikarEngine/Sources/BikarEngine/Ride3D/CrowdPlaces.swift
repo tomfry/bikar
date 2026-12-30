@@ -172,19 +172,13 @@ extension RouteDressing {
         let f = road.frame(s), out = RouteMap.halfWidth + 7.6
         let p = off(f, side, out)
         guard clear(w, road, s, p, 3), offTarmac(w, p, 3) else { return }
-        let drawn = Landmarks.CityBuild.DrawnGround(w)
-        let corners = [(-1.1, -2.4), (1.1, -2.4), (-1.1, 2.4), (1.1, 2.4)].map { o -> Float in
-            let q = off(f, side, out + Float(o.0), along: Float(o.1))
-            return drawn.at(SIMD2(q.x, q.z))
-        }
-        let low = corners.min() ?? 0, high = corners.max() ?? 0
-        guard high - low < 0.6, abs(low - f.p.y) < 1 else { return }
-        let base = SIMD3(p.x, (low + high) / 2 - 0.03, p.z)
-        let ref = Int(s) % 3 == 0 ? "base:pickup-rusty" : "base:pickup"
+        let ref = Int(s) % 3 == 0 ? "base:pickup-rusty" : "base:pickup", yaw = yawFacing(f.d) + (Int(s) % 2 == 0 ? 0 : .pi)
+        // Every wheel on the ground, or no car.
+        guard let t = SlopeSeating.seat(w, ref, at: SIMD2(p.x, p.z), yaw: yaw), abs(t.columns.3.y - f.p.y) < 1 else { return }
+        let base = SIMD3(p.x, t.columns.3.y, p.z)
         let me = Footprint.oblong(.kerbside, "car", base, SIMD3(2.2, 1.8, 5.2), yaw: yawFacing(f.d))
         guard !KeepOut.of(w).blocks(me), !ch.standsInSolid(me), let model = ModelLibrary.model(ref, .far) ?? ModelLibrary.model(ref) else { return }
         // (Its far version: it's 13 m from the middle of the road, and the full one is a thousand people's triangles.)
-        let t = onSlope(road, s, base, along: Int(s) % 2 == 0)
         RoadsideScenes.put(&ch, model, t, tints: [:], ground: { _, _ in base.y })
         ch.note(me)
     }

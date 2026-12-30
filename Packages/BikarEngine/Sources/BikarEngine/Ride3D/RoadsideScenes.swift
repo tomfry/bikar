@@ -226,6 +226,8 @@ enum RoadsideScenes {
             heights[q] = h
             return h
         }
+        // Wheels stand on the ground as it's drawn, which on a slope can be a hand's breadth from the world's own.
+        lazy var drawn = Landmarks.CityBuild.DrawnGround(w)
         let y0 = base(w, site, spec)
         let cs = cos(site.yaw), sn = sin(site.yaw)
         let hw = RouteMap.halfWidth
@@ -244,7 +246,7 @@ enum RoadsideScenes {
             let y = (p.flat ? y0 : ground(q.x, q.y)) + Float(p.lift)
             let far = site.roadDist + lx - hw > Float(content.book.farDetail)
             let r = ref(p.model, content)
-            let t = p.slope ? SlopeSeating.lean(r, at: q, yaw: site.yaw - Float(p.yaw * .pi / 180), scale: Float(p.scale), lift: Float(p.lift), ground: ground)
+            let t = p.slope ? SlopeSeating.lean(r, at: q, yaw: site.yaw - Float(p.yaw * .pi / 180), scale: Float(p.scale), lift: Float(p.lift)) { drawn.at(SIMD2($0, $1)) }
                 : simd_float4x4.place(V3(q.x, y, q.y), yaw: site.yaw - Float(p.yaw * .pi / 180), scale: Float(p.scale))
             if moving.contains(r) {
                 ch.moving.append(RouteDressing.Chunk.Moving(model: r, transform: t, tints: p.tint))
@@ -338,10 +340,13 @@ enum RoadsideScenes {
         let placed: MapPlacements.Plan
         var plan = Plan()
         var rng = SeededRNG(seed: 77)
+        /// The ground as it's drawn, for wheels to stand on.
+        let drawn: Landmarks.CityBuild.DrawnGround
 
         init(_ w: WorldModel, _ book: RoadsideBook) {
             self.w = w
             self.book = book
+            drawn = Landmarks.CityBuild.DrawnGround(w)
             wl = w.waterLevel ?? -100_000
             roads = RouteDressing.roads(w)
             zones = RaceZones.of(w)
@@ -549,7 +554,8 @@ enum RoadsideScenes {
             return false
         }
 
-        /// Whether a scene's buildings (the parts of its models that have a seat) can stand where it's put.
+        /// Whether a scene's buildings (the parts of its models that have a seat) can stand where it's put, and its cars and
+        /// vans with every wheel on the ground (`SlopeSeating.sits`).
         func seats(_ site: Site) -> Bool {
             guard let scene = RoadsideScenes.content(w)?.scenes[site.scene], let library = RoadsideScenes.content(w)?.library else { return true }
             let ground = HouseSeating.Ground(w), cs = cos(site.yaw), sn = sin(site.yaw)
@@ -558,6 +564,7 @@ enum RoadsideScenes {
                 guard let m = ModelLibrary.model(ref, exactly: .near) else { continue }
                 let lx = Float(p.at.x), lz = Float(p.at.y), yaw = site.yaw - Float(p.yaw * .pi / 180), k = Float(p.scale)
                 let q = site.p + SIMD2(lx * cs + lz * sn, lz * cs - lx * sn)
+                if p.slope, !SlopeSeating.sits(ref, at: q, yaw: yaw, scale: k, ground: { drawn.at(SIMD2($0, $1)) }) { return false }
                 if !HouseSeating.suits(ref, m, .place(V3(q.x, 0, q.y), yaw: yaw, scale: k), yaw: yaw, scale: k, on: ground) { return false }
             }
             return true

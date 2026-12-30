@@ -277,7 +277,11 @@ extension RouteDressing {
                 }
             }
             if Int(s) % 4 == 0, (Int(s / 60) + road.id) % 3 == 0, kind.lane == "wall", !byTheCore() {
-                unlessRaced(1, offset: hw + 2.4, half: 0.4) { wall(&$0, w, f, road.frame(min(s + 4, road.line.length)), side: 1) }
+                // It stops short of a roadside scene's ground.
+                let beside = [0.0, 2, 4].map { off(road.frame(min(s + $0, road.line.length)), 1, hw + 2.4) }
+                if !beside.contains(where: { RoadsideScenes.blocks(w, SIMD2($0.x, $0.z), margin: 0.4) }) {
+                    unlessRaced(1, offset: hw + 2.4, half: 0.4) { wall(&$0, w, f, road.frame(min(s + 4, road.line.length)), side: 1) }
+                }
             }
             if Int(s) % 4 == 0, (Int(s / 60) + road.id) % 3 == 1, kind.lane == "fence", !byTheCore() {
                 let s1 = min(s + 4, road.line.length)
@@ -742,28 +746,35 @@ extension RouteDressing {
         let takes = trailer ? Footprint.box(.streetLife, "trailer", Plot(at, yaw: yaw).at(0, 0, -0.5), SIMD3(1.8, 1.6, 5.0), yaw: yaw)
             : .box(.streetLife, "car", at, SIMD3(1.85, 1.6, 5.0), yaw: yaw)
         guard !ch.standsInSolid(takes) else { return }
-        // Pitched to the road's rise (`onSlope`): up a village's hill its wheels sit on the street.
-        let tilt = onSlope(road, s, at, along: side < 0)
+        // On the ground beside the road, which lies a little under it, pitched to its rise: every wheel down, or nothing.
         if trailer {
+            guard let tilt = SlopeSeating.seat(w, "base:boat-on-trailer", at: SIMD2(p.x, p.z), yaw: yaw) else { return }
+            var takes = takes
+            (takes.y0, takes.y1) = (tilt.columns.3.y, tilt.columns.3.y + takes.y1 - takes.y0)
             ch.village.put("base:boat-on-trailer", tilt, tints: ["paint": hx([0xD94A3A, 0x2E6FB8, 0xE8E0C8, 0x3A8A5A][Int((h >> 16) % 4)])])
             ch.note(takes)
         } else {
-            car(&ch, kind, tilt, at, yaw: yaw, kerb: -SIMD3(f.r.x, 0, f.r.y) * side, h: h, paints: [0xC8402E, 0x2FA9B5, 0xE8E4DC, 0x3A3C42, 0x8CC8A8, 0xE0B040, 0xF0806A, 0x7A2E3A])
+            car(&ch, kind, .place(at, yaw: yaw), at, yaw: yaw, on: w, kerb: -SIMD3(f.r.x, 0, f.r.y) * side, h: h, paints: [0xC8402E, 0x2FA9B5, 0xE8E4DC, 0x3A3C42, 0x8CC8A8, 0xE0B040, 0xF0806A, 0x7A2E3A])
         }
     }
 
     /// A parked car (one of the kind's list; a car named twice in it comes up twice as often), in its street's levels of
     /// detail (`VillageDetail`), taking the ground its own model does. `kerb`: the way to the road, where it's parked along
     /// one: a wide one stands that much nearer it, its far side no further out than a narrow one's.
-    private static func car(_ ch: inout Chunk, _ kind: VillageBook.Kind, _ t: simd_float4x4, _ at: SIMD3<Float>, yaw: Float, kerb: SIMD3<Float> = .zero, h: UInt32, paints: [UInt32]) {
+    private static func car(_ ch: inout Chunk, _ kind: VillageBook.Kind, _ t: simd_float4x4, _ at: SIMD3<Float>, yaw: Float, on w: WorldModel? = nil, kerb: SIMD3<Float> = .zero, h: UInt32, paints: [UInt32]) {
         guard !kind.cars.isEmpty else { return }
         let car = kind.cars[Int((h >> 24) % UInt32(kind.cars.count))], ref = car.contains(":") ? car : "base:" + car
         guard let size = ModelLibrary.model(ref, exactly: .near).map({ $0.bounds.hi - $0.bounds.lo }) else { return }
         let closer = kerb * max((size.x - 1.85) / 2, 0)
         var t = t
         t.columns.3 += SIMD4(closer, 0)
+        // (`w`: on its ground, every wheel down, or no car.)
+        if let w {
+            guard let seat = SlopeSeating.seat(w, ref, at: SIMD2(t.columns.3.x, t.columns.3.z), yaw: yaw) else { return }
+            t = seat
+        }
         ch.village.put(ref, t, tints: ["paint": hx(paints[Int((h >> 16) % UInt32(paints.count))])], car: true)
-        ch.note(.oblong(.streetLife, "car", at + closer, SIMD3(max(size.x, 1.85), 1.6, max(size.z, 4.3)), yaw: yaw))
+        ch.note(.oblong(.streetLife, "car", SIMD3(at.x + closer.x, t.columns.3.y, at.z + closer.z), SIMD3(max(size.x, 1.85), 1.6, max(size.z, 4.3)), yaw: yaw))
     }
 
     /// One step of a quay: now and then something on the paving between the kerb and the water.

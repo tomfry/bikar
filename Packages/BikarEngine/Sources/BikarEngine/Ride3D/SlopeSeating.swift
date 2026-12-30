@@ -13,6 +13,43 @@ enum SlopeSeating {
     /// they are: leant all the way with one, it looks about to roll down it.
     static let steepest: Float = 0.12
 
+    /// The most a wheel may be sunk in the ground or stand off it, in metres: where a car or a van would be out by more, leant as
+    /// far as it may, a scene stands somewhere more level (`sits`).
+    static let most: Float = 0.07
+
+    /// How far the model `ref`'s wheels, placed by `t`, are sunk in the ground and how far they stand off it, the worst of each.
+    static func gaps(_ ref: String, _ t: simd_float4x4, ground: (Float, Float) -> Float) -> (sunk: Float, off: Float) {
+        guard let box = ModelLibrary.extent(ref) else { return (0, 0) }
+        let mid = (box.lo + box.hi) / 2, half = (box.hi - box.lo) / 2 * wheels
+        let wide = (box.hi.x - box.lo.x) * simd_length(t.columns.0) >= twoTracks
+        var out: (sunk: Float, off: Float) = (0, 0)
+        for x in wide ? [-half.x, half.x] : [0] { for z in [-half.z, half.z] {
+            let p = t * SIMD4(mid.x + x, 0, mid.z + z, 1), up = p.y - ground(p.x, p.z)
+            out = (max(out.sunk, -up), max(out.off, up))
+        } }
+        return out
+    }
+
+    /// Whether all the model's wheels stand on the ground where it's put.
+    static func sits(_ ref: String, at p: SIMD2<Float>, yaw: Float, scale: Float, ground: (Float, Float) -> Float) -> Bool {
+        let g = gaps(ref, lean(ref, at: p, yaw: yaw, scale: scale, lift: 0, ground: ground), ground: ground)
+        return max(g.sunk, g.off) <= most
+    }
+
+    /// How the model `ref` stands with every wheel on the ground as it's drawn, or nil where that's too uneven for it.
+    static func seat(_ w: WorldModel, _ ref: String, at p: SIMD2<Float>, yaw: Float) -> simd_float4x4? {
+        let drawn = Landmarks.CityBuild.DrawnGround(w), ground: (Float, Float) -> Float = { drawn.at(SIMD2($0, $1)) }
+        let t = lean(ref, at: p, yaw: yaw, scale: 1, lift: 0, ground: ground), g = gaps(ref, t, ground: ground)
+        return max(g.sunk, g.off) <= most ? t : nil
+    }
+
+    /// Whether the ground as it's drawn is level enough for the model `ref`, which stands upright on it.
+    static func level(_ w: WorldModel, _ ref: String, at p: SIMD3<Float>, yaw: Float) -> Bool {
+        let drawn = Landmarks.CityBuild.DrawnGround(w)
+        let g = gaps(ref, .place(SIMD3(p.x, drawn.at(SIMD2(p.x, p.z)), p.z), yaw: yaw), ground: { drawn.at(SIMD2($0, $1)) })
+        return max(g.sunk, g.off) <= most * 2
+    }
+
     static func lean(_ ref: String, at p: SIMD2<Float>, yaw: Float, scale: Float, lift: Float, ground: (Float, Float) -> Float) -> simd_float4x4 {
         let level = simd_float4x4.place(SIMD3(p.x, ground(p.x, p.y) + lift, p.y), yaw: yaw, scale: scale)
         guard let box = ModelLibrary.extent(ref) else { return level }

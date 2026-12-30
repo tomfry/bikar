@@ -64,8 +64,16 @@ extension RouteDressing {
                   let kind = Self.pick(shares, Noise.cell(Int32(i), Int32(truncatingIfNeeded: road.id), side < 0 ? 613 : 614)) else { return nil }
             guard w.dominant(w.biomeWeights(line: road.id, s: s)) == .village, w.village(at: p) == nil, !inVillage(w, road.id, s),
                   !zones.blocks(road: road.id, s0: s, s1: s + 4, side: side, inner: RouteMap.halfWidth + 2),
-                  clear(w, road, s, f.p, 8), !Self.kept(MapPlacements.plan(w), road, s, side), galleries.side(s) == nil, span(w, road, s) == nil, tube(w, road, s) == nil else { return nil }
+                  clear(w, road, s, f.p, 8), !Self.kept(MapPlacements.plan(w), road, s, side), !onScene(s, side), galleries.side(s) == nil, span(w, road, s) == nil, tube(w, road, s) == nil else { return nil }
             return kind
+        }
+
+        /// Whether a roadside scene stands where the 4 m from `s` would.
+        private func onScene(_ s: Double, _ side: Float) -> Bool {
+            [0, 2, 4].contains { along in
+                let q = off(road.frame(s + along), side, RouteMap.halfWidth + 2.6)
+                return RoadsideScenes.blocks(w, SIMD2(q.x, q.z), margin: 0.4)
+            }
         }
 
         /// Whether the map's own placements keep the verge clear where the 4 m from `s` would stand (props.json's `clear`: a wall

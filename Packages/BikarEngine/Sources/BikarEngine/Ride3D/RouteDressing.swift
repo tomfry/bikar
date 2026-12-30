@@ -1454,12 +1454,13 @@ extension RouteDressing {
                 if Int(s) % 4200 == 1500 {
                     let side: Float = (Int(s / 4200) + road.id) % 2 == 0 ? -1 : 1
                     let p = off(f, side, hw + 11)
+                    // (Its wheels stand each on its own ground.)
                     unlessRaced(side, inner: hw + 9) { marsRover(&$0, at: SIMD3(p.x, groundY(w, p), p.z), yaw: yaw + side * 0.35) { q in groundY(w, q) } }
                 }
                 if Int(s) % 4200 == 3400 {
                     let side: Float = (Int(s / 4200) + road.id) % 2 == 0 ? 1 : -1
                     let p = off(f, side, hw + 7)
-                    unlessRaced(side, inner: hw + 6.4) { smallRover(&$0, at: SIMD3(p.x, groundY(w, p), p.z), yaw: yaw - side * 0.5) { q in groundY(w, q) } }
+                    if SlopeSeating.level(w, "base:mars-rover-small", at: p, yaw: yaw - side * 0.5) { unlessRaced(side, inner: hw + 6.4) { smallRover(&$0, at: SIMD3(p.x, groundY(w, p), p.z), yaw: yaw - side * 0.5) { q in groundY(w, q) } } }
                 }
                 if chance(0.0012) {
                     let p = off(f, chance(0.5) ? -1 : 1, hw + Float.random(in: 90...400, using: &rng))
@@ -1531,24 +1532,26 @@ extension RouteDressing {
             let side: Float = Int(s) % 60 == 30 ? -1 : 1
             let roll = Double.random(in: 0..<1, using: &rng)
             let along = SIMD3(f.d.x, 0, f.d.y)
+            // They stand up on the pavement where there's a raised one.
+            let kerb = pavementLift(w, road, s)
             // Only on a straight (an 11 m bus on a bend pokes its ends into the lanes) and clear of any other road.
             let straight = simd_dot(road.frame(s - 7).d, road.frame(s + 7).d) > 0.995
             if roll < 0.13 {
                 let p = off(f, side, hw + 1.25)
-                let bus = Footprint.box(.kerbside, "bus", SIMD3(p.x, f.p.y, p.z),
+                let bus = Footprint.box(.kerbside, "bus", SIMD3(p.x, f.p.y + kerb, p.z),
                                         SIMD3(look.n("traffic.bus.width"), look.n("traffic.bus.height"), look.n("traffic.bus.length")), yaw: yaw)
                 if let model = look.vehicle("bus"), straight && junctions.kerbside(side, s - 7, s + 7) && free(p) && free(p + along * 6) && free(p - along * 6) && clear(w, road, s, p, 6.2)
                     && !raced(side, hw + 1.25, halfAlong: 5.6, halfAcross: 1.3) && room(bus) {
-                    ch.moving.append(Chunk.Moving(model: model, transform: onSlope(road, s, SIMD3(p.x, f.p.y, p.z), along: side < 0)))
+                    ch.moving.append(Chunk.Moving(model: model, transform: onSlope(road, s, SIMD3(p.x, f.p.y + kerb, p.z), along: side < 0)))
                     ch.note(bus)
                 }
             } else if roll < 0.3 {
                 let p = off(f, side, hw + 0.9)
-                let cab = Footprint.box(.kerbside, "cab", SIMD3(p.x, f.p.y, p.z),
+                let cab = Footprint.box(.kerbside, "cab", SIMD3(p.x, f.p.y + kerb, p.z),
                                         SIMD3(look.n("traffic.cab.width"), look.n("traffic.cab.height"), look.n("traffic.cab.length")), yaw: yaw)
                 if let model = look.vehicle("cab"), straight && junctions.kerbside(side, s - 3.5, s + 3.5) && free(p) && clear(w, road, s, p, 2.6) && !raced(side, hw + 0.9, halfAlong: 2.4, halfAcross: 1.0)
                     && room(cab) {
-                    ch.moving.append(Chunk.Moving(model: model, transform: onSlope(road, s, SIMD3(p.x, f.p.y, p.z), along: side < 0)))
+                    ch.moving.append(Chunk.Moving(model: model, transform: onSlope(road, s, SIMD3(p.x, f.p.y + kerb, p.z), along: side < 0)))
                     ch.note(cab)
                 }
             }
@@ -2751,11 +2754,12 @@ extension RouteDressing {
         let f = road.frame(s)
         let p = off(f, side, Gathering.parkedOut)
         guard clear(w, road, s, p, 3), offTarmac(w, p, 3) else { return }
-        let base = SIMD3(p.x, groundY(w, p), p.z)
+        let yaw = yawFacing(f.d) + side * Gathering.parkedTurn
+        guard let t = SlopeSeating.seat(w, ref, at: SIMD2(p.x, p.z), yaw: yaw), let model = ModelLibrary.model(ref) else { return }
+        let base = SIMD3(p.x, t.columns.3.y, p.z)
         guard !KeepOut.of(w).blocks(.round(.race, "buggy", base, radius: 2.2, height: 2.2)) else { return }
-        putModel(&ch, ref, at: base, yaw: yawFacing(f.d) + side * Gathering.parkedTurn,
-                              tints: Gathering.tints(rule, at: s),
-                              ground: { x, z in w.ground(x, z).h }, note: (.race, "buggy"))
+        ch.village.put(ref, t, tints: Gathering.tints(rule, at: s), ground: { x, z in w.ground(x, z).h })
+        ch.note(footprint(model, t, .race, "buggy"))
     }
 
     /// Where a spectator whose spot is taken looks for room instead, in turn (metres along the road, metres further
