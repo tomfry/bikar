@@ -39,7 +39,7 @@ settings:
     # Team and bundle id come from Config/Local.xcconfig (not shared); see Config/Local.xcconfig.example.
     DEVELOPMENT_TEAM: $(BIKAR_TEAM)
     CODE_SIGN_STYLE: Automatic
-    MARKETING_VERSION: "0.9.13"
+    MARKETING_VERSION: "1.0"
     CURRENT_PROJECT_VERSION: "1"
 targets:
   Bikar:
