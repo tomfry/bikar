@@ -1,0 +1,44 @@
+# Your own signing team and bundle ID (copy Config/Local.xcconfig.example)
+Config/Local.xcconfig
+
+# Build products and caches
+build/
+DerivedData/
+.build/
+.swiftpm/
+*.xcresult
+__pycache__/
+*.xcuserstate
+xcuserdata/
+.DS_Store
+
+# The Xcode project is generated from project.yml (`xcodegen generate`). Only the package versions it resolved are
+# kept, so every build gets the same dependencies.
+Bikar.xcodeproj/*
+!Bikar.xcodeproj/project.xcworkspace/
+Bikar.xcodeproj/project.xcworkspace/*
+!Bikar.xcodeproj/project.xcworkspace/xcshareddata/
+Bikar.xcodeproj/project.xcworkspace/xcshareddata/*
+!Bikar.xcodeproj/project.xcworkspace/xcshareddata/swiftpm/
+# A package's own, from building it alone (Packages/BikarApp's FluidAudio): the app's versions are the project's.
+Packages/*/Package.resolved
+
+# Keys and secrets: never committed
+.env
+.env.*
+!.env.example
+*.p8
+*.p12
+*.pem
+*.key
+*.mobileprovision
+*.provisionprofile
+hubspot.config.yml
+
+# bikar.app (the site, its sign-in helpers, and the status and gallery files it serves) is a private repository of
+# its own, which maintainers check out here.
+website/
+racing.html
+
+# The models the app draws in code, exported for Bikar Models (README: regenerate with the ModelExport test)
+Tools/ModelViewer/Generated/

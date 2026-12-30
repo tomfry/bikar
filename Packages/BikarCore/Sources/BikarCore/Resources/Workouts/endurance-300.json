@@ -1,0 +1,341 @@
+{
+  "format": "bikar-workout",
+  "version": 1,
+  "id": "endurance-300",
+  "name": "The Long Day",
+  "focus": "endurance",
+  "summary": "Five hours of endurance with a spin-up every half hour",
+  "note": "Five hours in the saddle: the patient miles that carry you through the longest days on the bike.",
+  "order": 102,
+  "steps": [
+    {
+      "type": "warmup", "duration": "12:00", "from": 45, "to": 72,
+      "calls": [
+        { "at": 3, "text": "WARM UP", "detail": "Five hours. Start very easy", "say": "Warm up easy. Five hours today, so start very easy." },
+        { "at": "1:30", "text": "SPIN THE LEGS", "detail": "Light gear, quick and easy" },
+        { "at": "3:00", "text": "LOOSEN UP", "detail": "Drop your shoulders, soft hands" },
+        { "at": "4:30", "text": "BREATHE DEEP", "detail": "Long, slow breaths as it warms up" },
+        { "at": "6:00", "text": "DRINK", "detail": "A few sips before the work starts" },
+        { "at": "7:30", "text": "FIND YOUR RHYTHM", "detail": "Smooth pedalling, 85 to 95 rpm" },
+        { "at": "9:00", "text": "WAKE THEM UP", "detail": "Let the legs turn over freely" },
+        { "at": "10:50", "text": "SETTLE IN", "detail": "Endurance, a spin-up every 30 min", "say": "Endurance next, with a spin-up every half hour." }
+      ]
+    },
+    {
+      "type": "steady", "duration": "28:00", "power": 65, "label": "Endurance",
+      "calls": [
+        { "at": 3, "text": "ENDURANCE", "detail": "65%: all-day pace", "say": "Endurance now. All-day pace." },
+        { "at": "1:40", "text": "WHY IT WORKS", "detail": "Hours in the saddle build endurance" },
+        { "at": "3:20", "text": "PACE IT", "detail": "Easier than you think. It's a long day" },
+        { "at": "5:00", "text": "DRINK", "detail": "Every ten minutes or so" },
+        { "at": "6:40", "text": "EAT", "detail": "A bite every half hour" },
+        { "at": "8:20", "text": "FIND A RHYTHM", "detail": "Smooth, even pedalling" },
+        { "at": "10:00", "text": "CHANGE YOUR GRIP", "detail": "Tops, hoods, tops. Keep the hands moving" },
+        { "at": "11:40", "text": "RELAX", "detail": "Loose hands, soft elbows" },
+        { "at": "13:20", "text": "ONE HOUR AT A TIME", "detail": "Don't count the hours. Ride this one" },
+        { "at": "15:00", "text": "DRINK", "detail": "Little and often" },
+        { "at": "16:40", "text": "STAY COOL", "detail": "Keep air moving. Heat costs energy" },
+        { "at": "18:20", "text": "BREATHE", "detail": "Calm and steady. You could chat" },
+        { "at": "20:00", "text": "EAT EARLY", "detail": "Fuel before you feel hungry" },
+        { "at": "21:40", "text": "FORM CHECK", "detail": "Knees in line, smooth circles" },
+        { "at": "23:20", "text": "ROLL THE SHOULDERS", "detail": "Up, back and down. Then relax" },
+        { "at": "25:00", "text": "STAY SMOOTH", "detail": "Even pressure through every stroke" },
+        { "at": "26:40", "text": "STILL EASY?", "detail": "You should be able to talk in sentences" }
+      ]
+    },
+    {
+      "type": "set",
+      "steps": [
+        {
+          "type": "work", "duration": "1:00", "power": 72, "cue": "spin", "cadence": 105, "label": "Spin-up",
+          "calls": [
+            { "before": 15, "text": "SPIN-UP 1 OF 9", "detail": "1 min at 105 rpm. Wake the legs", "say": "First spin-up in fifteen. A minute at seventy-two percent." },
+            { "at": 0, "text": "SPIN IT UP · 1 OF 9", "detail": "72% · 105 rpm", "say": "Spin it up!" },
+            { "at": 30, "style": "info", "text": "STAY RELAXED", "detail": "Loose hips, still upper body" },
+            { "toGo": 10, "text": "10 SECONDS", "detail": "Nearly there" }
+          ]
+        },
+        {
+          "type": "rest", "duration": "29:00", "power": 65, "label": "Endurance",
+          "calls": [
+            { "at": 3, "text": "BACK TO STEADY", "detail": "29 min of endurance until the next", "say": "Back to steady." },
+            { "at": "1:18", "text": "SIT BACK", "detail": "Weight on the sit bones, not the hands" },
+            { "at": "2:58", "text": "PATIENCE", "detail": "The hours do the work, not the watts" },
+            { "at": "4:38", "text": "FIND A RHYTHM", "detail": "Smooth, even pedalling" },
+            { "at": "6:18", "text": "CHANGE YOUR GRIP", "detail": "Tops, hoods, tops. Keep the hands moving" },
+            { "at": "7:58", "text": "RELAX", "detail": "Loose hands, soft elbows" },
+            { "at": "9:38", "text": "ONE HOUR AT A TIME", "detail": "Don't count the hours. Ride this one" },
+            { "at": "11:18", "text": "DRINK", "detail": "Little and often" },
+            { "at": "12:58", "text": "STAY COOL", "detail": "Keep air moving. Heat costs energy" },
+            { "at": "14:38", "text": "BREATHE", "detail": "Calm and steady. You could chat" },
+            { "at": "16:18", "text": "EAT EARLY", "detail": "Fuel before you feel hungry" },
+            { "at": "17:58", "text": "FORM CHECK", "detail": "Knees in line, smooth circles" },
+            { "at": "19:38", "text": "ROLL THE SHOULDERS", "detail": "Up, back and down. Then relax" },
+            { "at": "21:18", "text": "STAY SMOOTH", "detail": "Even pressure through every stroke" },
+            { "at": "22:58", "text": "STILL EASY?", "detail": "You should be able to talk in sentences" },
+            { "at": "24:38", "text": "EAT SOMETHING", "detail": "A bite every half hour on long rides" },
+            { "at": "26:18", "text": "STAND FOR A MOMENT", "detail": "A few strokes up. Ease the saddle" },
+            { "at": "27:58", "text": "SHOULDERS DOWN", "detail": "Let the tension go" }
+          ]
+        },
+        {
+          "type": "work", "duration": "1:00", "power": 72, "cue": "spin", "cadence": 105, "label": "Spin-up",
+          "calls": [
+            { "before": 15, "text": "SPIN-UP 2 OF 9", "detail": "1 min at 72% · 105 rpm", "say": "Spin-up two in fifteen." },
+            { "at": 0, "text": "SPIN IT UP · 2 OF 9", "detail": "72% · 105 rpm", "say": "Spin it up!" },
+            { "at": 30, "style": "info", "text": "QUICK FEET", "detail": "Pull through the bottom" },
+            { "toGo": 10, "text": "10 SECONDS", "detail": "Nearly there" }
+          ]
+        },
+        {
+          "type": "rest", "duration": "29:00", "power": 65, "label": "Endurance",
+          "calls": [
+            { "at": 3, "text": "BACK TO STEADY", "detail": "29 min of endurance until the next", "say": "Back to steady." },
+            { "at": "1:18", "text": "CADENCE", "detail": "85 to 95 rpm. Light and quick" },
+            { "at": "2:58", "text": "A BOTTLE AN HOUR", "detail": "More if it's warm. Sip, don't gulp" },
+            { "at": "4:38", "text": "SIT BACK", "detail": "Weight on the sit bones, not the hands" },
+            { "at": "6:18", "text": "PATIENCE", "detail": "The hours do the work, not the watts" },
+            { "at": "7:58", "text": "FIND A RHYTHM", "detail": "Smooth, even pedalling" },
+            { "at": "9:38", "text": "CHANGE YOUR GRIP", "detail": "Tops, hoods, tops. Keep the hands moving" },
+            { "at": "11:18", "text": "RELAX", "detail": "Loose hands, soft elbows" },
+            { "at": "12:58", "text": "ONE HOUR AT A TIME", "detail": "Don't count the hours. Ride this one" },
+            { "at": "14:38", "text": "DRINK", "detail": "Little and often" },
+            { "at": "16:18", "text": "STAY COOL", "detail": "Keep air moving. Heat costs energy" },
+            { "at": "17:58", "text": "BREATHE", "detail": "Calm and steady. You could chat" },
+            { "at": "19:38", "text": "EAT EARLY", "detail": "Fuel before you feel hungry" },
+            { "at": "21:18", "text": "FORM CHECK", "detail": "Knees in line, smooth circles" },
+            { "at": "22:58", "text": "ROLL THE SHOULDERS", "detail": "Up, back and down. Then relax" },
+            { "at": "24:38", "text": "STAY SMOOTH", "detail": "Even pressure through every stroke" },
+            { "at": "26:18", "text": "STILL EASY?", "detail": "You should be able to talk in sentences" },
+            { "at": "27:58", "text": "EAT SOMETHING", "detail": "A bite every half hour on long rides" }
+          ]
+        },
+        {
+          "type": "work", "duration": "1:00", "power": 72, "cue": "spin", "cadence": 105, "label": "Spin-up",
+          "calls": [
+            { "before": 15, "text": "SPIN-UP 3 OF 9", "detail": "1 min at 72% · 105 rpm", "say": "Spin-up three in fifteen." },
+            { "at": 0, "text": "SPIN IT UP · 3 OF 9", "detail": "72% · 105 rpm", "say": "Spin it up!" },
+            { "at": 30, "style": "info", "text": "SMOOTH CIRCLES", "detail": "No bouncing in the saddle" },
+            { "toGo": 10, "text": "10 SECONDS", "detail": "Nearly there" }
+          ]
+        },
+        {
+          "type": "rest", "duration": "29:00", "power": 65, "label": "Endurance",
+          "calls": [
+            { "at": 3, "text": "BACK TO STEADY", "detail": "29 min of endurance until the next", "say": "Back to steady." },
+            { "at": "1:18", "text": "SHOULDERS DOWN", "detail": "Let the tension go" },
+            { "at": "2:58", "text": "WRIGGLE YOUR TOES", "detail": "Ease any hot spots in your shoes" },
+            { "at": "4:38", "text": "CADENCE", "detail": "85 to 95 rpm. Light and quick" },
+            { "at": "6:18", "text": "A BOTTLE AN HOUR", "detail": "More if it's warm. Sip, don't gulp" },
+            { "at": "7:58", "text": "SIT BACK", "detail": "Weight on the sit bones, not the hands" },
+            { "at": "9:38", "text": "PATIENCE", "detail": "The hours do the work, not the watts" },
+            { "at": "11:18", "text": "FIND A RHYTHM", "detail": "Smooth, even pedalling" },
+            { "at": "12:58", "text": "CHANGE YOUR GRIP", "detail": "Tops, hoods, tops. Keep the hands moving" },
+            { "at": "14:38", "text": "RELAX", "detail": "Loose hands, soft elbows" },
+            { "at": "16:18", "text": "ONE HOUR AT A TIME", "detail": "Don't count the hours. Ride this one" },
+            { "at": "17:58", "text": "DRINK", "detail": "Little and often" },
+            { "at": "19:38", "text": "STAY COOL", "detail": "Keep air moving. Heat costs energy" },
+            { "at": "21:18", "text": "BREATHE", "detail": "Calm and steady. You could chat" },
+            { "at": "22:58", "text": "EAT EARLY", "detail": "Fuel before you feel hungry" },
+            { "at": "24:38", "text": "FORM CHECK", "detail": "Knees in line, smooth circles" },
+            { "at": "26:18", "text": "ROLL THE SHOULDERS", "detail": "Up, back and down. Then relax" },
+            { "at": "27:58", "text": "STAY SMOOTH", "detail": "Even pressure through every stroke" }
+          ]
+        },
+        {
+          "type": "work", "duration": "1:00", "power": 72, "cue": "spin", "cadence": 105, "label": "Spin-up",
+          "calls": [
+            { "before": 15, "text": "SPIN-UP 4 OF 9", "detail": "1 min at 72% · 105 rpm", "say": "Spin-up four in fifteen." },
+            { "at": 0, "text": "SPIN IT UP · 4 OF 9", "detail": "72% · 105 rpm", "say": "Spin it up!" },
+            { "at": 30, "text": "HOLD THE REVS", "detail": "Don't let it sag" },
+            { "toGo": 10, "text": "10 SECONDS", "detail": "Nearly there" }
+          ]
+        },
+        {
+          "type": "rest", "duration": "29:00", "power": 65, "label": "Endurance",
+          "calls": [
+            { "at": 3, "text": "BACK TO STEADY", "detail": "29 min of endurance until the next", "say": "Back to steady." },
+            { "at": "1:18", "text": "EAT SOMETHING", "detail": "A bite every half hour on long rides" },
+            { "at": "2:58", "text": "STAND FOR A MOMENT", "detail": "A few strokes up. Ease the saddle" },
+            { "at": "4:38", "text": "SHOULDERS DOWN", "detail": "Let the tension go" },
+            { "at": "6:18", "text": "WRIGGLE YOUR TOES", "detail": "Ease any hot spots in your shoes" },
+            { "at": "7:58", "text": "CADENCE", "detail": "85 to 95 rpm. Light and quick" },
+            { "at": "9:38", "text": "A BOTTLE AN HOUR", "detail": "More if it's warm. Sip, don't gulp" },
+            { "at": "11:18", "text": "SIT BACK", "detail": "Weight on the sit bones, not the hands" },
+            { "at": "12:58", "text": "PATIENCE", "detail": "The hours do the work, not the watts" },
+            { "at": "14:38", "text": "FIND A RHYTHM", "detail": "Smooth, even pedalling" },
+            { "at": "16:18", "text": "CHANGE YOUR GRIP", "detail": "Tops, hoods, tops. Keep the hands moving" },
+            { "at": "17:58", "text": "RELAX", "detail": "Loose hands, soft elbows" },
+            { "at": "19:38", "text": "ONE HOUR AT A TIME", "detail": "Don't count the hours. Ride this one" },
+            { "at": "21:18", "text": "DRINK", "detail": "Little and often" },
+            { "at": "22:58", "text": "STAY COOL", "detail": "Keep air moving. Heat costs energy" },
+            { "at": "24:38", "text": "BREATHE", "detail": "Calm and steady. You could chat" },
+            { "at": "26:18", "text": "EAT EARLY", "detail": "Fuel before you feel hungry" },
+            { "at": "27:58", "text": "FORM CHECK", "detail": "Knees in line, smooth circles" }
+          ]
+        },
+        {
+          "type": "work", "duration": "1:00", "power": 72, "cue": "spin", "cadence": 105, "label": "Spin-up",
+          "calls": [
+            { "before": 15, "text": "SPIN-UP 5 OF 9", "detail": "1 min at 72% · 105 rpm", "say": "Spin-up five in fifteen." },
+            { "at": 0, "text": "SPIN IT UP · 5 OF 9", "detail": "72% · 105 rpm", "say": "Spin it up!" },
+            { "at": 30, "style": "info", "text": "STAY RELAXED", "detail": "Loose hips, still upper body" },
+            { "toGo": 10, "text": "10 SECONDS", "detail": "Nearly there" }
+          ]
+        },
+        {
+          "type": "rest", "duration": "29:00", "power": 65, "label": "Endurance",
+          "calls": [
+            { "at": 3, "text": "BACK TO STEADY", "detail": "29 min of endurance until the next", "say": "Back to steady." },
+            { "at": "1:18", "text": "STAY SMOOTH", "detail": "Even pressure through every stroke" },
+            { "at": "2:58", "text": "STILL EASY?", "detail": "You should be able to talk in sentences" },
+            { "at": "4:38", "text": "EAT SOMETHING", "detail": "A bite every half hour on long rides" },
+            { "at": "6:18", "text": "STAND FOR A MOMENT", "detail": "A few strokes up. Ease the saddle" },
+            { "at": "7:58", "text": "SHOULDERS DOWN", "detail": "Let the tension go" },
+            { "at": "9:38", "text": "WRIGGLE YOUR TOES", "detail": "Ease any hot spots in your shoes" },
+            { "at": "11:18", "text": "CADENCE", "detail": "85 to 95 rpm. Light and quick" },
+            { "at": "12:58", "text": "A BOTTLE AN HOUR", "detail": "More if it's warm. Sip, don't gulp" },
+            { "at": "14:38", "text": "SIT BACK", "detail": "Weight on the sit bones, not the hands" },
+            { "at": "16:18", "text": "PATIENCE", "detail": "The hours do the work, not the watts" },
+            { "at": "17:58", "text": "FIND A RHYTHM", "detail": "Smooth, even pedalling" },
+            { "at": "19:38", "text": "CHANGE YOUR GRIP", "detail": "Tops, hoods, tops. Keep the hands moving" },
+            { "at": "21:18", "text": "RELAX", "detail": "Loose hands, soft elbows" },
+            { "at": "22:58", "text": "ONE HOUR AT A TIME", "detail": "Don't count the hours. Ride this one" },
+            { "at": "24:38", "text": "DRINK", "detail": "Little and often" },
+            { "at": "26:18", "text": "STAY COOL", "detail": "Keep air moving. Heat costs energy" },
+            { "at": "27:58", "text": "BREATHE", "detail": "Calm and steady. You could chat" }
+          ]
+        },
+        {
+          "type": "work", "duration": "1:00", "power": 72, "cue": "spin", "cadence": 105, "label": "Spin-up",
+          "calls": [
+            { "before": 15, "text": "SPIN-UP 6 OF 9", "detail": "1 min at 72% · 105 rpm", "say": "Spin-up six in fifteen." },
+            { "at": 0, "text": "SPIN IT UP · 6 OF 9", "detail": "72% · 105 rpm", "say": "Spin it up!" },
+            { "at": 30, "style": "info", "text": "QUICK FEET", "detail": "Pull through the bottom" },
+            { "toGo": 10, "text": "10 SECONDS", "detail": "Nearly there" }
+          ]
+        },
+        {
+          "type": "rest", "duration": "29:00", "power": 65, "label": "Endurance",
+          "calls": [
+            { "at": 3, "text": "BACK TO STEADY", "detail": "29 min of endurance until the next", "say": "Back to steady." },
+            { "at": "1:18", "text": "FORM CHECK", "detail": "Knees in line, smooth circles" },
+            { "at": "2:58", "text": "ROLL THE SHOULDERS", "detail": "Up, back and down. Then relax" },
+            { "at": "4:38", "text": "STAY SMOOTH", "detail": "Even pressure through every stroke" },
+            { "at": "6:18", "text": "STILL EASY?", "detail": "You should be able to talk in sentences" },
+            { "at": "7:58", "text": "EAT SOMETHING", "detail": "A bite every half hour on long rides" },
+            { "at": "9:38", "text": "STAND FOR A MOMENT", "detail": "A few strokes up. Ease the saddle" },
+            { "at": "11:18", "text": "SHOULDERS DOWN", "detail": "Let the tension go" },
+            { "at": "12:58", "text": "WRIGGLE YOUR TOES", "detail": "Ease any hot spots in your shoes" },
+            { "at": "14:38", "text": "CADENCE", "detail": "85 to 95 rpm. Light and quick" },
+            { "at": "16:18", "text": "A BOTTLE AN HOUR", "detail": "More if it's warm. Sip, don't gulp" },
+            { "at": "17:58", "text": "SIT BACK", "detail": "Weight on the sit bones, not the hands" },
+            { "at": "19:38", "text": "PATIENCE", "detail": "The hours do the work, not the watts" },
+            { "at": "21:18", "text": "FIND A RHYTHM", "detail": "Smooth, even pedalling" },
+            { "at": "22:58", "text": "CHANGE YOUR GRIP", "detail": "Tops, hoods, tops. Keep the hands moving" },
+            { "at": "24:38", "text": "RELAX", "detail": "Loose hands, soft elbows" },
+            { "at": "26:18", "text": "ONE HOUR AT A TIME", "detail": "Don't count the hours. Ride this one" },
+            { "at": "27:58", "text": "DRINK", "detail": "Little and often" }
+          ]
+        },
+        {
+          "type": "work", "duration": "1:00", "power": 72, "cue": "spin", "cadence": 105, "label": "Spin-up",
+          "calls": [
+            { "before": 15, "text": "SPIN-UP 7 OF 9", "detail": "1 min at 72% · 105 rpm", "say": "Spin-up seven in fifteen." },
+            { "at": 0, "text": "SPIN IT UP · 7 OF 9", "detail": "72% · 105 rpm", "say": "Spin it up!" },
+            { "at": 30, "style": "info", "text": "SMOOTH CIRCLES", "detail": "No bouncing in the saddle" },
+            { "toGo": 10, "text": "10 SECONDS", "detail": "Nearly there" }
+          ]
+        },
+        {
+          "type": "rest", "duration": "29:00", "power": 65, "label": "Endurance",
+          "calls": [
+            { "at": 3, "text": "BACK TO STEADY", "detail": "29 min of endurance until the next", "say": "Back to steady." },
+            { "at": "1:18", "text": "BREATHE", "detail": "Calm and steady. You could chat" },
+            { "at": "2:58", "text": "EAT EARLY", "detail": "Fuel before you feel hungry" },
+            { "at": "4:38", "text": "FORM CHECK", "detail": "Knees in line, smooth circles" },
+            { "at": "6:18", "text": "ROLL THE SHOULDERS", "detail": "Up, back and down. Then relax" },
+            { "at": "7:58", "text": "STAY SMOOTH", "detail": "Even pressure through every stroke" },
+            { "at": "9:38", "text": "STILL EASY?", "detail": "You should be able to talk in sentences" },
+            { "at": "11:18", "text": "EAT SOMETHING", "detail": "A bite every half hour on long rides" },
+            { "at": "12:58", "text": "STAND FOR A MOMENT", "detail": "A few strokes up. Ease the saddle" },
+            { "at": "14:38", "text": "SHOULDERS DOWN", "detail": "Let the tension go" },
+            { "at": "16:18", "text": "WRIGGLE YOUR TOES", "detail": "Ease any hot spots in your shoes" },
+            { "at": "17:58", "text": "CADENCE", "detail": "85 to 95 rpm. Light and quick" },
+            { "at": "19:38", "text": "A BOTTLE AN HOUR", "detail": "More if it's warm. Sip, don't gulp" },
+            { "at": "21:18", "text": "SIT BACK", "detail": "Weight on the sit bones, not the hands" },
+            { "at": "22:58", "text": "PATIENCE", "detail": "The hours do the work, not the watts" },
+            { "at": "24:38", "text": "FIND A RHYTHM", "detail": "Smooth, even pedalling" },
+            { "at": "26:18", "text": "CHANGE YOUR GRIP", "detail": "Tops, hoods, tops. Keep the hands moving" },
+            { "at": "27:58", "text": "RELAX", "detail": "Loose hands, soft elbows" }
+          ]
+        },
+        {
+          "type": "work", "duration": "1:00", "power": 72, "cue": "spin", "cadence": 105, "label": "Spin-up",
+          "calls": [
+            { "before": 15, "text": "SPIN-UP 8 OF 9", "detail": "1 min at 72% · 105 rpm", "say": "Spin-up eight in fifteen." },
+            { "at": 0, "text": "SPIN IT UP · 8 OF 9", "detail": "72% · 105 rpm", "say": "Spin it up!" },
+            { "at": 30, "text": "HOLD THE REVS", "detail": "Don't let it sag" },
+            { "toGo": 10, "text": "10 SECONDS", "detail": "Nearly there" }
+          ]
+        },
+        {
+          "type": "rest", "duration": "29:00", "power": 65, "label": "Endurance",
+          "calls": [
+            { "at": 3, "text": "BACK TO STEADY", "detail": "One spin-up left. 29 min until then", "say": "Back to steady." },
+            { "at": "1:18", "text": "DRINK", "detail": "Little and often" },
+            { "at": "2:58", "text": "STAY COOL", "detail": "Keep air moving. Heat costs energy" },
+            { "at": "4:38", "text": "BREATHE", "detail": "Calm and steady. You could chat" },
+            { "at": "6:18", "text": "EAT EARLY", "detail": "Fuel before you feel hungry" },
+            { "at": "7:58", "text": "FORM CHECK", "detail": "Knees in line, smooth circles" },
+            { "at": "9:38", "text": "ROLL THE SHOULDERS", "detail": "Up, back and down. Then relax" },
+            { "at": "11:18", "text": "STAY SMOOTH", "detail": "Even pressure through every stroke" },
+            { "at": "12:58", "text": "STILL EASY?", "detail": "You should be able to talk in sentences" },
+            { "at": "14:38", "text": "EAT SOMETHING", "detail": "A bite every half hour on long rides" },
+            { "at": "16:18", "text": "STAND FOR A MOMENT", "detail": "A few strokes up. Ease the saddle" },
+            { "at": "17:58", "text": "SHOULDERS DOWN", "detail": "Let the tension go" },
+            { "at": "19:38", "text": "WRIGGLE YOUR TOES", "detail": "Ease any hot spots in your shoes" },
+            { "at": "21:18", "text": "CADENCE", "detail": "85 to 95 rpm. Light and quick" },
+            { "at": "22:58", "text": "A BOTTLE AN HOUR", "detail": "More if it's warm. Sip, don't gulp" },
+            { "at": "24:38", "text": "SIT BACK", "detail": "Weight on the sit bones, not the hands" },
+            { "at": "26:18", "text": "PATIENCE", "detail": "The hours do the work, not the watts" },
+            { "at": "27:58", "text": "FIND A RHYTHM", "detail": "Smooth, even pedalling" }
+          ]
+        },
+        {
+          "type": "work", "duration": "1:00", "power": 72, "cue": "spin", "cadence": 105, "label": "Spin-up",
+          "calls": [
+            { "before": 15, "text": "LAST SPIN-UP", "detail": "1 min at 72% · 105 rpm", "say": "Last one in fifteen. Make it count." },
+            { "at": 0, "text": "LAST ONE · SPIN IT UP!", "detail": "72% · 105 rpm", "say": "Last one! Make it count." },
+            { "at": 30, "text": "LAST ONE", "detail": "Make it your best", "say": "Dig in!" },
+            { "toGo": 10, "text": "10 SECONDS!", "detail": "Empty the tank", "say": "Ten seconds! Empty the tank!" }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "steady", "duration": "9:00", "power": 65, "label": "Endurance",
+      "calls": [
+        { "at": 3, "text": "STEADY HOME", "detail": "65% to the cool-down", "say": "Steady home now." },
+        { "at": "1:40", "text": "EAT SOMETHING", "detail": "A bite every half hour on long rides" },
+        { "at": "3:20", "text": "STAND FOR A MOMENT", "detail": "A few strokes up. Ease the saddle" },
+        { "at": "5:00", "text": "SHOULDERS DOWN", "detail": "Let the tension go" },
+        { "at": "6:40", "text": "WRIGGLE YOUR TOES", "detail": "Ease any hot spots in your shoes" },
+        { "at": "8:20", "text": "CADENCE", "detail": "85 to 95 rpm. Light and quick" }
+      ]
+    },
+    {
+      "type": "cooldown", "duration": "10:00", "from": 60, "to": 40,
+      "calls": [
+        { "at": 3, "text": "COOL DOWN", "detail": "Five hours in the saddle", "say": "Cool down. Five hours in the saddle." },
+        { "at": "1:40", "text": "WHAT YOU BUILT", "detail": "Five-hour days build lasting endurance", "say": "Five-hour days build endurance that lasts." },
+        { "at": "3:10", "text": "SPIN IT OUT", "detail": "Easy gear. Let your heart rate fall" },
+        { "at": "4:40", "text": "STRETCH", "detail": "Sit up tall, roll your shoulders" },
+        { "at": "6:10", "text": "DRINK", "detail": "Start refuelling now" },
+        { "at": "7:40", "text": "BREATHE OUT", "detail": "Long, slow breaths" },
+        { "toGo": "1:00", "text": "ALMOST DONE", "detail": "One minute. Easy spin" }
+      ]
+    }
+  ],
+  "finish": { "text": "RIDE COMPLETE", "detail": "The Long Day · five hours", "say": "Ride complete. Five hours." }
+}

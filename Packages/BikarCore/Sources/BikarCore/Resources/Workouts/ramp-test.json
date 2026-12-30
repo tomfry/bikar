@@ -1,0 +1,200 @@
+{
+  "format": "bikar-workout",
+  "version": 1,
+  "id": "ramp-test",
+  "name": "Ramp Test",
+  "test": "ramp",
+  "summary": "Harder every minute until you can't go on: about 20 minutes",
+  "steps": [
+    {
+      "type": "warmup", "duration": "5:00", "from": 40, "to": 50,
+      "calls": [
+        { "at": 3, "text": "RAMP TEST", "detail": "Easy warm-up, then harder every minute", "say": "Ramp test. Warm up easy, then it gets harder every minute." },
+        { "at": "1:15", "text": "HOW IT WORKS", "detail": "Ride until you can't hold the target", "say": "Ride until you can't hold the target. Then it stops by itself." },
+        { "at": "2:30", "text": "STAY SEATED", "detail": "Seated all the way, steady cadence" },
+        { "at": "3:45", "text": "CADENCE", "detail": "Pick 85-95 rpm and keep it", "say": "Pick a cadence between eighty-five and ninety-five, and keep it." }
+      ]
+    },
+    {
+      "type": "ramp", "duration": "1:00", "power": 46,
+      "calls": [
+        { "at": 0, "style": "go", "text": "THE RAMP STARTS", "detail": "Easy for now. 6% harder every minute", "say": "The ramp starts now. Easy for now, six percent harder every minute." }
+      ]
+    },
+    {
+      "type": "ramp", "duration": "1:00", "power": 52,
+      "calls": [
+        { "at": 0, "style": "info", "text": "STEP 2 · 52%", "detail": "Still easy. Settle your cadence" }
+      ]
+    },
+    {
+      "type": "ramp", "duration": "1:00", "power": 58,
+      "calls": [
+        { "at": 0, "style": "info", "text": "STEP 3 · 58%", "detail": "Relaxed shoulders, light grip", "say": "Stay relaxed." }
+      ]
+    },
+    {
+      "type": "ramp", "duration": "1:00", "power": 64,
+      "calls": [
+        { "at": 0, "style": "info", "text": "STEP 4 · 64%", "detail": "Steady breathing. Save everything" }
+      ]
+    },
+    {
+      "type": "ramp", "duration": "1:00", "power": 70,
+      "calls": [
+        { "at": 0, "style": "info", "text": "STEP 5 · 70%", "detail": "Endurance pace. Easy-ish", "say": "Still easy-ish." }
+      ]
+    },
+    {
+      "type": "ramp", "duration": "1:00", "power": 76,
+      "calls": [
+        { "at": 0, "style": "info", "text": "STEP 6 · 76%", "detail": "Breathing deepens. That's normal" }
+      ]
+    },
+    {
+      "type": "ramp", "duration": "1:00", "power": 82,
+      "calls": [
+        { "at": 0, "style": "info", "text": "STEP 7 · 82%", "detail": "Tempo now. Stay smooth", "say": "Tempo. Stay smooth." }
+      ]
+    },
+    {
+      "type": "ramp", "duration": "1:00", "power": 88,
+      "calls": [
+        { "at": 0, "style": "info", "text": "STEP 8 · 88%", "detail": "Getting harder. Keep the cadence up" }
+      ]
+    },
+    {
+      "type": "ramp", "duration": "1:00", "power": 94,
+      "calls": [
+        { "at": 0, "style": "info", "text": "STEP 9 · 94%", "detail": "Near threshold. Seated, calm", "say": "Nearly at threshold. Stay calm." }
+      ]
+    },
+    {
+      "type": "ramp", "duration": "1:00", "power": 100,
+      "calls": [
+        { "at": 0, "text": "STEP 10 · 100%", "detail": "About your current FTP. Every step counts", "say": "That's about your current threshold. Every step from here lifts your number." }
+      ]
+    },
+    {
+      "type": "ramp", "duration": "1:00", "power": 106,
+      "calls": [
+        { "at": 0, "text": "STEP 11 · 106%", "detail": "Above threshold. Breathe deep and steady", "say": "Breathe deep and steady." }
+      ]
+    },
+    {
+      "type": "ramp", "duration": "1:00", "power": 112,
+      "calls": [
+        { "at": 0, "text": "STEP 12 · 112%", "detail": "Relax your upper body. Drive with the legs", "say": "Drive with the legs." },
+        { "at": 30, "text": "HOLD IT", "detail": "30 seconds, then the next step" }
+      ]
+    },
+    {
+      "type": "ramp", "duration": "1:00", "power": 118,
+      "calls": [
+        { "at": 0, "text": "STEP 13 · 118%", "detail": "Just this minute. Don't think ahead", "say": "Just this minute." },
+        { "at": 30, "text": "HALF A MINUTE", "detail": "Hold it. Cadence up" }
+      ]
+    },
+    {
+      "type": "ramp", "duration": "1:00", "power": 124,
+      "calls": [
+        { "at": 0, "text": "STEP 14 · 124%", "detail": "This is where your number grows", "say": "This is where your number grows." },
+        { "at": 30, "text": "KEEP TURNING", "detail": "Every second counts", "say": "Keep turning!" }
+      ]
+    },
+    {
+      "type": "ramp", "duration": "1:00", "power": 130,
+      "calls": [
+        { "at": 0, "text": "STEP 15 · 130%", "detail": "Dig in. One more minute", "say": "Dig in." },
+        { "at": 30, "text": "STAY SEATED", "detail": "Hold the cadence. 30 more" }
+      ]
+    },
+    {
+      "type": "ramp", "duration": "1:00", "power": 136,
+      "calls": [
+        { "at": 0, "text": "STEP 16 · 136%", "detail": "Big effort. Keep the legs turning", "say": "Keep the legs turning." },
+        { "at": 30, "text": "HOLD IT", "detail": "Don't let the cadence drop", "say": "Hold it!" }
+      ]
+    },
+    {
+      "type": "ramp", "duration": "1:00", "power": 142,
+      "calls": [
+        { "at": 0, "text": "STEP 17 · 142%", "detail": "Every minute here lifts your FTP", "say": "Every minute here lifts your number." },
+        { "at": 30, "text": "30 MORE", "detail": "Breathe. Push. Hold." }
+      ]
+    },
+    {
+      "type": "ramp", "duration": "1:00", "power": 148,
+      "calls": [
+        { "at": 0, "text": "STEP 18 · 148%", "detail": "Very strong. Fight for this minute", "say": "Fight for this minute." },
+        { "at": 30, "text": "DIG DEEP", "detail": "Thirty seconds at a time", "say": "Dig deep!" }
+      ]
+    },
+    {
+      "type": "ramp", "duration": "1:00", "power": 154,
+      "calls": [
+        { "at": 0, "text": "STEP 19 · 154%", "detail": "Elite territory. Keep going", "say": "Elite territory." },
+        { "at": 30, "text": "HOLD ON", "detail": "Half a minute" }
+      ]
+    },
+    {
+      "type": "ramp", "duration": "1:00", "power": 160,
+      "calls": [
+        { "at": 0, "text": "STEP 20 · 160%", "detail": "Extraordinary. One more step?", "say": "Extraordinary. One more?" },
+        { "at": 30, "text": "KEEP PUSHING", "detail": "Every second raises your number" }
+      ]
+    },
+    {
+      "type": "ramp", "duration": "1:00", "power": 166,
+      "calls": [
+        { "at": 0, "text": "STEP 21 · 166%", "detail": "Off the charts. Keep turning", "say": "Keep going!" },
+        { "at": 30, "text": "HOLD IT", "detail": "Thirty seconds" }
+      ]
+    },
+    {
+      "type": "ramp", "duration": "1:00", "power": 172,
+      "calls": [
+        { "at": 0, "text": "STEP 22 · 172%", "detail": "Remarkable. One more minute?", "say": "Keep going!" },
+        { "at": 30, "text": "HOLD IT", "detail": "Thirty seconds" }
+      ]
+    },
+    {
+      "type": "ramp", "duration": "1:00", "power": 178,
+      "calls": [
+        { "at": 0, "text": "STEP 23 · 178%", "detail": "Pure grit now. Hold it", "say": "Keep going!" },
+        { "at": 30, "text": "HOLD IT", "detail": "Thirty seconds" }
+      ]
+    },
+    {
+      "type": "ramp", "duration": "1:00", "power": 184,
+      "calls": [
+        { "at": 0, "text": "STEP 24 · 184%", "detail": "Nearly unheard of. Keep going", "say": "Keep going!" },
+        { "at": 30, "text": "HOLD IT", "detail": "Thirty seconds" }
+      ]
+    },
+    {
+      "type": "ramp", "duration": "1:00", "power": 190,
+      "calls": [
+        { "at": 0, "text": "STEP 25 · 190%", "detail": "Legendary. Still turning?", "say": "Keep going!" },
+        { "at": 30, "text": "HOLD IT", "detail": "Thirty seconds" }
+      ]
+    },
+    {
+      "type": "ramp", "duration": "1:00", "power": 196,
+      "calls": [
+        { "at": 0, "text": "STEP 26 · 196%", "detail": "The top of the ramp. Finish it", "say": "Keep going!" },
+        { "at": 30, "text": "HOLD IT", "detail": "Thirty seconds" }
+      ]
+    },
+    {
+      "type": "cooldown", "duration": "5:00", "from": 50, "to": 40,
+      "calls": [
+        { "at": 20, "text": "SPIN EASY", "detail": "Let your heart rate come right down", "say": "Spin easy now. Let your heart rate come right down." },
+        { "at": "1:40", "text": "WHAT IT MEANS", "detail": "Set it after the ride: every target fits", "say": "Set your new threshold after the ride, and every target in Bikar fits you." },
+        { "at": "3:00", "text": "WELL RIDDEN", "detail": "The hardest 20 minutes in training", "say": "Well ridden. That's the hardest twenty minutes in training." },
+        { "toGo": "1:00", "text": "ALMOST DONE", "detail": "One minute. Breathe out" }
+      ]
+    }
+  ],
+  "finish": { "text": "TEST COMPLETE", "detail": "Ramp Test", "say": "Test complete. Well ridden." }
+}

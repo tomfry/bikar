@@ -1,0 +1,144 @@
+{
+  "format": "bikar-workout",
+  "version": 1,
+  "id": "surges-30",
+  "name": "Speed Bumps",
+  "focus": "tempo",
+  "summary": "2 × 8 min tempo, each with three 20 s surges",
+  "note": "Tempo with short surges: practice for holding pace when the speed changes.",
+  "order": 28,
+  "steps": [
+    {
+      "type": "warmup", "duration": "5:00", "from": 45, "to": 72,
+      "calls": [
+        { "at": 3, "text": "WARM UP", "detail": "Tempo with surges today. Ease in", "say": "Warm up easy. Tempo with surges today." },
+        { "at": "1:15", "text": "SPIN THE LEGS", "detail": "Easy gear. Let them warm through" },
+        { "at": "2:30", "text": "LOOSEN UP", "detail": "Relax the shoulders, soft grip" },
+        { "at": "3:45", "text": "HOW IT WORKS", "detail": "Tempo at 85%, a 20 s surge every 2:40", "say": "Tempo at eighty-five percent, with a short surge every few minutes. Settle straight back after each." }
+      ]
+    },
+    {
+      "type": "warmup", "duration": "0:20", "power": 95, "cue": "spin", "cadence": 100,
+      "calls": [
+        { "at": 0, "text": "OPENER", "detail": "20 s quick at 100 rpm", "say": "Opener. Quick feet." }
+      ]
+    },
+    { "type": "warmup", "duration": "0:40", "power": 60, "calls": [] },
+    {
+      "type": "set",
+      "steps": [
+        {
+          "type": "work", "duration": "2:20", "power": 85, "label": "Tempo",
+          "calls": [
+            { "before": 15, "text": "BLOCK 1 OF 2", "detail": "8 min tempo, three surges. Settle in", "say": "First block in fifteen. Eight minutes of tempo." },
+            { "at": 0, "text": "TEMPO · GO", "detail": "85%: firm, steady, sustainable", "say": "Go. Settle into tempo." },
+            { "at": "1:00", "style": "info", "text": "FIND THE RHYTHM", "detail": "Around 90 rpm. Smooth and even" }
+          ]
+        },
+        {
+          "type": "work", "duration": "0:20", "power": 130, "label": "Surge",
+          "calls": [
+            { "before": 15, "text": "SURGE IN 15", "detail": "20 s at 130%, then straight back", "say": "Surge in fifteen." },
+            { "at": 0, "text": "SURGE!", "detail": "130% for 20 seconds. Lift it", "say": "Surge!" }
+          ]
+        },
+        {
+          "type": "work", "duration": "2:20", "power": 85, "label": "Tempo",
+          "calls": [
+            { "at": 0, "style": "info", "text": "BACK TO TEMPO", "detail": "85%. Let the breathing come down", "say": "Back to tempo." },
+            { "at": "1:00", "style": "info", "text": "THIS IS THE WORK", "detail": "Clearing a surge at tempo is the training" }
+          ]
+        },
+        {
+          "type": "work", "duration": "0:20", "power": 130, "label": "Surge",
+          "calls": [
+            { "before": 15, "text": "SURGE IN 15", "detail": "Same again: 20 s, then settle", "say": "Surge in fifteen." },
+            { "at": 0, "text": "SURGE!", "detail": "Quick lift. Don't wait for it", "say": "Surge!" }
+          ]
+        },
+        {
+          "type": "work", "duration": "2:20", "power": 85, "label": "Tempo",
+          "calls": [
+            { "at": 0, "style": "info", "text": "SETTLE", "detail": "Back to 85%. Breathe it down", "say": "Settle." },
+            { "at": "1:00", "style": "info", "text": "STAY SMOOTH", "detail": "Even pressure. Still upper body" }
+          ]
+        },
+        {
+          "type": "work", "duration": "0:20", "power": 130, "label": "Surge",
+          "calls": [
+            { "before": 15, "text": "LAST SURGE OF BLOCK", "detail": "Then three minutes easy", "say": "Last surge of the block in fifteen." },
+            { "at": 0, "text": "SURGE!", "detail": "20 s. Finish the block strong", "say": "Surge! Finish the block strong." },
+            { "at": 12, "text": "FINISH IT", "detail": "Hold it to the end" }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "rest", "duration": "3:00", "power": 55,
+      "calls": [
+        { "at": 5, "text": "BLOCK 1 DONE", "detail": "Spin easy. Three minutes to reset", "say": "Block one done. Spin easy." },
+        { "at": "1:05", "text": "DRINK", "detail": "Get some fluid in while it's easy" },
+        { "at": "2:05", "style": "info", "text": "ONE MORE BLOCK", "detail": "Same again: tempo and three surges", "say": "One more block. Same again." }
+      ]
+    },
+    {
+      "type": "set",
+      "steps": [
+        {
+          "type": "work", "duration": "2:20", "power": 85, "label": "Tempo",
+          "calls": [
+            { "before": 15, "text": "LAST BLOCK", "detail": "8 more minutes. Finish stronger", "say": "Last block in fifteen. Finish it stronger than the first." },
+            { "at": 0, "text": "LAST SET · TEMPO", "detail": "85%. Settle in quickly", "say": "Last set. Settle into tempo." },
+            { "at": "1:00", "style": "info", "text": "BREATHE", "detail": "Long, steady breaths. Stay relaxed" }
+          ]
+        },
+        {
+          "type": "work", "duration": "0:20", "power": 130, "label": "Surge",
+          "calls": [
+            { "before": 15, "text": "SURGE IN 15", "detail": "20 s at 130%, then settle", "say": "Surge in fifteen." },
+            { "at": 0, "text": "SURGE!", "detail": "Lift it. 20 seconds", "say": "Surge!" }
+          ]
+        },
+        {
+          "type": "work", "duration": "2:20", "power": 85, "label": "Tempo",
+          "calls": [
+            { "at": 0, "style": "info", "text": "BACK TO TEMPO", "detail": "Recover at 85%. No dropping off", "say": "Back to tempo." },
+            { "at": "1:00", "text": "HOLD IT HERE", "detail": "Tired legs at tempo: that's the session", "say": "Hold it here. This is the session." }
+          ]
+        },
+        {
+          "type": "work", "duration": "0:20", "power": 130, "label": "Surge",
+          "calls": [
+            { "before": 15, "text": "SURGE IN 15", "detail": "Two left. Same again", "say": "Surge in fifteen. Two left." },
+            { "at": 0, "text": "SURGE!", "detail": "Quick lift, then settle", "say": "Surge!" }
+          ]
+        },
+        {
+          "type": "work", "duration": "2:20", "power": 85, "label": "Tempo",
+          "calls": [
+            { "at": 0, "style": "info", "text": "SETTLE", "detail": "One surge left. Breathe it down", "say": "Settle. One surge left." },
+            { "at": "1:00", "text": "STAY ON IT", "detail": "Don't let the tempo sag now" }
+          ]
+        },
+        {
+          "type": "work", "duration": "0:20", "power": 130, "label": "Surge",
+          "calls": [
+            { "before": 15, "text": "LAST SURGE", "detail": "Make it the best of the six", "say": "Last surge in fifteen. Make it the best." },
+            { "at": 0, "text": "LAST ONE · GO!", "detail": "130%. Empty the tank", "say": "Last one. Go!" },
+            { "at": 12, "text": "TO THE LINE", "detail": "Drive it all the way", "say": "To the line." }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "cooldown", "duration": "5:00", "from": 60, "to": 40,
+      "calls": [
+        { "at": 5, "text": "WORK DONE", "detail": "16 min of tempo, six surges absorbed", "say": "That's the work done. Sixteen minutes of tempo, six surges absorbed." },
+        { "at": "1:30", "text": "SPIN IT OUT", "detail": "Easy gear. Let the heart rate fall" },
+        { "at": "2:50", "text": "WHAT YOU BUILT", "detail": "Staying strong when the pace changes", "say": "That's the strength to stay with it when the pace changes." },
+        { "toGo": "1:00", "text": "ALMOST DONE", "detail": "One minute. Breathe and relax" }
+      ]
+    }
+  ],
+  "finish": { "text": "WORKOUT COMPLETE", "detail": "Speed Bumps · six surges smoothed out", "say": "Workout complete. Six surges, smoothed out." }
+}

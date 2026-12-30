@@ -1,0 +1,125 @@
+{
+  "format": "bikar-workout",
+  "version": 1,
+  "id": "ss-75-rise",
+  "name": "Rising Tide",
+  "focus": "sweet-spot",
+  "summary": "3 × 14 min, each rising from 86 to 94%",
+  "note": "Blocks that rise slowly through sweet spot teach you to hold steady as it gets harder.",
+  "order": 60,
+  "steps": [
+    {
+      "type": "warmup", "duration": "9:00", "from": 45, "to": 72,
+      "calls": [
+        { "at": 3, "text": "WARM UP", "detail": "Three rising blocks today", "say": "Warm up easy. Three rising blocks today." },
+        { "at": "1:30", "text": "SPIN THE LEGS", "detail": "Light gear, quick and easy" },
+        { "at": "3:00", "text": "LOOSEN UP", "detail": "Drop your shoulders, soft hands" },
+        { "at": "4:30", "text": "BREATHE DEEP", "detail": "Long, slow breaths as it warms up" },
+        { "at": "6:00", "text": "DRINK", "detail": "A few sips before the work starts" },
+        { "at": "7:50", "text": "THE PLAN", "detail": "14 min from 86 to 94%. Three times", "say": "Fourteen minutes rising from eighty-six to ninety-four percent." }
+      ]
+    },
+    {
+      "type": "warmup", "duration": "0:20", "power": 95, "cue": "spin", "cadence": 100,
+      "calls": [
+        { "at": 0, "text": "OPENER", "detail": "20 s quick at 100 rpm", "say": "Opener. Quick feet." }
+      ]
+    },
+    { "type": "warmup", "duration": "0:40", "power": 60, "calls": [] },
+    {
+      "type": "set",
+      "steps": [
+        {
+          "type": "work", "duration": "14:00", "from": 86, "to": 94, "label": "Rising",
+          "calls": [
+            { "before": 15, "text": "BLOCK 1 OF 3", "detail": "14 min from 86 to 94%. Rise with it", "say": "First block in fifteen. Fourteen minutes at ninety-four percent." },
+            { "at": 0, "text": "GO!", "detail": "86 to 94% for fourteen minutes", "say": "Go!" },
+            { "at": "7:00", "text": "HALFWAY", "detail": "Hold it right there", "say": "Halfway. Hold it." },
+            { "at": "9:00", "text": "5 MIN TO GO", "detail": "Same steady pressure", "say": "Five minutes to go." },
+            { "at": "4:00", "text": "10 MIN TO GO", "detail": "Same steady pressure", "say": "Ten minutes to go." },
+            { "at": "1:00", "style": "info", "text": "RELAX UP TOP", "detail": "Loose shoulders, still upper body" },
+            { "at": "2:30", "style": "info", "text": "SMOOTH", "detail": "Round pedal strokes, even pressure" },
+            { "at": "5:30", "style": "info", "text": "DRINK", "detail": "A sip now, while it's steady" },
+            { "at": "8:30", "text": "FOCUS", "detail": "Just this minute. Then the next" },
+            { "at": "10:00", "text": "STAY PATIENT", "detail": "Sweet spot rewards the steady" },
+            { "at": "11:30", "style": "info", "text": "BREATHE", "detail": "Long breaths out, from the belly" },
+            { "at": "13:00", "style": "info", "text": "SETTLE IN", "detail": "Hard but controlled. Breathe deep" },
+            { "toGo": 30, "text": "30 SECONDS", "detail": "Hold it to the end", "say": "Thirty seconds." },
+            { "toGo": 10, "text": "10 SECONDS", "detail": "Nearly there" }
+          ]
+        },
+        {
+          "type": "rest", "duration": "5:00", "power": 55,
+          "calls": [
+            { "at": 3, "text": "BLOCK 1 DONE", "detail": "Spin easy. Five minutes to recover", "say": "Block one done. Spin easy." },
+            { "at": "1:18", "text": "DRINK", "detail": "Sip while it's easy" },
+            { "at": "2:33", "style": "info", "text": "RESET", "detail": "Mind on the next one" },
+            { "at": "3:48", "text": "SHAKE OUT", "detail": "Loose hands, relaxed shoulders" }
+          ]
+        },
+        {
+          "type": "work", "duration": "14:00", "from": 86, "to": 94, "label": "Rising",
+          "calls": [
+            { "before": 15, "text": "BLOCK 2 OF 3", "detail": "14 min at 86 to 94%", "say": "Block two in fifteen." },
+            { "at": 0, "text": "GO!", "detail": "86 to 94% for fourteen minutes", "say": "Go!" },
+            { "at": "7:00", "text": "HALFWAY", "detail": "Hold it right there", "say": "Halfway. Hold it." },
+            { "at": "9:00", "text": "5 MIN TO GO", "detail": "Same steady pressure", "say": "Five minutes to go." },
+            { "at": "4:00", "text": "10 MIN TO GO", "detail": "Same steady pressure", "say": "Ten minutes to go." },
+            { "at": "1:00", "style": "info", "text": "BREATHE", "detail": "Long breaths out, from the belly" },
+            { "at": "2:30", "style": "info", "text": "SETTLE IN", "detail": "Hard but controlled. Breathe deep" },
+            { "at": "5:30", "style": "info", "text": "RELAX UP TOP", "detail": "Loose shoulders, still upper body" },
+            { "at": "8:30", "style": "info", "text": "SMOOTH", "detail": "Round pedal strokes, even pressure" },
+            { "at": "10:00", "style": "info", "text": "DRINK", "detail": "A sip now, while it's steady" },
+            { "at": "11:30", "text": "FOCUS", "detail": "Just this minute. Then the next" },
+            { "at": "13:00", "text": "STAY PATIENT", "detail": "Sweet spot rewards the steady" },
+            { "toGo": 30, "text": "30 SECONDS", "detail": "Hold it to the end", "say": "Thirty seconds." },
+            { "toGo": 10, "text": "10 SECONDS", "detail": "Nearly there" }
+          ]
+        },
+        {
+          "type": "rest", "duration": "5:00", "power": 55,
+          "calls": [
+            { "at": 3, "text": "ONE LEFT", "detail": "Recover well. The last is the big one", "say": "One left. Recover well." },
+            { "at": "1:18", "text": "STAY LOOSE", "detail": "Easy gear, quick legs" },
+            { "at": "2:33", "text": "SPIN EASY", "detail": "Let the legs refill" },
+            { "at": "3:48", "text": "DRINK", "detail": "Sip while it's easy" }
+          ]
+        },
+        {
+          "type": "work", "duration": "14:00", "from": 86, "to": 94, "label": "Rising",
+          "calls": [
+            { "before": 15, "text": "LAST BLOCK", "detail": "14 min at 86 to 94%", "say": "Last one in fifteen. Make it count." },
+            { "at": 0, "text": "LAST ONE · GO!", "detail": "86 to 94% for fourteen minutes", "say": "Last one! Make it count." },
+            { "at": "7:00", "text": "HALFWAY", "detail": "Half of the last effort. Dig in", "say": "Halfway. Dig in." },
+            { "at": "9:00", "text": "5 MIN TO GO", "detail": "The last of the work. Stay on it", "say": "Five minutes to go." },
+            { "at": "4:00", "text": "10 MIN TO GO", "detail": "The last of the work. Stay on it", "say": "Ten minutes to go." },
+            { "at": "1:00", "text": "FOCUS", "detail": "Just this minute. Then the next" },
+            { "at": "2:30", "text": "STAY PATIENT", "detail": "Sweet spot rewards the steady" },
+            { "at": "5:30", "text": "BREATHE", "detail": "Long breaths out, from the belly" },
+            { "at": "8:30", "text": "NEARLY THERE", "detail": "The last of the work" },
+            { "at": "10:00", "text": "LAST ONE", "detail": "Make it your best" },
+            { "at": "11:30", "text": "DIG IN", "detail": "This is where it counts" },
+            { "at": "13:00", "text": "STAY ON IT", "detail": "Don't let the power drift" },
+            { "toGo": 30, "text": "30 SECONDS!", "detail": "The last 30 of the work. Hold it", "say": "Thirty seconds! The last of the work!" },
+            { "toGo": 10, "text": "10 SECONDS!", "detail": "Empty the tank", "say": "Ten seconds! Empty the tank!" }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "cooldown", "duration": "13:00", "from": 60, "to": 40,
+      "calls": [
+        { "at": 3, "text": "COOL DOWN", "detail": "Three rising tides ridden", "say": "Cool down. Three rising tides ridden." },
+        { "at": "1:40", "text": "WHAT YOU BUILT", "detail": "Holding steady as it rises: strength", "say": "Holding steady as it gets harder builds strength." },
+        { "at": "3:10", "text": "SPIN IT OUT", "detail": "Easy gear. Let your heart rate fall" },
+        { "at": "4:40", "text": "STRETCH", "detail": "Sit up tall, roll your shoulders" },
+        { "at": "6:10", "text": "DRINK", "detail": "Start refuelling now" },
+        { "at": "7:40", "text": "BREATHE OUT", "detail": "Long, slow breaths" },
+        { "at": "9:10", "text": "SPIN IT OUT", "detail": "Easy gear. Let your heart rate fall" },
+        { "at": "10:40", "text": "STRETCH", "detail": "Sit up tall, roll your shoulders" },
+        { "toGo": "1:00", "text": "ALMOST DONE", "detail": "One minute. Easy spin" }
+      ]
+    }
+  ],
+  "finish": { "text": "WORKOUT COMPLETE", "detail": "Rising Tide · three blocks", "say": "Workout complete. Three rising blocks." }
+}

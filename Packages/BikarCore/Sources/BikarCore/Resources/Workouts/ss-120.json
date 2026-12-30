@@ -1,0 +1,161 @@
+{
+  "format": "bikar-workout",
+  "version": 1,
+  "id": "ss-120",
+  "name": "Big Day Out",
+  "focus": "sweet-spot",
+  "summary": "4 × 20 min sweet spot: a big block of work",
+  "note": "Eighty minutes of sweet spot in one ride: a huge block of threshold work.",
+  "order": 25,
+  "steps": [
+    {
+      "type": "warmup", "duration": "13:00", "from": 45, "to": 72,
+      "calls": [
+        { "at": 3, "text": "WARM UP", "detail": "Four 20-min sweet spot blocks. Big day", "say": "Warm up easy. Four twenty-minute sweet spot blocks. A big day out." },
+        { "at": "1:30", "text": "SPIN THE LEGS", "detail": "Light gear. Easy pressure" },
+        { "at": "3:00", "text": "LOOSEN UP", "detail": "Drop your shoulders. Soft hands" },
+        { "at": "4:30", "text": "BREATHE", "detail": "Slow, full breaths as it warms up" },
+        { "at": "6:00", "text": "DRINK", "detail": "Start drinking early" },
+        { "at": "7:30", "text": "SWEET SPOT", "detail": "88%: hard but controlled. 80 min of it", "say": "Sweet spot: hard, but controlled. Eighty minutes of it." },
+        { "at": "9:00", "text": "PACE IT", "detail": "Block 4 should feel like block 1" },
+        { "at": "10:30", "text": "FUEL", "detail": "Have food ready for the recoveries" },
+        { "at": "11:50", "text": "OPENERS NEXT", "detail": "Two quick spin-ups to wake the legs" }
+      ]
+    },
+    {
+      "type": "warmup", "duration": "0:20", "power": 95, "cue": "spin", "cadence": 100,
+      "calls": [
+        { "at": 0, "text": "OPENER", "detail": "20 s quick at 100 rpm", "say": "Opener. Quick feet." }
+      ]
+    },
+    { "type": "warmup", "duration": "0:40", "power": 60, "calls": [] },
+    {
+      "type": "warmup", "duration": "0:20", "power": 95, "cue": "spin", "cadence": 100,
+      "calls": [
+        { "at": 0, "text": "ONE MORE OPENER", "detail": "100 rpm, a touch sharper. Then we start", "say": "One more opener. Then we start." }
+      ]
+    },
+    { "type": "warmup", "duration": "0:40", "power": 60, "calls": [] },
+    {
+      "type": "set",
+      "steps": [
+        {
+          "type": "work", "duration": "20:00", "power": 88, "label": "Sweet spot",
+          "calls": [
+            { "before": 15, "text": "BLOCK 1 OF 4", "detail": "20 min at 88%. Calm start", "say": "Block 1 in fifteen. Calm start." },
+            { "at": 0, "text": "GO!", "detail": "88% · settle in, no spikes", "say": "Go. Settle in." },
+            { "at": "1:00", "style": "info", "text": "EASE INTO IT", "detail": "Build to target over the first minute" },
+            { "at": "3:00", "style": "info", "text": "FIND YOUR CADENCE", "detail": "Around 90 rpm, smooth and even" },
+            { "at": "5:00", "text": "5 MIN IN", "detail": "Locked in? This is the pace" },
+            { "at": "7:00", "style": "info", "text": "RELAX UP TOP", "detail": "Loose shoulders, soft elbows" },
+            { "at": "9:00", "style": "info", "text": "BREATHE", "detail": "Deep and steady. In control" },
+            { "at": "10:00", "text": "HALFWAY", "detail": "Halfway through block 1", "say": "Halfway through this block." },
+            { "at": "12:00", "style": "info", "text": "DRINK", "detail": "Quick sip. Keep the pressure on" },
+            { "at": "14:00", "style": "info", "text": "FORM CHECK", "detail": "Knees in line, ankles loose" },
+            { "at": "16:00", "text": "FOUR MINUTES", "detail": "Stay patient. Long day ahead", "say": "Four minutes." },
+            { "at": "18:00", "text": "TWO MINUTES", "detail": "Steady finish to block 1", "say": "Two minutes." },
+            { "toGo": 30, "text": "30 SECONDS", "detail": "Steady to the end", "say": "Thirty seconds." },
+            { "toGo": 10, "text": "10 SECONDS", "detail": "One down in ten" }
+          ]
+        },
+        {
+          "type": "rest", "duration": "5:00", "power": 55,
+          "calls": [
+            { "at": 3, "text": "BLOCK 1 DONE", "detail": "Five minutes easy. Spin it out", "say": "Block one done. Five minutes easy." },
+            { "at": "1:10", "text": "DRINK", "detail": "Get plenty in" },
+            { "at": "2:30", "text": "EAT", "detail": "A bite of food now" },
+            { "at": "3:45", "style": "info", "text": "RESET", "detail": "Mind on block 2. Calm start" }
+          ]
+        },
+        {
+          "type": "work", "duration": "20:00", "power": 88, "label": "Sweet spot",
+          "calls": [
+            { "before": 15, "text": "BLOCK 2 OF 4", "detail": "Same again. Same calm start", "say": "Block 2 in fifteen. Calm start." },
+            { "at": 0, "text": "GO!", "detail": "Block 2 · 88%. Calm start", "say": "Go. Settle in." },
+            { "at": "1:00", "style": "info", "text": "SETTLE IN", "detail": "You know this pace. Lock onto it" },
+            { "at": "3:00", "style": "info", "text": "SMOOTH", "detail": "Even pressure all the way round" },
+            { "at": "5:00", "text": "5 MIN IN", "detail": "15 to go. One minute at a time" },
+            { "at": "7:00", "style": "info", "text": "DRINK", "detail": "Little and often" },
+            { "at": "9:00", "style": "info", "text": "BREATHE", "detail": "Long breaths out. Stay relaxed" },
+            { "at": "10:00", "text": "HALFWAY", "detail": "Halfway through block 2", "say": "Halfway through this block." },
+            { "at": "12:00", "style": "info", "text": "STAY TALL", "detail": "Chest open. Breathe from the belly" },
+            { "at": "14:00", "style": "info", "text": "RELAX", "detail": "Unclench your hands and jaw" },
+            { "at": "16:00", "text": "FOUR MINUTES", "detail": "Hold the line", "say": "Four minutes." },
+            { "at": "18:00", "text": "TWO MINUTES", "detail": "Half the work done after this", "say": "Two minutes." },
+            { "toGo": 30, "text": "30 SECONDS", "detail": "Steady to the end", "say": "Thirty seconds." },
+            { "toGo": 10, "text": "10 SECONDS", "detail": "Halfway through the day in ten" }
+          ]
+        },
+        {
+          "type": "rest", "duration": "5:00", "power": 55,
+          "calls": [
+            { "at": 3, "text": "HALFWAY", "detail": "Two blocks done. Spin easy", "say": "Halfway. Two blocks done." },
+            { "at": "1:10", "text": "DRINK", "detail": "Keep the fluids coming" },
+            { "at": "2:30", "text": "EAT", "detail": "Fuel for the second half" },
+            { "at": "3:45", "style": "info", "text": "BLOCK 3 NEXT", "detail": "The tough one. Stay patient" }
+          ]
+        },
+        {
+          "type": "work", "duration": "20:00", "power": 88, "label": "Sweet spot",
+          "calls": [
+            { "before": 15, "text": "BLOCK 3 OF 4", "detail": "The tough one. Stay patient", "say": "Block three in fifteen. This is the tough one. Stay patient." },
+            { "at": 0, "text": "GO!", "detail": "Block 3 · 88%. Calm start", "say": "Go. Settle in." },
+            { "at": "1:00", "style": "info", "text": "SETTLE IN", "detail": "Find the rhythm again" },
+            { "at": "3:00", "style": "info", "text": "BREATHE", "detail": "Calm and steady" },
+            { "at": "5:00", "text": "5 MIN IN", "detail": "This block builds the engine" },
+            { "at": "7:00", "style": "info", "text": "DRINK", "detail": "Sip now. Stay on top of it" },
+            { "at": "9:00", "style": "info", "text": "FORM CHECK", "detail": "Smooth circles, still hips" },
+            { "at": "10:00", "text": "HALFWAY", "detail": "Halfway through block 3", "say": "Halfway through this block." },
+            { "at": "12:00", "text": "STAY ON IT", "detail": "Heavy legs. Hold the pace" },
+            { "at": "14:00", "style": "info", "text": "RELAX", "detail": "Loosen your grip. Save energy" },
+            { "at": "16:00", "text": "FOUR MINUTES", "detail": "One block left after this", "say": "Four minutes." },
+            { "at": "18:00", "text": "TWO MINUTES", "detail": "Strong finish. Then one more", "say": "Two minutes." },
+            { "toGo": 30, "text": "30 SECONDS", "detail": "Steady to the end", "say": "Thirty seconds." },
+            { "toGo": 10, "text": "10 SECONDS", "detail": "Three down in ten" }
+          ]
+        },
+        {
+          "type": "rest", "duration": "5:00", "power": 55,
+          "calls": [
+            { "at": 3, "text": "THREE DOWN", "detail": "One block left. Spin easy", "say": "Three down. One to go." },
+            { "at": "1:10", "text": "DRINK", "detail": "Sip, breathe, reset" },
+            { "at": "2:30", "text": "STAY LOOSE", "detail": "Shake out your hands and shoulders" },
+            { "at": "3:45", "style": "info", "text": "LAST ONE NEXT", "detail": "20 minutes and the day is done", "say": "The last one's next. Twenty minutes and the day is done." }
+          ]
+        },
+        {
+          "type": "work", "duration": "20:00", "power": 88, "label": "Sweet spot",
+          "calls": [
+            { "before": 15, "text": "LAST BLOCK", "detail": "20 minutes to finish the day", "say": "Last block in fifteen. Twenty minutes to finish the day." },
+            { "at": 0, "text": "LAST ONE · GO!", "detail": "Make it match the first", "say": "Last one! Make it match the first. Go!" },
+            { "at": "1:00", "style": "info", "text": "LAST BLOCK", "detail": "Settle in. Same as before" },
+            { "at": "3:00", "style": "info", "text": "SMOOTH", "detail": "Round strokes, quiet hips" },
+            { "at": "5:00", "text": "5 MIN IN", "detail": "15 minutes of work left" },
+            { "at": "7:00", "style": "info", "text": "DRINK", "detail": "Last sips of the work" },
+            { "at": "9:00", "text": "STAY ON IT", "detail": "This is where sweet spot pays" },
+            { "at": "10:00", "text": "HALFWAY", "detail": "10 minutes left of the whole day", "say": "Halfway. Ten minutes left of the whole day." },
+            { "at": "12:00", "text": "DIG IN", "detail": "Tired legs. Hold the pace anyway", "say": "Dig in." },
+            { "at": "14:00", "text": "SIX MINUTES", "detail": "Lift your focus. Stay steady" },
+            { "at": "16:00", "text": "FOUR MINUTES", "detail": "Strong and steady to the end", "say": "Four minutes. Strong and steady." },
+            { "at": "18:00", "text": "TWO MINUTES", "detail": "The last two of the day. Everything", "say": "Two minutes! The last two of the day!" },
+            { "toGo": 30, "text": "30 SECONDS!", "detail": "Hold it, hold it", "say": "Thirty seconds! Hold it!" },
+            { "toGo": 10, "text": "10 SECONDS!", "detail": "Finish it strong", "say": "Ten seconds! Finish it strong!" }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "cooldown", "duration": "10:00", "from": 60, "to": 40,
+      "calls": [
+        { "at": 3, "text": "WORK DONE", "detail": "80 min of sweet spot. A big day", "say": "That's the work done. Eighty minutes of sweet spot. A big day." },
+        { "at": "1:40", "text": "SPIN IT OUT", "detail": "Easy gear. Let your heart rate fall" },
+        { "at": "3:20", "text": "WHAT YOU BUILT", "detail": "A big block of threshold fitness", "say": "That's a big block of threshold fitness." },
+        { "at": "5:00", "text": "STRETCH", "detail": "Sit up tall, roll your shoulders" },
+        { "at": "6:40", "text": "DRINK", "detail": "Refuel: drink and eat well" },
+        { "at": "7:50", "text": "EAT", "detail": "Something with protein soon" },
+        { "toGo": "1:00", "text": "ALMOST DONE", "detail": "One minute. Breathe out" }
+      ]
+    }
+  ],
+  "finish": { "text": "WORKOUT COMPLETE", "detail": "Big Day Out · 4 × 20", "say": "Workout complete. Four by twenty. What a day." }
+}

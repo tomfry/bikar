@@ -1,0 +1,108 @@
+{
+  "format": "bikar-workout",
+  "version": 1,
+  "id": "race-45",
+  "name": "Breakaway",
+  "focus": "mixed",
+  "summary": "An attack, a long hold in the break, a bridge and a sprint",
+  "note": "A breakaway in miniature: the jump, the long hold, and the finish.",
+  "order": 95,
+  "steps": [
+    {
+      "type": "warmup", "duration": "8:00", "from": 45, "to": 72,
+      "calls": [
+        { "at": 3, "text": "WARM UP", "detail": "A breakaway today. Jump and hold", "say": "Warm up easy. A breakaway today." },
+        { "at": "1:30", "text": "SPIN THE LEGS", "detail": "Light gear, quick and easy" },
+        { "at": "3:00", "text": "LOOSEN UP", "detail": "Drop your shoulders, soft hands" },
+        { "at": "4:30", "text": "BREATHE DEEP", "detail": "Long, slow breaths as it warms up" },
+        { "at": "6:00", "text": "DRINK", "detail": "A few sips before the work starts" },
+        { "at": "6:50", "text": "THE PLAN", "detail": "Attack, hold the break, then sprint", "say": "Attack, hold the break, then sprint for it." }
+      ]
+    },
+    {
+      "type": "warmup", "duration": "0:20", "power": 95, "cue": "spin", "cadence": 100,
+      "calls": [
+        { "at": 0, "text": "OPENER", "detail": "20 s quick at 100 rpm", "say": "Opener. Quick feet." }
+      ]
+    },
+    { "type": "warmup", "duration": "0:40", "power": 60, "calls": [] },
+    {
+      "type": "work", "duration": "1:00", "power": 130, "label": "Attack",
+      "calls": [
+        { "before": 15, "text": "ATTACK NEXT", "detail": "1 min at 130%. Go clear", "say": "Attack in fifteen. A minute at a hundred and thirty percent." },
+        { "at": 0, "text": "ATTACK!", "detail": "130% for a minute", "say": "Attack!" },
+        { "at": 30, "text": "HOLD IT", "detail": "It's meant to burn" }
+      ]
+    },
+    {
+      "type": "work", "duration": "10:00", "power": 98, "label": "The break",
+      "calls": [
+        { "at": 0, "text": "HOLD THE GAP", "detail": "98% for ten minutes", "say": "Hold the gap!" },
+        { "at": "5:00", "text": "HALFWAY", "detail": "Hold it right there", "say": "Halfway. Hold it." },
+        { "at": "1:00", "text": "FOCUS", "detail": "One minute at a time" },
+        { "at": "2:30", "style": "info", "text": "RELAX YOUR GRIP", "detail": "Power from the legs, not the arms" },
+        { "at": "4:00", "text": "EVEN PACE", "detail": "No surges. Same watts all the way" },
+        { "at": "5:30", "style": "info", "text": "FIND THE RHYTHM", "detail": "Deep, steady breathing" },
+        { "at": "7:00", "text": "HOLD THE LINE", "detail": "Legs burn but hold" },
+        { "at": "8:30", "style": "info", "text": "STAY TALL", "detail": "Chest open, breathe from the belly" },
+        { "toGo": 30, "text": "30 SECONDS", "detail": "Hold it to the end", "say": "Thirty seconds." },
+        { "toGo": 10, "text": "10 SECONDS", "detail": "Nearly there" }
+      ]
+    },
+    {
+      "type": "rest", "duration": "3:00", "power": 60,
+      "calls": [
+        { "at": 3, "text": "CAUGHT", "detail": "Sit in. Recover in the bunch", "say": "Caught. Sit in and recover." },
+        { "at": "1:18", "style": "info", "text": "RESET", "detail": "Mind on the next one" }
+      ]
+    },
+    {
+      "type": "work", "duration": "1:30", "power": 120, "label": "Bridge",
+      "calls": [
+        { "before": 15, "text": "BRIDGE NEXT", "detail": "90 s at 120%. Get across", "say": "Bridge in fifteen. A minute and a half at a hundred and twenty percent." },
+        { "at": 0, "text": "BRIDGE!", "detail": "120% for a minute and a half", "say": "Bridge!" },
+        { "at": 30, "text": "STAY ON IT", "detail": "Don't back off now" }
+      ]
+    },
+    {
+      "type": "work", "duration": "5:00", "power": 92, "label": "Chase",
+      "calls": [
+        { "at": 0, "text": "KEEP IT GOING", "detail": "92% for five minutes", "say": "Keep it going!" },
+        { "at": "2:30", "text": "HALFWAY", "detail": "Hold it right there", "say": "Halfway. Hold it." },
+        { "at": "1:00", "style": "info", "text": "STAY TALL", "detail": "Chest open, breathe from the belly" },
+        { "at": "4:00", "text": "FOCUS", "detail": "One minute at a time" },
+        { "toGo": 30, "text": "30 SECONDS", "detail": "Hold it to the end", "say": "Thirty seconds." },
+        { "toGo": 10, "text": "10 SECONDS", "detail": "Nearly there" }
+      ]
+    },
+    {
+      "type": "rest", "duration": "2:00", "power": 60,
+      "calls": [
+        { "at": 3, "text": "SIT IN", "detail": "Save it for the sprint", "say": "Sit in. Save it for the sprint." },
+        { "at": "1:18", "text": "STAY LOOSE", "detail": "Easy gear, quick legs" }
+      ]
+    },
+    {
+      "type": "work", "duration": "0:20", "power": 170, "cue": "sprint", "label": "Sprint", "free": true,
+      "calls": [
+        { "before": 15, "text": "LAST SPRINT", "detail": "20 s flat out to the line", "say": "Last one in fifteen. Make it count." },
+        { "at": 0, "text": "LAST ONE · SPRINT!", "detail": "Everything you've got for 20 s", "say": "Last one! Make it count." }
+      ]
+    },
+    {
+      "type": "cooldown", "duration": "13:10", "from": 60, "to": 40,
+      "calls": [
+        { "at": 3, "text": "COOL DOWN", "detail": "Attacked, bridged, sprinted", "say": "Cool down. Attacked, bridged and sprinted." },
+        { "at": "1:40", "text": "WHAT YOU BUILT", "detail": "Races are won by changes of pace", "say": "Races are won by changes of pace." },
+        { "at": "3:10", "text": "SPIN IT OUT", "detail": "Easy gear. Let your heart rate fall" },
+        { "at": "4:40", "text": "STRETCH", "detail": "Sit up tall, roll your shoulders" },
+        { "at": "6:10", "text": "DRINK", "detail": "Start refuelling now" },
+        { "at": "7:40", "text": "BREATHE OUT", "detail": "Long, slow breaths" },
+        { "at": "9:10", "text": "SPIN IT OUT", "detail": "Easy gear. Let your heart rate fall" },
+        { "at": "10:40", "text": "STRETCH", "detail": "Sit up tall, roll your shoulders" },
+        { "toGo": "1:00", "text": "ALMOST DONE", "detail": "One minute. Easy spin" }
+      ]
+    }
+  ],
+  "finish": { "text": "RACE COMPLETE", "detail": "Breakaway · raced and done", "say": "That's the race. Well ridden." }
+}

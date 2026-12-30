@@ -1,0 +1,246 @@
+{
+  "format": "bikar-workout",
+  "version": 1,
+  "id": "thr-60-floats",
+  "name": "Floats",
+  "focus": "threshold",
+  "summary": "3 × 8 min at 95% with a 30 s surge every 2 min",
+  "note": "Threshold blocks broken by surges: practice for holding on after an attack.",
+  "order": 65,
+  "steps": [
+    {
+      "type": "warmup", "duration": "9:00", "from": 45, "to": 72,
+      "calls": [
+        { "at": 3, "text": "WARM UP", "detail": "Threshold blocks with surges in them", "say": "Warm up easy. Threshold blocks with surges in them." },
+        { "at": "1:30", "text": "SPIN THE LEGS", "detail": "Light gear, quick and easy" },
+        { "at": "3:00", "text": "LOOSEN UP", "detail": "Drop your shoulders, soft hands" },
+        { "at": "4:30", "text": "BREATHE DEEP", "detail": "Long, slow breaths as it warms up" },
+        { "at": "6:00", "text": "DRINK", "detail": "A few sips before the work starts" },
+        { "at": "7:50", "text": "THE PLAN", "detail": "90 s at 95%, 30 s at 115%. Four times", "say": "Ninety seconds at threshold, thirty seconds over, four times." }
+      ]
+    },
+    {
+      "type": "warmup", "duration": "0:20", "power": 95, "cue": "spin", "cadence": 100,
+      "calls": [
+        { "at": 0, "text": "OPENER", "detail": "20 s quick at 100 rpm", "say": "Opener. Quick feet." }
+      ]
+    },
+    { "type": "warmup", "duration": "0:40", "power": 60, "calls": [] },
+    {
+      "type": "set",
+      "steps": [
+        {
+          "type": "work", "duration": "1:30", "power": 95, "label": "Float",
+          "calls": [
+            { "before": 15, "text": "BLOCK 1 OF 3", "detail": "8 min: 90 s at 95%, 30 s at 115%", "say": "First block in fifteen. A minute and a half at ninety-five percent." },
+            { "at": 0, "text": "GO!", "detail": "95% for a minute and a half", "say": "Go!" },
+            { "at": 30, "text": "EVEN PACE", "detail": "No surges. Same watts all the way" }
+          ]
+        },
+        {
+          "type": "work", "duration": "0:30", "power": 115, "label": "Surge",
+          "calls": [
+            { "at": 0, "text": "SURGE!", "detail": "115% for thirty seconds" },
+            { "at": 15, "text": "HOLD THE LINE", "detail": "Legs burn but hold" }
+          ]
+        },
+        {
+          "type": "work", "duration": "1:30", "power": 95, "label": "Float",
+          "calls": [
+            { "at": 0, "text": "GO!", "detail": "95% for a minute and a half" },
+            { "at": 30, "text": "FOCUS", "detail": "One minute at a time" }
+          ]
+        },
+        {
+          "type": "work", "duration": "0:30", "power": 115, "label": "Surge",
+          "calls": [
+            { "at": 0, "text": "SURGE!", "detail": "115% for thirty seconds" },
+            { "at": 15, "text": "EVEN PACE", "detail": "No surges. Same watts all the way" }
+          ]
+        },
+        {
+          "type": "work", "duration": "1:30", "power": 95, "label": "Float",
+          "calls": [
+            { "at": 0, "text": "GO!", "detail": "95% for a minute and a half" },
+            { "at": 30, "text": "HOLD THE LINE", "detail": "Legs burn but hold" }
+          ]
+        },
+        {
+          "type": "work", "duration": "0:30", "power": 115, "label": "Surge",
+          "calls": [
+            { "at": 0, "text": "SURGE!", "detail": "115% for thirty seconds" },
+            { "at": 15, "text": "FOCUS", "detail": "One minute at a time" }
+          ]
+        },
+        {
+          "type": "work", "duration": "1:30", "power": 95, "label": "Float",
+          "calls": [
+            { "at": 0, "text": "GO!", "detail": "95% for a minute and a half" },
+            { "at": 30, "text": "EVEN PACE", "detail": "No surges. Same watts all the way" }
+          ]
+        },
+        {
+          "type": "work", "duration": "0:30", "power": 115, "label": "Surge",
+          "calls": [
+            { "at": 0, "text": "SURGE!", "detail": "115% for thirty seconds" },
+            { "at": 15, "text": "HOLD THE LINE", "detail": "Legs burn but hold" }
+          ]
+        },
+        {
+          "type": "rest", "duration": "5:00", "power": 55,
+          "calls": [
+            { "at": 3, "text": "BLOCK 1 DONE", "detail": "Spin easy. Five minutes to recover", "say": "Block one done. Spin easy." },
+            { "at": "1:18", "text": "SPIN EASY", "detail": "Let the legs refill" },
+            { "at": "2:33", "text": "DRINK", "detail": "Sip while it's easy" },
+            { "at": "3:48", "style": "info", "text": "RESET", "detail": "Mind on the next one" }
+          ]
+        },
+        {
+          "type": "work", "duration": "1:30", "power": 95, "label": "Float",
+          "calls": [
+            { "before": 15, "text": "BLOCK 2 OF 3", "detail": "1:30 at 95%", "say": "Block two in fifteen." },
+            { "at": 0, "text": "GO!", "detail": "95% for a minute and a half", "say": "Go!" },
+            { "at": 30, "style": "info", "text": "FIND THE RHYTHM", "detail": "Deep, steady breathing" }
+          ]
+        },
+        {
+          "type": "work", "duration": "0:30", "power": 115, "label": "Surge",
+          "calls": [
+            { "at": 0, "text": "SURGE!", "detail": "115% for thirty seconds" },
+            { "at": 15, "style": "info", "text": "STAY TALL", "detail": "Chest open, breathe from the belly" }
+          ]
+        },
+        {
+          "type": "work", "duration": "1:30", "power": 95, "label": "Float",
+          "calls": [
+            { "at": 0, "text": "GO!", "detail": "95% for a minute and a half" },
+            { "at": 30, "style": "info", "text": "RELAX YOUR GRIP", "detail": "Power from the legs, not the arms" }
+          ]
+        },
+        {
+          "type": "work", "duration": "0:30", "power": 115, "label": "Surge",
+          "calls": [
+            { "at": 0, "text": "SURGE!", "detail": "115% for thirty seconds" },
+            { "at": 15, "style": "info", "text": "FIND THE RHYTHM", "detail": "Deep, steady breathing" }
+          ]
+        },
+        {
+          "type": "work", "duration": "1:30", "power": 95, "label": "Float",
+          "calls": [
+            { "at": 0, "text": "GO!", "detail": "95% for a minute and a half" },
+            { "at": 30, "style": "info", "text": "STAY TALL", "detail": "Chest open, breathe from the belly" }
+          ]
+        },
+        {
+          "type": "work", "duration": "0:30", "power": 115, "label": "Surge",
+          "calls": [
+            { "at": 0, "text": "SURGE!", "detail": "115% for thirty seconds" },
+            { "at": 15, "style": "info", "text": "RELAX YOUR GRIP", "detail": "Power from the legs, not the arms" }
+          ]
+        },
+        {
+          "type": "work", "duration": "1:30", "power": 95, "label": "Float",
+          "calls": [
+            { "at": 0, "text": "GO!", "detail": "95% for a minute and a half" },
+            { "at": 30, "style": "info", "text": "FIND THE RHYTHM", "detail": "Deep, steady breathing" }
+          ]
+        },
+        {
+          "type": "work", "duration": "0:30", "power": 115, "label": "Surge",
+          "calls": [
+            { "at": 0, "text": "SURGE!", "detail": "115% for thirty seconds" },
+            { "at": 15, "style": "info", "text": "STAY TALL", "detail": "Chest open, breathe from the belly" }
+          ]
+        },
+        {
+          "type": "rest", "duration": "5:00", "power": 55,
+          "calls": [
+            { "at": 3, "text": "ONE LEFT", "detail": "Recover well. The last is the big one", "say": "One left. Recover well." },
+            { "at": "1:18", "text": "STAY LOOSE", "detail": "Easy gear, quick legs" },
+            { "at": "2:33", "text": "SPIN EASY", "detail": "Let the legs refill" },
+            { "at": "3:48", "text": "DRINK", "detail": "Sip while it's easy" }
+          ]
+        },
+        {
+          "type": "work", "duration": "1:30", "power": 95, "label": "Float",
+          "calls": [
+            { "before": 15, "text": "BLOCK 3 OF 3", "detail": "1:30 at 95%", "say": "Block three in fifteen." },
+            { "at": 0, "text": "GO!", "detail": "95% for a minute and a half", "say": "Go!" },
+            { "at": 30, "text": "HOLD THE LINE", "detail": "Legs burn but hold" }
+          ]
+        },
+        {
+          "type": "work", "duration": "0:30", "power": 115, "label": "Surge",
+          "calls": [
+            { "at": 0, "text": "SURGE!", "detail": "115% for thirty seconds" },
+            { "at": 15, "text": "FOCUS", "detail": "One minute at a time" }
+          ]
+        },
+        {
+          "type": "work", "duration": "1:30", "power": 95, "label": "Float",
+          "calls": [
+            { "at": 0, "text": "GO!", "detail": "95% for a minute and a half" },
+            { "at": 30, "text": "EVEN PACE", "detail": "No surges. Same watts all the way" }
+          ]
+        },
+        {
+          "type": "work", "duration": "0:30", "power": 115, "label": "Surge",
+          "calls": [
+            { "at": 0, "text": "SURGE!", "detail": "115% for thirty seconds" },
+            { "at": 15, "text": "HOLD THE LINE", "detail": "Legs burn but hold" }
+          ]
+        },
+        {
+          "type": "work", "duration": "1:30", "power": 95, "label": "Float",
+          "calls": [
+            { "at": 0, "text": "GO!", "detail": "95% for a minute and a half" },
+            { "at": 30, "text": "FOCUS", "detail": "One minute at a time" }
+          ]
+        },
+        {
+          "type": "work", "duration": "0:30", "power": 115, "label": "Surge",
+          "calls": [
+            { "at": 0, "text": "SURGE!", "detail": "115% for thirty seconds" },
+            { "at": 15, "text": "EVEN PACE", "detail": "No surges. Same watts all the way" }
+          ]
+        },
+        {
+          "type": "work", "duration": "1:30", "power": 95, "label": "Float",
+          "calls": [
+            { "at": 0, "text": "GO!", "detail": "95% for a minute and a half" },
+            { "at": 30, "text": "HOLD THE LINE", "detail": "Legs burn but hold" }
+          ]
+        },
+        {
+          "type": "work", "duration": "0:30", "power": 115, "label": "Surge",
+          "calls": [
+            { "at": 0, "text": "LAST ONE · SURGE!", "detail": "115% for thirty seconds", "say": "Last one! Make it count." },
+            { "at": 15, "text": "STAY ON IT", "detail": "Don't let the power drift" }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "steady", "duration": "8:00", "power": 65, "label": "Endurance",
+      "calls": [
+        { "at": 3, "text": "ENDURANCE", "detail": "65%: steady to the end", "say": "Endurance now. Steady to the end." },
+        { "at": "1:40", "text": "FIND A RHYTHM", "detail": "Smooth, even pedalling" },
+        { "at": "3:20", "text": "RELAX", "detail": "Loose hands, soft elbows" },
+        { "at": "5:00", "text": "DRINK", "detail": "Little and often" },
+        { "at": "6:40", "text": "BREATHE", "detail": "Calm and steady. You could chat" }
+      ]
+    },
+    {
+      "type": "cooldown", "duration": "8:00", "from": 60, "to": 40,
+      "calls": [
+        { "at": 3, "text": "COOL DOWN", "detail": "Twelve surges, held every time", "say": "Cool down. Twelve surges, held every time." },
+        { "at": "1:40", "text": "WHAT YOU BUILT", "detail": "Recovering at threshold wins races", "say": "Recovering at threshold is what wins races." },
+        { "at": "3:10", "text": "SPIN IT OUT", "detail": "Easy gear. Let your heart rate fall" },
+        { "at": "4:40", "text": "STRETCH", "detail": "Sit up tall, roll your shoulders" },
+        { "at": "6:10", "text": "DRINK", "detail": "Start refuelling now" },
+        { "toGo": "1:00", "text": "ALMOST DONE", "detail": "One minute. Easy spin" }
+      ]
+    }
+  ],
+  "finish": { "text": "WORKOUT COMPLETE", "detail": "Floats · three blocks", "say": "Workout complete. Three blocks of floats." }
+}

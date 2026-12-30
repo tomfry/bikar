@@ -1,0 +1,79 @@
+{
+  "format": "bikar-plan",
+  "version": 1,
+  "id": "race-ready",
+  "name": "Race Ready",
+  "summary": "Six weeks of race-pace efforts, with real races as sessions",
+  "note": "For riders who race, in Bikar or out on the road. VO₂ and anaerobic efforts, sprints and race simulations, and wherever the plan says a race will do, the calendar's races count as the session: ride one near your usual time instead. An easier fourth week, a retest, then a race week to finish.",
+  "goal": "race",
+  "order": 5,
+  "hours": [4, 10],
+  "days": [3, 6],
+  "weeks": [
+    {
+      "phase": "Build", "load": 0.9,
+      "sessions": [
+        { "kind": "test", "note": "Sets every target in the plan. Ride it fresh." },
+        { "kind": "vo2", "race": true, "note": "Hard efforts, or a race on the calendar." },
+        { "kind": "endurance", "long": true, "share": 2 },
+        { "kind": "threshold" },
+        { "kind": "recovery", "share": 0.6 },
+        { "kind": "sprint", "share": 0.8 }
+      ]
+    },
+    {
+      "phase": "Build", "load": 1.0,
+      "sessions": [
+        { "kind": "vo2", "race": true },
+        { "kind": "endurance", "long": true, "share": 2 },
+        { "kind": "anaerobic", "note": "Go deep, recover, go again: the shape of a race." },
+        { "kind": "threshold" },
+        { "kind": "recovery", "share": 0.6 },
+        { "kind": "sprint", "share": 0.8 }
+      ]
+    },
+    {
+      "phase": "Build", "load": 1.1,
+      "note": "The hardest week. Race twice if the calendar suits.",
+      "sessions": [
+        { "kind": "mixed", "race": true, "note": "Attacks, chases and a sprint: or the real thing." },
+        { "kind": "endurance", "long": true, "share": 2 },
+        { "kind": "vo2", "race": true },
+        { "kind": "anaerobic" },
+        { "kind": "recovery", "share": 0.6 },
+        { "kind": "sprint", "share": 0.8 }
+      ]
+    },
+    {
+      "phase": "Recovery", "load": 0.6,
+      "sessions": [
+        { "kind": "sprint", "minutes": [20, 45], "note": "Short and sharp, to keep the snap." },
+        { "kind": "endurance", "long": true, "share": 1.5 },
+        { "kind": "recovery", "share": 0.6 },
+        { "kind": "endurance" }
+      ]
+    },
+    {
+      "phase": "Peak", "load": 1.0,
+      "note": "Retest, then race-sharp efforts.",
+      "sessions": [
+        { "kind": "test" },
+        { "kind": "mixed", "race": true },
+        { "kind": "endurance", "long": true, "share": 2 },
+        { "kind": "vo2", "race": true },
+        { "kind": "recovery", "share": 0.6 },
+        { "kind": "anaerobic" }
+      ]
+    },
+    {
+      "phase": "Race week", "load": 0.6,
+      "note": "Fresh legs, a few openers, and a race to finish.",
+      "sessions": [
+        { "kind": "mixed", "race": true, "day": "last", "note": "Race day: the calendar's races, or your own." },
+        { "kind": "vo2", "minutes": [30, 45], "note": "Openers: short efforts to wake the legs." },
+        { "kind": "recovery", "share": 0.6 },
+        { "kind": "endurance" }
+      ]
+    }
+  ]
+}

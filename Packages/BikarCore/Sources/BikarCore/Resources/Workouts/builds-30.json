@@ -1,0 +1,110 @@
+{
+  "format": "bikar-workout",
+  "version": 1,
+  "id": "builds-30",
+  "name": "The Escalator",
+  "focus": "threshold",
+  "summary": "3 builds from 90% to 105%, each topped with a 30 s kick",
+  "note": "Builds through threshold with a kick: strength to finish an effort strongly.",
+  "order": 29,
+  "steps": [
+    {
+      "type": "warmup", "duration": "5:30", "from": 45, "to": 75,
+      "calls": [
+        { "at": 3, "text": "WARM UP", "detail": "Three builds through threshold today", "say": "Warm up easy. Three builds through threshold today." },
+        { "at": "1:15", "text": "SPIN THE LEGS", "detail": "Light gear. Get the blood moving" },
+        { "at": "2:30", "text": "LOOSEN UP", "detail": "Drop the shoulders, soft elbows" },
+        { "at": "3:45", "text": "HOW IT WORKS", "detail": "4:30 rising from 90% to 105%, then a kick", "say": "Each build rises from ninety to a hundred and five percent, then kicks for thirty seconds." }
+      ]
+    },
+    {
+      "type": "warmup", "duration": "0:20", "power": 95, "cue": "spin", "cadence": 100,
+      "calls": [
+        { "at": 0, "text": "OPENER", "detail": "20 s quick at 100 rpm", "say": "Opener. Quick feet." }
+      ]
+    },
+    { "type": "warmup", "duration": "0:40", "power": 60, "calls": [] },
+    {
+      "type": "set",
+      "steps": [
+        {
+          "type": "work", "duration": "4:30", "from": 90, "to": 105, "label": "Build",
+          "calls": [
+            { "before": 15, "text": "BUILD 1 OF 3", "detail": "Start at 90%, finish at 105%", "say": "First build in fifteen. Start steady." },
+            { "at": 0, "text": "BUILD · GO", "detail": "90% and rising. Start calm", "say": "Go. Start calm. It rises from here." },
+            { "at": "1:00", "style": "info", "text": "SETTLE IN", "detail": "Rising slowly. Steady breathing" },
+            { "at": "2:00", "text": "STILL RISING", "detail": "Around 97%. Stay seated, stay smooth" },
+            { "at": "3:00", "text": "THRESHOLD", "detail": "100% now. Your hour pace", "say": "Threshold. This is your hour pace." },
+            { "toGo": 30, "text": "KICK IN 30", "detail": "Up to 105%, then 30 s at 120%", "say": "Kick in thirty." }
+          ]
+        },
+        {
+          "type": "work", "duration": "0:30", "power": 120, "label": "Kick",
+          "calls": [
+            { "at": 0, "text": "KICK!", "detail": "120% for 30 seconds", "say": "Kick!" },
+            { "at": 15, "text": "15 MORE", "detail": "Then two and a half minutes easy" }
+          ]
+        },
+        {
+          "type": "rest", "duration": "2:30", "power": 50,
+          "calls": [
+            { "at": 3, "text": "BUILD 1 DONE", "detail": "Spin easy. Breathe it all out", "say": "Build one done. Spin easy." },
+            { "at": "1:00", "text": "DRINK", "detail": "A sip while it's easy" }
+          ]
+        },
+        {
+          "type": "work", "duration": "4:30", "from": 90, "to": 105, "label": "Build",
+          "calls": [
+            { "before": 15, "text": "BUILD 2 OF 3", "detail": "Same escalator. Same calm start", "say": "Build two in fifteen." },
+            { "at": 0, "text": "BUILD · GO", "detail": "90% and rising", "say": "Go." },
+            { "at": "1:00", "style": "info", "text": "RELAX UP TOP", "detail": "Loose shoulders, still upper body" },
+            { "at": "2:00", "text": "KEEP RISING", "detail": "Match the target as it climbs" },
+            { "at": "3:00", "text": "THRESHOLD", "detail": "100%. Breathe deep and steady", "say": "Threshold. Breathe deep." },
+            { "toGo": 30, "text": "KICK IN 30", "detail": "Then 30 s at 120%", "say": "Kick in thirty." }
+          ]
+        },
+        {
+          "type": "work", "duration": "0:30", "power": 120, "label": "Kick",
+          "calls": [
+            { "at": 0, "text": "KICK!", "detail": "120%. Lift it", "say": "Kick!" },
+            { "at": 15, "text": "HOLD IT", "detail": "15 seconds. Stay seated" }
+          ]
+        },
+        {
+          "type": "rest", "duration": "2:30", "power": 50,
+          "calls": [
+            { "at": 3, "text": "TWO DONE", "detail": "Spin easy. One build left", "say": "Two done. One left." },
+            { "at": "1:00", "text": "DRINK", "detail": "Breathe it down and get fluid in" }
+          ]
+        },
+        {
+          "type": "work", "duration": "4:30", "from": 90, "to": 105, "label": "Build",
+          "calls": [
+            { "before": 15, "text": "LAST BUILD", "detail": "The top step is the hardest. Commit", "say": "Last build in fifteen. Commit to it." },
+            { "at": 0, "text": "LAST BUILD · GO", "detail": "90% and rising, one more time", "say": "Last build. Go." },
+            { "at": "1:00", "style": "info", "text": "STAY PATIENT", "detail": "Smooth now, so you can kick later" },
+            { "at": "2:00", "text": "STEADY CLIMB", "detail": "Rising past 95%. Keep it smooth" },
+            { "at": "3:00", "text": "THRESHOLD", "detail": "100% and climbing. Dig in", "say": "Threshold. Dig in." },
+            { "toGo": 30, "text": "LAST KICK IN 30", "detail": "Then the work is done", "say": "Last kick in thirty. Then you're done." }
+          ]
+        },
+        {
+          "type": "work", "duration": "0:30", "power": 120, "label": "Kick",
+          "calls": [
+            { "at": 0, "text": "LAST KICK · GO!", "detail": "120% for 30 seconds. Everything", "say": "Last kick! Go!" },
+            { "at": 15, "text": "15 SECONDS!", "detail": "Top of the escalator. Hold it", "say": "Fifteen seconds. Hold it!" }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "cooldown", "duration": "3:30", "from": 60, "to": 40,
+      "calls": [
+        { "at": 5, "text": "WORK DONE", "detail": "15 minutes climbing through threshold", "say": "That's the work done. Fifteen minutes through threshold." },
+        { "at": "1:30", "text": "WHAT YOU BUILT", "detail": "Threshold power, one step at a time", "say": "That's threshold power, built one step at a time." },
+        { "toGo": "1:00", "text": "ALMOST DONE", "detail": "One minute. Spin it out" }
+      ]
+    }
+  ],
+  "finish": { "text": "WORKOUT COMPLETE", "detail": "The Escalator · top floor reached", "say": "Workout complete. Top floor reached." }
+}

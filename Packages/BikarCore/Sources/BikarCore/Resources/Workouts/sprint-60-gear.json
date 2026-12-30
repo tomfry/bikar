@@ -1,0 +1,169 @@
+{
+  "format": "bikar-workout",
+  "version": 1,
+  "id": "sprint-60-gear",
+  "name": "Big Gear Starts",
+  "focus": "sprint",
+  "summary": "8 × 20 s seated sprints from 60 rpm, 3 min easy",
+  "note": "Seated sprints from a slow cadence build the force to jump hard out of a corner.",
+  "order": 85,
+  "steps": [
+    {
+      "type": "warmup", "duration": "10:00", "from": 45, "to": 72,
+      "calls": [
+        { "at": 3, "text": "WARM UP", "detail": "Eight big-gear starts today", "say": "Warm up easy. Eight big gear starts today." },
+        { "at": "1:30", "text": "SPIN THE LEGS", "detail": "Light gear, quick and easy" },
+        { "at": "3:00", "text": "LOOSEN UP", "detail": "Drop your shoulders, soft hands" },
+        { "at": "4:30", "text": "BREATHE DEEP", "detail": "Long, slow breaths as it warms up" },
+        { "at": "6:00", "text": "DRINK", "detail": "A few sips before the work starts" },
+        { "at": "7:30", "text": "FIND YOUR RHYTHM", "detail": "Smooth pedalling, 85 to 95 rpm" },
+        { "at": "8:50", "text": "THE PLAN", "detail": "20 s seated, flat out from 60 rpm", "say": "Twenty seconds seated, flat out, from sixty rpm." }
+      ]
+    },
+    {
+      "type": "warmup", "duration": "0:20", "power": 95, "cue": "spin", "cadence": 100,
+      "calls": [
+        { "at": 0, "text": "OPENER", "detail": "20 s quick at 100 rpm", "say": "Opener. Quick feet." }
+      ]
+    },
+    { "type": "warmup", "duration": "0:40", "power": 60, "calls": [] },
+    {
+      "type": "set",
+      "steps": [
+        {
+          "type": "work", "duration": "0:20", "power": 160, "cue": "sprint", "cadence": 60, "label": "Sprint", "free": true,
+          "calls": [
+            { "before": 15, "text": "START 1 OF 8", "detail": "20 s seated from 60 rpm", "say": "First start in fifteen. Twenty seconds, as hard as you can hold." },
+            { "at": 0, "text": "SPRINT · 1 OF 8", "detail": "Flat out from 60 rpm, seated", "say": "Sprint!" }
+          ]
+        },
+        {
+          "type": "rest", "duration": "3:00", "power": 50,
+          "calls": [
+            { "at": 3, "text": "START 1 DONE", "detail": "Spin easy. Three minutes to recover", "say": "Start one done. Spin easy." },
+            { "at": "1:18", "text": "DRINK", "detail": "Sip while it's easy" }
+          ]
+        },
+        {
+          "type": "work", "duration": "0:20", "power": 160, "cue": "sprint", "cadence": 60, "label": "Sprint", "free": true,
+          "calls": [
+            { "before": 15, "text": "START 2 OF 8", "detail": "20 s flat out · 60 rpm", "say": "Start two in fifteen." },
+            { "at": 0, "text": "SPRINT · 2 OF 8", "detail": "Flat out from 60 rpm, seated", "say": "Sprint!" }
+          ]
+        },
+        {
+          "type": "rest", "duration": "3:00", "power": 50,
+          "calls": [
+            { "at": 3, "text": "START 2 DONE", "detail": "Spin easy. Three minutes to recover", "say": "Start two done. Spin easy." },
+            { "at": "1:18", "text": "SHAKE OUT", "detail": "Loose hands, relaxed shoulders" }
+          ]
+        },
+        {
+          "type": "work", "duration": "0:20", "power": 160, "cue": "sprint", "cadence": 60, "label": "Sprint", "free": true,
+          "calls": [
+            { "before": 15, "text": "START 3 OF 8", "detail": "20 s flat out · 60 rpm", "say": "Start three in fifteen." },
+            { "at": 0, "text": "SPRINT · 3 OF 8", "detail": "Flat out from 60 rpm, seated", "say": "Sprint!" }
+          ]
+        },
+        {
+          "type": "rest", "duration": "3:00", "power": 50,
+          "calls": [
+            { "at": 3, "text": "START 3 DONE", "detail": "Spin easy. Three minutes to recover", "say": "Start three done. Spin easy." },
+            { "at": "1:18", "text": "STAY LOOSE", "detail": "Easy gear, quick legs" }
+          ]
+        },
+        {
+          "type": "work", "duration": "0:20", "power": 160, "cue": "sprint", "cadence": 60, "label": "Sprint", "free": true,
+          "calls": [
+            { "before": 15, "text": "START 4 OF 8", "detail": "20 s flat out · 60 rpm", "say": "Start four in fifteen." },
+            { "at": 0, "text": "SPRINT · 4 OF 8", "detail": "Flat out from 60 rpm, seated", "say": "Sprint!" }
+          ]
+        },
+        {
+          "type": "rest", "duration": "3:00", "power": 50,
+          "calls": [
+            { "at": 3, "text": "START 4 DONE", "detail": "Spin easy. Three minutes to recover", "say": "Start four done. Spin easy." },
+            { "at": "1:18", "text": "DRINK", "detail": "Sip while it's easy" }
+          ]
+        },
+        {
+          "type": "work", "duration": "0:20", "power": 160, "cue": "sprint", "cadence": 60, "label": "Sprint", "free": true,
+          "calls": [
+            { "before": 15, "text": "START 5 OF 8", "detail": "20 s flat out · 60 rpm", "say": "Start five in fifteen." },
+            { "at": 0, "text": "SPRINT · 5 OF 8", "detail": "Flat out from 60 rpm, seated", "say": "Sprint!" }
+          ]
+        },
+        {
+          "type": "rest", "duration": "3:00", "power": 50,
+          "calls": [
+            { "at": 3, "text": "START 5 DONE", "detail": "Spin easy. Three minutes to recover", "say": "Start five done. Spin easy." },
+            { "at": "1:18", "text": "SHAKE OUT", "detail": "Loose hands, relaxed shoulders" }
+          ]
+        },
+        {
+          "type": "work", "duration": "0:20", "power": 160, "cue": "sprint", "cadence": 60, "label": "Sprint", "free": true,
+          "calls": [
+            { "before": 15, "text": "START 6 OF 8", "detail": "20 s flat out · 60 rpm", "say": "Start six in fifteen." },
+            { "at": 0, "text": "SPRINT · 6 OF 8", "detail": "Flat out from 60 rpm, seated", "say": "Sprint!" }
+          ]
+        },
+        {
+          "type": "rest", "duration": "3:00", "power": 50,
+          "calls": [
+            { "at": 3, "text": "START 6 DONE", "detail": "Spin easy. Three minutes to recover", "say": "Start six done. Spin easy." },
+            { "at": "1:18", "text": "STAY LOOSE", "detail": "Easy gear, quick legs" }
+          ]
+        },
+        {
+          "type": "work", "duration": "0:20", "power": 160, "cue": "sprint", "cadence": 60, "label": "Sprint", "free": true,
+          "calls": [
+            { "before": 15, "text": "START 7 OF 8", "detail": "20 s flat out · 60 rpm", "say": "Start seven in fifteen." },
+            { "at": 0, "text": "SPRINT · 7 OF 8", "detail": "Flat out from 60 rpm, seated", "say": "Sprint!" }
+          ]
+        },
+        {
+          "type": "rest", "duration": "3:00", "power": 50,
+          "calls": [
+            { "at": 3, "text": "ONE LEFT", "detail": "Recover well. The last is the big one", "say": "One left. Recover well." },
+            { "at": "1:18", "text": "DRINK", "detail": "Sip while it's easy" }
+          ]
+        },
+        {
+          "type": "work", "duration": "0:20", "power": 160, "cue": "sprint", "cadence": 60, "label": "Sprint", "free": true,
+          "calls": [
+            { "before": 15, "text": "LAST START", "detail": "20 s flat out · 60 rpm", "say": "Last one in fifteen. Make it count." },
+            { "at": 0, "text": "LAST ONE · SPRINT!", "detail": "Flat out from 60 rpm, seated", "say": "Last one! Make it count." }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "steady", "duration": "11:00", "power": 65, "label": "Endurance",
+      "calls": [
+        { "at": 3, "text": "ENDURANCE", "detail": "65%: steady to the end", "say": "Endurance now." },
+        { "at": "1:40", "text": "FIND A RHYTHM", "detail": "Smooth, even pedalling" },
+        { "at": "3:20", "text": "RELAX", "detail": "Loose hands, soft elbows" },
+        { "at": "5:00", "text": "DRINK", "detail": "Little and often" },
+        { "at": "6:40", "text": "BREATHE", "detail": "Calm and steady. You could chat" },
+        { "at": "8:20", "text": "FORM CHECK", "detail": "Knees in line, smooth circles" },
+        { "at": "10:00", "text": "STAY SMOOTH", "detail": "Even pressure through every stroke" }
+      ]
+    },
+    {
+      "type": "cooldown", "duration": "14:20", "from": 60, "to": 40,
+      "calls": [
+        { "at": 3, "text": "COOL DOWN", "detail": "Eight big-gear starts", "say": "Cool down. Eight big gear starts." },
+        { "at": "1:40", "text": "WHAT YOU BUILT", "detail": "Force from low cadence: a fast jump", "say": "Force from a low cadence makes a fast jump." },
+        { "at": "3:10", "text": "SPIN IT OUT", "detail": "Easy gear. Let your heart rate fall" },
+        { "at": "4:40", "text": "STRETCH", "detail": "Sit up tall, roll your shoulders" },
+        { "at": "6:10", "text": "DRINK", "detail": "Start refuelling now" },
+        { "at": "7:40", "text": "BREATHE OUT", "detail": "Long, slow breaths" },
+        { "at": "9:10", "text": "SPIN IT OUT", "detail": "Easy gear. Let your heart rate fall" },
+        { "at": "10:40", "text": "STRETCH", "detail": "Sit up tall, roll your shoulders" },
+        { "at": "12:10", "text": "DRINK", "detail": "Start refuelling now" },
+        { "toGo": "1:00", "text": "ALMOST DONE", "detail": "One minute. Easy spin" }
+      ]
+    }
+  ],
+  "finish": { "text": "WORKOUT COMPLETE", "detail": "Big Gear Starts · eight", "say": "Workout complete. Eight starts." }
+}

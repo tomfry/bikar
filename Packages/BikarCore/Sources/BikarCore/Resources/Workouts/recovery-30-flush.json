@@ -1,0 +1,89 @@
+{
+  "format": "bikar-workout",
+  "version": 1,
+  "id": "recovery-30-flush",
+  "name": "Flush",
+  "focus": "recovery",
+  "summary": "Easy riding with three 1 min high-cadence flushes",
+  "note": "Short and easy: high-cadence flushes move tired blood without loading the legs.",
+  "order": 39,
+  "steps": [
+    {
+      "type": "warmup", "duration": "5:00", "from": 45, "to": 58,
+      "calls": [
+        { "at": 3, "text": "WARM UP", "detail": "Short and easy. Three flushes", "say": "Warm up easy. Short and easy today." },
+        { "at": "1:30", "text": "SPIN THE LEGS", "detail": "Light gear, quick and easy" },
+        { "at": "3:00", "text": "LOOSEN UP", "detail": "Drop your shoulders, soft hands" },
+        { "at": "3:50", "text": "THE PLAN", "detail": "Easy riding, three high-cadence flushes", "say": "Easy riding, with three high-cadence flushes." }
+      ]
+    },
+    {
+      "type": "steady", "duration": "5:00", "power": 54, "label": "Easy",
+      "calls": [
+        { "at": 3, "text": "EASY", "detail": "54%. Barely any pressure", "say": "Easy now. Barely any pressure." },
+        { "at": "1:40", "text": "FIND A RHYTHM", "detail": "Smooth, even pedalling" },
+        { "at": "3:20", "text": "RELAX", "detail": "Loose hands, soft elbows" }
+      ]
+    },
+    {
+      "type": "set",
+      "steps": [
+        {
+          "type": "work", "duration": "1:00", "power": 58, "cue": "spin", "cadence": 110, "label": "Flush",
+          "calls": [
+            { "before": 15, "text": "FLUSH 1 OF 3", "detail": "1 min at 110 rpm. Feather-light", "say": "First flush in fifteen. A minute at fifty-eight percent." },
+            { "at": 0, "text": "SPIN IT UP!", "detail": "58% · 110 rpm", "say": "Spin it up!" },
+            { "at": 30, "text": "HOLD THE REVS", "detail": "Don't let it sag" },
+            { "toGo": 10, "text": "10 SECONDS", "detail": "Nearly there" }
+          ]
+        },
+        {
+          "type": "rest", "duration": "3:00", "power": 52,
+          "calls": [
+            { "at": 3, "text": "FLUSH 1 DONE", "detail": "Spin easy. Three minutes to recover", "say": "Flush one done. Spin easy." },
+            { "at": "1:18", "text": "SHAKE OUT", "detail": "Loose hands, relaxed shoulders" }
+          ]
+        },
+        {
+          "type": "work", "duration": "1:00", "power": 58, "cue": "spin", "cadence": 110, "label": "Flush",
+          "calls": [
+            { "before": 15, "text": "FLUSH 2 OF 3", "detail": "1 min at 58% · 110 rpm", "say": "Flush two in fifteen." },
+            { "at": 0, "text": "SPIN IT UP!", "detail": "58% · 110 rpm", "say": "Spin it up!" },
+            { "at": 30, "style": "info", "text": "STAY RELAXED", "detail": "Loose hips, still upper body" },
+            { "toGo": 10, "text": "10 SECONDS", "detail": "Nearly there" }
+          ]
+        },
+        {
+          "type": "rest", "duration": "3:00", "power": 52,
+          "calls": [
+            { "at": 3, "text": "ONE LEFT", "detail": "Recover well. The last is the big one", "say": "One left. Recover well." },
+            { "at": "1:18", "text": "STAY LOOSE", "detail": "Easy gear, quick legs" }
+          ]
+        },
+        {
+          "type": "work", "duration": "1:00", "power": 58, "cue": "spin", "cadence": 110, "label": "Flush",
+          "calls": [
+            { "before": 15, "text": "LAST FLUSH", "detail": "1 min at 58% · 110 rpm", "say": "Last one in fifteen. Make it count." },
+            { "at": 0, "text": "LAST ONE · SPIN IT UP!", "detail": "58% · 110 rpm", "say": "Last one! Make it count." },
+            { "at": 30, "text": "NEARLY THERE", "detail": "The last of the work", "say": "Dig in!" },
+            { "toGo": 10, "text": "10 SECONDS!", "detail": "Empty the tank", "say": "Ten seconds! Empty the tank!" }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "cooldown", "duration": "11:00", "from": 60, "to": 40,
+      "calls": [
+        { "at": 3, "text": "COOL DOWN", "detail": "Flushed out. Easy now", "say": "Cool down. Flushed out." },
+        { "at": "1:40", "text": "WHAT YOU BUILT", "detail": "Fresh legs for the next hard day", "say": "That's fresh legs for the next hard day." },
+        { "at": "3:10", "text": "SPIN IT OUT", "detail": "Easy gear. Let your heart rate fall" },
+        { "at": "4:40", "text": "STRETCH", "detail": "Sit up tall, roll your shoulders" },
+        { "at": "6:10", "text": "DRINK", "detail": "Start refuelling now" },
+        { "at": "7:40", "text": "BREATHE OUT", "detail": "Long, slow breaths" },
+        { "at": "9:10", "text": "SPIN IT OUT", "detail": "Easy gear. Let your heart rate fall" },
+        { "toGo": "1:00", "text": "ALMOST DONE", "detail": "One minute. Easy spin" }
+      ]
+    }
+  ],
+  "finish": { "text": "RIDE COMPLETE", "detail": "Flush · legs cleared", "say": "Ride complete. Legs cleared." }
+}

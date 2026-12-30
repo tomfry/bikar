@@ -1,0 +1,125 @@
+{
+  "format": "bikar-workout",
+  "version": 1,
+  "id": "endurance-60-z2",
+  "name": "Easy Engine",
+  "focus": "endurance",
+  "summary": "40 min in heart zone 2 with four cadence lifts",
+  "note": "Riding by heart rate keeps the easy days easy, however tired or fresh you are.",
+  "order": 41,
+  "steps": [
+    {
+      "type": "warmup", "duration": "8:00", "from": 45, "to": 72,
+      "calls": [
+        { "at": 3, "text": "WARM UP", "detail": "A steady hour by heart rate today", "say": "Warm up easy. A steady hour by heart rate today." },
+        { "at": "1:30", "text": "SPIN THE LEGS", "detail": "Light gear, quick and easy" },
+        { "at": "3:00", "text": "LOOSEN UP", "detail": "Drop your shoulders, soft hands" },
+        { "at": "4:30", "text": "BREATHE DEEP", "detail": "Long, slow breaths as it warms up" },
+        { "at": "6:00", "text": "DRINK", "detail": "A few sips before the work starts" },
+        { "at": "6:50", "text": "HEART ZONE 2", "detail": "The power moves to keep you in zone 2", "say": "Zone two next. The power moves to keep you there." }
+      ]
+    },
+    {
+      "type": "steady", "duration": "20:00", "power": 66, "heartZone": 2, "label": "Endurance",
+      "calls": [
+        { "at": 3, "text": "ZONE 2", "detail": "Heart zone 2 · easy and chatty", "say": "Zone two now. Easy and chatty." },
+        { "at": "1:40", "text": "HOW IT WORKS", "detail": "Heart too high? The power eases off" },
+        { "at": "3:20", "text": "NO STRAP?", "detail": "Then it rides at 66%: all-day pace" },
+        { "at": "5:00", "text": "DRINK", "detail": "Little and often" },
+        { "at": "6:40", "text": "WHY ZONE 2", "detail": "Easy hours build the aerobic engine" },
+        { "at": "8:20", "text": "FIND A RHYTHM", "detail": "Smooth, even pedalling" },
+        { "at": "10:00", "text": "RELAX", "detail": "Loose hands, soft elbows" },
+        { "at": "11:40", "text": "DRINK", "detail": "Little and often" },
+        { "at": "13:20", "text": "BREATHE", "detail": "Calm and steady. You could chat" },
+        { "at": "15:00", "text": "FORM CHECK", "detail": "Knees in line, smooth circles" },
+        { "at": "16:40", "text": "STAY SMOOTH", "detail": "Even pressure through every stroke" },
+        { "at": "18:20", "text": "EAT SOMETHING", "detail": "A bite every half hour on long rides" }
+      ]
+    },
+    {
+      "type": "set",
+      "steps": [
+        {
+          "type": "work", "duration": "0:30", "power": 75, "cadence": 100, "label": "Cadence lift",
+          "calls": [
+            { "before": 15, "text": "LIFT 1 OF 4", "detail": "30 s at 100 rpm. Light, quick", "say": "First lift in fifteen. Thirty seconds at seventy-five percent." },
+            { "at": 0, "text": "GO!", "detail": "75% · 100 rpm", "say": "Go!" },
+            { "at": 15, "style": "info", "text": "SMOOTH CIRCLES", "detail": "No bouncing in the saddle" }
+          ]
+        },
+        {
+          "type": "rest", "duration": "2:00", "power": 66, "label": "Endurance",
+          "calls": [
+            { "at": 3, "text": "BACK TO STEADY", "detail": "2 min of endurance until the next", "say": "Back to steady." },
+            { "at": "1:18", "text": "EAT SOMETHING", "detail": "A bite every half hour on long rides" }
+          ]
+        },
+        {
+          "type": "work", "duration": "0:30", "power": 75, "cadence": 100, "label": "Cadence lift",
+          "calls": [
+            { "before": 15, "text": "LIFT 2 OF 4", "detail": "30 s at 75% · 100 rpm", "say": "Lift two in fifteen." },
+            { "at": 0, "text": "GO!", "detail": "75% · 100 rpm", "say": "Go!" },
+            { "at": 15, "text": "HOLD THE REVS", "detail": "Don't let it sag" }
+          ]
+        },
+        {
+          "type": "rest", "duration": "2:00", "power": 66, "label": "Endurance",
+          "calls": [
+            { "at": 3, "text": "BACK TO STEADY", "detail": "2 min of endurance until the next", "say": "Back to steady." },
+            { "at": "1:18", "text": "CADENCE", "detail": "85 to 95 rpm. Light and quick" }
+          ]
+        },
+        {
+          "type": "work", "duration": "0:30", "power": 75, "cadence": 100, "label": "Cadence lift",
+          "calls": [
+            { "before": 15, "text": "LIFT 3 OF 4", "detail": "30 s at 75% · 100 rpm", "say": "Lift three in fifteen." },
+            { "at": 0, "text": "GO!", "detail": "75% · 100 rpm", "say": "Go!" },
+            { "at": 15, "style": "info", "text": "STAY RELAXED", "detail": "Loose hips, still upper body" }
+          ]
+        },
+        {
+          "type": "rest", "duration": "2:00", "power": 66, "label": "Endurance",
+          "calls": [
+            { "at": 3, "text": "BACK TO STEADY", "detail": "One lift left. 2 min until then", "say": "Back to steady." },
+            { "at": "1:18", "text": "FIND A RHYTHM", "detail": "Smooth, even pedalling" }
+          ]
+        },
+        {
+          "type": "work", "duration": "0:30", "power": 75, "cadence": 100, "label": "Cadence lift",
+          "calls": [
+            { "before": 15, "text": "LAST LIFT", "detail": "30 s at 75% · 100 rpm", "say": "Last one in fifteen. Make it count." },
+            { "at": 0, "text": "LAST ONE · GO!", "detail": "75% · 100 rpm", "say": "Last one! Make it count." },
+            { "at": 15, "text": "LAST ONE", "detail": "Make it your best" }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "steady", "duration": "14:00", "power": 66, "heartZone": 2, "label": "Endurance",
+      "calls": [
+        { "at": 3, "text": "BACK TO ZONE 2", "detail": "Heart zone 2 to the end", "say": "Back to zone two." },
+        { "at": "1:40", "text": "SHOULDERS DOWN", "detail": "Let the tension go" },
+        { "at": "3:20", "text": "CADENCE", "detail": "85 to 95 rpm. Light and quick" },
+        { "at": "5:00", "text": "SIT BACK", "detail": "Weight on the sit bones, not the hands" },
+        { "at": "6:40", "text": "FIND A RHYTHM", "detail": "Smooth, even pedalling" },
+        { "at": "8:20", "text": "RELAX", "detail": "Loose hands, soft elbows" },
+        { "at": "10:00", "text": "DRINK", "detail": "Little and often" },
+        { "at": "11:40", "text": "BREATHE", "detail": "Calm and steady. You could chat" },
+        { "at": "13:20", "text": "FORM CHECK", "detail": "Knees in line, smooth circles" }
+      ]
+    },
+    {
+      "type": "cooldown", "duration": "10:00", "from": 60, "to": 40,
+      "calls": [
+        { "at": 3, "text": "COOL DOWN", "detail": "An hour on the aerobic engine", "say": "Cool down. An hour on the aerobic engine." },
+        { "at": "1:40", "text": "WHAT YOU BUILT", "detail": "Easy by heart rate keeps easy days easy", "say": "Riding by heart rate keeps the easy days easy." },
+        { "at": "3:10", "text": "SPIN IT OUT", "detail": "Easy gear. Let your heart rate fall" },
+        { "at": "4:40", "text": "STRETCH", "detail": "Sit up tall, roll your shoulders" },
+        { "at": "6:10", "text": "DRINK", "detail": "Start refuelling now" },
+        { "at": "7:40", "text": "BREATHE OUT", "detail": "Long, slow breaths" },
+        { "toGo": "1:00", "text": "ALMOST DONE", "detail": "One minute. Easy spin" }
+      ]
+    }
+  ],
+  "finish": { "text": "RIDE COMPLETE", "detail": "Easy Engine · zone 2 hour", "say": "Ride complete. A zone two hour." }
+}

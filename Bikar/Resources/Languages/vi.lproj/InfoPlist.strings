@@ -1,0 +1,21 @@
+/*
+ Bikar: Vietnamese (Tiếng Việt).
+ Machine-translated on 2026-11-14 from the English (en.lproj). Native speakers are welcome to improve it:
+ change the text right of = (never the key on the left), keep every %@ and %lld, and send a pull request.
+ See Bikar/Resources/Languages/README.md.
+*/
+
+/* iOS asks this when Bikar first looks for a trainer or heart-rate monitor. ERG is a trainer mode: keep it as ERG. */
+"NSBluetoothAlwaysUsageDescription" = "Bikar kết nối với smart trainer và đai nhịp tim của bạn để đọc công suất, cadence và đặt lực cản ERG.";
+
+/* iOS asks this the first time Bikar saves a ride's screenshots to Photos. */
+"NSPhotoLibraryAddUsageDescription" = "Bikar thêm ba ảnh chụp màn hình của mỗi buổi đạp vào Ảnh, để bạn đăng kèm buổi đạp trên Strava.";
+
+/* iOS asks this the first time you ride with others on the same Wi-Fi. */
+"NSLocalNetworkUsageDescription" = "Đạp cùng nhau tìm các tay đua trên Wi-Fi của bạn để bạn đua với những người trong cùng phòng.";
+
+/* iOS asks this when you turn on saving rides to Apple Health. */
+"NSHealthUpdateUsageDescription" = "Bikar lưu mỗi buổi đạp vào Sức khỏe dưới dạng bài tập đạp xe trong nhà, kèm năng lượng, quãng đường, nhịp tim, công suất và cadence.";
+
+/* iOS asks this when you turn on Apple Health: what Bikar reads from it. */
+"NSHealthShareUsageDescription" = "Bikar đọc cân nặng của bạn để cập nhật hồ sơ, và đọc các bài tập để không bao giờ lưu một buổi đạp hai lần.";

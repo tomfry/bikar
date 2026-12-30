@@ -1,0 +1,20 @@
+/*
+ Bikar: English, the source every other language follows.
+ What iOS shows when Bikar asks to use Bluetooth, Photos and the local network (the keys are iOS's own: never change them).
+ Keep these in step with project.yml (the app's Info.plist). See Bikar/Resources/Languages/README.md.
+*/
+
+/* iOS asks this when Bikar first looks for a trainer or heart-rate monitor. ERG is a trainer mode: keep it as ERG. */
+"NSBluetoothAlwaysUsageDescription" = "Bikar connects to your smart trainer, heart-rate monitor, power meter and shifters to read power and cadence, set ERG resistance and change gears.";
+
+/* iOS asks this the first time Bikar saves a ride's screenshots to Photos. */
+"NSPhotoLibraryAddUsageDescription" = "Bikar adds three screenshots of each ride to your photos, so you can put them on the ride in Strava.";
+
+/* iOS asks this the first time you ride with others on the same Wi-Fi. */
+"NSLocalNetworkUsageDescription" = "Bikar finds riders on your Wi-Fi so you can race the people in the room, and trainers and shifters on your network.";
+
+/* iOS asks this when you turn on saving rides to Apple Health. */
+"NSHealthUpdateUsageDescription" = "Bikar saves each ride to Health as an indoor cycling workout, with its energy, distance, heart rate, power and cadence.";
+
+/* iOS asks this when you turn on Apple Health: what Bikar reads from it. */
+"NSHealthShareUsageDescription" = "Bikar reads your weight to keep your profile up to date, and your workouts so it never saves the same ride twice.";

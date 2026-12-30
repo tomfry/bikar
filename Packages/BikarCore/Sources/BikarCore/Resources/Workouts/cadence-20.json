@@ -1,0 +1,106 @@
+{
+  "format": "bikar-workout",
+  "version": 1,
+  "id": "cadence-20",
+  "name": "Quick Feet",
+  "focus": "cadence",
+  "summary": "5 × 1 min at 110 rpm, 1 min easy between",
+  "note": "A short drill session for smooth, quick pedalling.",
+  "order": 87,
+  "steps": [
+    {
+      "type": "warmup", "duration": "5:00", "from": 45, "to": 65,
+      "calls": [
+        { "at": 3, "text": "WARM UP", "detail": "Five quick-feet drills today", "say": "Warm up easy. Five quick feet drills today." },
+        { "at": "1:30", "text": "SPIN THE LEGS", "detail": "Light gear, quick and easy" },
+        { "at": "3:00", "text": "LOOSEN UP", "detail": "Drop your shoulders, soft hands" },
+        { "at": "3:50", "text": "THE PLAN", "detail": "1 min at 110 rpm, light. Five times", "say": "A minute at a hundred and ten rpm, five times." }
+      ]
+    },
+    {
+      "type": "set",
+      "steps": [
+        {
+          "type": "work", "duration": "1:00", "power": 70, "cue": "spin", "cadence": 110, "label": "Quick feet",
+          "calls": [
+            { "before": 15, "text": "DRILL 1 OF 5", "detail": "1 min at 110 rpm. Light pressure", "say": "First drill in fifteen. A minute at seventy percent." },
+            { "at": 0, "text": "SPIN IT UP!", "detail": "70% · 110 rpm", "say": "Spin it up!" },
+            { "at": 30, "style": "info", "text": "QUICK FEET", "detail": "Pull through the bottom" },
+            { "toGo": 10, "text": "10 SECONDS", "detail": "Nearly there" }
+          ]
+        },
+        {
+          "type": "rest", "duration": "1:00", "power": 55,
+          "calls": [
+            { "at": 3, "text": "DRILL 1 DONE", "detail": "Spin easy. A minute to recover", "say": "Drill one done. Spin easy." }
+          ]
+        },
+        {
+          "type": "work", "duration": "1:00", "power": 70, "cue": "spin", "cadence": 110, "label": "Quick feet",
+          "calls": [
+            { "before": 15, "text": "DRILL 2 OF 5", "detail": "1 min at 70% · 110 rpm", "say": "Drill two in fifteen." },
+            { "at": 0, "text": "SPIN IT UP!", "detail": "70% · 110 rpm", "say": "Spin it up!" },
+            { "at": 30, "text": "HOLD THE REVS", "detail": "Don't let it sag" },
+            { "toGo": 10, "text": "10 SECONDS", "detail": "Nearly there" }
+          ]
+        },
+        {
+          "type": "rest", "duration": "1:00", "power": 55,
+          "calls": [
+            { "at": 3, "text": "DRILL 2 DONE", "detail": "Spin easy. A minute to recover", "say": "Drill two done. Spin easy." }
+          ]
+        },
+        {
+          "type": "work", "duration": "1:00", "power": 70, "cue": "spin", "cadence": 110, "label": "Quick feet",
+          "calls": [
+            { "before": 15, "text": "DRILL 3 OF 5", "detail": "1 min at 70% · 110 rpm", "say": "Drill three in fifteen." },
+            { "at": 0, "text": "SPIN IT UP!", "detail": "70% · 110 rpm", "say": "Spin it up!" },
+            { "at": 30, "style": "info", "text": "QUICK FEET", "detail": "Pull through the bottom" },
+            { "toGo": 10, "text": "10 SECONDS", "detail": "Nearly there" }
+          ]
+        },
+        {
+          "type": "rest", "duration": "1:00", "power": 55,
+          "calls": [
+            { "at": 3, "text": "DRILL 3 DONE", "detail": "Spin easy. A minute to recover", "say": "Drill three done. Spin easy." }
+          ]
+        },
+        {
+          "type": "work", "duration": "1:00", "power": 70, "cue": "spin", "cadence": 110, "label": "Quick feet",
+          "calls": [
+            { "before": 15, "text": "DRILL 4 OF 5", "detail": "1 min at 70% · 110 rpm", "say": "Drill four in fifteen." },
+            { "at": 0, "text": "SPIN IT UP!", "detail": "70% · 110 rpm", "say": "Spin it up!" },
+            { "at": 30, "text": "HOLD THE REVS", "detail": "Don't let it sag" },
+            { "toGo": 10, "text": "10 SECONDS", "detail": "Nearly there" }
+          ]
+        },
+        {
+          "type": "rest", "duration": "1:00", "power": 55,
+          "calls": [
+            { "at": 3, "text": "ONE LEFT", "detail": "Recover well. The last is the big one", "say": "One left. Recover well." }
+          ]
+        },
+        {
+          "type": "work", "duration": "1:00", "power": 70, "cue": "spin", "cadence": 110, "label": "Quick feet",
+          "calls": [
+            { "before": 15, "text": "LAST DRILL", "detail": "1 min at 70% · 110 rpm", "say": "Last one in fifteen. Make it count." },
+            { "at": 0, "text": "LAST ONE · SPIN IT UP!", "detail": "70% · 110 rpm", "say": "Last one! Make it count." },
+            { "at": 30, "text": "NEARLY THERE", "detail": "The last of the work", "say": "Dig in!" },
+            { "toGo": 10, "text": "10 SECONDS!", "detail": "Empty the tank", "say": "Ten seconds! Empty the tank!" }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "cooldown", "duration": "6:00", "from": 60, "to": 40,
+      "calls": [
+        { "at": 3, "text": "COOL DOWN", "detail": "Five drills. Quick feet", "say": "Cool down. Five drills done." },
+        { "at": "1:40", "text": "WHAT YOU BUILT", "detail": "Quick feet are efficient feet", "say": "Quick feet are efficient feet." },
+        { "at": "3:10", "text": "SPIN IT OUT", "detail": "Easy gear. Let your heart rate fall" },
+        { "at": "4:40", "text": "STRETCH", "detail": "Sit up tall, roll your shoulders" },
+        { "toGo": "1:00", "text": "ALMOST DONE", "detail": "One minute. Easy spin" }
+      ]
+    }
+  ],
+  "finish": { "text": "WORKOUT COMPLETE", "detail": "Quick Feet · five drills", "say": "Workout complete. Quick feet." }
+}

@@ -1,0 +1,656 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>%@ %@ · %lld climbs</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%@ %@ · %#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>%lld podjazdy</string>
+			<key>many</key>
+			<string>%lld podjazdów</string>
+			<key>one</key>
+			<string>%lld podjazd</string>
+			<key>other</key>
+			<string>%lld podjazdu</string>
+		</dict>
+	</dict>
+	<key>%@ of %lld people</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%@ z %#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>%lld osób</string>
+			<key>many</key>
+			<string>%lld osób</string>
+			<key>one</key>
+			<string>%lld osoby</string>
+			<key>other</key>
+			<string>%lld osoby</string>
+		</dict>
+	</dict>
+	<key>%@ over the line · %lld points</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%@ na mecie · %#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>%lld punkty</string>
+			<key>many</key>
+			<string>%lld punktów</string>
+			<key>one</key>
+			<string>%lld punkt</string>
+			<key>other</key>
+			<string>%lld punktu</string>
+		</dict>
+	</dict>
+	<key>%@ · %lld laps</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%@ · %#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>%lld okrążenia</string>
+			<key>many</key>
+			<string>%lld okrążeń</string>
+			<key>one</key>
+			<string>%lld okrążenie</string>
+			<key>other</key>
+			<string>%lld okrążenia</string>
+		</dict>
+	</dict>
+	<key>%lld COURSES</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>%lld TRASY</string>
+			<key>many</key>
+			<string>%lld TRAS</string>
+			<key>one</key>
+			<string>%lld TRASA</string>
+			<key>other</key>
+			<string>%lld TRASY</string>
+		</dict>
+	</dict>
+	<key>%lld EFFORTS</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>%lld WYSIŁKI</string>
+			<key>many</key>
+			<string>%lld WYSIŁKÓW</string>
+			<key>one</key>
+			<string>%lld WYSIŁEK</string>
+			<key>other</key>
+			<string>%lld WYSIŁKU</string>
+		</dict>
+	</dict>
+	<key>%lld LAPS</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>%lld OKRĄŻENIA</string>
+			<key>many</key>
+			<string>%lld OKRĄŻEŃ</string>
+			<key>one</key>
+			<string>%lld OKRĄŻENIE</string>
+			<key>other</key>
+			<string>%lld OKRĄŻENIA</string>
+		</dict>
+	</dict>
+	<key>%lld MAPS</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>%lld MAPY</string>
+			<key>many</key>
+			<string>%lld MAP</string>
+			<key>one</key>
+			<string>%lld MAPA</string>
+			<key>other</key>
+			<string>%lld MAPY</string>
+		</dict>
+	</dict>
+	<key>%lld RIVALS</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>%lld RYWALI</string>
+			<key>many</key>
+			<string>%lld RYWALI</string>
+			<key>one</key>
+			<string>%lld RYWAL</string>
+			<key>other</key>
+			<string>%lld RYWALA</string>
+		</dict>
+	</dict>
+	<key>%lld ROUTE CHOICES</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>%lld WYBORY TRASY</string>
+			<key>many</key>
+			<string>%lld WYBORÓW TRASY</string>
+			<key>one</key>
+			<string>%lld WYBÓR TRASY</string>
+			<key>other</key>
+			<string>%lld WYBORU TRASY</string>
+		</dict>
+	</dict>
+	<key>%lld climbs · +%@ · %@</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@n@ · +%@ · %@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>%lld podjazdy</string>
+			<key>many</key>
+			<string>%lld podjazdów</string>
+			<key>one</key>
+			<string>%lld podjazd</string>
+			<key>other</key>
+			<string>%lld podjazdu</string>
+		</dict>
+	</dict>
+	<key>%lld laps of %@</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@n@ po %@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>%lld okrążenia</string>
+			<key>many</key>
+			<string>%lld okrążeń</string>
+			<key>one</key>
+			<string>%lld okrążenie</string>
+			<key>other</key>
+			<string>%lld okrążenia</string>
+		</dict>
+	</dict>
+	<key>%lld maps from bikar.app</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@n@ z bikar.app</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>%lld mapy</string>
+			<key>many</key>
+			<string>%lld map</string>
+			<key>one</key>
+			<string>%lld mapa</string>
+			<key>other</key>
+			<string>%lld mapy</string>
+		</dict>
+	</dict>
+	<key>%lld maps in the gallery</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@n@ w galerii</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>%lld mapy</string>
+			<key>many</key>
+			<string>%lld map</string>
+			<key>one</key>
+			<string>%lld mapa</string>
+			<key>other</key>
+			<string>%lld mapy</string>
+		</dict>
+	</dict>
+	<key>%lld maps, all loops</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@n@, same pętle</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>%lld mapy</string>
+			<key>many</key>
+			<string>%lld map</string>
+			<key>one</key>
+			<string>%lld mapa</string>
+			<key>other</key>
+			<string>%lld mapy</string>
+		</dict>
+	</dict>
+	<key>%lld relays on hand</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>%lld przekaźniki dostępne</string>
+			<key>many</key>
+			<string>%lld przekaźników dostępnych</string>
+			<key>one</key>
+			<string>%lld przekaźnik dostępny</string>
+			<key>other</key>
+			<string>%lld przekaźnika dostępnego</string>
+		</dict>
+	</dict>
+	<key>%lld riders</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>%lld kolarzy</string>
+			<key>many</key>
+			<string>%lld kolarzy</string>
+			<key>one</key>
+			<string>%lld kolarz</string>
+			<key>other</key>
+			<string>%lld kolarza</string>
+		</dict>
+	</dict>
+	<key>%lld riders left</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>Zostało %lld kolarzy</string>
+			<key>many</key>
+			<string>Zostało %lld kolarzy</string>
+			<key>one</key>
+			<string>Został %lld kolarz</string>
+			<key>other</key>
+			<string>Zostało %lld kolarza</string>
+		</dict>
+	</dict>
+	<key>%lld riders online</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>%lld kolarzy online</string>
+			<key>many</key>
+			<string>%lld kolarzy online</string>
+			<key>one</key>
+			<string>%lld kolarz online</string>
+			<key>other</key>
+			<string>%lld kolarza online</string>
+		</dict>
+	</dict>
+	<key>%lld riders online · %lld bots</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@n@ · %#@b@</string>
+		<key>b</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>%lld boty</string>
+			<key>many</key>
+			<string>%lld botów</string>
+			<key>one</key>
+			<string>%lld bot</string>
+			<key>other</key>
+			<string>%lld bota</string>
+		</dict>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>%lld kolarzy online</string>
+			<key>many</key>
+			<string>%lld kolarzy online</string>
+			<key>one</key>
+			<string>%lld kolarz online</string>
+			<key>other</key>
+			<string>%lld kolarza online</string>
+		</dict>
+	</dict>
+	<key>%lld stars</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>%lld gwiazdki</string>
+			<key>many</key>
+			<string>%lld gwiazdek</string>
+			<key>one</key>
+			<string>%lld gwiazdka</string>
+			<key>other</key>
+			<string>%lld gwiazdki</string>
+		</dict>
+	</dict>
+	<key>%lld tracks</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>%lld utwory</string>
+			<key>many</key>
+			<string>%lld utworów</string>
+			<key>one</key>
+			<string>%lld utwór</string>
+			<key>other</key>
+			<string>%lld utworu</string>
+		</dict>
+	</dict>
+	<key>+%lld category points</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>+%#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>%lld punkty kategorii</string>
+			<key>many</key>
+			<string>%lld punktów kategorii</string>
+			<key>one</key>
+			<string>%lld punkt kategorii</string>
+			<key>other</key>
+			<string>%lld punktu kategorii</string>
+		</dict>
+	</dict>
+	<key>Completed %lld times</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>Ukończono %lld razy</string>
+			<key>many</key>
+			<string>Ukończono %lld razy</string>
+			<key>one</key>
+			<string>Ukończono raz</string>
+			<key>other</key>
+			<string>Ukończono %lld razy</string>
+		</dict>
+	</dict>
+	<key>On this map: %lld people · %lld bots</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>Na tej mapie: %#@n@ · %#@b@</string>
+		<key>b</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>%lld boty</string>
+			<key>many</key>
+			<string>%lld botów</string>
+			<key>one</key>
+			<string>%lld bot</string>
+			<key>other</key>
+			<string>%lld bota</string>
+		</dict>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>%lld osoby</string>
+			<key>many</key>
+			<string>%lld osób</string>
+			<key>one</key>
+			<string>%lld osoba</string>
+			<key>other</key>
+			<string>%lld osoby</string>
+		</dict>
+	</dict>
+	<key>Rated %@ by %lld riders</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>Ocena %@ od %#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>%lld kolarzy</string>
+			<key>many</key>
+			<string>%lld kolarzy</string>
+			<key>one</key>
+			<string>%lld kolarza</string>
+			<key>other</key>
+			<string>%lld kolarza</string>
+		</dict>
+	</dict>
+	<key>Ridden by %lld riders</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>Przejechana przez %lld kolarzy</string>
+			<key>many</key>
+			<string>Przejechana przez %lld kolarzy</string>
+			<key>one</key>
+			<string>Przejechana przez %lld kolarza</string>
+			<key>other</key>
+			<string>Przejechana przez %lld kolarza</string>
+		</dict>
+	</dict>
+	<key>Warm up — you're in the Cat %@ pen. %lld others in your race. The other categories race on the same road.</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>Rozgrzej się — jesteś w sektorze kat. %@. %#@n@ Pozostałe kategorie ścigają się na tej samej drodze.</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>W Twoim wyścigu jest jeszcze %lld kolarzy.</string>
+			<key>many</key>
+			<string>W Twoim wyścigu jest jeszcze %lld kolarzy.</string>
+			<key>one</key>
+			<string>W Twoim wyścigu jest jeszcze %lld kolarz.</string>
+			<key>other</key>
+			<string>W Twoim wyścigu jest jeszcze %lld kolarza.</string>
+		</dict>
+	</dict>
+	<key>You did %lld minutes on the front.</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@n@ na czele.</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>%lld minuty</string>
+			<key>many</key>
+			<string>%lld minut</string>
+			<key>one</key>
+			<string>%lld minuta</string>
+			<key>other</key>
+			<string>%lld minuty</string>
+		</dict>
+	</dict>
+	<key>You race the strongest riders. %lld podium points in Cat A.</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>Ścigasz się z najsilniejszymi. %#@n@ w kat. A.</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>%lld punkty za podium</string>
+			<key>many</key>
+			<string>%lld punktów za podium</string>
+			<key>one</key>
+			<string>%lld punkt za podium</string>
+			<key>other</key>
+			<string>%lld punktu za podium</string>
+		</dict>
+	</dict>
+	<key>You've ridden it %lld times</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>Przejechana przez Ciebie %lld razy</string>
+			<key>many</key>
+			<string>Przejechana przez Ciebie %lld razy</string>
+			<key>one</key>
+			<string>Przejechana przez Ciebie raz</string>
+			<key>other</key>
+			<string>Przejechana przez Ciebie %lld razy</string>
+		</dict>
+	</dict>
+</dict>
+</plist>

@@ -1,0 +1,186 @@
+{
+  "format": "bikar-workout",
+  "version": 1,
+  "id": "ou-30-zigzag",
+  "name": "Zigzag",
+  "focus": "threshold",
+  "summary": "3 × 6 min over-unders: 1 min under, 1 min over",
+  "note": "A minute under threshold, a minute over, again and again: lift the pace, then clear the burn without easing off.",
+  "order": 107,
+  "steps": [
+    {
+      "type": "warmup", "duration": "3:00", "from": 45, "to": 72,
+      "calls": [
+        { "at": 3, "text": "WARM UP", "detail": "Three blocks of over-unders today", "say": "Warm up easy. Three blocks of over-unders today." },
+        { "at": "1:50", "text": "THE PLAN", "detail": "A minute at 92%, a minute at 106%", "say": "A minute just under threshold, then a minute just over. Six minutes a block, three blocks." }
+      ]
+    },
+    {
+      "type": "warmup", "duration": "0:20", "power": 95, "cue": "spin", "cadence": 100,
+      "calls": [
+        { "at": 0, "text": "OPENER", "detail": "20 s quick at 100 rpm", "say": "Opener. Quick feet." }
+      ]
+    },
+    { "type": "warmup", "duration": "0:40", "power": 60, "calls": [] },
+    {
+      "type": "set",
+      "steps": [
+        {
+          "type": "work", "duration": "1:00", "power": 92, "label": "Under",
+          "calls": [
+            { "before": 15, "text": "BLOCK 1 OF 3", "detail": "6 min: under and over, a minute each", "say": "First block in fifteen. Six minutes, a minute under, a minute over." },
+            { "at": 0, "text": "GO!", "detail": "92% for a minute", "say": "Go!" },
+            { "at": 30, "text": "HOLD THE LINE", "detail": "Legs burn but hold" }
+          ]
+        },
+        {
+          "type": "work", "duration": "1:00", "power": 106, "label": "Over",
+          "calls": [
+            { "at": 0, "text": "OVER!", "detail": "106% for a minute" },
+            { "at": 30, "text": "FOCUS", "detail": "One minute at a time" }
+          ]
+        },
+        {
+          "type": "work", "duration": "1:00", "power": 92, "label": "Under",
+          "calls": [
+            { "at": 0, "text": "UNDER", "detail": "92% for a minute" },
+            { "at": 30, "text": "EVEN PACE", "detail": "No surges. Same watts all the way" }
+          ]
+        },
+        {
+          "type": "work", "duration": "1:00", "power": 106, "label": "Over",
+          "calls": [
+            { "at": 0, "text": "OVER!", "detail": "106% for a minute" },
+            { "at": 30, "text": "HOLD THE LINE", "detail": "Legs burn but hold" }
+          ]
+        },
+        {
+          "type": "work", "duration": "1:00", "power": 92, "label": "Under",
+          "calls": [
+            { "at": 0, "text": "UNDER", "detail": "92% for a minute" },
+            { "at": 30, "text": "FOCUS", "detail": "One minute at a time" }
+          ]
+        },
+        {
+          "type": "work", "duration": "1:00", "power": 106, "label": "Over",
+          "calls": [
+            { "at": 0, "text": "OVER!", "detail": "106% for a minute" },
+            { "at": 30, "text": "EVEN PACE", "detail": "No surges. Same watts all the way" },
+            { "toGo": 10, "text": "10 SECONDS", "detail": "Nearly there" }
+          ]
+        },
+        {
+          "type": "rest", "duration": "2:30", "power": 50,
+          "calls": [
+            { "at": 3, "text": "BLOCK 1 DONE", "detail": "Spin easy. Two minutes thirty to recover", "say": "Block one done. Spin easy." },
+            { "at": "1:18", "text": "SPIN EASY", "detail": "Let the legs refill" }
+          ]
+        },
+        {
+          "type": "work", "duration": "1:00", "power": 92, "label": "Under",
+          "calls": [
+            { "before": 15, "text": "BLOCK 2 OF 3", "detail": "1 min at 92%", "say": "Block two in fifteen." },
+            { "at": 0, "text": "GO!", "detail": "92% for a minute", "say": "Go!" },
+            { "at": 30, "style": "info", "text": "STAY TALL", "detail": "Chest open, breathe from the belly" }
+          ]
+        },
+        {
+          "type": "work", "duration": "1:00", "power": 106, "label": "Over",
+          "calls": [
+            { "at": 0, "text": "OVER!", "detail": "106% for a minute" },
+            { "at": 30, "style": "info", "text": "RELAX YOUR GRIP", "detail": "Power from the legs, not the arms" }
+          ]
+        },
+        {
+          "type": "work", "duration": "1:00", "power": 92, "label": "Under",
+          "calls": [
+            { "at": 0, "text": "UNDER", "detail": "92% for a minute" },
+            { "at": 30, "style": "info", "text": "FIND THE RHYTHM", "detail": "Deep, steady breathing" }
+          ]
+        },
+        {
+          "type": "work", "duration": "1:00", "power": 106, "label": "Over",
+          "calls": [
+            { "at": 0, "text": "OVER!", "detail": "106% for a minute" },
+            { "at": 30, "style": "info", "text": "STAY TALL", "detail": "Chest open, breathe from the belly" }
+          ]
+        },
+        {
+          "type": "work", "duration": "1:00", "power": 92, "label": "Under",
+          "calls": [
+            { "at": 0, "text": "UNDER", "detail": "92% for a minute" },
+            { "at": 30, "style": "info", "text": "RELAX YOUR GRIP", "detail": "Power from the legs, not the arms" }
+          ]
+        },
+        {
+          "type": "work", "duration": "1:00", "power": 106, "label": "Over",
+          "calls": [
+            { "at": 0, "text": "OVER!", "detail": "106% for a minute" },
+            { "at": 30, "style": "info", "text": "FIND THE RHYTHM", "detail": "Deep, steady breathing" },
+            { "toGo": 10, "text": "10 SECONDS", "detail": "Nearly there" }
+          ]
+        },
+        {
+          "type": "rest", "duration": "2:30", "power": 50,
+          "calls": [
+            { "at": 3, "text": "ONE LEFT", "detail": "Recover well. The last is the big one", "say": "One left. Recover well." },
+            { "at": "1:18", "text": "DRINK", "detail": "Sip while it's easy" }
+          ]
+        },
+        {
+          "type": "work", "duration": "1:00", "power": 92, "label": "Under",
+          "calls": [
+            { "before": 15, "text": "BLOCK 3 OF 3", "detail": "1 min at 92%", "say": "Block three in fifteen." },
+            { "at": 0, "text": "GO!", "detail": "92% for a minute", "say": "Go!" },
+            { "at": 30, "text": "FOCUS", "detail": "One minute at a time" }
+          ]
+        },
+        {
+          "type": "work", "duration": "1:00", "power": 106, "label": "Over",
+          "calls": [
+            { "at": 0, "text": "OVER!", "detail": "106% for a minute" },
+            { "at": 30, "text": "EVEN PACE", "detail": "No surges. Same watts all the way" }
+          ]
+        },
+        {
+          "type": "work", "duration": "1:00", "power": 92, "label": "Under",
+          "calls": [
+            { "at": 0, "text": "UNDER", "detail": "92% for a minute" },
+            { "at": 30, "text": "HOLD THE LINE", "detail": "Legs burn but hold" }
+          ]
+        },
+        {
+          "type": "work", "duration": "1:00", "power": 106, "label": "Over",
+          "calls": [
+            { "at": 0, "text": "OVER!", "detail": "106% for a minute" },
+            { "at": 30, "text": "FOCUS", "detail": "One minute at a time" }
+          ]
+        },
+        {
+          "type": "work", "duration": "1:00", "power": 92, "label": "Under",
+          "calls": [
+            { "at": 0, "text": "UNDER", "detail": "92% for a minute" },
+            { "at": 30, "text": "EVEN PACE", "detail": "No surges. Same watts all the way" }
+          ]
+        },
+        {
+          "type": "work", "duration": "1:00", "power": 106, "label": "Over",
+          "calls": [
+            { "at": 0, "text": "LAST ONE · OVER!", "detail": "106% for a minute", "say": "Last one! Make it count." },
+            { "at": 30, "text": "STAY ON IT", "detail": "Don't let the power drift", "say": "Dig in!" },
+            { "toGo": 10, "text": "10 SECONDS!", "detail": "Empty the tank", "say": "Ten seconds! Empty the tank!" }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "cooldown", "duration": "3:00", "from": 60, "to": 40,
+      "calls": [
+        { "at": 3, "text": "COOL DOWN", "detail": "18 minutes of zigzags. Sharp work", "say": "Cool down. Eighteen minutes of zigzags." },
+        { "at": "1:40", "text": "WHAT YOU BUILT", "detail": "Clearing the burn as you work: race fitness", "say": "Clearing the burn while you keep working is race fitness." },
+        { "toGo": "1:00", "text": "ALMOST DONE", "detail": "One minute. Easy spin" }
+      ]
+    }
+  ],
+  "finish": { "text": "WORKOUT COMPLETE", "detail": "Zigzag · three blocks", "say": "Workout complete. Three blocks of zigzags." }
+}

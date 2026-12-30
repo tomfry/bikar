@@ -1,0 +1,21 @@
+/*
+ Bikar: Russian (Русский).
+ Machine-translated on 2026-11-14 from the English (en.lproj). Native speakers are welcome to improve it:
+ change the text right of = (never the key on the left), keep every %@ and %lld, and send a pull request.
+ See Bikar/Resources/Languages/README.md.
+*/
+
+/* iOS asks this when Bikar first looks for a trainer or heart-rate monitor. ERG is a trainer mode: keep it as ERG. */
+"NSBluetoothAlwaysUsageDescription" = "Bikar подключается к вашему смарт-станку и пульсометру, чтобы считывать мощность и каденс и задавать сопротивление в режиме ERG.";
+
+/* iOS asks this the first time Bikar saves a ride's screenshots to Photos. */
+"NSPhotoLibraryAddUsageDescription" = "Bikar добавляет три скриншота каждого заезда в ваши фото, чтобы вы могли прикрепить их к заезду в Strava.";
+
+/* iOS asks this the first time you ride with others on the same Wi-Fi. */
+"NSLocalNetworkUsageDescription" = "«Езда с другими» находит гонщиков в вашей сети Wi-Fi, чтобы вы могли гоняться с теми, кто рядом.";
+
+/* iOS asks this when you turn on saving rides to Apple Health. */
+"NSHealthUpdateUsageDescription" = "Bikar сохраняет каждый заезд в «Здоровье» как тренировку на велостанке — с энергией, дистанцией, пульсом, мощностью и каденсом.";
+
+/* iOS asks this when you turn on Apple Health: what Bikar reads from it. */
+"NSHealthShareUsageDescription" = "Bikar считывает ваш вес, чтобы профиль был актуален, и ваши тренировки, чтобы никогда не сохранить один заезд дважды.";

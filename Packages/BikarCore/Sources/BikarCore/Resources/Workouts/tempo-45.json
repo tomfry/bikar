@@ -1,0 +1,91 @@
+{
+  "format": "bikar-workout",
+  "version": 1,
+  "id": "tempo-45",
+  "name": "The Metronome",
+  "focus": "tempo",
+  "summary": "3 × 9 min tempo, steady and strong",
+  "note": "Three tempo blocks: steady strength for long rides.",
+  "order": 10,
+  "steps": [
+    {
+      "type": "warmup", "duration": "8:00", "from": 45, "to": 72,
+      "calls": [
+        { "at": 3, "text": "WARM UP", "detail": "Three 9-minute tempo blocks today", "say": "Warm up easy. Three nine-minute tempo blocks today." },
+        { "at": "1:30", "text": "SPIN THE LEGS", "detail": "Light gear. Easy pressure" },
+        { "at": "3:00", "text": "LOOSEN UP", "detail": "Drop your shoulders. Soft hands" },
+        { "at": "4:30", "text": "FIND 90 RPM", "detail": "Tempo runs at 90 rpm. Try it now", "say": "Tempo is ridden at ninety rpm. Find it now, while it's easy." },
+        { "at": "6:00", "text": "TEMPO", "detail": "Steady and firm: a few words at a time" }
+      ]
+    },
+    {
+      "type": "set",
+      "steps": [
+        {
+          "type": "work", "duration": "9:00", "power": 83, "cadence": 90, "label": "Tempo",
+          "calls": [
+            { "before": 15, "text": "BLOCK 1 OF 3", "detail": "9 min at 83%, 90 rpm. Like a metronome", "say": "First tempo block in fifteen. Nine minutes at ninety rpm. Like a metronome." },
+            { "at": 0, "text": "GO!", "detail": "83% · 90 rpm. Smooth and even", "say": "Go. Ninety rpm, smooth and even." },
+            { "at": "1:15", "style": "info", "text": "90 RPM", "detail": "Tick, tick, tick. Every stroke the same", "say": "Ninety rpm. Every stroke the same." },
+            { "at": "2:45", "style": "info", "text": "BREATHE", "detail": "Steady breathing. A few words at a time" },
+            { "at": "4:30", "text": "HALFWAY", "detail": "4½ min done. Same rhythm", "say": "Halfway. Same rhythm." },
+            { "at": "6:00", "style": "info", "text": "RELAX UP TOP", "detail": "Loose shoulders, still hips" },
+            { "at": "7:30", "style": "info", "text": "HOLD THE BEAT", "detail": "Don't let the cadence drift down", "say": "Hold the beat. Don't let the cadence drift." },
+            { "toGo": 30, "text": "30 SECONDS", "detail": "Smooth to the end" }
+          ]
+        },
+        {
+          "type": "rest", "duration": "2:00", "power": 60,
+          "calls": [
+            { "at": 3, "text": "BLOCK 1 DONE", "detail": "Two minutes easy. Keep spinning", "say": "Block done. Two minutes easy." },
+            { "at": 55, "text": "DRINK", "detail": "Sip, breathe, loosen your grip" }
+          ]
+        },
+        {
+          "type": "work", "duration": "9:00", "power": 83, "cadence": 90, "label": "Tempo",
+          "calls": [
+            { "before": 15, "text": "BLOCK 2 OF 3", "detail": "Same rhythm. Lock it in", "say": "Block 2 in fifteen. Same rhythm." },
+            { "at": 0, "text": "GO!", "detail": "Block 2 · 90 rpm", "say": "Go. Ninety rpm." },
+            { "at": "1:15", "style": "info", "text": "LOCK IT IN", "detail": "90 rpm and 83%. Nothing changes" },
+            { "at": "2:45", "style": "info", "text": "DRINK", "detail": "Sip while you ride. Tempo is long work" },
+            { "at": "4:30", "text": "HALFWAY", "detail": "Half of today's tempo is done", "say": "Halfway. Half of today's tempo is done." },
+            { "at": "6:00", "style": "info", "text": "FORM CHECK", "detail": "Knees tracking straight, ankles loose" },
+            { "at": "7:30", "style": "info", "text": "STAY STEADY", "detail": "Strong, not hard. Hold the beat" },
+            { "toGo": 30, "text": "30 SECONDS", "detail": "Hold the rhythm to the end" }
+          ]
+        },
+        {
+          "type": "rest", "duration": "2:00", "power": 60,
+          "calls": [
+            { "at": 3, "text": "TWO DOWN", "detail": "One to go. Spin easy", "say": "Two down, one to go." },
+            { "at": 55, "text": "SHAKE OUT", "detail": "Loosen your hands and shoulders" }
+          ]
+        },
+        {
+          "type": "work", "duration": "9:00", "power": 83, "cadence": 90, "label": "Tempo",
+          "calls": [
+            { "before": 15, "text": "LAST BLOCK", "detail": "9 more minutes. Steady and strong", "say": "Last block in fifteen. Steady and strong." },
+            { "at": 0, "text": "LAST ONE · GO!", "detail": "Steady and strong to the end", "say": "Last one. Steady and strong. Go!" },
+            { "at": "1:15", "style": "info", "text": "LAST BLOCK", "detail": "Find the rhythm again. 90 rpm" },
+            { "at": "2:45", "style": "info", "text": "STEADY", "detail": "Strength comes from holding it, not forcing it" },
+            { "at": "4:30", "text": "HALFWAY", "detail": "4½ minutes left of the work", "say": "Halfway. Four and a half minutes left of the work." },
+            { "at": "6:00", "text": "STAY STRONG", "detail": "Firm pressure. Don't drift" },
+            { "at": "7:30", "text": "BRING IT HOME", "detail": "90 seconds. Lift your focus", "say": "Bring it home. Ninety seconds." },
+            { "toGo": 30, "text": "30 SECONDS!", "detail": "Last 30. Hold the beat", "say": "Thirty seconds! Hold the beat!" },
+            { "toGo": 10, "text": "10 SECONDS!", "detail": "Strong to the line", "say": "Ten seconds!" }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "cooldown", "duration": "6:00", "from": 60, "to": 40,
+      "calls": [
+        { "at": 3, "text": "WORK DONE", "detail": "27 minutes of tempo. Rock steady", "say": "That's the work done. Twenty-seven minutes of tempo." },
+        { "at": "1:30", "text": "SPIN IT OUT", "detail": "Easy gear, let the cadence fall" },
+        { "at": "3:00", "text": "WHAT YOU BUILT", "detail": "Strength to hold a firm pace for hours", "say": "Tempo builds the strength to hold a firm pace for hours." },
+        { "toGo": "1:00", "text": "ALMOST DONE", "detail": "One minute. Breathe out" }
+      ]
+    }
+  ],
+  "finish": { "text": "WORKOUT COMPLETE", "detail": "The Metronome · 3 × 9 tempo", "say": "Workout complete. Rock steady." }
+}

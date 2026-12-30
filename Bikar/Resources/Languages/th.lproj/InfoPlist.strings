@@ -1,0 +1,21 @@
+/*
+ Bikar: Thai (ไทย).
+ Machine-translated on 2026-11-14 from the English (en.lproj). Native speakers are welcome to improve it:
+ change the text right of = (never the key on the left), keep every %@ and %lld, and send a pull request.
+ See Bikar/Resources/Languages/README.md.
+*/
+
+/* iOS asks this when Bikar first looks for a trainer or heart-rate monitor. ERG is a trainer mode: keep it as ERG. */
+"NSBluetoothAlwaysUsageDescription" = "Bikar เชื่อมต่อกับสมาร์ทเทรนเนอร์และสายวัดชีพจรของคุณ เพื่ออ่านพาวเวอร์และรอบขา และตั้งค่าแรงต้าน ERG";
+
+/* iOS asks this the first time Bikar saves a ride's screenshots to Photos. */
+"NSPhotoLibraryAddUsageDescription" = "Bikar เพิ่มภาพหน้าจอ 3 ภาพของการปั่นแต่ละครั้งลงในรูปภาพ เพื่อให้คุณใส่ไว้ในกิจกรรมบน Strava ได้";
+
+/* iOS asks this the first time you ride with others on the same Wi-Fi. */
+"NSLocalNetworkUsageDescription" = "ปั่นกับคนอื่นจะค้นหานักปั่นบน Wi-Fi ของคุณ เพื่อให้คุณแข่งกับคนที่อยู่ในห้องเดียวกันได้";
+
+/* iOS asks this when you turn on saving rides to Apple Health. */
+"NSHealthUpdateUsageDescription" = "Bikar บันทึกการปั่นแต่ละครั้งลงในแอปสุขภาพเป็นการออกกำลังกายปั่นจักรยานในร่ม พร้อมพลังงาน ระยะทาง อัตราการเต้นหัวใจ พาวเวอร์ และรอบขา";
+
+/* iOS asks this when you turn on Apple Health: what Bikar reads from it. */
+"NSHealthShareUsageDescription" = "Bikar อ่านน้ำหนักของคุณเพื่ออัปเดตโปรไฟล์ให้เป็นปัจจุบัน และอ่านการออกกำลังกายเพื่อไม่ให้บันทึกการปั่นเดียวกันซ้ำสองครั้ง";

@@ -1,0 +1,204 @@
+{
+  "format": "bikar-workout",
+  "version": 1,
+  "id": "race-60",
+  "name": "Race Day",
+  "focus": "mixed",
+  "summary": "A race in an hour: attacks, a chase, three climbs and a sprint",
+  "note": "An hour that rides like a race: attacks, chases, climbs and a sprint.",
+  "order": 17,
+  "steps": [
+    {
+      "type": "warmup", "duration": "8:00", "from": 45, "to": 72,
+      "calls": [
+        { "at": 3, "text": "RACE DAY", "detail": "Attacks, a chase, three climbs, a sprint", "say": "It's race day. Attacks, a chase, three climbs and a sprint. Warm up easy." },
+        { "at": "1:30", "text": "SPIN THE LEGS", "detail": "Easy gear. Get the blood moving" },
+        { "at": "3:00", "text": "LOOSEN UP", "detail": "Shoulders down, soft hands" },
+        { "at": "4:30", "text": "BREATHE", "detail": "Calm before the start. Long breaths" },
+        { "at": "6:20", "text": "RACE PLAN", "detail": "Sit in when it's easy, commit when it's hard", "say": "The race plan: sit in when it's easy, commit when it's hard." }
+      ]
+    },
+    {
+      "type": "warmup", "duration": "0:20", "power": 95, "cue": "spin", "cadence": 100,
+      "calls": [
+        { "at": 0, "text": "OPENER", "detail": "20 s at 100 rpm. Wake the legs up", "say": "Opener. Wake the legs up." }
+      ]
+    },
+    { "type": "warmup", "duration": "0:40", "power": 60, "calls": [] },
+    {
+      "type": "warmup", "duration": "0:20", "power": 95, "cue": "spin", "cadence": 100,
+      "calls": [
+        { "at": 0, "text": "LAST OPENER", "detail": "100 rpm, sharp. The flag's about to drop", "say": "Last opener. The flag's about to drop." }
+      ]
+    },
+    { "type": "warmup", "duration": "0:40", "power": 60, "calls": [] },
+    {
+      "type": "steady", "duration": "6:00", "power": 85, "label": "Into the race",
+      "calls": [
+        { "at": 0, "text": "THE RACE IS ON", "detail": "85%: a fast bunch. Stay with it", "say": "The race is on! Fast bunch, stay with it." },
+        { "at": "1:40", "text": "STAY SHELTERED", "detail": "Ride smooth and save your matches" },
+        { "at": "3:20", "text": "STAY ALERT", "detail": "Attacks are coming. Be ready" },
+        { "at": "4:50", "text": "ATTACKS NEXT", "detail": "Four 30 s attacks. Go with every one", "say": "Attacks are coming. Go with every one." }
+      ]
+    },
+    {
+      "type": "set",
+      "steps": [
+        {
+          "type": "work", "duration": "0:30", "power": 150, "cue": "sprint", "label": "Attack", "free": true,
+          "calls": [
+            { "before": 15, "text": "ATTACK COMING", "detail": "30 s all out. Go with the move", "say": "Attack coming! Go with the move." },
+            { "at": 0, "text": "GO WITH IT!", "detail": "30 s all out", "say": "Go with it!" },
+            { "at": 15, "text": "HOLD THE WHEEL", "detail": "15 more seconds" }
+          ]
+        },
+        {
+          "type": "rest", "duration": "1:30", "power": 65,
+          "calls": [
+            { "at": 3, "text": "CAUGHT", "detail": "Sit back in. Recover in the bunch", "say": "Caught. Sit back in." },
+            { "at": 45, "style": "info", "text": "DRINK", "detail": "Quick sip while it's calm" }
+          ]
+        },
+        {
+          "type": "work", "duration": "0:30", "power": 150, "cue": "sprint", "label": "Attack", "free": true,
+          "calls": [
+            { "before": 15, "text": "ANOTHER ATTACK", "detail": "They're trying again. Follow", "say": "Another attack coming." },
+            { "at": 0, "text": "GO!", "detail": "Close the gap. 30 s hard", "say": "Go! Close the gap!" },
+            { "at": 15, "text": "STAY ON IT", "detail": "Don't let the gap open" }
+          ]
+        },
+        {
+          "type": "rest", "duration": "1:30", "power": 65,
+          "calls": [
+            { "at": 3, "text": "BACK TOGETHER", "detail": "Breathe and recover. More coming", "say": "Back together. Recover." },
+            { "at": 45, "style": "info", "text": "STAY CALM", "detail": "Recover fast. Racing is repeats" }
+          ]
+        },
+        {
+          "type": "work", "duration": "0:30", "power": 150, "cue": "sprint", "label": "Attack", "free": true,
+          "calls": [
+            { "before": 15, "text": "COUNTER-ATTACK", "detail": "Third move. Close it down", "say": "Counter-attack coming. Close it down." },
+            { "at": 0, "text": "GO!", "detail": "Don't let them go", "say": "Go! Don't let them go!" },
+            { "at": 15, "text": "CLOSE IT", "detail": "15 seconds. Dig in" }
+          ]
+        },
+        {
+          "type": "rest", "duration": "1:30", "power": 65,
+          "calls": [
+            { "at": 3, "text": "COVERED", "detail": "Sit in. One more move to come", "say": "Covered. Sit in." },
+            { "at": 45, "style": "info", "text": "STAY ALERT", "detail": "This next one sticks" }
+          ]
+        },
+        {
+          "type": "work", "duration": "0:30", "power": 150, "cue": "sprint", "label": "Attack", "free": true,
+          "calls": [
+            { "before": 15, "text": "THE BIG MOVE", "detail": "This one goes clear. The chase follows", "say": "The big move's coming. This one goes clear." },
+            { "at": 0, "text": "GO NOW!", "detail": "Last attack. Then chase the break", "say": "Go now! Then straight into the chase!" },
+            { "at": 15, "text": "15 MORE", "detail": "Then the chase starts. No rest", "say": "Fifteen more, then the chase. No rest." }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "work", "duration": "8:00", "power": 92, "label": "Chase the break",
+      "calls": [
+        { "at": 0, "text": "CHASE THE BREAK!", "detail": "8 min at 92%. Bring them back", "say": "Chase the break! Eight minutes. Bring them back." },
+        { "at": "1:00", "style": "info", "text": "SETTLE", "detail": "Find a hard rhythm you can hold" },
+        { "at": "2:30", "style": "info", "text": "TAKE YOUR TURN", "detail": "Smooth pressure. No spikes" },
+        { "at": "4:00", "text": "HALFWAY", "detail": "The gap's coming down. Keep going", "say": "Halfway. The gap's coming down." },
+        { "at": "5:30", "text": "THEY'RE IN SIGHT", "detail": "Hold it. Don't ease up now", "say": "They're in sight. Don't ease up now." },
+        { "at": "6:45", "text": "NEARLY THERE", "detail": "Bridge across. Last 75 seconds" },
+        { "toGo": 30, "text": "30 SECONDS", "detail": "Close it down!", "say": "Thirty seconds! Close it down!" },
+        { "toGo": 10, "text": "10 SECONDS", "detail": "Catch them!" }
+      ]
+    },
+    {
+      "type": "rest", "duration": "3:00", "power": 55,
+      "calls": [
+        { "at": 3, "text": "CAUGHT THEM", "detail": "The break's back. Recover now", "say": "Caught them! Recover now." },
+        { "at": "1:00", "text": "DRINK", "detail": "Eat and drink: the climbs are next" },
+        { "at": "2:00", "style": "info", "text": "CLIMBS NEXT", "detail": "Three 3-min climbs at 80 rpm", "say": "Climbs next. Three of them, three minutes each." }
+      ]
+    },
+    {
+      "type": "set",
+      "steps": [
+        {
+          "type": "work", "duration": "3:00", "power": 105, "cue": "climb", "cadence": 80, "label": "Climb",
+          "calls": [
+            { "before": 15, "text": "FIRST CLIMB", "detail": "3 min at 105%, 80 rpm. Seated", "say": "First climb in fifteen. Three minutes, seated." },
+            { "at": 0, "text": "CLIMB!", "detail": "105% · 80 rpm · seated", "say": "Climb!" },
+            { "at": "1:00", "style": "info", "text": "80 RPM", "detail": "Seated, steady pressure" },
+            { "at": "2:00", "text": "HOLD IT", "detail": "One minute to the top" },
+            { "toGo": 30, "text": "30 SECONDS", "detail": "Crest the top" },
+            { "toGo": 10, "text": "10 SECONDS", "detail": "Over the top" }
+          ]
+        },
+        {
+          "type": "rest", "duration": "2:00", "power": 60,
+          "calls": [
+            { "at": 3, "text": "OVER THE TOP", "detail": "Recover on the descent", "say": "Over the top. Recover." },
+            { "at": "1:00", "style": "info", "text": "DRINK", "detail": "Sip on the way down" }
+          ]
+        },
+        {
+          "type": "work", "duration": "3:00", "power": 105, "cue": "climb", "cadence": 80, "label": "Climb",
+          "calls": [
+            { "before": 15, "text": "SECOND CLIMB", "detail": "The bunch is thinning. Stay in it", "say": "Second climb in fifteen. Stay in the group." },
+            { "at": 0, "text": "CLIMB!", "detail": "80 rpm, steady. Not into the red", "say": "Climb! Steady." },
+            { "at": "1:00", "style": "info", "text": "STAY IN THE GROUP", "detail": "Hold the wheel. Breathe deep" },
+            { "at": "2:00", "text": "HANG ON", "detail": "One minute. Don't get dropped", "say": "Hang on. One minute." },
+            { "toGo": 30, "text": "30 SECONDS", "detail": "Crest the top" },
+            { "toGo": 10, "text": "10 SECONDS", "detail": "Over the top" }
+          ]
+        },
+        {
+          "type": "rest", "duration": "2:00", "power": 60,
+          "calls": [
+            { "at": 3, "text": "TWO DOWN", "detail": "Sit in. One climb left", "say": "Two down. One climb left." },
+            { "at": "1:00", "style": "info", "text": "BREATHE", "detail": "Get your breath back. Last climb" }
+          ]
+        },
+        {
+          "type": "work", "duration": "3:00", "power": 105, "cue": "climb", "cadence": 80, "label": "Climb",
+          "calls": [
+            { "before": 15, "text": "LAST CLIMB", "detail": "Over the top and the sprint's next", "say": "Last climb in fifteen." },
+            { "at": 0, "text": "LAST CLIMB · GO!", "detail": "80 rpm. Over the top with the leaders", "say": "Last climb! Over the top with the leaders!" },
+            { "at": "1:00", "text": "DIG IN", "detail": "Hang on to the front group", "say": "Dig in. Hang on to the front." },
+            { "at": "2:00", "text": "LAST MINUTE", "detail": "Of climbing. Everything you have", "say": "Last minute of climbing!" },
+            { "toGo": 30, "text": "30 SECONDS", "detail": "Crest the top" },
+            { "toGo": 10, "text": "10 SECONDS!", "detail": "Over the top with them!" }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "steady", "duration": "7:00", "power": 70, "label": "Sit in",
+      "calls": [
+        { "at": 3, "style": "relax", "text": "SIT IN", "detail": "Climbs done. Hide in the bunch for 7 min", "say": "Climbs done. Sit in the bunch and save it for the sprint." },
+        { "at": "1:40", "text": "SAVE IT", "detail": "Smallest effort possible. Stay sheltered" },
+        { "at": "3:20", "text": "DRINK", "detail": "Last drink before the finish" },
+        { "at": "5:00", "text": "STAY CALM", "detail": "Breathe. The sprint is coming" }
+      ]
+    },
+    {
+      "type": "work", "duration": "1:00", "power": 130, "cue": "sprint", "label": "Final sprint",
+      "calls": [
+        { "before": 15, "text": "FINAL SPRINT", "detail": "One minute to the line. Get ready", "say": "Final sprint in fifteen! Get ready!" },
+        { "at": 0, "text": "FINAL SPRINT · GO!", "detail": "One minute. Everything to the line", "say": "Sprint for the line! Everything!" },
+        { "at": 30, "text": "30 TO THE LINE!", "detail": "Hold it. Don't sit up", "say": "Thirty to the line! Don't sit up!" },
+        { "toGo": 10, "text": "10 SECONDS!", "detail": "Throw the bike at the line!", "say": "Ten seconds! Throw the bike!" }
+      ]
+    },
+    {
+      "type": "cooldown", "duration": "5:30", "from": 60, "to": 40,
+      "calls": [
+        { "at": 3, "text": "WHAT A RACE", "detail": "Attacks, chase, climbs and a sprint", "say": "What a race! Attacks, a chase, climbs and a sprint." },
+        { "at": "1:30", "text": "SPIN IT OUT", "detail": "Easy gear. Let your heart rate fall" },
+        { "at": "3:00", "text": "WHAT YOU BUILT", "detail": "Handling changes of pace: race fitness", "say": "Changes of pace like those are what racing is made of." },
+        { "toGo": "1:00", "text": "ALMOST DONE", "detail": "One minute. Warm down" }
+      ]
+    }
+  ],
+  "finish": { "text": "RACE COMPLETE", "detail": "Race Day · every move covered", "say": "Race complete. Every move covered." }
+}

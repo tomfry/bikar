@@ -1,0 +1,147 @@
+{
+  "format": "bikar-workout",
+  "version": 1,
+  "id": "vo2-75-desc",
+  "name": "Downstairs",
+  "focus": "vo2",
+  "summary": "Efforts of 5, 4, 3, 2 and 1 min, harder as they shorten",
+  "note": "Shorter and harder each time: hard VO₂ work that gets more intense as you tire.",
+  "order": 73,
+  "steps": [
+    {
+      "type": "warmup", "duration": "10:00", "from": 45, "to": 72,
+      "calls": [
+        { "at": 3, "text": "WARM UP", "detail": "Five efforts, shorter and harder", "say": "Warm up easy. Five efforts, shorter and harder each time." },
+        { "at": "1:30", "text": "SPIN THE LEGS", "detail": "Light gear, quick and easy" },
+        { "at": "3:00", "text": "LOOSEN UP", "detail": "Drop your shoulders, soft hands" },
+        { "at": "4:30", "text": "BREATHE DEEP", "detail": "Long, slow breaths as it warms up" },
+        { "at": "6:00", "text": "DRINK", "detail": "A few sips before the work starts" },
+        { "at": "7:30", "text": "FIND YOUR RHYTHM", "detail": "Smooth pedalling, 85 to 95 rpm" },
+        { "at": "8:50", "text": "THE PLAN", "detail": "5, 4, 3, 2, then 1 min. Harder each time", "say": "Five, four, three, two, then one minute." }
+      ]
+    },
+    {
+      "type": "warmup", "duration": "0:20", "power": 95, "cue": "spin", "cadence": 100,
+      "calls": [
+        { "at": 0, "text": "OPENER", "detail": "20 s quick at 100 rpm", "say": "Opener. Quick feet." }
+      ]
+    },
+    { "type": "warmup", "duration": "0:40", "power": 60, "calls": [] },
+    {
+      "type": "work", "duration": "5:00", "power": 108, "label": "VO₂",
+      "calls": [
+        { "before": 15, "text": "GET READY", "detail": "5 min at 108%. The longest first", "say": "Effort in fifteen. Five minutes at a hundred and eight percent." },
+        { "at": 0, "text": "GO!", "detail": "108% for five minutes", "say": "Go!" },
+        { "at": "2:30", "text": "HALFWAY", "detail": "Hold it right there", "say": "Halfway. Hold it." },
+        { "at": "1:00", "text": "COUNT STROKES", "detail": "Not seconds" },
+        { "at": "4:00", "text": "HOLD IT", "detail": "Don't let it fade" },
+        { "toGo": 30, "text": "30 SECONDS", "detail": "Hold it to the end", "say": "Thirty seconds." },
+        { "toGo": 10, "text": "10 SECONDS", "detail": "Nearly there" }
+      ]
+    },
+    {
+      "type": "rest", "duration": "4:00", "power": 50,
+      "calls": [
+        { "at": 3, "text": "STEP 1 DONE", "detail": "Four minutes easy", "say": "One down." },
+        { "at": "1:18", "text": "SHAKE OUT", "detail": "Loose hands, relaxed shoulders" },
+        { "at": "2:33", "text": "BREATHE", "detail": "Slow it right down" }
+      ]
+    },
+    {
+      "type": "work", "duration": "4:00", "power": 111, "label": "VO₂",
+      "calls": [
+        { "before": 15, "text": "GET READY", "detail": "4 min at 111%", "say": "Effort in fifteen. Four minutes at a hundred and eleven percent." },
+        { "at": 0, "text": "GO!", "detail": "111% for four minutes", "say": "Go!" },
+        { "at": "2:00", "text": "HALFWAY", "detail": "Hold it right there", "say": "Halfway. Hold it." },
+        { "at": "1:00", "text": "BREATHE", "detail": "Out hard, in deep" },
+        { "at": "2:30", "style": "info", "text": "STAY SEATED", "detail": "Power through the pedals" },
+        { "toGo": 30, "text": "30 SECONDS", "detail": "Hold it to the end", "say": "Thirty seconds." },
+        { "toGo": 10, "text": "10 SECONDS", "detail": "Nearly there" }
+      ]
+    },
+    {
+      "type": "rest", "duration": "4:00", "power": 50,
+      "calls": [
+        { "at": 3, "text": "STEP 2 DONE", "detail": "Four minutes easy", "say": "Two down." },
+        { "at": "1:18", "text": "SPIN EASY", "detail": "Let the legs refill" },
+        { "at": "2:33", "text": "DRINK", "detail": "Sip while it's easy" }
+      ]
+    },
+    {
+      "type": "work", "duration": "3:00", "power": 114, "label": "VO₂",
+      "calls": [
+        { "before": 15, "text": "GET READY", "detail": "3 min at 114%", "say": "Effort in fifteen. Three minutes at a hundred and fourteen percent." },
+        { "at": 0, "text": "GO!", "detail": "114% for three minutes", "say": "Go!" },
+        { "at": "1:00", "style": "info", "text": "RELAX THE FACE", "detail": "Tension costs watts" },
+        { "toGo": 30, "text": "30 SECONDS", "detail": "Hold it to the end", "say": "Thirty seconds." },
+        { "toGo": 10, "text": "10 SECONDS", "detail": "Nearly there" }
+      ]
+    },
+    {
+      "type": "rest", "duration": "3:00", "power": 50,
+      "calls": [
+        { "at": 3, "text": "STEP 3 DONE", "detail": "Three minutes easy", "say": "Three down." },
+        { "at": "1:18", "text": "SHAKE OUT", "detail": "Loose hands, relaxed shoulders" }
+      ]
+    },
+    {
+      "type": "work", "duration": "2:00", "power": 117, "label": "VO₂",
+      "calls": [
+        { "before": 15, "text": "GET READY", "detail": "2 min at 117%", "say": "Effort in fifteen. Two minutes at a hundred and seventeen percent." },
+        { "at": 0, "text": "GO!", "detail": "117% for two minutes", "say": "Go!" },
+        { "at": "1:00", "style": "info", "text": "STAY SEATED", "detail": "Power through the pedals" },
+        { "toGo": 30, "text": "30 SECONDS", "detail": "Hold it to the end", "say": "Thirty seconds." },
+        { "toGo": 10, "text": "10 SECONDS", "detail": "Nearly there" }
+      ]
+    },
+    {
+      "type": "rest", "duration": "3:00", "power": 50,
+      "calls": [
+        { "at": 3, "text": "ONE LEFT", "detail": "The shortest and hardest is next", "say": "One left. The shortest and the hardest." },
+        { "at": "1:18", "text": "STAY LOOSE", "detail": "Easy gear, quick legs" }
+      ]
+    },
+    {
+      "type": "work", "duration": "1:00", "power": 125, "label": "VO₂",
+      "calls": [
+        { "before": 15, "text": "LAST ONE", "detail": "1 min at 125%. Everything", "say": "Last one in fifteen. Make it count." },
+        { "at": 0, "text": "LAST ONE · GO!", "detail": "125% for a minute", "say": "Last one! Make it count." },
+        { "at": 30, "text": "NEARLY THERE", "detail": "The last of the work", "say": "Dig in!" },
+        { "toGo": 10, "text": "10 SECONDS!", "detail": "Empty the tank", "say": "Ten seconds! Empty the tank!" }
+      ]
+    },
+    {
+      "type": "steady", "duration": "25:00", "power": 65, "label": "Endurance",
+      "calls": [
+        { "at": 3, "text": "ENDURANCE", "detail": "65%: steady to the end", "say": "Endurance now." },
+        { "at": "1:40", "text": "FIND A RHYTHM", "detail": "Smooth, even pedalling" },
+        { "at": "3:20", "text": "RELAX", "detail": "Loose hands, soft elbows" },
+        { "at": "5:00", "text": "DRINK", "detail": "Little and often" },
+        { "at": "6:40", "text": "BREATHE", "detail": "Calm and steady. You could chat" },
+        { "at": "8:20", "text": "FORM CHECK", "detail": "Knees in line, smooth circles" },
+        { "at": "10:00", "text": "STAY SMOOTH", "detail": "Even pressure through every stroke" },
+        { "at": "11:40", "text": "EAT SOMETHING", "detail": "A bite every half hour on long rides" },
+        { "at": "13:20", "text": "SHOULDERS DOWN", "detail": "Let the tension go" },
+        { "at": "15:00", "text": "CADENCE", "detail": "85 to 95 rpm. Light and quick" },
+        { "at": "16:40", "text": "SIT BACK", "detail": "Weight on the sit bones, not the hands" },
+        { "at": "18:20", "text": "FIND A RHYTHM", "detail": "Smooth, even pedalling" },
+        { "at": "20:00", "text": "RELAX", "detail": "Loose hands, soft elbows" },
+        { "at": "21:40", "text": "DRINK", "detail": "Little and often" },
+        { "at": "23:20", "text": "BREATHE", "detail": "Calm and steady. You could chat" }
+      ]
+    },
+    {
+      "type": "cooldown", "duration": "10:00", "from": 60, "to": 40,
+      "calls": [
+        { "at": 3, "text": "COOL DOWN", "detail": "All the way downstairs", "say": "Cool down. All the way downstairs." },
+        { "at": "1:40", "text": "WHAT YOU BUILT", "detail": "Harder as you tire: a big engine", "say": "Getting harder as you tire builds a big engine." },
+        { "at": "3:10", "text": "SPIN IT OUT", "detail": "Easy gear. Let your heart rate fall" },
+        { "at": "4:40", "text": "STRETCH", "detail": "Sit up tall, roll your shoulders" },
+        { "at": "6:10", "text": "DRINK", "detail": "Start refuelling now" },
+        { "at": "7:40", "text": "BREATHE OUT", "detail": "Long, slow breaths" },
+        { "toGo": "1:00", "text": "ALMOST DONE", "detail": "One minute. Easy spin" }
+      ]
+    }
+  ],
+  "finish": { "text": "WORKOUT COMPLETE", "detail": "Downstairs · five efforts", "say": "Workout complete. Five steps down." }
+}

@@ -1,0 +1,6 @@
+[submodule "Packages/BikarNetwork"]
+	path = Packages/BikarNetwork
+	url = https://github.com/tomfry/bikar-network.git
+[submodule "Content"]
+	path = Content
+	url = https://github.com/tomfry/bikar-content.git

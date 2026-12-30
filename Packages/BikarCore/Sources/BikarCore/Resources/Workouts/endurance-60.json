@@ -1,0 +1,118 @@
+{
+  "format": "bikar-workout",
+  "version": 1,
+  "id": "endurance-60",
+  "name": "Long Road",
+  "focus": "endurance",
+  "summary": "Steady endurance with four short surges",
+  "note": "An hour of steady riding with a few surges to keep it lively.",
+  "order": 15,
+  "steps": [
+    {
+      "type": "warmup", "duration": "8:00", "from": 45, "to": 72,
+      "calls": [
+        { "at": 3, "text": "WARM UP", "detail": "An hour on the long road. Ease in", "say": "Warm up easy. An hour on the long road today." },
+        { "at": "1:40", "text": "SPIN THE LEGS", "detail": "Light gear. No rush" },
+        { "at": "3:20", "text": "LOOSEN UP", "detail": "Relax your shoulders and grip" },
+        { "at": "5:00", "text": "BREATHE EASY", "detail": "You should be able to chat all the way" },
+        { "at": "6:40", "text": "SETTLE IN", "detail": "Endurance next: steady, all-day pace" }
+      ]
+    },
+    {
+      "type": "steady", "duration": "15:00", "power": 68, "label": "Endurance",
+      "calls": [
+        { "at": 0, "text": "ENDURANCE", "detail": "68%: all-day pace for 15 minutes", "say": "Endurance now. Steady, all-day pace." },
+        { "at": "1:40", "text": "FIND A RHYTHM", "detail": "Comfortable cadence, 85 to 95 rpm" },
+        { "at": "3:20", "text": "DRINK", "detail": "Little and often. Every ten minutes" },
+        { "at": "5:00", "text": "RELAX", "detail": "Loose hands, soft elbows, still hips" },
+        { "at": "6:40", "text": "WHY IT WORKS", "detail": "Steady riding builds your aerobic base", "say": "Steady riding like this builds your aerobic base." },
+        { "at": "8:20", "text": "BREATHE", "detail": "Nose breathing if you can. Easy does it" },
+        { "at": "10:00", "text": "FORM CHECK", "detail": "Knees in line, smooth circles" },
+        { "at": "11:40", "text": "DRINK", "detail": "Another sip. Stay on top of it" },
+        { "at": "13:20", "text": "SURGES SOON", "detail": "Four 20 s surges, one every 5 min", "say": "Surges soon. Four short ones, five minutes apart." }
+      ]
+    },
+    {
+      "type": "set",
+      "steps": [
+        {
+          "type": "work", "duration": "0:20", "power": 160, "cue": "sprint", "label": "Surge", "free": true,
+          "calls": [
+            { "before": 15, "text": "SURGE 1 OF 4", "detail": "20 s hard, then straight back to steady", "say": "Surge in fifteen." },
+            { "at": 0, "text": "SURGE!", "detail": "20 s hard. Lift it now", "say": "Surge! Lift it!" }
+          ]
+        },
+        {
+          "type": "rest", "duration": "4:40", "power": 68,
+          "calls": [
+            { "at": 3, "text": "BACK TO STEADY", "detail": "Straight back to endurance pace", "say": "Back to steady." },
+            { "at": "1:30", "style": "info", "text": "DRINK", "detail": "A sip while you settle" },
+            { "at": "3:00", "style": "info", "text": "WHY SURGES", "detail": "They keep the legs sharp on long rides" }
+          ]
+        },
+        {
+          "type": "work", "duration": "0:20", "power": 160, "cue": "sprint", "label": "Surge", "free": true,
+          "calls": [
+            { "before": 15, "text": "SURGE 2 OF 4", "detail": "Snap out of the saddle if you like", "say": "Surge in fifteen." },
+            { "at": 0, "text": "SURGE!", "detail": "20 s hard. Lift it now", "say": "Surge! Lift it!" }
+          ]
+        },
+        {
+          "type": "rest", "duration": "4:40", "power": 68,
+          "calls": [
+            { "at": 3, "text": "BACK TO STEADY", "detail": "Settle the breathing quickly", "say": "Back to steady." },
+            { "at": "1:40", "style": "info", "text": "HALFWAY", "detail": "30 minutes in. Same steady pace", "say": "Halfway. Thirty minutes in." },
+            { "at": "3:10", "style": "info", "text": "RELAX", "detail": "Loose shoulders. All-day pace" }
+          ]
+        },
+        {
+          "type": "work", "duration": "0:20", "power": 160, "cue": "sprint", "label": "Surge", "free": true,
+          "calls": [
+            { "before": 15, "text": "SURGE 3 OF 4", "detail": "Quick jump, then settle", "say": "Surge in fifteen." },
+            { "at": 0, "text": "SURGE!", "detail": "20 s hard. Lift it now", "say": "Surge! Lift it!" }
+          ]
+        },
+        {
+          "type": "rest", "duration": "4:40", "power": 68,
+          "calls": [
+            { "at": 3, "text": "BACK TO STEADY", "detail": "One surge left. Smooth again", "say": "Back to steady. One surge left." },
+            { "at": "1:30", "style": "info", "text": "DRINK", "detail": "Little and often" },
+            { "at": "3:00", "style": "info", "text": "STAY SMOOTH", "detail": "Even pressure. Last surge soon" }
+          ]
+        },
+        {
+          "type": "work", "duration": "0:20", "power": 160, "cue": "sprint", "label": "Surge", "free": true,
+          "calls": [
+            { "before": 15, "text": "LAST SURGE", "detail": "The last one. Make it the sharpest", "say": "Last surge in fifteen. Make it the sharpest." },
+            { "at": 0, "text": "LAST SURGE · GO!", "detail": "Sharpest of the four. 20 s", "say": "Last one! Go!" }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "steady", "duration": "15:00", "power": 70, "label": "Endurance",
+      "calls": [
+        { "at": 3, "style": "relax", "text": "BACK TO STEADY", "detail": "Surges done. 15 minutes to roll home", "say": "Surges done. Fifteen steady minutes to roll home." },
+        { "at": "1:40", "text": "SETTLE IN", "detail": "70%: same all-day pace" },
+        { "at": "3:20", "text": "DRINK", "detail": "Keep sipping" },
+        { "at": "5:00", "text": "STAY SMOOTH", "detail": "Even pressure through every stroke" },
+        { "at": "6:40", "text": "BREATHE", "detail": "Relaxed and steady. You could chat" },
+        { "at": "8:20", "text": "FORM CHECK", "detail": "Shoulders down. Unclench your jaw" },
+        { "at": "10:00", "text": "WHAT YOU BUILT", "detail": "An hour of this builds real stamina" },
+        { "at": "11:40", "text": "DRINK", "detail": "Last top-up of the ride" },
+        { "at": "13:20", "text": "NEARLY HOME", "detail": "Cool-down in under two minutes" }
+      ]
+    },
+    {
+      "type": "cooldown", "duration": "6:40", "from": 60, "to": 40,
+      "calls": [
+        { "at": 3, "text": "COOL DOWN", "detail": "The long road, ridden. Ease right off", "say": "Cool down. The long road, ridden." },
+        { "at": "1:40", "text": "SPIN IT OUT", "detail": "Easy gear, let the cadence fall" },
+        { "at": "3:20", "text": "WHAT YOU DID", "detail": "Aerobic base: the foundation for it all", "say": "That's aerobic base. The foundation for everything else." },
+        { "at": "4:30", "text": "STRETCH", "detail": "Sit up tall, roll your shoulders" },
+        { "toGo": "1:00", "text": "ALMOST DONE", "detail": "One minute. Breathe out" }
+      ]
+    }
+  ],
+  "finish": { "text": "RIDE COMPLETE", "detail": "Long Road · an hour of base", "say": "Ride complete. An hour of base in the bank." }
+}

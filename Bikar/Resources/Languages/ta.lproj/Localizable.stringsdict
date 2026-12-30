@@ -1,0 +1,524 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>%@ %@ · %lld climbs</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%@ %@ · %#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>%lld ஏற்றம்</string>
+			<key>other</key>
+			<string>%lld ஏற்றங்கள்</string>
+		</dict>
+	</dict>
+	<key>%@ of %lld people</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%@ · மொத்தம் %#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>%lld நபர்</string>
+			<key>other</key>
+			<string>%lld பேர்</string>
+		</dict>
+	</dict>
+	<key>%@ over the line · %lld points</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>கோட்டில் %@ · %#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>%lld புள்ளி</string>
+			<key>other</key>
+			<string>%lld புள்ளிகள்</string>
+		</dict>
+	</dict>
+	<key>%@ · %lld laps</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%@ · %#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>%lld சுற்று</string>
+			<key>other</key>
+			<string>%lld சுற்றுகள்</string>
+		</dict>
+	</dict>
+	<key>%lld COURSES</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>%lld கோர்ஸ்</string>
+			<key>other</key>
+			<string>%lld கோர்ஸ்கள்</string>
+		</dict>
+	</dict>
+	<key>%lld EFFORTS</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>%lld முயற்சி</string>
+			<key>other</key>
+			<string>%lld முயற்சிகள்</string>
+		</dict>
+	</dict>
+	<key>%lld LAPS</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>%lld சுற்று</string>
+			<key>other</key>
+			<string>%lld சுற்றுகள்</string>
+		</dict>
+	</dict>
+	<key>%lld MAPS</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>%lld மேப்</string>
+			<key>other</key>
+			<string>%lld மேப்கள்</string>
+		</dict>
+	</dict>
+	<key>%lld RIVALS</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>%lld போட்டியாளர்</string>
+			<key>other</key>
+			<string>%lld போட்டியாளர்கள்</string>
+		</dict>
+	</dict>
+	<key>%lld ROUTE CHOICES</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>%lld வழித் தேர்வு</string>
+			<key>other</key>
+			<string>%lld வழித் தேர்வுகள்</string>
+		</dict>
+	</dict>
+	<key>%lld climbs · +%@ · %@</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@n@ · +%@ · %@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>%lld ஏற்றம்</string>
+			<key>other</key>
+			<string>%lld ஏற்றங்கள்</string>
+		</dict>
+	</dict>
+	<key>%lld laps of %@</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@n@, ஒவ்வொன்றும் %@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>%lld சுற்று</string>
+			<key>other</key>
+			<string>%lld சுற்றுகள்</string>
+		</dict>
+	</dict>
+	<key>%lld maps from bikar.app</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@n@, bikar.app-இலிருந்து</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>%lld மேப்</string>
+			<key>other</key>
+			<string>%lld மேப்கள்</string>
+		</dict>
+	</dict>
+	<key>%lld maps in the gallery</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@n@ கேலரியில்</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>%lld மேப்</string>
+			<key>other</key>
+			<string>%lld மேப்கள்</string>
+		</dict>
+	</dict>
+	<key>%lld maps, all loops</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@n@, அனைத்தும் சுற்றுப் பாதைகள்</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>%lld மேப்</string>
+			<key>other</key>
+			<string>%lld மேப்கள்</string>
+		</dict>
+	</dict>
+	<key>%lld relays on hand</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@n@ தயார்</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>%lld ரிலே</string>
+			<key>other</key>
+			<string>%lld ரிலேக்கள்</string>
+		</dict>
+	</dict>
+	<key>%lld riders</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>%lld ரைடர்</string>
+			<key>other</key>
+			<string>%lld ரைடர்கள்</string>
+		</dict>
+	</dict>
+	<key>%lld riders left</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>%lld ரைடர் மீதம்</string>
+			<key>other</key>
+			<string>%lld ரைடர்கள் மீதம்</string>
+		</dict>
+	</dict>
+	<key>%lld riders online</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>%lld ரைடர் ஆன்லைனில்</string>
+			<key>other</key>
+			<string>%lld ரைடர்கள் ஆன்லைனில்</string>
+		</dict>
+	</dict>
+	<key>%lld riders online · %lld bots</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@n@ · %#@b@</string>
+		<key>b</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>%lld பாட்</string>
+			<key>other</key>
+			<string>%lld பாட்கள்</string>
+		</dict>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>%lld ரைடர் ஆன்லைனில்</string>
+			<key>other</key>
+			<string>%lld ரைடர்கள் ஆன்லைனில்</string>
+		</dict>
+	</dict>
+	<key>%lld stars</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>%lld நட்சத்திரம்</string>
+			<key>other</key>
+			<string>%lld நட்சத்திரங்கள்</string>
+		</dict>
+	</dict>
+	<key>%lld tracks</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>%lld பாடல்</string>
+			<key>other</key>
+			<string>%lld பாடல்கள்</string>
+		</dict>
+	</dict>
+	<key>+%lld category points</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>+%#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>%lld பிரிவுப் புள்ளி</string>
+			<key>other</key>
+			<string>%lld பிரிவுப் புள்ளிகள்</string>
+		</dict>
+	</dict>
+	<key>Completed %lld times</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>ஒருமுறை முடித்தது</string>
+			<key>other</key>
+			<string>%lld முறை முடித்தது</string>
+		</dict>
+	</dict>
+	<key>On this map: %lld people · %lld bots</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>இந்த மேப்பில்: %#@n@ · %#@b@</string>
+		<key>b</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>%lld பாட்</string>
+			<key>other</key>
+			<string>%lld பாட்கள்</string>
+		</dict>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>%lld நபர்</string>
+			<key>other</key>
+			<string>%lld பேர்</string>
+		</dict>
+	</dict>
+	<key>Rated %@ by %lld riders</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>மதிப்பீடு %@ · %#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>%lld ரைடர் மதிப்பிட்டார்</string>
+			<key>other</key>
+			<string>%lld ரைடர்கள் மதிப்பிட்டனர்</string>
+		</dict>
+	</dict>
+	<key>Ridden by %lld riders</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>%lld ரைடர் ஓட்டியுள்ளார்</string>
+			<key>other</key>
+			<string>%lld ரைடர்கள் ஓட்டியுள்ளனர்</string>
+		</dict>
+	</dict>
+	<key>Warm up — you're in the Cat %@ pen. %lld others in your race. The other categories race on the same road.</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>வார்ம்-அப் செய்யுங்கள் — நீங்கள் பிரிவு %@ தொடக்கப் பகுதியில் உள்ளீர்கள். %#@n@ மற்ற பிரிவுகள் அதே சாலையில் ரேஸ் செய்கின்றன.</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>உங்கள் ரேஸில் மேலும் %lld நபர்.</string>
+			<key>other</key>
+			<string>உங்கள் ரேஸில் மேலும் %lld பேர்.</string>
+		</dict>
+	</dict>
+	<key>You did %lld minutes on the front.</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@n@ முன்னணியில் இருந்தீர்கள்.</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>%lld நிமிடம்</string>
+			<key>other</key>
+			<string>%lld நிமிடங்கள்</string>
+		</dict>
+	</dict>
+	<key>You race the strongest riders. %lld podium points in Cat A.</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>நீங்கள் மிக வலிமையான ரைடர்களுடன் ரேஸ் செய்கிறீர்கள். பிரிவு A-இல் %#@n@.</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>%lld போடியம் புள்ளி</string>
+			<key>other</key>
+			<string>%lld போடியம் புள்ளிகள்</string>
+		</dict>
+	</dict>
+	<key>You've ridden it %lld times</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>இதை %lld முறை ஓட்டியுள்ளீர்கள்</string>
+			<key>other</key>
+			<string>இதை %lld முறை ஓட்டியுள்ளீர்கள்</string>
+		</dict>
+	</dict>
+</dict>
+</plist>

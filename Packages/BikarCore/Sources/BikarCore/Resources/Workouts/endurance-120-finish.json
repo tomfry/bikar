@@ -1,0 +1,112 @@
+{
+  "format": "bikar-workout",
+  "version": 1,
+  "id": "endurance-120-finish",
+  "name": "Fast Finish",
+  "focus": "endurance",
+  "summary": "100 min endurance, then 12 min tempo",
+  "note": "Long and steady, then firmer when you're tired: practice for the end of a long day.",
+  "order": 46,
+  "steps": [
+    {
+      "type": "warmup", "duration": "10:00", "from": 45, "to": 72,
+      "calls": [
+        { "at": 3, "text": "WARM UP", "detail": "Two hours. The sting's at the end", "say": "Warm up easy. Two hours, with the sting at the end." },
+        { "at": "1:30", "text": "SPIN THE LEGS", "detail": "Light gear, quick and easy" },
+        { "at": "3:00", "text": "LOOSEN UP", "detail": "Drop your shoulders, soft hands" },
+        { "at": "4:30", "text": "BREATHE DEEP", "detail": "Long, slow breaths as it warms up" },
+        { "at": "6:00", "text": "DRINK", "detail": "A few sips before the work starts" },
+        { "at": "7:30", "text": "FIND YOUR RHYTHM", "detail": "Smooth pedalling, 85 to 95 rpm" },
+        { "at": "8:50", "text": "SETTLE IN", "detail": "Endurance first. Tempo at the end", "say": "Endurance first. The tempo comes at the end." }
+      ]
+    },
+    {
+      "type": "steady", "duration": "1:30:00", "power": 68, "label": "Endurance",
+      "calls": [
+        { "at": 3, "text": "ENDURANCE", "detail": "68%: all-day pace", "say": "Endurance now. All-day pace." },
+        { "at": "1:40", "text": "WHY IT WORKS", "detail": "Tempo on tired legs is race practice" },
+        { "at": "3:20", "text": "DRINK", "detail": "Every ten minutes or so" },
+        { "at": "5:00", "text": "EAT", "detail": "Start eating early on long rides" },
+        { "at": "6:40", "text": "FIND A RHYTHM", "detail": "Smooth, even pedalling" },
+        { "at": "8:20", "text": "RELAX", "detail": "Loose hands, soft elbows" },
+        { "at": "10:00", "text": "DRINK", "detail": "Little and often" },
+        { "at": "11:40", "text": "BREATHE", "detail": "Calm and steady. You could chat" },
+        { "at": "13:20", "text": "FORM CHECK", "detail": "Knees in line, smooth circles" },
+        { "at": "15:00", "text": "STAY SMOOTH", "detail": "Even pressure through every stroke" },
+        { "at": "16:40", "text": "EAT SOMETHING", "detail": "A bite every half hour on long rides" },
+        { "at": "18:20", "text": "SHOULDERS DOWN", "detail": "Let the tension go" },
+        { "at": "20:00", "text": "CADENCE", "detail": "85 to 95 rpm. Light and quick" },
+        { "at": "21:40", "text": "SIT BACK", "detail": "Weight on the sit bones, not the hands" },
+        { "at": "23:20", "text": "FIND A RHYTHM", "detail": "Smooth, even pedalling" },
+        { "at": "25:00", "text": "RELAX", "detail": "Loose hands, soft elbows" },
+        { "at": "26:40", "text": "DRINK", "detail": "Little and often" },
+        { "at": "28:20", "text": "BREATHE", "detail": "Calm and steady. You could chat" },
+        { "at": "30:00", "text": "FORM CHECK", "detail": "Knees in line, smooth circles" },
+        { "at": "31:40", "text": "STAY SMOOTH", "detail": "Even pressure through every stroke" },
+        { "at": "33:20", "text": "EAT SOMETHING", "detail": "A bite every half hour on long rides" },
+        { "at": "35:00", "text": "SHOULDERS DOWN", "detail": "Let the tension go" },
+        { "at": "36:40", "text": "CADENCE", "detail": "85 to 95 rpm. Light and quick" },
+        { "at": "38:20", "text": "SIT BACK", "detail": "Weight on the sit bones, not the hands" },
+        { "at": "40:00", "text": "FIND A RHYTHM", "detail": "Smooth, even pedalling" },
+        { "at": "41:40", "text": "RELAX", "detail": "Loose hands, soft elbows" },
+        { "at": "43:20", "text": "DRINK", "detail": "Little and often" },
+        { "at": "45:00", "text": "BREATHE", "detail": "Calm and steady. You could chat" },
+        { "at": "46:40", "text": "FORM CHECK", "detail": "Knees in line, smooth circles" },
+        { "at": "48:20", "text": "STAY SMOOTH", "detail": "Even pressure through every stroke" },
+        { "at": "50:00", "text": "EAT SOMETHING", "detail": "A bite every half hour on long rides" },
+        { "at": "51:40", "text": "SHOULDERS DOWN", "detail": "Let the tension go" },
+        { "at": "53:20", "text": "CADENCE", "detail": "85 to 95 rpm. Light and quick" },
+        { "at": "55:00", "text": "SIT BACK", "detail": "Weight on the sit bones, not the hands" },
+        { "at": "56:40", "text": "FIND A RHYTHM", "detail": "Smooth, even pedalling" },
+        { "at": "58:20", "text": "RELAX", "detail": "Loose hands, soft elbows" },
+        { "at": "1:00:00", "text": "DRINK", "detail": "Little and often" },
+        { "at": "1:01:40", "text": "BREATHE", "detail": "Calm and steady. You could chat" },
+        { "at": "1:03:20", "text": "FORM CHECK", "detail": "Knees in line, smooth circles" },
+        { "at": "1:05:00", "text": "STAY SMOOTH", "detail": "Even pressure through every stroke" },
+        { "at": "1:06:40", "text": "EAT SOMETHING", "detail": "A bite every half hour on long rides" },
+        { "at": "1:08:20", "text": "SHOULDERS DOWN", "detail": "Let the tension go" },
+        { "at": "1:10:00", "text": "CADENCE", "detail": "85 to 95 rpm. Light and quick" },
+        { "at": "1:11:40", "text": "SIT BACK", "detail": "Weight on the sit bones, not the hands" },
+        { "at": "1:13:20", "text": "FIND A RHYTHM", "detail": "Smooth, even pedalling" },
+        { "at": "1:15:00", "text": "RELAX", "detail": "Loose hands, soft elbows" },
+        { "at": "1:16:40", "text": "DRINK", "detail": "Little and often" },
+        { "at": "1:18:20", "text": "BREATHE", "detail": "Calm and steady. You could chat" },
+        { "at": "1:20:00", "text": "FORM CHECK", "detail": "Knees in line, smooth circles" },
+        { "at": "1:21:40", "text": "STAY SMOOTH", "detail": "Even pressure through every stroke" },
+        { "at": "1:23:20", "text": "EAT SOMETHING", "detail": "A bite every half hour on long rides" },
+        { "at": "1:25:00", "text": "SHOULDERS DOWN", "detail": "Let the tension go" },
+        { "at": "1:26:40", "text": "CADENCE", "detail": "85 to 95 rpm. Light and quick" },
+        { "at": "1:28:20", "text": "TEMPO SOON", "detail": "12 min at 82% to finish", "say": "Tempo soon. Twelve minutes to finish." }
+      ]
+    },
+    {
+      "type": "work", "duration": "12:00", "power": 82, "label": "Tempo",
+      "calls": [
+        { "before": 15, "text": "LAST TEMPO", "detail": "12 min at 82%. Strong to the end", "say": "Last one in fifteen. Make it count." },
+        { "at": 0, "text": "LAST ONE · GO!", "detail": "82% for twelve minutes", "say": "Last one! Make it count." },
+        { "at": "6:00", "text": "HALFWAY", "detail": "Half of the last effort. Dig in", "say": "Halfway. Dig in." },
+        { "at": "7:00", "text": "5 MIN TO GO", "detail": "The last of the work. Stay on it", "say": "Five minutes to go." },
+        { "at": "1:00", "text": "SETTLE", "detail": "A few words at a time, no more" },
+        { "at": "2:30", "text": "DRINK", "detail": "Little and often" },
+        { "at": "4:00", "text": "SMOOTH", "detail": "Even pressure through every stroke" },
+        { "at": "5:30", "text": "RHYTHM", "detail": "Lock onto a cadence and keep it" },
+        { "at": "8:30", "text": "NEARLY THERE", "detail": "The last of the work" },
+        { "at": "10:00", "text": "LAST ONE", "detail": "Make it your best" },
+        { "toGo": 30, "text": "30 SECONDS!", "detail": "The last 30 of the work. Hold it", "say": "Thirty seconds! The last of the work!" },
+        { "toGo": 10, "text": "10 SECONDS!", "detail": "Empty the tank", "say": "Ten seconds! Empty the tank!" }
+      ]
+    },
+    {
+      "type": "cooldown", "duration": "8:00", "from": 60, "to": 40,
+      "calls": [
+        { "at": 3, "text": "COOL DOWN", "detail": "A fast finish on tired legs", "say": "Cool down. A fast finish on tired legs." },
+        { "at": "1:40", "text": "WHAT YOU BUILT", "detail": "Strength when tired wins long days", "say": "Strength when you're tired is what wins long days." },
+        { "at": "3:10", "text": "SPIN IT OUT", "detail": "Easy gear. Let your heart rate fall" },
+        { "at": "4:40", "text": "STRETCH", "detail": "Sit up tall, roll your shoulders" },
+        { "at": "6:10", "text": "DRINK", "detail": "Start refuelling now" },
+        { "toGo": "1:00", "text": "ALMOST DONE", "detail": "One minute. Easy spin" }
+      ]
+    }
+  ],
+  "finish": { "text": "RIDE COMPLETE", "detail": "Fast Finish · two hours", "say": "Ride complete. Two hours with a fast finish." }
+}

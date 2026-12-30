@@ -1,0 +1,130 @@
+{
+  "format": "bikar-workout",
+  "version": 1,
+  "id": "tempo-30-gears",
+  "name": "Gearbox",
+  "focus": "tempo",
+  "summary": "2 × 10 min tempo, 70 to 110 rpm and back",
+  "note": "Tempo through five cadences, up and back down: steady power whether you're spinning or pushing a big gear.",
+  "order": 104,
+  "steps": [
+    {
+      "type": "warmup", "duration": "4:00", "from": 45, "to": 72,
+      "calls": [
+        { "at": 3, "text": "WARM UP", "detail": "Tempo through the gears today", "say": "Warm up easy. Tempo through the gears today." },
+        { "at": "1:30", "text": "SPIN THE LEGS", "detail": "Light gear, quick and easy" },
+        { "at": "2:50", "text": "THE PLAN", "detail": "2 min each at 70, 80, 90, 100, 110 rpm", "say": "Two minutes each at seventy, eighty, ninety, a hundred and a hundred and ten rpm." }
+      ]
+    },
+    {
+      "type": "set",
+      "steps": [
+        {
+          "type": "work", "duration": "2:00", "power": 83, "cadence": 70, "label": "70 rpm",
+          "calls": [
+            { "before": 15, "text": "SET 1 OF 2", "detail": "10 min at 83%: 70 up to 110 rpm", "say": "First set in fifteen. Ten minutes, from seventy rpm up to a hundred and ten." },
+            { "at": 0, "text": "GO!", "detail": "83% · 70 rpm", "say": "Go!" },
+            { "at": "1:00", "style": "info", "text": "70 RPM", "detail": "Hold the cadence. Round, even strokes" },
+            { "toGo": 30, "style": "info", "text": "80 RPM NEXT", "detail": "Lighter gear, quicker feet. Same power" }
+          ]
+        },
+        {
+          "type": "work", "duration": "2:00", "power": 83, "cadence": 80, "label": "80 rpm",
+          "calls": [
+            { "at": 0, "text": "UP TO 80", "detail": "83% · 80 rpm" },
+            { "at": "1:00", "style": "info", "text": "80 RPM", "detail": "Hold the cadence. Round, even strokes" },
+            { "toGo": 30, "style": "info", "text": "90 RPM NEXT", "detail": "Lighter gear, quicker feet. Same power" }
+          ]
+        },
+        {
+          "type": "work", "duration": "2:00", "power": 83, "cadence": 90, "label": "90 rpm",
+          "calls": [
+            { "at": 0, "text": "UP TO 90", "detail": "83% · 90 rpm" },
+            { "at": "1:00", "style": "info", "text": "90 RPM", "detail": "Hold the cadence. Round, even strokes" },
+            { "toGo": 30, "style": "info", "text": "100 RPM NEXT", "detail": "Lighter gear, quicker feet. Same power" }
+          ]
+        },
+        {
+          "type": "work", "duration": "2:00", "power": 83, "cadence": 100, "label": "100 rpm",
+          "calls": [
+            { "at": 0, "text": "UP TO 100", "detail": "83% · 100 rpm" },
+            { "at": "1:00", "style": "info", "text": "100 RPM", "detail": "Hold the cadence. Round, even strokes" },
+            { "toGo": 30, "style": "info", "text": "110 RPM NEXT", "detail": "Lighter gear, quicker feet. Same power" }
+          ]
+        },
+        {
+          "type": "work", "duration": "2:00", "power": 83, "cadence": 110, "label": "110 rpm",
+          "calls": [
+            { "at": 0, "text": "UP TO 110", "detail": "83% · 110 rpm" },
+            { "at": "1:00", "style": "info", "text": "110 RPM", "detail": "Hold the cadence. Round, even strokes" },
+            { "toGo": 30, "text": "30 SECONDS", "detail": "Hold it to the end", "say": "Thirty seconds." },
+            { "toGo": 10, "text": "10 SECONDS", "detail": "Nearly there" }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "rest", "duration": "2:00", "power": 55,
+      "calls": [
+        { "at": 3, "text": "SET 1 DONE", "detail": "Two minutes easy. Then back down", "say": "Set one done. Two minutes easy." },
+        { "at": "1:18", "text": "STAY LOOSE", "detail": "Easy gear, quick legs" }
+      ]
+    },
+    {
+      "type": "set",
+      "steps": [
+        {
+          "type": "work", "duration": "2:00", "power": 83, "cadence": 110, "label": "110 rpm",
+          "calls": [
+            { "before": 15, "text": "LAST SET", "detail": "10 min at 83%: 110 down to 70 rpm", "say": "Last set in fifteen. A hundred and ten rpm, down to seventy." },
+            { "at": 0, "text": "LAST SET · GO!", "detail": "83% · 110 rpm", "say": "Last set! Go!" },
+            { "at": "1:00", "style": "info", "text": "110 RPM", "detail": "Hold the cadence. Round, even strokes" },
+            { "toGo": 30, "style": "info", "text": "100 RPM NEXT", "detail": "Bigger gear, slower feet. Same power" }
+          ]
+        },
+        {
+          "type": "work", "duration": "2:00", "power": 83, "cadence": 100, "label": "100 rpm",
+          "calls": [
+            { "at": 0, "text": "DOWN TO 100", "detail": "83% · 100 rpm" },
+            { "at": "1:00", "style": "info", "text": "100 RPM", "detail": "Hold the cadence. Round, even strokes" },
+            { "toGo": 30, "style": "info", "text": "90 RPM NEXT", "detail": "Bigger gear, slower feet. Same power" }
+          ]
+        },
+        {
+          "type": "work", "duration": "2:00", "power": 83, "cadence": 90, "label": "90 rpm",
+          "calls": [
+            { "at": 0, "text": "DOWN TO 90", "detail": "83% · 90 rpm" },
+            { "at": "1:00", "style": "info", "text": "90 RPM", "detail": "Hold the cadence. Round, even strokes" },
+            { "toGo": 30, "style": "info", "text": "80 RPM NEXT", "detail": "Bigger gear, slower feet. Same power" }
+          ]
+        },
+        {
+          "type": "work", "duration": "2:00", "power": 83, "cadence": 80, "label": "80 rpm",
+          "calls": [
+            { "at": 0, "text": "DOWN TO 80", "detail": "83% · 80 rpm" },
+            { "at": "1:00", "style": "info", "text": "80 RPM", "detail": "Hold the cadence. Round, even strokes" },
+            { "toGo": 30, "style": "info", "text": "70 RPM NEXT", "detail": "Bigger gear, slower feet. Same power" }
+          ]
+        },
+        {
+          "type": "work", "duration": "2:00", "power": 83, "cadence": 70, "label": "70 rpm",
+          "calls": [
+            { "at": 0, "text": "LAST GEAR · 70 RPM", "detail": "83% · 70 rpm", "say": "Last one! Make it count." },
+            { "at": "1:00", "text": "70 RPM", "detail": "Hold the cadence. Round, even strokes" },
+            { "toGo": 30, "text": "30 SECONDS!", "detail": "The last 30 of the work. Hold it", "say": "Thirty seconds! The last of the work!" },
+            { "toGo": 10, "text": "10 SECONDS!", "detail": "Empty the tank", "say": "Ten seconds! Empty the tank!" }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "cooldown", "duration": "4:00", "from": 60, "to": 40,
+      "calls": [
+        { "at": 3, "text": "COOL DOWN", "detail": "20 minutes of tempo through the gears", "say": "Cool down. Twenty minutes of tempo through the gears." },
+        { "at": "1:40", "text": "WHAT YOU BUILT", "detail": "Steady power at any cadence", "say": "Steady power at any cadence makes you efficient." },
+        { "toGo": "1:00", "text": "ALMOST DONE", "detail": "One minute. Easy spin" }
+      ]
+    }
+  ],
+  "finish": { "text": "WORKOUT COMPLETE", "detail": "Gearbox · up and back down", "say": "Workout complete. Up through the gears and back down." }
+}

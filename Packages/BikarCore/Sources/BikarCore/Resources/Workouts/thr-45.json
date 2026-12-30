@@ -1,0 +1,102 @@
+{
+  "format": "bikar-workout",
+  "version": 1,
+  "id": "thr-45",
+  "name": "The Red Line",
+  "focus": "threshold",
+  "summary": "3 × 8 min at threshold, 4 min easy between",
+  "note": "Three threshold blocks: the core session for raising the power you can hold.",
+  "order": 8,
+  "steps": [
+    {
+      "type": "warmup", "duration": "7:00", "from": 45, "to": 72,
+      "calls": [
+        { "at": 3, "text": "WARM UP", "detail": "Three 8-minute blocks at threshold", "say": "Warm up easy. Three eight-minute blocks at threshold today." },
+        { "at": "1:30", "text": "SPIN THE LEGS", "detail": "Light gear. Easy pressure" },
+        { "at": "3:00", "text": "LOOSEN UP", "detail": "Relax your shoulders and grip" },
+        { "at": "4:30", "text": "BREATHE DEEP", "detail": "Slow, full breaths as the effort rises" },
+        { "at": "5:50", "text": "THRESHOLD", "detail": "On the limit, but holding. Pace it evenly", "say": "Threshold is right on the limit. Pace it evenly from the first minute." }
+      ]
+    },
+    {
+      "type": "warmup", "duration": "0:20", "power": 95, "cue": "spin", "cadence": 100,
+      "calls": [
+        { "at": 0, "text": "OPENER", "detail": "20 s quick at 100 rpm", "say": "Opener. Quick feet." }
+      ]
+    },
+    { "type": "warmup", "duration": "0:40", "power": 60, "calls": [] },
+    {
+      "type": "set",
+      "steps": [
+        {
+          "type": "work", "duration": "8:00", "power": 100, "label": "Threshold",
+          "calls": [
+            { "before": 15, "text": "BLOCK 1 OF 3", "detail": "8 min at 100%. Even pace from the start", "say": "First block in fifteen. Eight minutes at threshold. Even pace." },
+            { "at": 0, "text": "GO!", "detail": "100% · settle in, don't surge", "say": "Go. Settle in, don't surge." },
+            { "at": "1:15", "style": "info", "text": "FIND THE RHYTHM", "detail": "Deep, steady breathing. 85-95 rpm" },
+            { "at": "2:45", "style": "info", "text": "RELAX UP TOP", "detail": "Loose shoulders, still upper body" },
+            { "at": "4:00", "text": "HALFWAY", "detail": "4 min done. This is threshold", "say": "Halfway. This is threshold." },
+            { "at": "5:30", "style": "info", "text": "FOCUS", "detail": "Just this minute. Then the next" },
+            { "at": "6:45", "text": "HOLD THE LINE", "detail": "Legs burn but hold. The red line", "say": "Hold the line." },
+            { "toGo": 30, "text": "30 SECONDS", "detail": "Smooth to the end", "say": "Thirty seconds." },
+            { "toGo": 10, "text": "10 SECONDS", "detail": "Hold it to the line" }
+          ]
+        },
+        {
+          "type": "rest", "duration": "4:00", "power": 55,
+          "calls": [
+            { "at": 3, "text": "BLOCK 1 DONE", "detail": "Spin easy. Four minutes to recover", "say": "Block done. Spin easy, four minutes." },
+            { "at": "1:10", "text": "DRINK", "detail": "Get some fluid in while it's easy" },
+            { "at": "2:30", "style": "info", "text": "RESET", "detail": "Shake out your hands. Sit up tall" }
+          ]
+        },
+        {
+          "type": "work", "duration": "8:00", "power": 100, "label": "Threshold",
+          "calls": [
+            { "before": 15, "text": "BLOCK 2 OF 3", "detail": "The middle one. Stay patient", "say": "Block 2 in fifteen. Stay patient." },
+            { "at": 0, "text": "GO!", "detail": "Block 2 · same steady pace", "say": "Go. Same steady pace." },
+            { "at": "1:15", "style": "info", "text": "SETTLE IN", "detail": "You know this pace now. Lock onto it" },
+            { "at": "2:45", "style": "info", "text": "BREATHE", "detail": "Long breaths out. Don't let it get ragged" },
+            { "at": "4:00", "text": "HALFWAY", "detail": "Half the threshold work is done", "say": "Halfway. Half of today's threshold work is done." },
+            { "at": "5:30", "style": "info", "text": "STAY TALL", "detail": "Chest open, breathe from the belly" },
+            { "at": "6:45", "text": "STAY ON IT", "detail": "Strong finish to the block", "say": "Stay on it." },
+            { "toGo": 30, "text": "30 SECONDS", "detail": "Hold steady to the end", "say": "Thirty seconds." },
+            { "toGo": 10, "text": "10 SECONDS", "detail": "Nearly there" }
+          ]
+        },
+        {
+          "type": "rest", "duration": "4:00", "power": 55,
+          "calls": [
+            { "at": 3, "text": "TWO DOWN", "detail": "One block left. Spin easy", "say": "Two down, one to go. Spin easy." },
+            { "at": "1:10", "text": "DRINK", "detail": "Sip, breathe, reset" },
+            { "at": "2:30", "style": "info", "text": "LAST ONE NEXT", "detail": "Eight minutes and you're done", "say": "The last one's next. Eight minutes and you're done." }
+          ]
+        },
+        {
+          "type": "work", "duration": "8:00", "power": 100, "label": "Threshold",
+          "calls": [
+            { "before": 15, "text": "LAST BLOCK", "detail": "8 minutes between you and done", "say": "Last block in fifteen. Eight minutes between you and done." },
+            { "at": 0, "text": "LAST ONE · GO!", "detail": "Make it your best block", "say": "Last one! Make it your best. Go!" },
+            { "at": "1:15", "style": "info", "text": "LAST BLOCK", "detail": "Settle in. Same as before" },
+            { "at": "2:45", "style": "info", "text": "FORM", "detail": "Smooth pedal stroke. Quiet upper body" },
+            { "at": "4:00", "text": "HALFWAY", "detail": "4 minutes left of the whole workout", "say": "Halfway. Four minutes left of the whole workout." },
+            { "at": "5:30", "text": "DIG DEEP", "detail": "This is where threshold grows", "say": "Dig deep. This is where threshold grows." },
+            { "at": "6:45", "text": "BRING IT HOME", "detail": "75 seconds. Lift your focus", "say": "Bring it home." },
+            { "toGo": 30, "text": "30 SECONDS!", "detail": "Last 30 of the day. Hold it", "say": "Thirty seconds! The last thirty of the day!" },
+            { "toGo": 10, "text": "10 SECONDS!", "detail": "Empty the tank", "say": "Ten seconds! Empty the tank!" }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "cooldown", "duration": "5:00", "from": 60, "to": 40,
+      "calls": [
+        { "at": 3, "text": "WORK DONE", "detail": "24 minutes at threshold. Brilliant", "say": "That's the work done. Twenty-four minutes at threshold." },
+        { "at": "1:30", "text": "SPIN IT OUT", "detail": "Light gear. Let your heart rate fall" },
+        { "at": "3:00", "text": "WHAT YOU BUILT", "detail": "A higher threshold lifts everything", "say": "Threshold work raises the power you can hold, and that lifts everything else." },
+        { "toGo": "1:00", "text": "ALMOST DONE", "detail": "One minute. Sit up and breathe" }
+      ]
+    }
+  ],
+  "finish": { "text": "WORKOUT COMPLETE", "detail": "The Red Line · 3 × 8 at threshold", "say": "Workout complete. Three blocks at threshold." }
+}

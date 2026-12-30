@@ -1,0 +1,83 @@
+{
+  "format": "bikar-plan",
+  "version": 1,
+  "id": "ftp-builder",
+  "name": "FTP Builder",
+  "summary": "Six weeks of sweet spot and threshold to lift your FTP",
+  "note": "For riders who want a higher threshold and have four to ten hours a week. Two hard days a week build the power you can hold, a long steady ride keeps the base under it, and an easier fourth week lets it sink in. A test at the start sets your targets, and one at the end shows what you've gained.",
+  "goal": "ftp",
+  "order": 1,
+  "hours": [4, 10],
+  "days": [3, 6],
+  "weeks": [
+    {
+      "phase": "Build", "load": 0.85,
+      "note": "Find your threshold, then settle into sweet spot.",
+      "sessions": [
+        { "kind": "test", "note": "Sets every target in the plan. Ride it fresh." },
+        { "kind": "sweet-spot", "note": "Long blocks just under threshold: the heart of the plan." },
+        { "kind": "endurance", "long": true, "share": 2 },
+        { "kind": "threshold" },
+        { "kind": "recovery", "share": 0.6 },
+        { "kind": "tempo" }
+      ]
+    },
+    {
+      "phase": "Build", "load": 0.95,
+      "note": "Threshold joins sweet spot, and a first taste of VO₂.",
+      "sessions": [
+        { "kind": "threshold", "note": "Efforts at threshold raise the power you can hold for an hour." },
+        { "kind": "endurance", "long": true, "share": 2 },
+        { "kind": "sweet-spot" },
+        { "kind": "vo2", "race": true, "note": "Short, hard efforts lift your ceiling. A race on the calendar does the same job." },
+        { "kind": "recovery", "share": 0.6 },
+        { "kind": "tempo" }
+      ]
+    },
+    {
+      "phase": "Build", "load": 1.05,
+      "note": "The biggest week so far. Sleep and eat well.",
+      "sessions": [
+        { "kind": "threshold" },
+        { "kind": "endurance", "long": true, "share": 2 },
+        { "kind": "vo2", "race": true },
+        { "kind": "sweet-spot" },
+        { "kind": "recovery", "share": 0.6 },
+        { "kind": "tempo" }
+      ]
+    },
+    {
+      "phase": "Recovery", "load": 0.6,
+      "note": "An easier week: the fitness you've built arrives now.",
+      "sessions": [
+        { "kind": "sweet-spot", "minutes": [30, 60], "note": "Short, to keep the legs sharp." },
+        { "kind": "endurance", "long": true, "share": 1.5 },
+        { "kind": "recovery", "share": 0.6 },
+        { "kind": "endurance" }
+      ]
+    },
+    {
+      "phase": "Build", "load": 1.0,
+      "note": "Back to work, fresher and stronger.",
+      "sessions": [
+        { "kind": "threshold" },
+        { "kind": "endurance", "long": true, "share": 2 },
+        { "kind": "vo2", "race": true },
+        { "kind": "sweet-spot" },
+        { "kind": "recovery", "share": 0.6 },
+        { "kind": "tempo" }
+      ]
+    },
+    {
+      "phase": "Test", "load": 0.7,
+      "note": "Ease off, then test at the end of the week to see what you've gained.",
+      "sessions": [
+        { "kind": "sweet-spot", "minutes": [30, 60] },
+        { "kind": "endurance", "long": true, "share": 1.5 },
+        { "kind": "test", "day": "last", "note": "Six weeks on: your new threshold." },
+        { "kind": "recovery", "share": 0.6 },
+        { "kind": "endurance" }
+      ]
+    }
+  ]
+}

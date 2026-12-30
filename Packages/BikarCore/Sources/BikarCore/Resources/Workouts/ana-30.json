@@ -1,0 +1,128 @@
+{
+  "format": "bikar-workout",
+  "version": 1,
+  "id": "ana-30",
+  "name": "Knife Edge",
+  "focus": "anaerobic",
+  "summary": "6 × 45 s at 135%, 2:15 easy between",
+  "note": "Short, sharp efforts well over threshold: the punch you need on a short climb.",
+  "order": 75,
+  "steps": [
+    {
+      "type": "warmup", "duration": "7:00", "from": 45, "to": 72,
+      "calls": [
+        { "at": 3, "text": "WARM UP", "detail": "Six sharp efforts today", "say": "Warm up easy. Six sharp efforts today." },
+        { "at": "1:30", "text": "SPIN THE LEGS", "detail": "Light gear, quick and easy" },
+        { "at": "3:00", "text": "LOOSEN UP", "detail": "Drop your shoulders, soft hands" },
+        { "at": "4:30", "text": "BREATHE DEEP", "detail": "Long, slow breaths as it warms up" },
+        { "at": "5:50", "text": "THE PLAN", "detail": "45 s at 135%, 2:15 easy. Six times", "say": "Forty-five seconds hard, then easy, six times." }
+      ]
+    },
+    {
+      "type": "warmup", "duration": "0:20", "power": 95, "cue": "spin", "cadence": 100,
+      "calls": [
+        { "at": 0, "text": "OPENER", "detail": "20 s quick at 100 rpm", "say": "Opener. Quick feet." }
+      ]
+    },
+    { "type": "warmup", "duration": "0:40", "power": 60, "calls": [] },
+    {
+      "type": "set",
+      "steps": [
+        {
+          "type": "work", "duration": "0:45", "power": 135, "label": "Anaerobic",
+          "calls": [
+            { "before": 15, "text": "EFFORT 1 OF 6", "detail": "45 s at 135%. Hard from the start", "say": "First effort in fifteen. Forty-five seconds at a hundred and thirty-five percent." },
+            { "at": 0, "text": "GO · 1 OF 6", "detail": "135% for forty-five seconds", "say": "Go!" },
+            { "at": 22, "text": "HOLD IT", "detail": "It's meant to burn" }
+          ]
+        },
+        {
+          "type": "rest", "duration": "2:15", "power": 50,
+          "calls": [
+            { "at": 3, "text": "EFFORT 1 DONE", "detail": "Spin easy. Two minutes fifteen to recover", "say": "Effort one done. Spin easy." },
+            { "at": "1:18", "text": "DRINK", "detail": "Sip while it's easy" }
+          ]
+        },
+        {
+          "type": "work", "duration": "0:45", "power": 135, "label": "Anaerobic",
+          "calls": [
+            { "before": 15, "text": "EFFORT 2 OF 6", "detail": "45 s at 135%", "say": "Effort two in fifteen." },
+            { "at": 0, "text": "GO · 2 OF 6", "detail": "135% for forty-five seconds", "say": "Go!" },
+            { "at": 22, "text": "DRIVE", "detail": "Quick feet, big power" }
+          ]
+        },
+        {
+          "type": "rest", "duration": "2:15", "power": 50,
+          "calls": [
+            { "at": 3, "text": "EFFORT 2 DONE", "detail": "Spin easy. Two minutes fifteen to recover", "say": "Effort two done. Spin easy." },
+            { "at": "1:18", "text": "SHAKE OUT", "detail": "Loose hands, relaxed shoulders" }
+          ]
+        },
+        {
+          "type": "work", "duration": "0:45", "power": 135, "label": "Anaerobic",
+          "calls": [
+            { "before": 15, "text": "EFFORT 3 OF 6", "detail": "45 s at 135%", "say": "Effort three in fifteen." },
+            { "at": 0, "text": "GO · 3 OF 6", "detail": "135% for forty-five seconds", "say": "Go!" },
+            { "at": 22, "text": "BREATHE", "detail": "Big breaths. Keep turning" }
+          ]
+        },
+        {
+          "type": "rest", "duration": "2:15", "power": 50,
+          "calls": [
+            { "at": 3, "text": "EFFORT 3 DONE", "detail": "Spin easy. Two minutes fifteen to recover", "say": "Effort three done. Spin easy." },
+            { "at": "1:18", "text": "STAY LOOSE", "detail": "Easy gear, quick legs" }
+          ]
+        },
+        {
+          "type": "work", "duration": "0:45", "power": 135, "label": "Anaerobic",
+          "calls": [
+            { "before": 15, "text": "EFFORT 4 OF 6", "detail": "45 s at 135%", "say": "Effort four in fifteen." },
+            { "at": 0, "text": "GO · 4 OF 6", "detail": "135% for forty-five seconds", "say": "Go!" },
+            { "at": 22, "text": "STAY ON IT", "detail": "Don't back off now" }
+          ]
+        },
+        {
+          "type": "rest", "duration": "2:15", "power": 50,
+          "calls": [
+            { "at": 3, "text": "EFFORT 4 DONE", "detail": "Spin easy. Two minutes fifteen to recover", "say": "Effort four done. Spin easy." },
+            { "at": "1:18", "text": "DRINK", "detail": "Sip while it's easy" }
+          ]
+        },
+        {
+          "type": "work", "duration": "0:45", "power": 135, "label": "Anaerobic",
+          "calls": [
+            { "before": 15, "text": "EFFORT 5 OF 6", "detail": "45 s at 135%", "say": "Effort five in fifteen." },
+            { "at": 0, "text": "GO · 5 OF 6", "detail": "135% for forty-five seconds", "say": "Go!" },
+            { "at": 22, "text": "HOLD IT", "detail": "It's meant to burn" }
+          ]
+        },
+        {
+          "type": "rest", "duration": "2:15", "power": 50,
+          "calls": [
+            { "at": 3, "text": "ONE LEFT", "detail": "Recover well. The last is the big one", "say": "One left. Recover well." },
+            { "at": "1:18", "text": "SHAKE OUT", "detail": "Loose hands, relaxed shoulders" }
+          ]
+        },
+        {
+          "type": "work", "duration": "0:45", "power": 135, "label": "Anaerobic",
+          "calls": [
+            { "before": 15, "text": "LAST ONE", "detail": "45 s at 135%", "say": "Last one in fifteen. Make it count." },
+            { "at": 0, "text": "LAST ONE · GO!", "detail": "135% for forty-five seconds", "say": "Last one! Make it count." },
+            { "at": 22, "text": "DIG IN", "detail": "This is where it counts" }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "cooldown", "duration": "6:15", "from": 60, "to": 40,
+      "calls": [
+        { "at": 3, "text": "COOL DOWN", "detail": "Six sharp efforts. Well done", "say": "Cool down. Six sharp efforts." },
+        { "at": "1:40", "text": "WHAT YOU BUILT", "detail": "Sharp efforts build a punch", "say": "Sharp efforts build a punch for short climbs." },
+        { "at": "3:10", "text": "SPIN IT OUT", "detail": "Easy gear. Let your heart rate fall" },
+        { "at": "4:40", "text": "STRETCH", "detail": "Sit up tall, roll your shoulders" },
+        { "toGo": "1:00", "text": "ALMOST DONE", "detail": "One minute. Easy spin" }
+      ]
+    }
+  ],
+  "finish": { "text": "WORKOUT COMPLETE", "detail": "Knife Edge · six efforts", "say": "Workout complete. Six sharp efforts." }
+}

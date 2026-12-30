@@ -1,0 +1,181 @@
+{
+  "format": "bikar-workout",
+  "version": 1,
+  "id": "ladder-75",
+  "name": "Climber's Ladder",
+  "focus": "climbing",
+  "summary": "Climbs of 5, 6, 7 and 8 min, then kicks over the top",
+  "note": "Climbs that get longer each time: patience and strength on the hills.",
+  "order": 19,
+  "steps": [
+    {
+      "type": "warmup", "duration": "11:00", "from": 45, "to": 72,
+      "calls": [
+        { "at": 3, "text": "WARM UP", "detail": "A ladder of climbs: 5, 6, 7 and 8 min", "say": "Warm up easy. A ladder of climbs today: five, six, seven and eight minutes." },
+        { "at": "1:30", "text": "SPIN THE LEGS", "detail": "Light gear. Let them warm through" },
+        { "at": "3:00", "text": "LOOSEN UP", "detail": "Relax your lower back and shoulders" },
+        { "at": "4:30", "text": "BREATHE", "detail": "Slow, full breaths" },
+        { "at": "6:00", "text": "LOW CADENCE", "detail": "The climbs are at 75 rpm, seated", "say": "The climbs are at seventy-five rpm, seated." },
+        { "at": "7:30", "text": "DRINK", "detail": "A few sips before the climbing" },
+        { "at": "9:20", "text": "THE PLAN", "detail": "Each climb a minute longer. Pace evenly" }
+      ]
+    },
+    {
+      "type": "warmup", "duration": "0:20", "power": 95, "cue": "spin", "cadence": 100,
+      "calls": [
+        { "at": 0, "text": "OPENER", "detail": "20 s quick at 100 rpm", "say": "Opener. Quick feet." }
+      ]
+    },
+    { "type": "warmup", "duration": "0:40", "power": 60, "calls": [] },
+    {
+      "type": "set",
+      "steps": [
+        {
+          "type": "work", "duration": "5:00", "power": 95, "cue": "climb", "cadence": 75, "label": "5 min climb",
+          "calls": [
+            { "before": 15, "text": "5 MIN CLIMB", "detail": "First rung. 95%, 75 rpm, seated", "say": "First rung in fifteen. Five minutes, seated." },
+            { "at": 0, "text": "CLIMB!", "detail": "5 min · 95% · 75 rpm", "say": "Climb!" },
+            { "at": "1:00", "style": "info", "text": "75 RPM", "detail": "Heavy gear feel. Smooth, round strokes", "say": "Seventy-five rpm. Smooth, round strokes." },
+            { "at": "2:30", "text": "HALFWAY UP", "detail": "2½ min. Hold it steady", "say": "Halfway up." },
+            { "at": "3:45", "style": "info", "text": "STILL HIPS", "detail": "No rocking. Power from the legs" },
+            { "toGo": 30, "text": "30 SECONDS", "detail": "Near the top" },
+            { "toGo": 10, "text": "10 SECONDS", "detail": "Over the top" }
+          ]
+        },
+        {
+          "type": "rest", "duration": "3:00", "power": 55,
+          "calls": [
+            { "at": 3, "text": "RUNG 1 DONE", "detail": "Spin easy. Quick, light feet", "say": "Rung one done. Spin easy." },
+            { "at": "1:00", "text": "DRINK", "detail": "Sip while it's easy" },
+            { "at": "2:00", "style": "info", "text": "RESET", "detail": "Shake out your hands. Sit tall" }
+          ]
+        },
+        {
+          "type": "work", "duration": "6:00", "power": 95, "cue": "climb", "cadence": 75, "label": "6 min climb",
+          "calls": [
+            { "before": 15, "text": "6 MIN CLIMB", "detail": "A minute longer. Same steady pace", "say": "Six minutes in fifteen. Same steady pace." },
+            { "at": 0, "text": "CLIMB!", "detail": "6 min · 95% · 75 rpm", "say": "Climb!" },
+            { "at": "1:00", "style": "info", "text": "SETTLE", "detail": "Find the rhythm again. 75 rpm" },
+            { "at": "3:00", "text": "HALFWAY UP", "detail": "3 min done. Same pressure", "say": "Halfway up." },
+            { "at": "4:30", "style": "info", "text": "STAY SEATED", "detail": "Resist standing. Keep it round" },
+            { "toGo": 30, "text": "30 SECONDS", "detail": "Crest it smoothly" },
+            { "toGo": 10, "text": "10 SECONDS", "detail": "Over the top" }
+          ]
+        },
+        {
+          "type": "rest", "duration": "3:00", "power": 55,
+          "calls": [
+            { "at": 3, "text": "RUNG 2 DONE", "detail": "Spin easy. Halfway up the ladder", "say": "Rung two done. Halfway up the ladder." },
+            { "at": "1:00", "text": "STRETCH", "detail": "Stand for a few strokes if your back's tight" },
+            { "at": "2:00", "style": "info", "text": "BREATHE IT DOWN", "detail": "Heart rate down, mind on the next" }
+          ]
+        },
+        {
+          "type": "work", "duration": "7:00", "power": 95, "cue": "climb", "cadence": 75, "label": "7 min climb",
+          "calls": [
+            { "before": 15, "text": "7 MIN CLIMB", "detail": "Third rung. Patient on the lower slopes", "say": "Seven minutes in fifteen. Be patient early on." },
+            { "at": 0, "text": "CLIMB!", "detail": "7 min · 95% · 75 rpm", "say": "Climb!" },
+            { "at": "1:00", "style": "info", "text": "PATIENCE", "detail": "Lower slopes: don't push too early" },
+            { "at": "2:30", "style": "info", "text": "BREATHE", "detail": "Long breaths out. Stay calm" },
+            { "at": "3:30", "text": "HALFWAY UP", "detail": "3½ min done. Keep turning", "say": "Halfway up." },
+            { "at": "5:00", "text": "GRIND IT", "detail": "Heavy legs are the point" },
+            { "toGo": 30, "text": "30 SECONDS", "detail": "Nearly at the top" },
+            { "toGo": 10, "text": "10 SECONDS", "detail": "Over the top" }
+          ]
+        },
+        {
+          "type": "rest", "duration": "3:00", "power": 55,
+          "calls": [
+            { "at": 3, "text": "RUNG 3 DONE", "detail": "One rung left. Spin easy", "say": "Rung three done. One left." },
+            { "at": "1:00", "text": "DRINK", "detail": "Breathe it down. Eight minutes next" },
+            { "at": "2:00", "style": "info", "text": "BIG ONE NEXT", "detail": "8 minutes. Start steady", "say": "The big one's next. Eight minutes. Start steady." }
+          ]
+        },
+        {
+          "type": "work", "duration": "8:00", "power": 95, "cue": "climb", "cadence": 75, "label": "8 min climb",
+          "calls": [
+            { "before": 15, "text": "8 MIN CLIMB", "detail": "The top rung. The longest climb", "say": "The top rung in fifteen. Eight minutes, the longest climb." },
+            { "at": 0, "text": "TOP RUNG · CLIMB!", "detail": "8 min · 95% · 75 rpm", "say": "Top rung! Climb!" },
+            { "at": "1:00", "style": "info", "text": "TOP RUNG", "detail": "The longest one. Settle in, 75 rpm" },
+            { "at": "2:30", "style": "info", "text": "FORM", "detail": "Seated, still hips, relaxed shoulders" },
+            { "at": "4:00", "text": "HALFWAY UP", "detail": "4 min left of the ladder", "say": "Halfway up. Four minutes left of the ladder." },
+            { "at": "5:30", "text": "DIG IN", "detail": "This is where climbing strength grows", "say": "Dig in." },
+            { "at": "6:45", "text": "NEARLY THERE", "detail": "The summit's close. Hold 75 rpm" },
+            { "toGo": 30, "text": "30 SECONDS!", "detail": "Top of the ladder. Everything now", "say": "Thirty seconds! Everything now!" },
+            { "toGo": 10, "text": "10 SECONDS!", "detail": "Over the top!", "say": "Ten seconds! Over the top!" }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "steady", "duration": "12:00", "power": 70, "label": "Endurance",
+      "calls": [
+        { "at": 3, "style": "relax", "text": "LADDER DONE", "detail": "26 min of climbing. Now 12 easy", "say": "Ladder done! Twenty-six minutes of climbing. Now twelve easy." },
+        { "at": "1:40", "text": "SPIN IT OUT", "detail": "Quicker cadence. Flush the legs" },
+        { "at": "3:20", "text": "DRINK", "detail": "Refuel: eat and drink now" },
+        { "at": "5:00", "text": "ENDURANCE", "detail": "Easy, steady. Chat pace" },
+        { "at": "6:40", "text": "RELAX", "detail": "Loose hands, soft elbows" },
+        { "at": "8:20", "text": "BREATHE", "detail": "Long, slow breaths. Recharge" },
+        { "at": "10:00", "text": "KICKS NEXT", "detail": "Three 1-min kicks over the top", "say": "Kicks next. Three one-minute kicks over the top." }
+      ]
+    },
+    {
+      "type": "set",
+      "steps": [
+        {
+          "type": "work", "duration": "1:00", "power": 120, "cue": "climb", "label": "Kick over the top",
+          "calls": [
+            { "before": 15, "text": "KICK 1 OF 3", "detail": "1 min at 120%. Attack the top", "say": "Kicks next. One minute at a hundred and twenty percent." },
+            { "at": 0, "text": "LAST SET · KICK!", "detail": "1 min at 120%. Over the top", "say": "Last set! Kick!" },
+            { "at": 30, "text": "STAND AND DRIVE", "detail": "Out of the saddle if it helps" },
+            { "toGo": 10, "text": "10 SECONDS", "detail": "Over the top" }
+          ]
+        },
+        {
+          "type": "rest", "duration": "2:00", "power": 50,
+          "calls": [
+            { "at": 3, "text": "OVER THE TOP", "detail": "Spin easy. Two kicks left", "say": "Over the top. Two kicks left." },
+            { "at": "1:00", "style": "info", "text": "BREATHE", "detail": "Slow it down. Shake out your legs" }
+          ]
+        },
+        {
+          "type": "work", "duration": "1:00", "power": 120, "cue": "climb", "label": "Kick over the top",
+          "calls": [
+            { "before": 15, "text": "KICK 2 OF 3", "detail": "Same again. Stand if you want", "say": "Kick in fifteen." },
+            { "at": 0, "text": "KICK!", "detail": "Over the top. 120%", "say": "Kick!" },
+            { "at": 30, "text": "DIG IN", "detail": "Legs are tired. Kick anyway", "say": "Dig in." },
+            { "toGo": 10, "text": "10 SECONDS", "detail": "One more after this" }
+          ]
+        },
+        {
+          "type": "rest", "duration": "2:00", "power": 50,
+          "calls": [
+            { "at": 3, "text": "ONE LEFT", "detail": "Spin easy. Last kick coming", "say": "One left. Spin easy." },
+            { "at": "1:00", "style": "info", "text": "GET READY", "detail": "Settle your breathing. One more" }
+          ]
+        },
+        {
+          "type": "work", "duration": "1:00", "power": 120, "cue": "climb", "label": "Kick over the top",
+          "calls": [
+            { "before": 15, "text": "LAST KICK", "detail": "One minute. The last effort of the day", "say": "Last kick in fifteen. The last effort of the day." },
+            { "at": 0, "text": "LAST ONE · KICK!", "detail": "Everything left, over the top", "say": "Last one! Everything left. Kick!" },
+            { "at": 30, "text": "30 SECONDS!", "detail": "Last 30 of the day. Empty it", "say": "Thirty seconds! Empty it!" },
+            { "toGo": 10, "text": "10 SECONDS!", "detail": "Over the top! Done!", "say": "Ten seconds! Over the top!" }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "cooldown", "duration": "9:00", "from": 60, "to": 40,
+      "calls": [
+        { "at": 3, "text": "CLIMBING DONE", "detail": "A full ladder and three kicks. Superb", "say": "That's it. A full ladder and three kicks." },
+        { "at": "1:40", "text": "SPIN IT OUT", "detail": "Easy gear. Let your heart rate fall" },
+        { "at": "3:20", "text": "WHAT YOU BUILT", "detail": "Strength for long, steady climbs", "say": "That's strength for long, steady climbs." },
+        { "at": "5:00", "text": "STRETCH", "detail": "Sit up tall, roll your shoulders" },
+        { "at": "6:40", "text": "DRINK", "detail": "Start refuelling now" },
+        { "toGo": "1:00", "text": "ALMOST DONE", "detail": "One minute. Breathe out" }
+      ]
+    }
+  ],
+  "finish": { "text": "WORKOUT COMPLETE", "detail": "Climber's Ladder · top rung", "say": "Workout complete. Top of the ladder." }
+}

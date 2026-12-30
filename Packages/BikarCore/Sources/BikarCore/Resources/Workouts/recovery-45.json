@@ -1,0 +1,102 @@
+{
+  "format": "bikar-workout",
+  "version": 1,
+  "id": "recovery-45",
+  "name": "Loose Legs",
+  "focus": "recovery",
+  "summary": "Easy riding with three quick-feet blocks",
+  "note": "Quick, light pedalling keeps the legs supple on a day off the hard stuff.",
+  "order": 37,
+  "steps": [
+    {
+      "type": "warmup", "duration": "6:00", "from": 45, "to": 60,
+      "calls": [
+        { "at": 3, "text": "WARM UP", "detail": "Loose legs today. Light and easy", "say": "Warm up easy. Loose legs today." },
+        { "at": "1:30", "text": "SPIN THE LEGS", "detail": "Light gear, quick and easy" },
+        { "at": "3:00", "text": "LOOSEN UP", "detail": "Drop your shoulders, soft hands" },
+        { "at": "4:50", "text": "THE PLAN", "detail": "Easy riding, three blocks of quick feet", "say": "Easy riding, with three blocks of quick feet." }
+      ]
+    },
+    {
+      "type": "steady", "duration": "9:00", "power": 55, "label": "Easy",
+      "calls": [
+        { "at": 3, "text": "EASY", "detail": "55%. Conversation pace", "say": "Easy now. Conversation pace." },
+        { "at": "1:40", "text": "FIND A RHYTHM", "detail": "Smooth, even pedalling" },
+        { "at": "3:20", "text": "RELAX", "detail": "Loose hands, soft elbows" },
+        { "at": "5:00", "text": "DRINK", "detail": "Little and often" },
+        { "at": "6:40", "text": "BREATHE", "detail": "Calm and steady. You could chat" },
+        { "at": "8:20", "text": "FORM CHECK", "detail": "Knees in line, smooth circles" }
+      ]
+    },
+    {
+      "type": "set",
+      "steps": [
+        {
+          "type": "work", "duration": "2:00", "power": 60, "cue": "spin", "cadence": 105, "label": "Quick feet",
+          "calls": [
+            { "before": 15, "text": "BLOCK 1 OF 3", "detail": "2 min at 105 rpm. Feather-light", "say": "First block in fifteen. Two minutes at sixty percent." },
+            { "at": 0, "text": "SPIN IT UP!", "detail": "60% · 105 rpm", "say": "Spin it up!" },
+            { "at": "1:00", "style": "info", "text": "105 RPM", "detail": "Hold the cadence. Round, even strokes" },
+            { "toGo": 30, "text": "30 SECONDS", "detail": "Hold it to the end", "say": "Thirty seconds." },
+            { "toGo": 10, "text": "10 SECONDS", "detail": "Nearly there" }
+          ]
+        },
+        {
+          "type": "rest", "duration": "6:00", "power": 52,
+          "calls": [
+            { "at": 3, "text": "BLOCK 1 DONE", "detail": "Spin easy. Six minutes to recover", "say": "Block one done. Spin easy." },
+            { "at": "1:18", "text": "SPIN EASY", "detail": "Let the legs refill" },
+            { "at": "2:33", "text": "DRINK", "detail": "Sip while it's easy" },
+            { "at": "3:48", "style": "info", "text": "RESET", "detail": "Mind on the next one" },
+            { "at": "5:03", "text": "SHAKE OUT", "detail": "Loose hands, relaxed shoulders" }
+          ]
+        },
+        {
+          "type": "work", "duration": "2:00", "power": 60, "cue": "spin", "cadence": 105, "label": "Quick feet",
+          "calls": [
+            { "before": 15, "text": "BLOCK 2 OF 3", "detail": "2 min at 60% · 105 rpm", "say": "Block two in fifteen." },
+            { "at": 0, "text": "SPIN IT UP!", "detail": "60% · 105 rpm", "say": "Spin it up!" },
+            { "at": "1:00", "style": "info", "text": "105 RPM", "detail": "Hold the cadence. Round, even strokes" },
+            { "toGo": 30, "text": "30 SECONDS", "detail": "Hold it to the end", "say": "Thirty seconds." },
+            { "toGo": 10, "text": "10 SECONDS", "detail": "Nearly there" }
+          ]
+        },
+        {
+          "type": "rest", "duration": "6:00", "power": 52,
+          "calls": [
+            { "at": 3, "text": "ONE LEFT", "detail": "Recover well. The last is the big one", "say": "One left. Recover well." },
+            { "at": "1:18", "text": "STAY LOOSE", "detail": "Easy gear, quick legs" },
+            { "at": "2:33", "text": "SPIN EASY", "detail": "Let the legs refill" },
+            { "at": "3:48", "text": "DRINK", "detail": "Sip while it's easy" },
+            { "at": "5:03", "style": "info", "text": "RESET", "detail": "Mind on the next one" }
+          ]
+        },
+        {
+          "type": "work", "duration": "2:00", "power": 60, "cue": "spin", "cadence": 105, "label": "Quick feet",
+          "calls": [
+            { "before": 15, "text": "LAST BLOCK", "detail": "2 min at 60% · 105 rpm", "say": "Last one in fifteen. Make it count." },
+            { "at": 0, "text": "LAST ONE · SPIN IT UP!", "detail": "60% · 105 rpm", "say": "Last one! Make it count." },
+            { "at": "1:00", "text": "105 RPM", "detail": "Hold the cadence. Round, even strokes" },
+            { "toGo": 30, "text": "30 SECONDS!", "detail": "The last 30 of the work. Hold it", "say": "Thirty seconds! The last of the work!" },
+            { "toGo": 10, "text": "10 SECONDS!", "detail": "Empty the tank", "say": "Ten seconds! Empty the tank!" }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "cooldown", "duration": "12:00", "from": 60, "to": 40,
+      "calls": [
+        { "at": 3, "text": "COOL DOWN", "detail": "Supple legs. Nothing more needed", "say": "Cool down. Supple legs, nothing more needed." },
+        { "at": "1:40", "text": "WHAT YOU BUILT", "detail": "Quick feet keep the legs supple", "say": "Quick feet keep tired legs supple." },
+        { "at": "3:10", "text": "SPIN IT OUT", "detail": "Easy gear. Let your heart rate fall" },
+        { "at": "4:40", "text": "STRETCH", "detail": "Sit up tall, roll your shoulders" },
+        { "at": "6:10", "text": "DRINK", "detail": "Start refuelling now" },
+        { "at": "7:40", "text": "BREATHE OUT", "detail": "Long, slow breaths" },
+        { "at": "9:10", "text": "SPIN IT OUT", "detail": "Easy gear. Let your heart rate fall" },
+        { "at": "10:40", "text": "STRETCH", "detail": "Sit up tall, roll your shoulders" },
+        { "toGo": "1:00", "text": "ALMOST DONE", "detail": "One minute. Easy spin" }
+      ]
+    }
+  ],
+  "finish": { "text": "RIDE COMPLETE", "detail": "Loose Legs · easy day done", "say": "Ride complete. Easy day done." }
+}

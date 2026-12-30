@@ -1,0 +1,125 @@
+{
+  "format": "bikar-workout",
+  "version": 1,
+  "id": "sprint-20",
+  "name": "Short Fuse",
+  "focus": "sprint",
+  "summary": "6 × 15 s flat-out sprints with long recoveries",
+  "note": "Six flat-out sprints with long rests: peak power in twenty minutes.",
+  "order": 3,
+  "steps": [
+    {
+      "type": "warmup", "duration": "4:00", "from": 45, "to": 72,
+      "calls": [
+        { "at": 3, "text": "WARM UP", "detail": "Six flat-out sprints today. Ease in", "say": "Warm up easy. Six flat-out sprints today, so ease in first." },
+        { "at": "1:20", "text": "SPIN THE LEGS", "detail": "Quick, light pedalling. Wake them up" },
+        { "at": "2:40", "text": "LOOSEN UP", "detail": "Relax your grip. Sprints start loose", "say": "Loosen up. Good sprints start loose." }
+      ]
+    },
+    {
+      "type": "warmup", "duration": "0:20", "power": 95, "cue": "spin", "cadence": 100,
+      "calls": [
+        { "at": 0, "text": "OPENER", "detail": "20 s quick at 100 rpm. Feel the snap", "say": "First opener. Twenty seconds of quick feet." }
+      ]
+    },
+    { "type": "warmup", "duration": "0:40", "power": 60, "calls": [] },
+    {
+      "type": "warmup", "duration": "0:20", "power": 95, "cue": "spin", "cadence": 100,
+      "calls": [
+        { "at": 0, "text": "ONE MORE OPENER", "detail": "100 rpm again, a little harder", "say": "One more opener. Prime the legs." }
+      ]
+    },
+    { "type": "warmup", "duration": "0:40", "power": 60, "calls": [] },
+    {
+      "type": "set",
+      "steps": [
+        {
+          "type": "work", "duration": "0:15", "power": 180, "cue": "sprint", "label": "Sprint", "free": true,
+          "calls": [
+            { "before": 15, "text": "FIRST SPRINT", "detail": "15 s flat out. Explode off the first stroke", "say": "First sprint in fifteen. Fifteen seconds, flat out." },
+            { "at": 0, "text": "SPRINT!", "detail": "Everything you've got for 15 s", "say": "Sprint! Everything you've got!" }
+          ]
+        },
+        {
+          "type": "rest", "duration": "1:45", "power": 50,
+          "calls": [
+            { "at": 3, "text": "EASE RIGHT OFF", "detail": "Spin easy. Full recovery is the point", "say": "Ease right off. Full recovery is the point." },
+            { "at": 50, "style": "info", "text": "RECOVER FULLY", "detail": "Fresh legs make fast sprints" }
+          ]
+        },
+        {
+          "type": "work", "duration": "0:15", "power": 180, "cue": "sprint", "label": "Sprint", "free": true,
+          "calls": [
+            { "before": 15, "text": "SPRINT 2 OF 6", "detail": "Grip the bars, brace your core", "say": "Sprint in fifteen." },
+            { "at": 0, "text": "SPRINT!", "detail": "Everything you've got for 15 s", "say": "Sprint! Everything you've got!" }
+          ]
+        },
+        {
+          "type": "rest", "duration": "1:45", "power": 50,
+          "calls": [
+            { "at": 3, "text": "BREATHE", "detail": "Long breaths. Let the legs refill", "say": "Breathe. Let the legs refill." },
+            { "at": 50, "style": "info", "text": "SPRINT TIP", "detail": "Stay seated to start, then stand if you like" }
+          ]
+        },
+        {
+          "type": "work", "duration": "0:15", "power": 180, "cue": "sprint", "label": "Sprint", "free": true,
+          "calls": [
+            { "before": 15, "text": "SPRINT 3 OF 6", "detail": "Fast start. Don't wind it up slowly", "say": "Sprint in fifteen." },
+            { "at": 0, "text": "SPRINT!", "detail": "Everything you've got for 15 s", "say": "Sprint! Everything you've got!" }
+          ]
+        },
+        {
+          "type": "rest", "duration": "1:45", "power": 50,
+          "calls": [
+            { "at": 3, "text": "HALFWAY", "detail": "Three down, three to go. Spin easy", "say": "Halfway. Three down, three to go." },
+            { "at": 50, "style": "info", "text": "SPRINT TIP", "detail": "Pull on the bars as you push down" }
+          ]
+        },
+        {
+          "type": "work", "duration": "0:15", "power": 180, "cue": "sprint", "label": "Sprint", "free": true,
+          "calls": [
+            { "before": 15, "text": "SPRINT 4 OF 6", "detail": "Drive through the whole 15 seconds", "say": "Sprint in fifteen." },
+            { "at": 0, "text": "SPRINT!", "detail": "Everything you've got for 15 s", "say": "Sprint! Everything you've got!" }
+          ]
+        },
+        {
+          "type": "rest", "duration": "1:45", "power": 50,
+          "calls": [
+            { "at": 3, "text": "FOUR DONE", "detail": "Sip some water while you spin", "say": "Four done. Spin easy." },
+            { "at": 50, "style": "info", "text": "STAY LOOSE", "detail": "Shake out your shoulders and hands" }
+          ]
+        },
+        {
+          "type": "work", "duration": "0:15", "power": 180, "cue": "sprint", "label": "Sprint", "free": true,
+          "calls": [
+            { "before": 15, "text": "SPRINT 5 OF 6", "detail": "Legs are heavy now. Sprint anyway", "say": "Sprint in fifteen." },
+            { "at": 0, "text": "SPRINT!", "detail": "Everything you've got for 15 s", "say": "Sprint! Everything you've got!" }
+          ]
+        },
+        {
+          "type": "rest", "duration": "1:45", "power": 50,
+          "calls": [
+            { "at": 3, "text": "ONE LEFT", "detail": "Rest properly. The last is the biggest", "say": "One left. Rest properly." },
+            { "at": 50, "style": "info", "text": "SETTLE", "detail": "Heart rate down, mind on the last one" }
+          ]
+        },
+        {
+          "type": "work", "duration": "0:15", "power": 180, "cue": "sprint", "label": "Sprint", "free": true,
+          "calls": [
+            { "before": 15, "text": "LAST SPRINT", "detail": "The final one. Your biggest of the day", "say": "Last sprint in fifteen. Your biggest of the day." },
+            { "at": 0, "text": "LAST ONE · SPRINT!", "detail": "Biggest of the day. All of it", "say": "Last one! All of it! Go!" }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "cooldown", "duration": "3:45", "from": 60, "to": 40,
+      "calls": [
+        { "at": 3, "text": "SPRINTS DONE", "detail": "Six all-out efforts: peak power", "say": "Sprints done. Six all-out efforts. That's how peak power grows." },
+        { "at": "1:20", "text": "SPIN IT OUT", "detail": "Easy gear. Let the legs flush out" },
+        { "toGo": "1:00", "text": "ALMOST DONE", "detail": "One minute. Breathe and relax" }
+      ]
+    }
+  ],
+  "finish": { "text": "WORKOUT COMPLETE", "detail": "Short Fuse · six sprints done", "say": "Workout complete. Six sprints done." }
+}

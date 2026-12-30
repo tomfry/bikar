@@ -1,0 +1,22 @@
+{
+  "a-richmond-park-gate": [0.901, 0.965, 1.005],
+  "peace-pagoda": [1.002, 1.02, 0.995],
+  "piccadilly-lights": [1.084, 1.077, 1.037],
+  "piccadilly-lights-board": [0.988, 0.99, 0.992],
+  "richmond-gate": [1.044, 0.995, 0.984],
+  "royal-albert-hall": [0.916, 0.974, 0.886],
+  "royal-courts-of-justice": [1.305, 1.256, 1.221],
+  "royal-exchange": [1.182, 1.158, 1.129],
+  "somerset-house": [1.238, 1.214, 1.207],
+  "southwark-cathedral": [1.213, 1.195, 1.18],
+  "st-paul-s-cathedral": [1.077, 1.056, 1.058],
+  "tate-modern": [1.095, 1.067, 1.058],
+  "the-cenotaph": [0.977, 0.964, 0.976],
+  "the-gherkin-30-st-mary-axe": [1.237, 1.267, 1.276],
+  "the-monument": [0.859, 0.856, 0.861],
+  "the-shard": [1.505, 1.438, 1.351],
+  "tower-of-london": [1.077, 1.064, 1.051],
+  "victoria-memorial": [0.866, 0.88, 0.879],
+  "wellington-arch": [1.171, 1.186, 1.165],
+  "westminster-abbey": [1.182, 1.151, 1.144]
+}

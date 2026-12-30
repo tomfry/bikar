@@ -1,0 +1,21 @@
+/*
+ Bikar: Filipino (Filipino).
+ Machine-translated on 2026-11-14 from the English (en.lproj). Native speakers are welcome to improve it:
+ change the text right of = (never the key on the left), keep every %@ and %lld, and send a pull request.
+ See Bikar/Resources/Languages/README.md.
+*/
+
+/* iOS asks this when Bikar first looks for a trainer or heart-rate monitor. ERG is a trainer mode: keep it as ERG. */
+"NSBluetoothAlwaysUsageDescription" = "Kumokonekta ang Bikar sa smart trainer at heart-rate monitor mo para mabasa ang power at cadence at maitakda ang ERG na resistensya.";
+
+/* iOS asks this the first time Bikar saves a ride's screenshots to Photos. */
+"NSPhotoLibraryAddUsageDescription" = "Nagdadagdag ang Bikar ng tatlong screenshot ng bawat ride sa Photos mo, para mailagay mo ang mga ito sa ride sa Strava.";
+
+/* iOS asks this the first time you ride with others on the same Wi-Fi. */
+"NSLocalNetworkUsageDescription" = "Ang pag-ride kasama ang iba ay naghahanap ng mga rider sa Wi-Fi mo para makalaban mo ang mga tao sa kuwarto.";
+
+/* iOS asks this when you turn on saving rides to Apple Health. */
+"NSHealthUpdateUsageDescription" = "Sine-save ng Bikar ang bawat ride sa Health bilang indoor cycling workout, kasama ang energy, distansya, tibok ng puso, power at cadence nito.";
+
+/* iOS asks this when you turn on Apple Health: what Bikar reads from it. */
+"NSHealthShareUsageDescription" = "Binabasa ng Bikar ang timbang mo para manatiling updated ang profile mo, at ang mga workout mo para hindi nito ma-save nang dalawang beses ang parehong ride.";

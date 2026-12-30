@@ -1,0 +1,103 @@
+{
+  "format": "bikar-plan",
+  "version": 1,
+  "id": "base-builder",
+  "name": "Base Builder",
+  "summary": "Eight weeks of steady miles, tempo and a little sweet spot",
+  "note": "The foundation for everything else: mostly steady riding, with tempo and sweet spot to make it count and some quick-pedalling work for smooth legs. Good for the start of a season, or before the FTP Builder. Tests in the first and fifth weeks keep your targets right.",
+  "goal": "base",
+  "order": 2,
+  "hours": [3, 12],
+  "days": [3, 6],
+  "weeks": [
+    {
+      "phase": "Base", "load": 0.75,
+      "note": "A gentle start: find your threshold and your rhythm.",
+      "sessions": [
+        { "kind": "test", "note": "Sets every target in the plan. Ride it fresh." },
+        { "kind": "endurance", "long": true, "share": 2 },
+        { "kind": "tempo" },
+        { "kind": "endurance" },
+        { "kind": "cadence", "share": 0.8 },
+        { "kind": "recovery", "share": 0.6 }
+      ]
+    },
+    {
+      "phase": "Base", "load": 0.85,
+      "sessions": [
+        { "kind": "endurance", "long": true, "share": 2 },
+        { "kind": "tempo" },
+        { "kind": "sweet-spot", "note": "The first sweet spot: hard but under control." },
+        { "kind": "endurance" },
+        { "kind": "cadence", "share": 0.8 },
+        { "kind": "recovery", "share": 0.6 }
+      ]
+    },
+    {
+      "phase": "Base", "load": 0.95,
+      "sessions": [
+        { "kind": "endurance", "long": true, "share": 2.2 },
+        { "kind": "sweet-spot" },
+        { "kind": "tempo" },
+        { "kind": "endurance" },
+        { "kind": "sprint", "share": 0.8, "note": "A few sprints keep the top end awake." },
+        { "kind": "recovery", "share": 0.6 }
+      ]
+    },
+    {
+      "phase": "Recovery", "load": 0.6,
+      "note": "Easier: let the miles sink in.",
+      "sessions": [
+        { "kind": "endurance", "long": true, "share": 1.5 },
+        { "kind": "tempo", "minutes": [30, 60] },
+        { "kind": "endurance" },
+        { "kind": "recovery", "share": 0.6 }
+      ]
+    },
+    {
+      "phase": "Base", "load": 0.85,
+      "note": "A test to reset your targets, then more of the same.",
+      "sessions": [
+        { "kind": "test" },
+        { "kind": "endurance", "long": true, "share": 2 },
+        { "kind": "sweet-spot" },
+        { "kind": "tempo" },
+        { "kind": "endurance" },
+        { "kind": "cadence", "share": 0.8 }
+      ]
+    },
+    {
+      "phase": "Base", "load": 0.95,
+      "sessions": [
+        { "kind": "endurance", "long": true, "share": 2.2 },
+        { "kind": "sweet-spot" },
+        { "kind": "tempo" },
+        { "kind": "endurance" },
+        { "kind": "sprint", "share": 0.8 },
+        { "kind": "recovery", "share": 0.6 }
+      ]
+    },
+    {
+      "phase": "Base", "load": 1.0,
+      "note": "The biggest week: the longest ride of the plan.",
+      "sessions": [
+        { "kind": "endurance", "long": true, "share": 2.4 },
+        { "kind": "sweet-spot" },
+        { "kind": "tempo" },
+        { "kind": "climbing", "note": "Seated, steady climbing: strength for the hills." },
+        { "kind": "endurance" },
+        { "kind": "recovery", "share": 0.6 }
+      ]
+    },
+    {
+      "phase": "Recovery", "load": 0.65,
+      "note": "Ease off and finish fresh, ready for what comes next.",
+      "sessions": [
+        { "kind": "endurance", "long": true, "share": 1.5 },
+        { "kind": "tempo", "minutes": [30, 60] },
+        { "kind": "endurance" },
+        { "kind": "recovery", "share": 0.6 }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+/*
+ Bikar: Japanese (日本語).
+ Machine-translated on 2026-11-14 from the English (en.lproj). Native speakers are welcome to improve it:
+ change the text right of = (never the key on the left), keep every %@ and %lld, and send a pull request.
+ See Bikar/Resources/Languages/README.md.
+*/
+
+/* iOS asks this when Bikar first looks for a trainer or heart-rate monitor. ERG is a trainer mode: keep it as ERG. */
+"NSBluetoothAlwaysUsageDescription" = "Bikarはスマートトレーナーと心拍計に接続して、パワーとケイデンスを読み取り、ERGの負荷を設定します。";
+
+/* iOS asks this the first time Bikar saves a ride's screenshots to Photos. */
+"NSPhotoLibraryAddUsageDescription" = "Bikarは各ライドのスクリーンショットを3枚「写真」に追加します。Stravaのライドに載せられます。";
+
+/* iOS asks this the first time you ride with others on the same Wi-Fi. */
+"NSLocalNetworkUsageDescription" = "「みんなでライド」は同じWi-Fi上のライダーを見つけ、同じ部屋にいる人とレースできるようにします。";
+
+/* iOS asks this when you turn on saving rides to Apple Health. */
+"NSHealthUpdateUsageDescription" = "Bikarは各ライドを室内サイクリングのワークアウトとしてヘルスケアに保存します。エネルギー、距離、心拍数、パワー、ケイデンスも保存されます。";
+
+/* iOS asks this when you turn on Apple Health: what Bikar reads from it. */
+"NSHealthShareUsageDescription" = "Bikarはプロフィールを最新に保つために体重を、同じライドを二重に保存しないためにワークアウトを読み取ります。";

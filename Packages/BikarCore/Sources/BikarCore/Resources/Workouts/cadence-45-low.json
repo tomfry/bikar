@@ -1,0 +1,135 @@
+{
+  "format": "bikar-workout",
+  "version": 1,
+  "id": "cadence-45-low",
+  "name": "Big Gear",
+  "focus": "cadence",
+  "summary": "5 × 4 min at 80% and 60 rpm, 2 min easy at 95 rpm",
+  "note": "Low-cadence efforts build pedalling force, the strength behind climbing and accelerating.",
+  "order": 89,
+  "steps": [
+    {
+      "type": "warmup", "duration": "8:00", "from": 45, "to": 72,
+      "calls": [
+        { "at": 3, "text": "WARM UP", "detail": "Five big-gear efforts today", "say": "Warm up easy. Five big gear efforts today." },
+        { "at": "1:30", "text": "SPIN THE LEGS", "detail": "Light gear, quick and easy" },
+        { "at": "3:00", "text": "LOOSEN UP", "detail": "Drop your shoulders, soft hands" },
+        { "at": "4:30", "text": "BREATHE DEEP", "detail": "Long, slow breaths as it warms up" },
+        { "at": "6:00", "text": "DRINK", "detail": "A few sips before the work starts" },
+        { "at": "6:50", "text": "THE PLAN", "detail": "4 min at 60 rpm, 2 min quick. Five", "say": "Four minutes at sixty rpm, two quick, five times." }
+      ]
+    },
+    {
+      "type": "warmup", "duration": "0:20", "power": 95, "cue": "spin", "cadence": 100,
+      "calls": [
+        { "at": 0, "text": "OPENER", "detail": "20 s quick at 100 rpm", "say": "Opener. Quick feet." }
+      ]
+    },
+    { "type": "warmup", "duration": "0:40", "power": 60, "calls": [] },
+    {
+      "type": "set",
+      "steps": [
+        {
+          "type": "work", "duration": "4:00", "power": 80, "cadence": 60, "label": "Big gear",
+          "calls": [
+            { "before": 15, "text": "EFFORT 1 OF 5", "detail": "4 min at 80%, 60 rpm. Seated", "say": "First effort in fifteen. Four minutes at eighty percent." },
+            { "at": 0, "text": "GO!", "detail": "80% · 60 rpm", "say": "Go!" },
+            { "at": "2:00", "text": "HALFWAY", "detail": "Hold it right there", "say": "Halfway. Hold it." },
+            { "at": "1:00", "style": "info", "text": "60 RPM", "detail": "Hold the cadence. Round, even strokes" },
+            { "at": "2:30", "text": "GRIND", "detail": "Steady torque. No rocking" },
+            { "toGo": 30, "text": "30 SECONDS", "detail": "Hold it to the end", "say": "Thirty seconds." },
+            { "toGo": 10, "text": "10 SECONDS", "detail": "Nearly there" }
+          ]
+        },
+        {
+          "type": "rest", "duration": "2:00", "power": 55, "cadence": 95,
+          "calls": [
+            { "at": 3, "text": "EFFORT 1 DONE", "detail": "Spin easy at 95 rpm", "say": "Effort one done. Spin easy." },
+            { "at": "1:18", "text": "DRINK", "detail": "Sip while it's easy" }
+          ]
+        },
+        {
+          "type": "work", "duration": "4:00", "power": 80, "cadence": 60, "label": "Big gear",
+          "calls": [
+            { "before": 15, "text": "EFFORT 2 OF 5", "detail": "4 min at 80% · 60 rpm", "say": "Effort two in fifteen." },
+            { "at": 0, "text": "GO!", "detail": "80% · 60 rpm", "say": "Go!" },
+            { "at": "2:00", "text": "HALFWAY", "detail": "Hold it right there", "say": "Halfway. Hold it." },
+            { "at": "1:00", "style": "info", "text": "60 RPM", "detail": "Hold the cadence. Round, even strokes" },
+            { "at": "2:30", "style": "info", "text": "HEAD UP", "detail": "Eyes on the road ahead" },
+            { "toGo": 30, "text": "30 SECONDS", "detail": "Hold it to the end", "say": "Thirty seconds." },
+            { "toGo": 10, "text": "10 SECONDS", "detail": "Nearly there" }
+          ]
+        },
+        {
+          "type": "rest", "duration": "2:00", "power": 55, "cadence": 95,
+          "calls": [
+            { "at": 3, "text": "EFFORT 2 DONE", "detail": "Spin easy at 95 rpm", "say": "Effort two done. Spin easy." },
+            { "at": "1:18", "text": "SHAKE OUT", "detail": "Loose hands, relaxed shoulders" }
+          ]
+        },
+        {
+          "type": "work", "duration": "4:00", "power": 80, "cadence": 60, "label": "Big gear",
+          "calls": [
+            { "before": 15, "text": "EFFORT 3 OF 5", "detail": "4 min at 80% · 60 rpm", "say": "Effort three in fifteen." },
+            { "at": 0, "text": "GO!", "detail": "80% · 60 rpm", "say": "Go!" },
+            { "at": "2:00", "text": "HALFWAY", "detail": "Hold it right there", "say": "Halfway. Hold it." },
+            { "at": "1:00", "style": "info", "text": "60 RPM", "detail": "Hold the cadence. Round, even strokes" },
+            { "at": "2:30", "text": "GRIND", "detail": "Steady torque. No rocking" },
+            { "toGo": 30, "text": "30 SECONDS", "detail": "Hold it to the end", "say": "Thirty seconds." },
+            { "toGo": 10, "text": "10 SECONDS", "detail": "Nearly there" }
+          ]
+        },
+        {
+          "type": "rest", "duration": "2:00", "power": 55, "cadence": 95,
+          "calls": [
+            { "at": 3, "text": "EFFORT 3 DONE", "detail": "Spin easy at 95 rpm", "say": "Effort three done. Spin easy." },
+            { "at": "1:18", "text": "STAY LOOSE", "detail": "Easy gear, quick legs" }
+          ]
+        },
+        {
+          "type": "work", "duration": "4:00", "power": 80, "cadence": 60, "label": "Big gear",
+          "calls": [
+            { "before": 15, "text": "EFFORT 4 OF 5", "detail": "4 min at 80% · 60 rpm", "say": "Effort four in fifteen." },
+            { "at": 0, "text": "GO!", "detail": "80% · 60 rpm", "say": "Go!" },
+            { "at": "2:00", "text": "HALFWAY", "detail": "Hold it right there", "say": "Halfway. Hold it." },
+            { "at": "1:00", "style": "info", "text": "60 RPM", "detail": "Hold the cadence. Round, even strokes" },
+            { "at": "2:30", "style": "info", "text": "HEAD UP", "detail": "Eyes on the road ahead" },
+            { "toGo": 30, "text": "30 SECONDS", "detail": "Hold it to the end", "say": "Thirty seconds." },
+            { "toGo": 10, "text": "10 SECONDS", "detail": "Nearly there" }
+          ]
+        },
+        {
+          "type": "rest", "duration": "2:00", "power": 55, "cadence": 95,
+          "calls": [
+            { "at": 3, "text": "ONE LEFT", "detail": "Spin easy at 95 rpm", "say": "One left. Recover well." },
+            { "at": "1:18", "text": "DRINK", "detail": "Sip while it's easy" }
+          ]
+        },
+        {
+          "type": "work", "duration": "4:00", "power": 80, "cadence": 60, "label": "Big gear",
+          "calls": [
+            { "before": 15, "text": "LAST ONE", "detail": "4 min at 80% · 60 rpm", "say": "Last one in fifteen. Make it count." },
+            { "at": 0, "text": "LAST ONE · GO!", "detail": "80% · 60 rpm", "say": "Last one! Make it count." },
+            { "at": "2:00", "text": "HALFWAY", "detail": "Half of the last effort. Dig in", "say": "Halfway. Dig in." },
+            { "at": "1:00", "text": "60 RPM", "detail": "Hold the cadence. Round, even strokes" },
+            { "at": "2:30", "text": "NEARLY THERE", "detail": "The last of the work" },
+            { "toGo": 30, "text": "30 SECONDS!", "detail": "The last 30 of the work. Hold it", "say": "Thirty seconds! The last of the work!" },
+            { "toGo": 10, "text": "10 SECONDS!", "detail": "Empty the tank", "say": "Ten seconds! Empty the tank!" }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "cooldown", "duration": "8:00", "from": 60, "to": 40,
+      "calls": [
+        { "at": 3, "text": "COOL DOWN", "detail": "Five big-gear efforts", "say": "Cool down. Five big gear efforts." },
+        { "at": "1:40", "text": "WHAT YOU BUILT", "detail": "Force at low cadence: stronger legs", "say": "Force at low cadence builds stronger legs." },
+        { "at": "3:10", "text": "SPIN IT OUT", "detail": "Easy gear. Let your heart rate fall" },
+        { "at": "4:40", "text": "STRETCH", "detail": "Sit up tall, roll your shoulders" },
+        { "at": "6:10", "text": "DRINK", "detail": "Start refuelling now" },
+        { "toGo": "1:00", "text": "ALMOST DONE", "detail": "One minute. Easy spin" }
+      ]
+    }
+  ],
+  "finish": { "text": "WORKOUT COMPLETE", "detail": "Big Gear · five efforts", "say": "Workout complete. Five big gear efforts." }
+}

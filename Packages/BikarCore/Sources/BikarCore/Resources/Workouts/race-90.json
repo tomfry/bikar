@@ -1,0 +1,144 @@
+{
+  "format": "bikar-workout",
+  "version": 1,
+  "id": "race-90",
+  "name": "Sportive",
+  "focus": "mixed",
+  "summary": "A long sportive: endurance, three climbs and a fast finish",
+  "note": "A big day out compressed: steady miles, climbs and a hard final stretch.",
+  "order": 97,
+  "steps": [
+    {
+      "type": "warmup", "duration": "10:00", "from": 45, "to": 72,
+      "calls": [
+        { "at": 3, "text": "WARM UP", "detail": "A sportive today. Pace it", "say": "Warm up easy. A sportive today. Pace it well." },
+        { "at": "1:30", "text": "SPIN THE LEGS", "detail": "Light gear, quick and easy" },
+        { "at": "3:00", "text": "LOOSEN UP", "detail": "Drop your shoulders, soft hands" },
+        { "at": "4:30", "text": "BREATHE DEEP", "detail": "Long, slow breaths as it warms up" },
+        { "at": "6:00", "text": "DRINK", "detail": "A few sips before the work starts" },
+        { "at": "7:30", "text": "FIND YOUR RHYTHM", "detail": "Smooth pedalling, 85 to 95 rpm" },
+        { "at": "8:50", "text": "THE PLAN", "detail": "Steady miles, three climbs, fast finish", "say": "Steady miles, three climbs, then a fast finish." }
+      ]
+    },
+    {
+      "type": "steady", "duration": "15:00", "power": 70,
+      "calls": [
+        { "at": 3, "text": "STEADY MILES", "detail": "70%: ride your own pace", "say": "Steady miles. Ride your own pace." },
+        { "at": "1:40", "text": "FIND A RHYTHM", "detail": "Smooth, even pedalling" },
+        { "at": "3:20", "text": "RELAX", "detail": "Loose hands, soft elbows" },
+        { "at": "5:00", "text": "DRINK", "detail": "Little and often" },
+        { "at": "6:40", "text": "BREATHE", "detail": "Calm and steady. You could chat" },
+        { "at": "8:20", "text": "FORM CHECK", "detail": "Knees in line, smooth circles" },
+        { "at": "10:00", "text": "STAY SMOOTH", "detail": "Even pressure through every stroke" },
+        { "at": "11:40", "text": "EAT SOMETHING", "detail": "A bite every half hour on long rides" },
+        { "at": "13:20", "text": "SHOULDERS DOWN", "detail": "Let the tension go" }
+      ]
+    },
+    {
+      "type": "set",
+      "steps": [
+        {
+          "type": "work", "duration": "6:00", "power": 90, "cue": "climb", "label": "Climb",
+          "calls": [
+            { "before": 15, "text": "CLIMB 1 OF 3", "detail": "6 min at 90%. Steady climbing", "say": "First climb in fifteen. Six minutes at ninety percent." },
+            { "at": 0, "text": "CLIMB!", "detail": "90% for six minutes", "say": "Climb!" },
+            { "at": "3:00", "text": "HALFWAY", "detail": "Hold it right there", "say": "Halfway. Hold it." },
+            { "at": "1:00", "style": "info", "text": "BREATHE", "detail": "Belly breaths. Shoulders low" },
+            { "at": "2:30", "style": "info", "text": "STAY ROUND", "detail": "Pull through the bottom too" },
+            { "at": "4:00", "style": "info", "text": "HEAD UP", "detail": "Eyes on the road ahead" },
+            { "toGo": 30, "text": "30 SECONDS", "detail": "Hold it to the end", "say": "Thirty seconds." },
+            { "toGo": 10, "text": "10 SECONDS", "detail": "Nearly there" }
+          ]
+        },
+        {
+          "type": "rest", "duration": "10:00", "power": 68, "label": "Steady",
+          "calls": [
+            { "at": 3, "text": "BACK TO STEADY", "detail": "10 min of steady until the next", "say": "Back to steady." },
+            { "at": "1:18", "text": "SIT BACK", "detail": "Weight on the sit bones, not the hands" },
+            { "at": "2:58", "text": "FIND A RHYTHM", "detail": "Smooth, even pedalling" },
+            { "at": "4:38", "text": "RELAX", "detail": "Loose hands, soft elbows" },
+            { "at": "6:18", "text": "DRINK", "detail": "Little and often" },
+            { "at": "7:58", "text": "BREATHE", "detail": "Calm and steady. You could chat" }
+          ]
+        },
+        {
+          "type": "work", "duration": "6:00", "power": 90, "cue": "climb", "label": "Climb",
+          "calls": [
+            { "before": 15, "text": "CLIMB 2 OF 3", "detail": "6 min at 90%", "say": "Climb two in fifteen." },
+            { "at": 0, "text": "CLIMB!", "detail": "90% for six minutes", "say": "Climb!" },
+            { "at": "3:00", "text": "HALFWAY", "detail": "Hold it right there", "say": "Halfway. Hold it." },
+            { "at": "1:00", "style": "info", "text": "STAY ROUND", "detail": "Pull through the bottom too" },
+            { "at": "2:30", "style": "info", "text": "HEAD UP", "detail": "Eyes on the road ahead" },
+            { "at": "4:00", "style": "info", "text": "SEATED", "detail": "Hands on the tops, chest open" },
+            { "toGo": 30, "text": "30 SECONDS", "detail": "Hold it to the end", "say": "Thirty seconds." },
+            { "toGo": 10, "text": "10 SECONDS", "detail": "Nearly there" }
+          ]
+        },
+        {
+          "type": "rest", "duration": "10:00", "power": 68, "label": "Steady",
+          "calls": [
+            { "at": 3, "text": "BACK TO STEADY", "detail": "10 min of steady until the next", "say": "Back to steady." },
+            { "at": "1:18", "text": "STAY SMOOTH", "detail": "Even pressure through every stroke" },
+            { "at": "2:58", "text": "EAT SOMETHING", "detail": "A bite every half hour on long rides" },
+            { "at": "4:38", "text": "SHOULDERS DOWN", "detail": "Let the tension go" },
+            { "at": "6:18", "text": "CADENCE", "detail": "85 to 95 rpm. Light and quick" },
+            { "at": "7:58", "text": "SIT BACK", "detail": "Weight on the sit bones, not the hands" }
+          ]
+        },
+        {
+          "type": "work", "duration": "6:00", "power": 90, "cue": "climb", "label": "Climb",
+          "calls": [
+            { "before": 15, "text": "CLIMB 3 OF 3", "detail": "6 min at 90%", "say": "Climb three in fifteen." },
+            { "at": 0, "text": "CLIMB!", "detail": "90% for six minutes", "say": "Climb!" },
+            { "at": "3:00", "text": "HALFWAY", "detail": "Hold it right there", "say": "Halfway. Hold it." },
+            { "at": "1:00", "style": "info", "text": "HEAD UP", "detail": "Eyes on the road ahead" },
+            { "at": "2:30", "style": "info", "text": "SEATED", "detail": "Hands on the tops, chest open" },
+            { "at": "4:00", "text": "PUSH THROUGH", "detail": "Drive over the top of the stroke" },
+            { "toGo": 30, "text": "30 SECONDS", "detail": "Hold it to the end", "say": "Thirty seconds." },
+            { "toGo": 10, "text": "10 SECONDS", "detail": "Nearly there" }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "rest", "duration": "5:00", "power": 68,
+      "calls": [
+        { "at": 3, "text": "STEADY", "detail": "Fast finish next", "say": "Steady. The fast finish is next." },
+        { "at": "1:18", "text": "SHAKE OUT", "detail": "Loose hands, relaxed shoulders" },
+        { "at": "2:33", "text": "BREATHE", "detail": "Slow it right down" },
+        { "at": "3:48", "text": "STAY LOOSE", "detail": "Easy gear, quick legs" }
+      ]
+    },
+    {
+      "type": "work", "duration": "10:00", "power": 88, "label": "Fast finish",
+      "calls": [
+        { "before": 15, "text": "LAST FINISH", "detail": "10 min at 88%. Bring it home", "say": "Last one in fifteen. Make it count." },
+        { "at": 0, "text": "LAST ONE · GO!", "detail": "88% for ten minutes", "say": "Last one! Make it count." },
+        { "at": "5:00", "text": "HALFWAY", "detail": "Half of the last effort. Dig in", "say": "Halfway. Dig in." },
+        { "at": "1:00", "text": "STEADY", "detail": "Firm, not frantic" },
+        { "at": "2:30", "text": "SETTLE", "detail": "A few words at a time, no more" },
+        { "at": "4:00", "text": "DRINK", "detail": "Little and often" },
+        { "at": "5:30", "text": "DIG IN", "detail": "This is where it counts" },
+        { "at": "7:00", "text": "STAY ON IT", "detail": "Don't let the power drift" },
+        { "at": "8:30", "text": "STAY STRONG", "detail": "Every minute here counts" },
+        { "toGo": 30, "text": "30 SECONDS!", "detail": "The last 30 of the work. Hold it", "say": "Thirty seconds! The last of the work!" },
+        { "toGo": 10, "text": "10 SECONDS!", "detail": "Empty the tank", "say": "Ten seconds! Empty the tank!" }
+      ]
+    },
+    {
+      "type": "cooldown", "duration": "12:00", "from": 60, "to": 40,
+      "calls": [
+        { "at": 3, "text": "COOL DOWN", "detail": "Sportive done. Strong finish", "say": "Cool down. Sportive done." },
+        { "at": "1:40", "text": "WHAT YOU BUILT", "detail": "Pacing well makes long days fast", "say": "Pacing well makes long days fast." },
+        { "at": "3:10", "text": "SPIN IT OUT", "detail": "Easy gear. Let your heart rate fall" },
+        { "at": "4:40", "text": "STRETCH", "detail": "Sit up tall, roll your shoulders" },
+        { "at": "6:10", "text": "DRINK", "detail": "Start refuelling now" },
+        { "at": "7:40", "text": "BREATHE OUT", "detail": "Long, slow breaths" },
+        { "at": "9:10", "text": "SPIN IT OUT", "detail": "Easy gear. Let your heart rate fall" },
+        { "at": "10:40", "text": "STRETCH", "detail": "Sit up tall, roll your shoulders" },
+        { "toGo": "1:00", "text": "ALMOST DONE", "detail": "One minute. Easy spin" }
+      ]
+    }
+  ],
+  "finish": { "text": "RIDE COMPLETE", "detail": "Sportive · 90 minutes", "say": "Ride complete. Sportive done." }
+}

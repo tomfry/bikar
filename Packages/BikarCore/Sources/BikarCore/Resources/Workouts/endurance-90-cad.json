@@ -1,0 +1,173 @@
+{
+  "format": "bikar-workout",
+  "version": 1,
+  "id": "endurance-90-cad",
+  "name": "Smooth Operator",
+  "focus": "endurance",
+  "summary": "Endurance with cadence drills every 10 minutes",
+  "note": "Ninety steady minutes, with drills that keep your pedalling smooth as you tire.",
+  "order": 44,
+  "steps": [
+    {
+      "type": "warmup", "duration": "9:00", "from": 45, "to": 72,
+      "calls": [
+        { "at": 3, "text": "WARM UP", "detail": "90 steady minutes with drills", "say": "Warm up easy. Ninety steady minutes with drills." },
+        { "at": "1:30", "text": "SPIN THE LEGS", "detail": "Light gear, quick and easy" },
+        { "at": "3:00", "text": "LOOSEN UP", "detail": "Drop your shoulders, soft hands" },
+        { "at": "4:30", "text": "BREATHE DEEP", "detail": "Long, slow breaths as it warms up" },
+        { "at": "6:00", "text": "DRINK", "detail": "A few sips before the work starts" },
+        { "at": "7:50", "text": "SETTLE IN", "detail": "Endurance with a drill every 10 min", "say": "Endurance next, with a drill every ten minutes." }
+      ]
+    },
+    {
+      "type": "steady", "duration": "10:00", "power": 68, "label": "Endurance",
+      "calls": [
+        { "at": 3, "text": "ENDURANCE", "detail": "68%: steady, all-day pace", "say": "Endurance now." },
+        { "at": "1:40", "text": "FIND A RHYTHM", "detail": "Smooth, even pedalling" },
+        { "at": "3:20", "text": "RELAX", "detail": "Loose hands, soft elbows" },
+        { "at": "5:00", "text": "DRINK", "detail": "Little and often" },
+        { "at": "6:40", "text": "BREATHE", "detail": "Calm and steady. You could chat" },
+        { "at": "8:20", "text": "FORM CHECK", "detail": "Knees in line, smooth circles" }
+      ]
+    },
+    {
+      "type": "set",
+      "steps": [
+        {
+          "type": "work", "duration": "1:00", "power": 70, "cadence": 110, "label": "Cadence drill",
+          "calls": [
+            { "before": 15, "text": "DRILL 1 OF 6", "detail": "1 min at 110 rpm. Smooth, no bounce", "say": "First drill in fifteen. A minute at seventy percent." },
+            { "at": 0, "text": "GO · 1 OF 6", "detail": "70% · 110 rpm", "say": "Go!" },
+            { "at": 30, "style": "info", "text": "QUICK FEET", "detail": "Pull through the bottom" },
+            { "toGo": 10, "text": "10 SECONDS", "detail": "Nearly there" }
+          ]
+        },
+        {
+          "type": "rest", "duration": "9:00", "power": 68, "label": "Endurance",
+          "calls": [
+            { "at": 3, "text": "BACK TO STEADY", "detail": "9 min of endurance until the next", "say": "Back to steady." },
+            { "at": "1:18", "text": "SIT BACK", "detail": "Weight on the sit bones, not the hands" },
+            { "at": "2:58", "text": "FIND A RHYTHM", "detail": "Smooth, even pedalling" },
+            { "at": "4:38", "text": "RELAX", "detail": "Loose hands, soft elbows" },
+            { "at": "6:18", "text": "DRINK", "detail": "Little and often" },
+            { "at": "7:58", "text": "BREATHE", "detail": "Calm and steady. You could chat" }
+          ]
+        },
+        {
+          "type": "work", "duration": "1:00", "power": 70, "cadence": 110, "label": "Cadence drill",
+          "calls": [
+            { "before": 15, "text": "DRILL 2 OF 6", "detail": "1 min at 70% · 110 rpm", "say": "Drill two in fifteen." },
+            { "at": 0, "text": "GO · 2 OF 6", "detail": "70% · 110 rpm", "say": "Go!" },
+            { "at": 30, "style": "info", "text": "SMOOTH CIRCLES", "detail": "No bouncing in the saddle" },
+            { "toGo": 10, "text": "10 SECONDS", "detail": "Nearly there" }
+          ]
+        },
+        {
+          "type": "rest", "duration": "9:00", "power": 68, "label": "Endurance",
+          "calls": [
+            { "at": 3, "text": "BACK TO STEADY", "detail": "9 min of endurance until the next", "say": "Back to steady." },
+            { "at": "1:18", "text": "STAY SMOOTH", "detail": "Even pressure through every stroke" },
+            { "at": "2:58", "text": "EAT SOMETHING", "detail": "A bite every half hour on long rides" },
+            { "at": "4:38", "text": "SHOULDERS DOWN", "detail": "Let the tension go" },
+            { "at": "6:18", "text": "CADENCE", "detail": "85 to 95 rpm. Light and quick" },
+            { "at": "7:58", "text": "SIT BACK", "detail": "Weight on the sit bones, not the hands" }
+          ]
+        },
+        {
+          "type": "work", "duration": "1:00", "power": 70, "cadence": 110, "label": "Cadence drill",
+          "calls": [
+            { "before": 15, "text": "DRILL 3 OF 6", "detail": "1 min at 70% · 110 rpm", "say": "Drill three in fifteen." },
+            { "at": 0, "text": "GO · 3 OF 6", "detail": "70% · 110 rpm", "say": "Go!" },
+            { "at": 30, "text": "HOLD THE REVS", "detail": "Don't let it sag" },
+            { "toGo": 10, "text": "10 SECONDS", "detail": "Nearly there" }
+          ]
+        },
+        {
+          "type": "rest", "duration": "9:00", "power": 68, "label": "Endurance",
+          "calls": [
+            { "at": 3, "text": "BACK TO STEADY", "detail": "9 min of endurance until the next", "say": "Back to steady." },
+            { "at": "1:18", "text": "RELAX", "detail": "Loose hands, soft elbows" },
+            { "at": "2:58", "text": "DRINK", "detail": "Little and often" },
+            { "at": "4:38", "text": "BREATHE", "detail": "Calm and steady. You could chat" },
+            { "at": "6:18", "text": "FORM CHECK", "detail": "Knees in line, smooth circles" },
+            { "at": "7:58", "text": "STAY SMOOTH", "detail": "Even pressure through every stroke" }
+          ]
+        },
+        {
+          "type": "work", "duration": "1:00", "power": 70, "cadence": 110, "label": "Cadence drill",
+          "calls": [
+            { "before": 15, "text": "DRILL 4 OF 6", "detail": "1 min at 70% · 110 rpm", "say": "Drill four in fifteen." },
+            { "at": 0, "text": "GO · 4 OF 6", "detail": "70% · 110 rpm", "say": "Go!" },
+            { "at": 30, "style": "info", "text": "STAY RELAXED", "detail": "Loose hips, still upper body" },
+            { "toGo": 10, "text": "10 SECONDS", "detail": "Nearly there" }
+          ]
+        },
+        {
+          "type": "rest", "duration": "9:00", "power": 68, "label": "Endurance",
+          "calls": [
+            { "at": 3, "text": "BACK TO STEADY", "detail": "9 min of endurance until the next", "say": "Back to steady." },
+            { "at": "1:18", "text": "SHOULDERS DOWN", "detail": "Let the tension go" },
+            { "at": "2:58", "text": "CADENCE", "detail": "85 to 95 rpm. Light and quick" },
+            { "at": "4:38", "text": "SIT BACK", "detail": "Weight on the sit bones, not the hands" },
+            { "at": "6:18", "text": "FIND A RHYTHM", "detail": "Smooth, even pedalling" },
+            { "at": "7:58", "text": "RELAX", "detail": "Loose hands, soft elbows" }
+          ]
+        },
+        {
+          "type": "work", "duration": "1:00", "power": 70, "cadence": 110, "label": "Cadence drill",
+          "calls": [
+            { "before": 15, "text": "DRILL 5 OF 6", "detail": "1 min at 70% · 110 rpm", "say": "Drill five in fifteen." },
+            { "at": 0, "text": "GO · 5 OF 6", "detail": "70% · 110 rpm", "say": "Go!" },
+            { "at": 30, "style": "info", "text": "QUICK FEET", "detail": "Pull through the bottom" },
+            { "toGo": 10, "text": "10 SECONDS", "detail": "Nearly there" }
+          ]
+        },
+        {
+          "type": "rest", "duration": "9:00", "power": 68, "label": "Endurance",
+          "calls": [
+            { "at": 3, "text": "BACK TO STEADY", "detail": "One drill left. 9 min until then", "say": "Back to steady." },
+            { "at": "1:18", "text": "BREATHE", "detail": "Calm and steady. You could chat" },
+            { "at": "2:58", "text": "FORM CHECK", "detail": "Knees in line, smooth circles" },
+            { "at": "4:38", "text": "STAY SMOOTH", "detail": "Even pressure through every stroke" },
+            { "at": "6:18", "text": "EAT SOMETHING", "detail": "A bite every half hour on long rides" },
+            { "at": "7:58", "text": "SHOULDERS DOWN", "detail": "Let the tension go" }
+          ]
+        },
+        {
+          "type": "work", "duration": "1:00", "power": 70, "cadence": 110, "label": "Cadence drill",
+          "calls": [
+            { "before": 15, "text": "LAST DRILL", "detail": "1 min at 70% · 110 rpm", "say": "Last one in fifteen. Make it count." },
+            { "at": 0, "text": "LAST ONE · GO!", "detail": "70% · 110 rpm", "say": "Last one! Make it count." },
+            { "at": 30, "text": "NEARLY THERE", "detail": "The last of the work", "say": "Dig in!" },
+            { "toGo": 10, "text": "10 SECONDS!", "detail": "Empty the tank", "say": "Ten seconds! Empty the tank!" }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "steady", "duration": "6:00", "power": 68, "label": "Endurance",
+      "calls": [
+        { "at": 3, "text": "STEADY HOME", "detail": "Endurance to the cool-down", "say": "Steady home now." },
+        { "at": "1:40", "text": "STAY SMOOTH", "detail": "Even pressure through every stroke" },
+        { "at": "3:20", "text": "EAT SOMETHING", "detail": "A bite every half hour on long rides" },
+        { "at": "5:00", "text": "SHOULDERS DOWN", "detail": "Let the tension go" }
+      ]
+    },
+    {
+      "type": "cooldown", "duration": "14:00", "from": 60, "to": 40,
+      "calls": [
+        { "at": 3, "text": "COOL DOWN", "detail": "90 minutes, still pedalling smoothly", "say": "Cool down. Ninety minutes and still smooth." },
+        { "at": "1:40", "text": "WHAT YOU BUILT", "detail": "Smooth pedalling saves energy late on", "say": "Smooth pedalling saves energy when you're tired." },
+        { "at": "3:10", "text": "SPIN IT OUT", "detail": "Easy gear. Let your heart rate fall" },
+        { "at": "4:40", "text": "STRETCH", "detail": "Sit up tall, roll your shoulders" },
+        { "at": "6:10", "text": "DRINK", "detail": "Start refuelling now" },
+        { "at": "7:40", "text": "BREATHE OUT", "detail": "Long, slow breaths" },
+        { "at": "9:10", "text": "SPIN IT OUT", "detail": "Easy gear. Let your heart rate fall" },
+        { "at": "10:40", "text": "STRETCH", "detail": "Sit up tall, roll your shoulders" },
+        { "at": "12:10", "text": "DRINK", "detail": "Start refuelling now" },
+        { "toGo": "1:00", "text": "ALMOST DONE", "detail": "One minute. Easy spin" }
+      ]
+    }
+  ],
+  "finish": { "text": "RIDE COMPLETE", "detail": "Smooth Operator · 90 minutes", "say": "Ride complete. Ninety smooth minutes." }
+}

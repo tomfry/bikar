@@ -1,0 +1,325 @@
+{
+  "format": "bikar-workout",
+  "version": 1,
+  "id": "ana-75",
+  "name": "Deep Water",
+  "focus": "anaerobic",
+  "summary": "3 sets of 6 × 45 s at 140%, 75 s easy, with tempo between",
+  "note": "Sets of hard efforts with tempo between them: race-like, and very hard.",
+  "order": 80,
+  "steps": [
+    {
+      "type": "warmup", "duration": "10:00", "from": 45, "to": 72,
+      "calls": [
+        { "at": 3, "text": "WARM UP", "detail": "Three sets of hard 45s", "say": "Warm up easy. Three sets of hard forty-fives." },
+        { "at": "1:30", "text": "SPIN THE LEGS", "detail": "Light gear, quick and easy" },
+        { "at": "3:00", "text": "LOOSEN UP", "detail": "Drop your shoulders, soft hands" },
+        { "at": "4:30", "text": "BREATHE DEEP", "detail": "Long, slow breaths as it warms up" },
+        { "at": "6:00", "text": "DRINK", "detail": "A few sips before the work starts" },
+        { "at": "7:30", "text": "FIND YOUR RHYTHM", "detail": "Smooth pedalling, 85 to 95 rpm" },
+        { "at": "8:50", "text": "THE PLAN", "detail": "45 s at 140%, 75 s easy. Six a set", "say": "Forty-five seconds hard, seventy-five easy, six a set." }
+      ]
+    },
+    {
+      "type": "warmup", "duration": "0:20", "power": 95, "cue": "spin", "cadence": 100,
+      "calls": [
+        { "at": 0, "text": "OPENER", "detail": "20 s quick at 100 rpm", "say": "Opener. Quick feet." }
+      ]
+    },
+    { "type": "warmup", "duration": "0:40", "power": 60, "calls": [] },
+    {
+      "type": "set",
+      "steps": [
+        {
+          "type": "work", "duration": "0:45", "power": 140, "label": "Anaerobic",
+          "calls": [
+            { "before": 15, "text": "SET 1 OF 3", "detail": "6 × 45 s at 140%. Commit", "say": "Set one in fifteen." },
+            { "at": 0, "text": "GO · 1 OF 6", "detail": "140% for forty-five seconds", "say": "Go!" },
+            { "at": 22, "text": "STAY ON IT", "detail": "Don't back off now" }
+          ]
+        },
+        {
+          "type": "rest", "duration": "1:15", "power": 50,
+          "calls": [
+            { "at": 3, "text": "EFFORT 1 DONE", "detail": "Spin easy. A minute fifteen to recover", "say": "Effort one done. Spin easy." }
+          ]
+        },
+        {
+          "type": "work", "duration": "0:45", "power": 140, "label": "Anaerobic",
+          "calls": [
+            { "before": 15, "text": "EFFORT 2 OF 6", "detail": "45 s at 140%", "say": "Effort two in fifteen." },
+            { "at": 0, "text": "GO · 2 OF 6", "detail": "140% for forty-five seconds", "say": "Go!" },
+            { "at": 22, "text": "DRIVE", "detail": "Quick feet, big power" }
+          ]
+        },
+        {
+          "type": "rest", "duration": "1:15", "power": 50,
+          "calls": [
+            { "at": 3, "text": "EFFORT 2 DONE", "detail": "Spin easy. A minute fifteen to recover", "say": "Effort two done. Spin easy." }
+          ]
+        },
+        {
+          "type": "work", "duration": "0:45", "power": 140, "label": "Anaerobic",
+          "calls": [
+            { "before": 15, "text": "EFFORT 3 OF 6", "detail": "45 s at 140%", "say": "Effort three in fifteen." },
+            { "at": 0, "text": "GO · 3 OF 6", "detail": "140% for forty-five seconds", "say": "Go!" },
+            { "at": 22, "text": "STAY ON IT", "detail": "Don't back off now" }
+          ]
+        },
+        {
+          "type": "rest", "duration": "1:15", "power": 50,
+          "calls": [
+            { "at": 3, "text": "EFFORT 3 DONE", "detail": "Spin easy. A minute fifteen to recover", "say": "Effort three done. Spin easy." }
+          ]
+        },
+        {
+          "type": "work", "duration": "0:45", "power": 140, "label": "Anaerobic",
+          "calls": [
+            { "before": 15, "text": "EFFORT 4 OF 6", "detail": "45 s at 140%", "say": "Effort four in fifteen." },
+            { "at": 0, "text": "GO · 4 OF 6", "detail": "140% for forty-five seconds", "say": "Go!" },
+            { "at": 22, "text": "DRIVE", "detail": "Quick feet, big power" }
+          ]
+        },
+        {
+          "type": "rest", "duration": "1:15", "power": 50,
+          "calls": [
+            { "at": 3, "text": "EFFORT 4 DONE", "detail": "Spin easy. A minute fifteen to recover", "say": "Effort four done. Spin easy." }
+          ]
+        },
+        {
+          "type": "work", "duration": "0:45", "power": 140, "label": "Anaerobic",
+          "calls": [
+            { "before": 15, "text": "EFFORT 5 OF 6", "detail": "45 s at 140%", "say": "Effort five in fifteen." },
+            { "at": 0, "text": "GO · 5 OF 6", "detail": "140% for forty-five seconds", "say": "Go!" },
+            { "at": 22, "text": "STAY ON IT", "detail": "Don't back off now" }
+          ]
+        },
+        {
+          "type": "rest", "duration": "1:15", "power": 50,
+          "calls": [
+            { "at": 3, "text": "EFFORT 5 DONE", "detail": "Spin easy. A minute fifteen to recover", "say": "Effort five done. Spin easy." }
+          ]
+        },
+        {
+          "type": "work", "duration": "0:45", "power": 140, "label": "Anaerobic",
+          "calls": [
+            { "before": 15, "text": "EFFORT 6 OF 6", "detail": "45 s at 140%", "say": "Effort six in fifteen." },
+            { "at": 0, "text": "GO · 6 OF 6", "detail": "140% for forty-five seconds", "say": "Go!" },
+            { "at": 22, "text": "DRIVE", "detail": "Quick feet, big power" }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "rest", "duration": "7:00", "power": 70,
+      "calls": [
+        { "at": 3, "text": "SET 1 DONE", "detail": "7 minutes easy before the next set", "say": "Set one done. Spin easy." },
+        { "at": "1:18", "text": "STAY LOOSE", "detail": "Easy gear, quick legs" },
+        { "at": "2:33", "text": "SPIN EASY", "detail": "Let the legs refill" },
+        { "at": "3:48", "text": "DRINK", "detail": "Sip while it's easy" },
+        { "at": "5:03", "style": "info", "text": "RESET", "detail": "Mind on the next one" },
+        { "at": "6:18", "text": "SHAKE OUT", "detail": "Loose hands, relaxed shoulders" }
+      ]
+    },
+    {
+      "type": "set",
+      "steps": [
+        {
+          "type": "work", "duration": "0:45", "power": 140, "label": "Anaerobic",
+          "calls": [
+            { "before": 15, "text": "SET 2 OF 3", "detail": "6 × 45 s at 140%. Commit", "say": "Set two in fifteen." },
+            { "at": 0, "text": "GO · 1 OF 6", "detail": "140% for forty-five seconds", "say": "Go!" },
+            { "at": 22, "text": "BREATHE", "detail": "Big breaths. Keep turning" }
+          ]
+        },
+        {
+          "type": "rest", "duration": "1:15", "power": 50,
+          "calls": [
+            { "at": 3, "text": "EFFORT 1 DONE", "detail": "Spin easy. A minute fifteen to recover", "say": "Effort one done. Spin easy." }
+          ]
+        },
+        {
+          "type": "work", "duration": "0:45", "power": 140, "label": "Anaerobic",
+          "calls": [
+            { "before": 15, "text": "EFFORT 2 OF 6", "detail": "45 s at 140%", "say": "Effort two in fifteen." },
+            { "at": 0, "text": "GO · 2 OF 6", "detail": "140% for forty-five seconds", "say": "Go!" },
+            { "at": 22, "text": "HOLD IT", "detail": "It's meant to burn" }
+          ]
+        },
+        {
+          "type": "rest", "duration": "1:15", "power": 50,
+          "calls": [
+            { "at": 3, "text": "EFFORT 2 DONE", "detail": "Spin easy. A minute fifteen to recover", "say": "Effort two done. Spin easy." }
+          ]
+        },
+        {
+          "type": "work", "duration": "0:45", "power": 140, "label": "Anaerobic",
+          "calls": [
+            { "before": 15, "text": "EFFORT 3 OF 6", "detail": "45 s at 140%", "say": "Effort three in fifteen." },
+            { "at": 0, "text": "GO · 3 OF 6", "detail": "140% for forty-five seconds", "say": "Go!" },
+            { "at": 22, "text": "BREATHE", "detail": "Big breaths. Keep turning" }
+          ]
+        },
+        {
+          "type": "rest", "duration": "1:15", "power": 50,
+          "calls": [
+            { "at": 3, "text": "EFFORT 3 DONE", "detail": "Spin easy. A minute fifteen to recover", "say": "Effort three done. Spin easy." }
+          ]
+        },
+        {
+          "type": "work", "duration": "0:45", "power": 140, "label": "Anaerobic",
+          "calls": [
+            { "before": 15, "text": "EFFORT 4 OF 6", "detail": "45 s at 140%", "say": "Effort four in fifteen." },
+            { "at": 0, "text": "GO · 4 OF 6", "detail": "140% for forty-five seconds", "say": "Go!" },
+            { "at": 22, "text": "HOLD IT", "detail": "It's meant to burn" }
+          ]
+        },
+        {
+          "type": "rest", "duration": "1:15", "power": 50,
+          "calls": [
+            { "at": 3, "text": "EFFORT 4 DONE", "detail": "Spin easy. A minute fifteen to recover", "say": "Effort four done. Spin easy." }
+          ]
+        },
+        {
+          "type": "work", "duration": "0:45", "power": 140, "label": "Anaerobic",
+          "calls": [
+            { "before": 15, "text": "EFFORT 5 OF 6", "detail": "45 s at 140%", "say": "Effort five in fifteen." },
+            { "at": 0, "text": "GO · 5 OF 6", "detail": "140% for forty-five seconds", "say": "Go!" },
+            { "at": 22, "text": "BREATHE", "detail": "Big breaths. Keep turning" }
+          ]
+        },
+        {
+          "type": "rest", "duration": "1:15", "power": 50,
+          "calls": [
+            { "at": 3, "text": "EFFORT 5 DONE", "detail": "Spin easy. A minute fifteen to recover", "say": "Effort five done. Spin easy." }
+          ]
+        },
+        {
+          "type": "work", "duration": "0:45", "power": 140, "label": "Anaerobic",
+          "calls": [
+            { "before": 15, "text": "EFFORT 6 OF 6", "detail": "45 s at 140%", "say": "Effort six in fifteen." },
+            { "at": 0, "text": "GO · 6 OF 6", "detail": "140% for forty-five seconds", "say": "Go!" },
+            { "at": 22, "text": "HOLD IT", "detail": "It's meant to burn" }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "rest", "duration": "7:00", "power": 70,
+      "calls": [
+        { "at": 3, "text": "SET 2 DONE", "detail": "7 minutes easy before the next set", "say": "Set two done. Spin easy." },
+        { "at": "1:18", "text": "BREATHE", "detail": "Slow it right down" },
+        { "at": "2:33", "text": "STAY LOOSE", "detail": "Easy gear, quick legs" },
+        { "at": "3:48", "text": "SPIN EASY", "detail": "Let the legs refill" },
+        { "at": "5:03", "text": "DRINK", "detail": "Sip while it's easy" },
+        { "at": "6:18", "style": "info", "text": "RESET", "detail": "Mind on the next one" }
+      ]
+    },
+    {
+      "type": "set",
+      "steps": [
+        {
+          "type": "work", "duration": "0:45", "power": 140, "label": "Anaerobic",
+          "calls": [
+            { "before": 15, "text": "LAST SET", "detail": "45 s at 140%", "say": "Last set in fifteen." },
+            { "at": 0, "text": "LAST SET · GO!", "detail": "140% for forty-five seconds", "say": "Last set! Go!" },
+            { "at": 22, "text": "DRIVE", "detail": "Quick feet, big power" }
+          ]
+        },
+        {
+          "type": "rest", "duration": "1:15", "power": 50,
+          "calls": [
+            { "at": 3, "text": "EFFORT 1 DONE", "detail": "Spin easy. A minute fifteen to recover", "say": "Effort one done. Spin easy." }
+          ]
+        },
+        {
+          "type": "work", "duration": "0:45", "power": 140, "label": "Anaerobic",
+          "calls": [
+            { "before": 15, "text": "EFFORT 2 OF 6", "detail": "45 s at 140%", "say": "Effort two in fifteen." },
+            { "at": 0, "text": "GO · 2 OF 6", "detail": "140% for forty-five seconds", "say": "Go!" },
+            { "at": 22, "text": "STAY ON IT", "detail": "Don't back off now" }
+          ]
+        },
+        {
+          "type": "rest", "duration": "1:15", "power": 50,
+          "calls": [
+            { "at": 3, "text": "EFFORT 2 DONE", "detail": "Spin easy. A minute fifteen to recover", "say": "Effort two done. Spin easy." }
+          ]
+        },
+        {
+          "type": "work", "duration": "0:45", "power": 140, "label": "Anaerobic",
+          "calls": [
+            { "before": 15, "text": "EFFORT 3 OF 6", "detail": "45 s at 140%", "say": "Effort three in fifteen." },
+            { "at": 0, "text": "GO · 3 OF 6", "detail": "140% for forty-five seconds", "say": "Go!" },
+            { "at": 22, "text": "DRIVE", "detail": "Quick feet, big power" }
+          ]
+        },
+        {
+          "type": "rest", "duration": "1:15", "power": 50,
+          "calls": [
+            { "at": 3, "text": "EFFORT 3 DONE", "detail": "Spin easy. A minute fifteen to recover", "say": "Effort three done. Spin easy." }
+          ]
+        },
+        {
+          "type": "work", "duration": "0:45", "power": 140, "label": "Anaerobic",
+          "calls": [
+            { "before": 15, "text": "EFFORT 4 OF 6", "detail": "45 s at 140%", "say": "Effort four in fifteen." },
+            { "at": 0, "text": "GO · 4 OF 6", "detail": "140% for forty-five seconds", "say": "Go!" },
+            { "at": 22, "text": "STAY ON IT", "detail": "Don't back off now" }
+          ]
+        },
+        {
+          "type": "rest", "duration": "1:15", "power": 50,
+          "calls": [
+            { "at": 3, "text": "EFFORT 4 DONE", "detail": "Spin easy. A minute fifteen to recover", "say": "Effort four done. Spin easy." }
+          ]
+        },
+        {
+          "type": "work", "duration": "0:45", "power": 140, "label": "Anaerobic",
+          "calls": [
+            { "before": 15, "text": "EFFORT 5 OF 6", "detail": "45 s at 140%", "say": "Effort five in fifteen." },
+            { "at": 0, "text": "GO · 5 OF 6", "detail": "140% for forty-five seconds", "say": "Go!" },
+            { "at": 22, "text": "DRIVE", "detail": "Quick feet, big power" }
+          ]
+        },
+        {
+          "type": "rest", "duration": "1:15", "power": 50,
+          "calls": [
+            { "at": 3, "text": "ONE LEFT", "detail": "Recover well. The last is the big one", "say": "One left. Recover well." }
+          ]
+        },
+        {
+          "type": "work", "duration": "0:45", "power": 140, "label": "Anaerobic",
+          "calls": [
+            { "before": 15, "text": "LAST ONE", "detail": "45 s at 140%", "say": "Last one in fifteen. Make it count." },
+            { "at": 0, "text": "LAST ONE · GO!", "detail": "140% for forty-five seconds", "say": "Last one! Make it count." },
+            { "at": 22, "text": "LAST ONE", "detail": "Make it your best" }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "steady", "duration": "10:00", "power": 65, "label": "Endurance",
+      "calls": [
+        { "at": 3, "text": "ENDURANCE", "detail": "65%: steady to the end", "say": "Endurance now. Steady to the end." },
+        { "at": "1:40", "text": "FIND A RHYTHM", "detail": "Smooth, even pedalling" },
+        { "at": "3:20", "text": "RELAX", "detail": "Loose hands, soft elbows" },
+        { "at": "5:00", "text": "DRINK", "detail": "Little and often" },
+        { "at": "6:40", "text": "BREATHE", "detail": "Calm and steady. You could chat" },
+        { "at": "8:20", "text": "FORM CHECK", "detail": "Knees in line, smooth circles" }
+      ]
+    },
+    {
+      "type": "cooldown", "duration": "7:45", "from": 60, "to": 40,
+      "calls": [
+        { "at": 3, "text": "COOL DOWN", "detail": "18 hard efforts. Deep water", "say": "Cool down. Eighteen hard efforts." },
+        { "at": "1:40", "text": "WHAT YOU BUILT", "detail": "Hard sets build a racer's capacity", "say": "Hard sets build a racer's capacity." },
+        { "at": "3:10", "text": "SPIN IT OUT", "detail": "Easy gear. Let your heart rate fall" },
+        { "at": "4:40", "text": "STRETCH", "detail": "Sit up tall, roll your shoulders" },
+        { "at": "6:10", "text": "DRINK", "detail": "Start refuelling now" },
+        { "toGo": "1:00", "text": "ALMOST DONE", "detail": "One minute. Easy spin" }
+      ]
+    }
+  ],
+  "finish": { "text": "WORKOUT COMPLETE", "detail": "Deep Water · 18 efforts", "say": "Workout complete. Eighteen efforts." }
+}

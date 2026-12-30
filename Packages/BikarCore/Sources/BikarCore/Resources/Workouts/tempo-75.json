@@ -1,0 +1,158 @@
+{
+  "format": "bikar-workout",
+  "version": 1,
+  "id": "tempo-75",
+  "name": "Tempo Bursts",
+  "focus": "tempo",
+  "summary": "3 × 15 min tempo, then four sprints",
+  "note": "Long tempo blocks with sprints at the end: stamina with a sting.",
+  "order": 20,
+  "steps": [
+    {
+      "type": "warmup", "duration": "10:00", "from": 45, "to": 72,
+      "calls": [
+        { "at": 3, "text": "WARM UP", "detail": "45 min of tempo, then four sprints", "say": "Warm up easy. Forty-five minutes of tempo today, then four sprints." },
+        { "at": "1:30", "text": "SPIN THE LEGS", "detail": "Light gear. Easy pressure" },
+        { "at": "3:00", "text": "LOOSEN UP", "detail": "Shoulders down, soft hands" },
+        { "at": "4:30", "text": "FIND 90 RPM", "detail": "Tempo is ridden at 90. Try it now", "say": "Tempo is ridden at ninety rpm. Find it now." },
+        { "at": "6:00", "text": "BREATHE", "detail": "Slow, full breaths" },
+        { "at": "7:30", "text": "TEMPO", "detail": "Firm and steady: a few words at a time" },
+        { "at": "8:40", "text": "DRINK", "detail": "A few sips before the work" }
+      ]
+    },
+    {
+      "type": "set",
+      "steps": [
+        {
+          "type": "work", "duration": "15:00", "power": 82, "cadence": 90, "label": "Tempo",
+          "calls": [
+            { "before": 15, "text": "BLOCK 1 OF 3", "detail": "15 min at 82%, 90 rpm. Settle in", "say": "First tempo block in fifteen. Fifteen minutes at ninety rpm." },
+            { "at": 0, "text": "GO!", "detail": "82% · 90 rpm. Steady and strong", "say": "Go. Ninety rpm, steady and strong." },
+            { "at": "1:00", "style": "info", "text": "90 RPM", "detail": "Every stroke the same. Lock it in", "say": "Ninety rpm. Lock it in." },
+            { "at": "2:50", "style": "info", "text": "RELAX UP TOP", "detail": "Loose shoulders, quiet upper body" },
+            { "at": "4:40", "style": "info", "text": "BREATHE", "detail": "Steady breathing. A few words at a time" },
+            { "at": "6:30", "style": "info", "text": "SMOOTH", "detail": "Even pressure, top to bottom" },
+            { "at": "7:30", "text": "HALFWAY", "detail": "7½ min done. Same rhythm", "say": "Halfway. Same rhythm." },
+            { "at": "9:30", "style": "info", "text": "DRINK", "detail": "Sip while you ride" },
+            { "at": "11:30", "style": "info", "text": "FORM CHECK", "detail": "Knees in line, ankles loose" },
+            { "at": "13:30", "text": "STAY STEADY", "detail": "90 seconds left. Hold the beat" },
+            { "toGo": 30, "text": "30 SECONDS", "detail": "Smooth to the end" }
+          ]
+        },
+        {
+          "type": "rest", "duration": "3:00", "power": 60,
+          "calls": [
+            { "at": 3, "text": "BLOCK 1 DONE", "detail": "Three minutes easy. Keep spinning", "say": "Block one done. Three minutes easy." },
+            { "at": "1:00", "text": "DRINK", "detail": "Sip, breathe, loosen your grip" },
+            { "at": "2:00", "style": "info", "text": "RESET", "detail": "Mind on the next block. 90 rpm" }
+          ]
+        },
+        {
+          "type": "work", "duration": "15:00", "power": 82, "cadence": 90, "label": "Tempo",
+          "calls": [
+            { "before": 15, "text": "BLOCK 2 OF 3", "detail": "Same rhythm. 15 more minutes", "say": "Block two in fifteen. Same rhythm." },
+            { "at": 0, "text": "GO!", "detail": "Block 2 · 90 rpm", "say": "Go. Ninety rpm." },
+            { "at": "1:00", "style": "info", "text": "LOCK IT IN", "detail": "82% and 90 rpm. Nothing changes" },
+            { "at": "2:50", "style": "info", "text": "SMOOTH", "detail": "Even pressure all the way round" },
+            { "at": "4:40", "style": "info", "text": "DRINK", "detail": "Little and often" },
+            { "at": "6:30", "style": "info", "text": "QUIET HIPS", "detail": "No rocking. Let the legs do it" },
+            { "at": "7:30", "text": "HALFWAY", "detail": "Half of today's tempo is done", "say": "Halfway. Half of today's tempo is done." },
+            { "at": "9:30", "style": "info", "text": "BREATHE", "detail": "Calm and controlled" },
+            { "at": "11:30", "style": "info", "text": "STAY TALL", "detail": "Chest open, shoulders relaxed" },
+            { "at": "13:30", "text": "HOLD THE BEAT", "detail": "Don't let the cadence sag" },
+            { "toGo": 30, "text": "30 SECONDS", "detail": "One block left after this" }
+          ]
+        },
+        {
+          "type": "rest", "duration": "3:00", "power": 60,
+          "calls": [
+            { "at": 3, "text": "TWO DOWN", "detail": "One tempo block left. Spin easy", "say": "Two down, one to go." },
+            { "at": "1:00", "text": "DRINK", "detail": "Sip, breathe, loosen your grip" },
+            { "at": "2:00", "style": "info", "text": "RESET", "detail": "Mind on the next block. 90 rpm" }
+          ]
+        },
+        {
+          "type": "work", "duration": "15:00", "power": 82, "cadence": 90, "label": "Tempo",
+          "calls": [
+            { "before": 15, "text": "LAST TEMPO BLOCK", "detail": "15 more minutes, then the sprints", "say": "Last tempo block in fifteen. Then the sprints." },
+            { "at": 0, "text": "GO!", "detail": "Last tempo block · 90 rpm", "say": "Go. Last tempo block." },
+            { "at": "1:00", "style": "info", "text": "LAST BLOCK", "detail": "Find the rhythm again" },
+            { "at": "2:50", "style": "info", "text": "RELAX", "detail": "Loosen your grip. Save energy" },
+            { "at": "4:40", "style": "info", "text": "DRINK", "detail": "Sip now. Sprints at the end" },
+            { "at": "6:30", "text": "STAY ON IT", "detail": "The last tempo block counts most" },
+            { "at": "7:30", "text": "HALFWAY", "detail": "7½ minutes of tempo left", "say": "Halfway. Seven and a half minutes of tempo left." },
+            { "at": "9:30", "text": "STAY STRONG", "detail": "Firm pressure. Don't drift" },
+            { "at": "11:30", "text": "DIG IN", "detail": "Hold the beat. Sprints soon", "say": "Dig in. Hold the beat." },
+            { "at": "13:30", "text": "NEARLY THERE", "detail": "Then straight into four sprints" },
+            { "toGo": 30, "text": "30 SECONDS", "detail": "Then sprint 1 straight away", "say": "Thirty seconds, then straight into the first sprint." }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "set",
+      "steps": [
+        {
+          "type": "work", "duration": "0:20", "power": 160, "cue": "sprint", "label": "Sprint", "free": true,
+          "calls": [
+            { "before": 15, "text": "FIRST SPRINT", "detail": "20 s flat out. Straight off the tempo", "say": "First sprint in fifteen! Straight off the tempo." },
+            { "at": 0, "text": "LAST SET · SPRINT!", "detail": "Four sprints and you're done", "say": "Last set! Sprint!" }
+          ]
+        },
+        {
+          "type": "rest", "duration": "1:40", "power": 60,
+          "calls": [
+            { "at": 3, "text": "EASE RIGHT OFF", "detail": "Spin easy. Recover fully", "say": "Ease right off." },
+            { "at": 50, "style": "info", "text": "BREATHE", "detail": "Long breaths. Let the legs refill" }
+          ]
+        },
+        {
+          "type": "work", "duration": "0:20", "power": 160, "cue": "sprint", "label": "Sprint", "free": true,
+          "calls": [
+            { "before": 15, "text": "SPRINT 2 OF 4", "detail": "Explode off the first pedal stroke", "say": "Sprint two in fifteen." },
+            { "at": 0, "text": "SPRINT!", "detail": "20 s, everything you've got", "say": "Sprint! Everything you've got!" }
+          ]
+        },
+        {
+          "type": "rest", "duration": "1:40", "power": 60,
+          "calls": [
+            { "at": 3, "text": "HALFWAY", "detail": "Two sprints left. Spin easy", "say": "Halfway. Two left." },
+            { "at": 50, "style": "info", "text": "STAY LOOSE", "detail": "Shake out your shoulders" }
+          ]
+        },
+        {
+          "type": "work", "duration": "0:20", "power": 160, "cue": "sprint", "label": "Sprint", "free": true,
+          "calls": [
+            { "before": 15, "text": "SPRINT 3 OF 4", "detail": "Heavy legs. Sprint anyway", "say": "Sprint three in fifteen." },
+            { "at": 0, "text": "SPRINT!", "detail": "20 s, everything you've got", "say": "Sprint! Everything you've got!" }
+          ]
+        },
+        {
+          "type": "rest", "duration": "1:40", "power": 60,
+          "calls": [
+            { "at": 3, "text": "ONE LEFT", "detail": "Rest properly. Last sprint coming", "say": "One left. Rest properly." },
+            { "at": 50, "style": "info", "text": "GET READY", "detail": "Settle your breathing. One more" }
+          ]
+        },
+        {
+          "type": "work", "duration": "0:20", "power": 160, "cue": "sprint", "label": "Sprint", "free": true,
+          "calls": [
+            { "before": 15, "text": "LAST SPRINT", "detail": "The final effort. Make it the biggest", "say": "Last sprint in fifteen. Make it the biggest." },
+            { "at": 0, "text": "LAST ONE · SPRINT!", "detail": "Biggest of the day. All of it", "say": "Last one! All of it! Sprint!" }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "cooldown", "duration": "7:40", "from": 60, "to": 40,
+      "calls": [
+        { "at": 3, "text": "WORK DONE", "detail": "45 min of tempo and four sprints", "say": "That's the work done. Forty-five minutes of tempo and four sprints." },
+        { "at": "1:40", "text": "SPIN IT OUT", "detail": "Easy gear. Let the legs flush" },
+        { "at": "3:20", "text": "WHAT YOU BUILT", "detail": "Tempo strength with a sharp finish", "say": "That's tempo strength, with a sharp finish." },
+        { "at": "5:00", "text": "STRETCH", "detail": "Sit up tall, roll your shoulders" },
+        { "toGo": "1:00", "text": "ALMOST DONE", "detail": "One minute. Breathe out" }
+      ]
+    }
+  ],
+  "finish": { "text": "WORKOUT COMPLETE", "detail": "Tempo Bursts · tempo and sprints", "say": "Workout complete. Tempo and sprints, done." }
+}

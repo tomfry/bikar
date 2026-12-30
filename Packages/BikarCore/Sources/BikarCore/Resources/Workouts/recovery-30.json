@@ -1,0 +1,86 @@
+{
+  "format": "bikar-workout",
+  "version": 1,
+  "id": "recovery-30",
+  "name": "Coffee Spin",
+  "focus": "recovery",
+  "summary": "Easy riding with a few gentle spin-ups",
+  "note": "An easy half hour that helps you recover without adding fatigue.",
+  "order": 6,
+  "steps": [
+    {
+      "type": "warmup", "duration": "5:00", "from": 45, "to": 55,
+      "calls": [
+        { "at": 3, "text": "EASY SPIN", "detail": "A recovery ride. Coffee-shop pace", "say": "Easy spin today. Coffee-shop pace." },
+        { "at": "1:30", "text": "SPIN THE LEGS", "detail": "Light gear. Nothing more than gentle" },
+        { "at": "3:00", "text": "LOOSEN UP", "detail": "Roll your shoulders. Soft grip" },
+        { "at": "4:10", "text": "BREATHE EASY", "detail": "If you can't chat, ease off", "say": "If you can't chat, ease off." }
+      ]
+    },
+    {
+      "type": "steady", "duration": "12:00", "power": 55, "label": "Easy",
+      "calls": [
+        { "at": 0, "text": "SETTLE IN", "detail": "12 minutes easy. Just turn the pedals", "say": "Settle in. Twelve easy minutes. Just turn the pedals." },
+        { "at": "1:40", "text": "RELAX", "detail": "Unclench your jaw. Loose hands" },
+        { "at": "3:20", "text": "DRINK", "detail": "Little sips. Recovery starts with fluid" },
+        { "at": "5:00", "text": "SMOOTH", "detail": "Even pressure all the way round" },
+        { "at": "6:40", "text": "NICE AND EASY", "detail": "Easy riding moves blood through tired legs", "say": "Easy riding moves blood through tired legs." },
+        { "at": "8:20", "text": "BREATHE", "detail": "Slow, deep breaths. Let your body reset" },
+        { "at": "10:00", "text": "SPIN-UPS SOON", "detail": "Three gentle 1-minute spin-ups", "say": "Spin-ups soon. Three gentle one-minute spin-ups." }
+      ]
+    },
+    {
+      "type": "set",
+      "steps": [
+        {
+          "type": "work", "duration": "1:00", "power": 62, "cue": "spin", "cadence": 105, "label": "Spin-up",
+          "calls": [
+            { "before": 15, "text": "SPIN-UP 1 OF 3", "detail": "1 min at 105 rpm. Speed, not force", "say": "Spin-up in fifteen. Speed, not force." },
+            { "at": 0, "text": "SPIN IT UP!", "detail": "105 rpm · light pressure", "say": "Spin it up! Quick feet." },
+            { "at": 30, "style": "info", "text": "STAY SMOOTH", "detail": "No bouncing. Hips still on the saddle", "say": "Stay smooth. No bouncing." }
+          ]
+        },
+        {
+          "type": "rest", "duration": "2:00", "power": 50,
+          "calls": [
+            { "at": 3, "text": "EASE BACK", "detail": "Normal cadence. Nice and easy", "say": "Ease back." },
+            { "at": "1:00", "style": "info", "text": "DRINK", "detail": "Recovery is the work today" }
+          ]
+        },
+        {
+          "type": "work", "duration": "1:00", "power": 62, "cue": "spin", "cadence": 105, "label": "Spin-up",
+          "calls": [
+            { "before": 15, "text": "SPIN-UP 2 OF 3", "detail": "Quick feet, quiet upper body", "say": "Spin-up in fifteen. Speed, not force." },
+            { "at": 0, "text": "SPIN IT UP!", "detail": "105 rpm · light pressure", "say": "Spin it up! Quick feet." },
+            { "at": 30, "style": "info", "text": "LIGHT FEET", "detail": "Keep the effort gentle" }
+          ]
+        },
+        {
+          "type": "rest", "duration": "2:00", "power": 50,
+          "calls": [
+            { "at": 3, "text": "EASE BACK", "detail": "One more spin-up to come", "say": "Ease back." },
+            { "at": "1:00", "style": "info", "text": "LEGS FEEL LIGHTER?", "detail": "That's the spin-ups doing their job" }
+          ]
+        },
+        {
+          "type": "work", "duration": "1:00", "power": 62, "cue": "spin", "cadence": 105, "label": "Spin-up",
+          "calls": [
+            { "before": 15, "text": "LAST SPIN-UP", "detail": "The smoothest one yet", "say": "Last spin-up in fifteen. Smoothest one yet." },
+            { "at": 0, "text": "LAST SPIN-UP!", "detail": "105 rpm, smooth as you can", "say": "Last one. Spin it up!" },
+            { "at": 30, "text": "HOLD THE SPEED", "detail": "Quick and smooth to the end", "say": "Hold the speed. Smooth to the end." }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "cooldown", "duration": "6:00", "from": 60, "to": 40,
+      "calls": [
+        { "at": 3, "text": "SPIN-UPS DONE", "detail": "Now just roll home", "say": "Spin-ups done. Now just roll home." },
+        { "at": "1:30", "text": "EASY ROLL", "detail": "Let the cadence fall where it likes" },
+        { "at": "3:00", "text": "WHY IT WORKS", "detail": "Easy spinning helps tired legs recover", "say": "Easy spinning like this helps tired legs recover." },
+        { "toGo": "1:00", "text": "ALMOST DONE", "detail": "One minute. Enjoy the coffee" }
+      ]
+    }
+  ],
+  "finish": { "text": "RIDE COMPLETE", "detail": "Coffee Spin · legs refreshed", "say": "That's it. Legs refreshed. Enjoy the coffee." }
+}

@@ -1,0 +1,112 @@
+{
+  "format": "bikar-workout",
+  "version": 1,
+  "id": "vo2-20",
+  "name": "Rush Hour",
+  "focus": "vo2",
+  "summary": "5 × 1 min hard, 1 min easy: short and sharp",
+  "note": "Five hard minutes with equal rests: a short, sharp lift for your aerobic ceiling.",
+  "order": 2,
+  "steps": [
+    {
+      "type": "warmup", "duration": "5:00", "from": 45, "to": 72,
+      "calls": [
+        { "at": 3, "text": "WARM UP", "detail": "Five hard minutes coming. Start easy", "say": "Warm up easy. Five hard minutes are coming." },
+        { "at": "1:15", "text": "SPIN THE LEGS", "detail": "Light gear. Let the legs wake up" },
+        { "at": "2:30", "text": "LOOSEN UP", "detail": "Shoulders down, elbows soft, hands light", "say": "Loosen up. Shoulders down, elbows soft." },
+        { "at": "3:45", "text": "BREATHE DEEP", "detail": "Long breaths out as the effort builds" }
+      ]
+    },
+    {
+      "type": "warmup", "duration": "0:20", "power": 95, "cue": "spin", "cadence": 100,
+      "calls": [
+        { "at": 0, "text": "OPENER", "detail": "20 s quick at 100 rpm to wake the legs", "say": "Opener. Twenty seconds of quick feet." }
+      ]
+    },
+    { "type": "warmup", "duration": "0:40", "power": 60, "calls": [] },
+    {
+      "type": "set",
+      "steps": [
+        {
+          "type": "work", "duration": "1:00", "power": 120, "label": "VO₂ minute",
+          "calls": [
+            { "before": 15, "text": "1 MIN AT 120%", "detail": "First of five. Fast but controlled", "say": "First one in fifteen. Fast, but controlled." },
+            { "at": 0, "text": "GO!", "detail": "Up to 120% now. VO₂ max", "say": "Go! Up to speed." },
+            { "at": 30, "text": "HALF A MINUTE", "detail": "Breathe deep and steady. Stay seated", "say": "Half a minute. Breathe deep." },
+            { "toGo": 10, "text": "10 SECONDS", "detail": "Hold the power to the line", "say": "Ten seconds." }
+          ]
+        },
+        {
+          "type": "rest", "duration": "1:00", "power": 50,
+          "calls": [
+            { "at": 3, "text": "GOOD START", "detail": "Spin easy. Breathe it all out", "say": "Good start. Spin easy." }
+          ]
+        },
+        {
+          "type": "work", "duration": "1:00", "power": 120, "label": "VO₂ minute",
+          "calls": [
+            { "before": 15, "text": "NUMBER TWO", "detail": "Same again. Breathe out hard from the start", "say": "Number two in fifteen." },
+            { "at": 0, "text": "GO!", "detail": "Rep 2 of 5 · 120%", "say": "Go!" },
+            { "at": 30, "text": "HOLD IT", "detail": "Relax your face and shoulders", "say": "Hold it. Relax your face." },
+            { "toGo": 10, "text": "10 SECONDS", "detail": "Hold the power to the line", "say": "Ten seconds." }
+          ]
+        },
+        {
+          "type": "rest", "duration": "1:00", "power": 50,
+          "calls": [
+            { "at": 3, "text": "TWO DONE", "detail": "Easy spin. Slow the breathing", "say": "Two done. Easy spin." }
+          ]
+        },
+        {
+          "type": "work", "duration": "1:00", "power": 120, "label": "VO₂ minute",
+          "calls": [
+            { "before": 15, "text": "NUMBER THREE", "detail": "The middle one. Commit from the first pedal", "say": "Number three in fifteen. Commit to it." },
+            { "at": 0, "text": "GO!", "detail": "Rep 3 of 5 · 120%", "say": "Go!" },
+            { "at": 30, "text": "STAY ON IT", "detail": "Count pedal strokes, not seconds", "say": "Stay on it." },
+            { "toGo": 10, "text": "10 SECONDS", "detail": "Hold the power to the line", "say": "Ten seconds." }
+          ]
+        },
+        {
+          "type": "rest", "duration": "1:00", "power": 50,
+          "calls": [
+            { "at": 3, "text": "THREE DONE", "detail": "Drink if you can. Shake out your hands", "say": "Three done. Shake out your hands." }
+          ]
+        },
+        {
+          "type": "work", "duration": "1:00", "power": 120, "label": "VO₂ minute",
+          "calls": [
+            { "before": 15, "text": "NUMBER FOUR", "detail": "This is the one that builds you", "say": "Number four in fifteen. This is the one that builds you." },
+            { "at": 0, "text": "GO!", "detail": "Rep 4 of 5 · 120%", "say": "Go!" },
+            { "at": 30, "text": "KEEP PUSHING", "detail": "It hurts because it's working", "say": "Keep pushing. It's working." },
+            { "toGo": 10, "text": "10 SECONDS", "detail": "Hold the power to the line", "say": "Ten seconds." }
+          ]
+        },
+        {
+          "type": "rest", "duration": "1:00", "power": 50,
+          "calls": [
+            { "at": 3, "text": "ONE LEFT", "detail": "Spin easy, then empty it", "say": "One left. Spin easy, then empty it." }
+          ]
+        },
+        {
+          "type": "work", "duration": "1:00", "power": 120, "label": "VO₂ minute",
+          "calls": [
+            { "before": 15, "text": "LAST ONE NEXT", "detail": "One minute. Everything you have left", "say": "Last one in fifteen. Everything you have left." },
+            { "at": 0, "text": "LAST ONE · GO!", "detail": "Leave nothing in the legs", "say": "Last one! Leave nothing in the legs. Go!" },
+            { "at": 30, "text": "30 SECONDS!", "detail": "Last half minute of the day. Dig deep", "say": "Thirty seconds! Last half minute of the day. Dig deep!" },
+            { "toGo": 10, "text": "10 SECONDS!", "detail": "Empty the tank", "say": "Ten seconds! Empty the tank!" }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "cooldown", "duration": "5:00", "from": 60, "to": 40,
+      "calls": [
+        { "at": 3, "text": "WORK DONE", "detail": "Five minutes at VO₂ max in the bank", "say": "That's the work done. Five hard minutes in the bank." },
+        { "at": "1:30", "text": "SPIN IT OUT", "detail": "Easy gear. Let your heart rate fall" },
+        { "at": "3:00", "text": "WHAT YOU BUILT", "detail": "Short, hard efforts raise your ceiling", "say": "Short, hard efforts like those raise your aerobic ceiling." },
+        { "toGo": "1:00", "text": "ALMOST DONE", "detail": "One minute. Sit up and breathe" }
+      ]
+    }
+  ],
+  "finish": { "text": "WORKOUT COMPLETE", "detail": "Rush Hour · short, sharp, done", "say": "Workout complete. Short, sharp, done." }
+}

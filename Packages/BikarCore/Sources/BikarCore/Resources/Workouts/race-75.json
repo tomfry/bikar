@@ -1,0 +1,167 @@
+{
+  "format": "bikar-workout",
+  "version": 1,
+  "id": "race-75",
+  "name": "Road Race",
+  "focus": "mixed",
+  "summary": "Tempo with attacks, two climbs and a sprint finish",
+  "note": "A road race on the trainer: steady pace, sudden attacks, climbs and a sprint.",
+  "order": 96,
+  "steps": [
+    {
+      "type": "warmup", "duration": "10:00", "from": 45, "to": 72,
+      "calls": [
+        { "at": 3, "text": "WARM UP", "detail": "A road race today", "say": "Warm up easy. A road race today." },
+        { "at": "1:30", "text": "SPIN THE LEGS", "detail": "Light gear, quick and easy" },
+        { "at": "3:00", "text": "LOOSEN UP", "detail": "Drop your shoulders, soft hands" },
+        { "at": "4:30", "text": "BREATHE DEEP", "detail": "Long, slow breaths as it warms up" },
+        { "at": "6:00", "text": "DRINK", "detail": "A few sips before the work starts" },
+        { "at": "7:30", "text": "FIND YOUR RHYTHM", "detail": "Smooth pedalling, 85 to 95 rpm" },
+        { "at": "8:50", "text": "THE PLAN", "detail": "Tempo, attacks, two climbs, a sprint", "say": "Tempo, attacks, two climbs and a sprint." }
+      ]
+    },
+    {
+      "type": "warmup", "duration": "0:20", "power": 95, "cue": "spin", "cadence": 100,
+      "calls": [
+        { "at": 0, "text": "OPENER", "detail": "20 s quick at 100 rpm", "say": "Opener. Quick feet." }
+      ]
+    },
+    { "type": "warmup", "duration": "0:40", "power": 60, "calls": [] },
+    {
+      "type": "steady", "duration": "20:00", "power": 78, "label": "Bunch",
+      "calls": [
+        { "at": 3, "text": "IN THE BUNCH", "detail": "78%: sitting in at race pace", "say": "In the bunch. Race pace." },
+        { "at": "1:40", "text": "FIND A RHYTHM", "detail": "Smooth, even pedalling" },
+        { "at": "3:20", "text": "RELAX", "detail": "Loose hands, soft elbows" },
+        { "at": "5:00", "text": "DRINK", "detail": "Little and often" },
+        { "at": "6:40", "text": "BREATHE", "detail": "Calm and steady. You could chat" },
+        { "at": "8:20", "text": "FORM CHECK", "detail": "Knees in line, smooth circles" },
+        { "at": "10:00", "text": "STAY SMOOTH", "detail": "Even pressure through every stroke" },
+        { "at": "11:40", "text": "EAT SOMETHING", "detail": "A bite every half hour on long rides" },
+        { "at": "13:20", "text": "SHOULDERS DOWN", "detail": "Let the tension go" },
+        { "at": "15:00", "text": "CADENCE", "detail": "85 to 95 rpm. Light and quick" },
+        { "at": "16:40", "text": "SIT BACK", "detail": "Weight on the sit bones, not the hands" },
+        { "at": "18:20", "text": "FIND A RHYTHM", "detail": "Smooth, even pedalling" }
+      ]
+    },
+    {
+      "type": "set",
+      "steps": [
+        {
+          "type": "work", "duration": "0:30", "power": 140, "label": "Attack",
+          "calls": [
+            { "before": 15, "text": "ATTACK 1 OF 3", "detail": "30 s at 140%. Follow the move", "say": "First attack in fifteen. Thirty seconds at a hundred and forty percent." },
+            { "at": 0, "text": "ATTACK!", "detail": "140% for thirty seconds", "say": "Attack!" },
+            { "at": 15, "text": "DRIVE", "detail": "Quick feet, big power" }
+          ]
+        },
+        {
+          "type": "rest", "duration": "2:30", "power": 75, "label": "Bunch",
+          "calls": [
+            { "at": 3, "text": "BACK TO STEADY", "detail": "2:30 of bunch until the next", "say": "Back to steady." },
+            { "at": "1:18", "text": "DRINK", "detail": "Little and often" }
+          ]
+        },
+        {
+          "type": "work", "duration": "0:30", "power": 140, "label": "Attack",
+          "calls": [
+            { "before": 15, "text": "ATTACK 2 OF 3", "detail": "30 s at 140%", "say": "Attack two in fifteen." },
+            { "at": 0, "text": "ATTACK!", "detail": "140% for thirty seconds", "say": "Attack!" },
+            { "at": 15, "text": "BREATHE", "detail": "Big breaths. Keep turning" }
+          ]
+        },
+        {
+          "type": "rest", "duration": "2:30", "power": 75, "label": "Bunch",
+          "calls": [
+            { "at": 3, "text": "BACK TO STEADY", "detail": "2:30 of bunch until the next", "say": "Back to steady." },
+            { "at": "1:18", "text": "FORM CHECK", "detail": "Knees in line, smooth circles" }
+          ]
+        },
+        {
+          "type": "work", "duration": "0:30", "power": 140, "label": "Attack",
+          "calls": [
+            { "before": 15, "text": "ATTACK 3 OF 3", "detail": "30 s at 140%", "say": "Attack three in fifteen." },
+            { "at": 0, "text": "ATTACK!", "detail": "140% for thirty seconds", "say": "Attack!" },
+            { "at": 15, "text": "STAY ON IT", "detail": "Don't back off now" }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "rest", "duration": "5:00", "power": 70,
+      "calls": [
+        { "at": 3, "text": "BUNCH", "detail": "Back in the wheels", "say": "Back in the bunch." },
+        { "at": "1:18", "text": "BREATHE", "detail": "Slow it right down" },
+        { "at": "2:33", "text": "STAY LOOSE", "detail": "Easy gear, quick legs" },
+        { "at": "3:48", "text": "SPIN EASY", "detail": "Let the legs refill" }
+      ]
+    },
+    {
+      "type": "set",
+      "steps": [
+        {
+          "type": "work", "duration": "8:00", "power": 95, "cue": "climb", "label": "Climb",
+          "calls": [
+            { "before": 15, "text": "CLIMB 1 OF 2", "detail": "8 min at 95%. The race climbs", "say": "First climb in fifteen. Eight minutes at ninety-five percent." },
+            { "at": 0, "text": "CLIMB!", "detail": "95% for eight minutes", "say": "Climb!" },
+            { "at": "4:00", "text": "HALFWAY", "detail": "Hold it right there", "say": "Halfway. Hold it." },
+            { "at": "1:00", "style": "info", "text": "HEAD UP", "detail": "Eyes on the road ahead" },
+            { "at": "2:30", "style": "info", "text": "SEATED", "detail": "Hands on the tops, chest open" },
+            { "at": "5:30", "text": "PUSH THROUGH", "detail": "Drive over the top of the stroke" },
+            { "at": "7:00", "text": "GRIND", "detail": "Steady torque. No rocking" },
+            { "toGo": 30, "text": "30 SECONDS", "detail": "Hold it to the end", "say": "Thirty seconds." },
+            { "toGo": 10, "text": "10 SECONDS", "detail": "Nearly there" }
+          ]
+        },
+        {
+          "type": "rest", "duration": "5:00", "power": 70, "label": "Bunch",
+          "calls": [
+            { "at": 3, "text": "BACK TO STEADY", "detail": "5 min of bunch until the next", "say": "Back to steady." },
+            { "at": "1:18", "text": "FIND A RHYTHM", "detail": "Smooth, even pedalling" },
+            { "at": "2:58", "text": "RELAX", "detail": "Loose hands, soft elbows" }
+          ]
+        },
+        {
+          "type": "work", "duration": "8:00", "power": 95, "cue": "climb", "label": "Climb",
+          "calls": [
+            { "before": 15, "text": "CLIMB 2 OF 2", "detail": "8 min at 95%", "say": "Climb two in fifteen." },
+            { "at": 0, "text": "CLIMB!", "detail": "95% for eight minutes", "say": "Climb!" },
+            { "at": "4:00", "text": "HALFWAY", "detail": "Hold it right there", "say": "Halfway. Hold it." },
+            { "at": "1:00", "style": "info", "text": "BREATHE", "detail": "Belly breaths. Shoulders low" },
+            { "at": "2:30", "style": "info", "text": "STAY ROUND", "detail": "Pull through the bottom too" },
+            { "at": "5:30", "style": "info", "text": "HEAD UP", "detail": "Eyes on the road ahead" },
+            { "at": "7:00", "style": "info", "text": "SEATED", "detail": "Hands on the tops, chest open" },
+            { "toGo": 30, "text": "30 SECONDS", "detail": "Hold it to the end", "say": "Thirty seconds." },
+            { "toGo": 10, "text": "10 SECONDS", "detail": "Nearly there" }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "rest", "duration": "4:00", "power": 70,
+      "calls": [
+        { "at": 3, "text": "RUN-IN", "detail": "Into the finish. Stay near the front", "say": "The run in. Stay near the front." },
+        { "at": "1:18", "text": "STAY LOOSE", "detail": "Easy gear, quick legs" },
+        { "at": "2:33", "text": "SPIN EASY", "detail": "Let the legs refill" }
+      ]
+    },
+    {
+      "type": "work", "duration": "0:20", "power": 170, "cue": "sprint", "label": "Sprint", "free": true,
+      "calls": [
+        { "before": 15, "text": "LAST SPRINT", "detail": "20 s flat out to the line", "say": "Last one in fifteen. Make it count." },
+        { "at": 0, "text": "LAST ONE · SPRINT!", "detail": "Everything you've got for 20 s", "say": "Last one! Make it count." }
+      ]
+    },
+    {
+      "type": "cooldown", "duration": "7:10", "from": 60, "to": 40,
+      "calls": [
+        { "at": 3, "text": "COOL DOWN", "detail": "Road race raced", "say": "Cool down. Road race raced." },
+        { "at": "1:40", "text": "WHAT YOU BUILT", "detail": "Races are won by changes of pace", "say": "Races are won by changes of pace." },
+        { "at": "3:10", "text": "SPIN IT OUT", "detail": "Easy gear. Let your heart rate fall" },
+        { "at": "4:40", "text": "STRETCH", "detail": "Sit up tall, roll your shoulders" },
+        { "toGo": "1:00", "text": "ALMOST DONE", "detail": "One minute. Easy spin" }
+      ]
+    }
+  ],
+  "finish": { "text": "RACE COMPLETE", "detail": "Road Race · raced and done", "say": "That's the race. Well ridden." }
+}

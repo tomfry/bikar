@@ -1,0 +1,21 @@
+/*
+ Bikar: Portuguese, Brazil (Português (Brasil)).
+ Machine-translated on 2026-11-14 from the English (en.lproj). Native speakers are welcome to improve it:
+ change the text right of = (never the key on the left), keep every %@ and %lld, and send a pull request.
+ See Bikar/Resources/Languages/README.md.
+*/
+
+/* iOS asks this when Bikar first looks for a trainer or heart-rate monitor. ERG is a trainer mode: keep it as ERG. */
+"NSBluetoothAlwaysUsageDescription" = "O Bikar se conecta ao seu rolo inteligente e ao monitor cardíaco para ler potência e cadência e ajustar a resistência em ERG.";
+
+/* iOS asks this the first time Bikar saves a ride's screenshots to Photos. */
+"NSPhotoLibraryAddUsageDescription" = "O Bikar adiciona três capturas de tela de cada pedalada às suas fotos, para você colocá-las na pedalada no Strava.";
+
+/* iOS asks this the first time you ride with others on the same Wi-Fi. */
+"NSLocalNetworkUsageDescription" = "Pedalar com outros encontra ciclistas no seu Wi-Fi para você correr contra as pessoas na mesma sala.";
+
+/* iOS asks this when you turn on saving rides to Apple Health. */
+"NSHealthUpdateUsageDescription" = "O Bikar salva cada pedalada no app Saúde como um treino de ciclismo indoor, com energia, distância, frequência cardíaca, potência e cadência.";
+
+/* iOS asks this when you turn on Apple Health: what Bikar reads from it. */
+"NSHealthShareUsageDescription" = "O Bikar lê seu peso para manter seu perfil atualizado, e seus treinos para nunca salvar a mesma pedalada duas vezes.";

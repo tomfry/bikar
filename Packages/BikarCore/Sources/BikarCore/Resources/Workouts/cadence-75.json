@@ -1,0 +1,160 @@
+{
+  "format": "bikar-workout",
+  "version": 1,
+  "id": "cadence-75",
+  "name": "Rev Range",
+  "focus": "cadence",
+  "summary": "3 rounds of 3 min at 85, 100 and 70 rpm",
+  "note": "Tempo at three cadences, three times: control of your pedalling at any speed.",
+  "order": 91,
+  "steps": [
+    {
+      "type": "warmup", "duration": "9:00", "from": 45, "to": 72,
+      "calls": [
+        { "at": 3, "text": "WARM UP", "detail": "Tempo at three cadences, three times", "say": "Warm up easy. Tempo at three cadences, three times." },
+        { "at": "1:30", "text": "SPIN THE LEGS", "detail": "Light gear, quick and easy" },
+        { "at": "3:00", "text": "LOOSEN UP", "detail": "Drop your shoulders, soft hands" },
+        { "at": "4:30", "text": "BREATHE DEEP", "detail": "Long, slow breaths as it warms up" },
+        { "at": "6:00", "text": "DRINK", "detail": "A few sips before the work starts" },
+        { "at": "7:50", "text": "THE PLAN", "detail": "3 min each at 85, 100 and 70 rpm", "say": "Three minutes each at eighty-five, a hundred and seventy rpm." }
+      ]
+    },
+    {
+      "type": "warmup", "duration": "0:20", "power": 95, "cue": "spin", "cadence": 100,
+      "calls": [
+        { "at": 0, "text": "OPENER", "detail": "20 s quick at 100 rpm", "say": "Opener. Quick feet." }
+      ]
+    },
+    { "type": "warmup", "duration": "0:40", "power": 60, "calls": [] },
+    {
+      "type": "set",
+      "steps": [
+        {
+          "type": "work", "duration": "3:00", "power": 80, "label": "85 rpm",
+          "calls": [
+            { "before": 15, "text": "ROUND 1 OF 3", "detail": "9 min at 80%: 85, 100, then 70 rpm", "say": "First round in fifteen. Three minutes at eighty percent." },
+            { "at": 0, "text": "GO!", "detail": "80% for three minutes", "say": "Go!" },
+            { "at": "1:00", "style": "info", "text": "SMOOTH CIRCLES", "detail": "No bouncing in the saddle" },
+            { "toGo": 30, "text": "30 SECONDS", "detail": "Hold it to the end", "say": "Thirty seconds." }
+          ]
+        },
+        {
+          "type": "work", "duration": "3:00", "power": 80, "label": "100 rpm",
+          "calls": [
+            { "at": 0, "text": "UP TO 100", "detail": "80% for three minutes" },
+            { "at": "1:00", "style": "info", "text": "STAY RELAXED", "detail": "Loose hips, still upper body" },
+            { "toGo": 30, "text": "30 SECONDS", "detail": "Hold it to the end", "say": "Thirty seconds." }
+          ]
+        },
+        {
+          "type": "work", "duration": "3:00", "power": 80, "label": "70 rpm",
+          "calls": [
+            { "at": 0, "text": "DOWN TO 70", "detail": "80% for three minutes" },
+            { "at": "1:00", "style": "info", "text": "SMOOTH CIRCLES", "detail": "No bouncing in the saddle" },
+            { "toGo": 30, "text": "30 SECONDS", "detail": "Hold it to the end", "say": "Thirty seconds." },
+            { "toGo": 10, "text": "10 SECONDS", "detail": "Nearly there" }
+          ]
+        },
+        {
+          "type": "rest", "duration": "5:00", "power": 55,
+          "calls": [
+            { "at": 3, "text": "ROUND 1 DONE", "detail": "Spin easy. Five minutes to recover", "say": "Round one done. Spin easy." },
+            { "at": "1:18", "style": "info", "text": "RESET", "detail": "Mind on the next one" },
+            { "at": "2:33", "text": "SHAKE OUT", "detail": "Loose hands, relaxed shoulders" },
+            { "at": "3:48", "text": "BREATHE", "detail": "Slow it right down" }
+          ]
+        },
+        {
+          "type": "work", "duration": "3:00", "power": 80, "label": "85 rpm",
+          "calls": [
+            { "before": 15, "text": "ROUND 2 OF 3", "detail": "3 min at 80%", "say": "Round two in fifteen." },
+            { "at": 0, "text": "GO!", "detail": "80% for three minutes", "say": "Go!" },
+            { "at": "1:00", "style": "info", "text": "QUICK FEET", "detail": "Pull through the bottom" },
+            { "toGo": 30, "text": "30 SECONDS", "detail": "Hold it to the end", "say": "Thirty seconds." }
+          ]
+        },
+        {
+          "type": "work", "duration": "3:00", "power": 80, "label": "100 rpm",
+          "calls": [
+            { "at": 0, "text": "UP TO 100", "detail": "80% for three minutes" },
+            { "at": "1:00", "text": "HOLD THE REVS", "detail": "Don't let it sag" },
+            { "toGo": 30, "text": "30 SECONDS", "detail": "Hold it to the end", "say": "Thirty seconds." }
+          ]
+        },
+        {
+          "type": "work", "duration": "3:00", "power": 80, "label": "70 rpm",
+          "calls": [
+            { "at": 0, "text": "DOWN TO 70", "detail": "80% for three minutes" },
+            { "at": "1:00", "style": "info", "text": "QUICK FEET", "detail": "Pull through the bottom" },
+            { "toGo": 30, "text": "30 SECONDS", "detail": "Hold it to the end", "say": "Thirty seconds." },
+            { "toGo": 10, "text": "10 SECONDS", "detail": "Nearly there" }
+          ]
+        },
+        {
+          "type": "rest", "duration": "5:00", "power": 55,
+          "calls": [
+            { "at": 3, "text": "ONE LEFT", "detail": "Recover well. The last is the big one", "say": "One left. Recover well." },
+            { "at": "1:18", "style": "info", "text": "RESET", "detail": "Mind on the next one" },
+            { "at": "2:33", "text": "SHAKE OUT", "detail": "Loose hands, relaxed shoulders" },
+            { "at": "3:48", "text": "BREATHE", "detail": "Slow it right down" }
+          ]
+        },
+        {
+          "type": "work", "duration": "3:00", "power": 80, "label": "85 rpm",
+          "calls": [
+            { "before": 15, "text": "ROUND 3 OF 3", "detail": "3 min at 80%", "say": "Round three in fifteen." },
+            { "at": 0, "text": "GO!", "detail": "80% for three minutes", "say": "Go!" },
+            { "at": "1:00", "style": "info", "text": "STAY RELAXED", "detail": "Loose hips, still upper body" },
+            { "toGo": 30, "text": "30 SECONDS", "detail": "Hold it to the end", "say": "Thirty seconds." }
+          ]
+        },
+        {
+          "type": "work", "duration": "3:00", "power": 80, "label": "100 rpm",
+          "calls": [
+            { "at": 0, "text": "UP TO 100", "detail": "80% for three minutes" },
+            { "at": "1:00", "style": "info", "text": "SMOOTH CIRCLES", "detail": "No bouncing in the saddle" },
+            { "toGo": 30, "text": "30 SECONDS", "detail": "Hold it to the end", "say": "Thirty seconds." }
+          ]
+        },
+        {
+          "type": "work", "duration": "3:00", "power": 80, "label": "70 rpm",
+          "calls": [
+            { "at": 0, "text": "LAST ONE · DOWN TO 70", "detail": "80% for three minutes", "say": "Last one! Make it count." },
+            { "at": "1:00", "text": "STAY RELAXED", "detail": "Loose hips, still upper body" },
+            { "toGo": 30, "text": "30 SECONDS!", "detail": "The last 30 of the work. Hold it", "say": "Thirty seconds! The last of the work!" },
+            { "toGo": 10, "text": "10 SECONDS!", "detail": "Empty the tank", "say": "Ten seconds! Empty the tank!" }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "steady", "duration": "20:00", "power": 65, "label": "Endurance",
+      "calls": [
+        { "at": 3, "text": "ENDURANCE", "detail": "65%: any cadence you like", "say": "Endurance now. Any cadence you like." },
+        { "at": "1:40", "text": "FIND A RHYTHM", "detail": "Smooth, even pedalling" },
+        { "at": "3:20", "text": "RELAX", "detail": "Loose hands, soft elbows" },
+        { "at": "5:00", "text": "DRINK", "detail": "Little and often" },
+        { "at": "6:40", "text": "BREATHE", "detail": "Calm and steady. You could chat" },
+        { "at": "8:20", "text": "FORM CHECK", "detail": "Knees in line, smooth circles" },
+        { "at": "10:00", "text": "STAY SMOOTH", "detail": "Even pressure through every stroke" },
+        { "at": "11:40", "text": "EAT SOMETHING", "detail": "A bite every half hour on long rides" },
+        { "at": "13:20", "text": "SHOULDERS DOWN", "detail": "Let the tension go" },
+        { "at": "15:00", "text": "CADENCE", "detail": "85 to 95 rpm. Light and quick" },
+        { "at": "16:40", "text": "SIT BACK", "detail": "Weight on the sit bones, not the hands" },
+        { "at": "18:20", "text": "FIND A RHYTHM", "detail": "Smooth, even pedalling" }
+      ]
+    },
+    {
+      "type": "cooldown", "duration": "8:00", "from": 60, "to": 40,
+      "calls": [
+        { "at": 3, "text": "COOL DOWN", "detail": "Three rounds through the revs", "say": "Cool down. Three rounds through the revs." },
+        { "at": "1:40", "text": "WHAT YOU BUILT", "detail": "Control at every cadence", "say": "Control at every cadence makes you efficient." },
+        { "at": "3:10", "text": "SPIN IT OUT", "detail": "Easy gear. Let your heart rate fall" },
+        { "at": "4:40", "text": "STRETCH", "detail": "Sit up tall, roll your shoulders" },
+        { "at": "6:10", "text": "DRINK", "detail": "Start refuelling now" },
+        { "toGo": "1:00", "text": "ALMOST DONE", "detail": "One minute. Easy spin" }
+      ]
+    }
+  ],
+  "finish": { "text": "WORKOUT COMPLETE", "detail": "Rev Range · three rounds", "say": "Workout complete. Three rounds." }
+}

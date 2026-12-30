@@ -1,0 +1,442 @@
+{
+  "$about": "Vehicles', buildings' and landmarks' surfaces (docs/textures.md): which faces of the vehicles, boats, aircraft, race furniture, buildings and the built-in maps' landmarks take which material, by their colour, part, the way they face and where they are, and ($materials) the looks those names take in each library's materials.json. A face's colour is its corners' mean; only the full versions (and Ultra's) are named: the lighter ones keep their colours. Re-run Tools/textures/apply_surfaces.py after a bake writes any of these files again (ModelExport, VillageExport, BridgeBake, Tools/models/city_*.py).",
+  "$versions": ["", ".hi"],
+  "$colour": "mean",
+  "mars-rover": [
+    { "when": { "colour": { "hex": "#e6e4de", "tolerance": 0.04 } }, "material": "panels" },
+    { "when": { "colour": { "hex": "#8a8c90", "tolerance": 0.04 } }, "material": "steel" },
+    { "when": { "part": "stand-*", "colour": { "hex": "#3a3b40", "tolerance": 0.04 } }, "material": "wheel" },
+    { "when": { "material": "drape", "colour": { "hex": "#5a2e1f", "tolerance": 0.04 } }, "material": "drape-tracks" }
+  ],
+  "mars-rover-small": [
+    { "when": { "colour": { "hex": "#e0e0dc", "tolerance": 0.04 } }, "material": "panels" },
+    { "when": { "colour": { "hex": "#2a2b30", "tolerance": 0.04 } }, "material": "wheel" }
+  ],
+  "light-cycle-*": [
+    { "when": { "colour": { "hex": "#0e0e16", "tolerance": 0.04 } }, "material": "shell" },
+    { "when": { "colour": { "hex": "#2a2a3a", "tolerance": 0.04 } }, "material": "shell" }
+  ],
+  "boat-on-trailer": [
+    { "when": { "colour": { "hex": "#8a8e92", "tolerance": 0.04 } }, "material": "steel" },
+    { "when": { "colour": { "hex": "#1e1e22", "tolerance": 0.04 } }, "material": "tread" },
+    { "when": { "colour": { "hex": "#8a6a48", "tolerance": 0.04 } }, "material": "timber" },
+    { "when": { "colour": { "hex": "#93714d", "tolerance": 0.04 } }, "material": "timber" }
+  ],
+  "moored-yacht": [
+    { "when": { "colour": { "hex": "#f6f6f2", "tolerance": 0.04 } }, "material": "gelcoat" },
+    { "when": { "colour": { "hex": "#d8d8dc", "tolerance": 0.04 } }, "material": "spar" },
+    { "when": { "colour": { "hex": "#d8c8a8", "tolerance": 0.04 } }, "material": "boards" }
+  ],
+  "arch-*": [{ "when": { "colour": { "luma": [0.0, 1.0] } }, "material": "frame" }],
+  "fork-gantry": [{ "when": { "colour": { "hex": "#8e9098", "tolerance": 0.04 } }, "material": "steel" }],
+  "bunting": [{ "when": { "part": "flag" }, "material": "cloth" }],
+  "dish-mast": [{ "when": { "colour": { "luma": [0.0, 1.0] } }, "material": "steel" }],
+  "forest-cabin*": [
+    { "when": { "colour": { "hex": "#3a2a1a", "tolerance": 0.04 } }, "material": "door" },
+    { "when": { "colour": { "hex": "#8a8078", "tolerance": 0.04 } }, "material": "stone" },
+    { "when": { "colour": { "hex": "#8a6a48", "tolerance": 0.01 } }, "material": "boards" },
+    { "when": { "colour": { "hsv": { "h": [15, 40], "s": [0.3, 0.8] } } }, "material": "logs" }
+  ],
+  "harbour-crane": [
+    { "when": { "colour": { "hex": "#c8503a", "tolerance": 0.04 } }, "material": "steel" },
+    { "when": { "colour": { "hex": "#3a3a40", "tolerance": 0.04 } }, "material": "plating" }
+  ],
+  "harbour-light": [
+    { "when": { "colour": { "hex": "#3a3a40", "tolerance": 0.04 } }, "material": "steel" },
+    { "when": { "colour": { "hex": "#d03a3a", "tolerance": 0.04 } }, "material": "render" },
+    { "when": { "colour": { "hex": "#f6f6f2", "tolerance": 0.04 } }, "material": "render" },
+    { "when": { "colour": { "hex": "#a8a49e", "tolerance": 0.04 } }, "material": "stone" }
+  ],
+  "kiosk": [
+    { "when": { "colour": { "hex": "#e05a7a", "tolerance": 0.04 } }, "material": "roof-boards" },
+    { "when": { "colour": { "hex": "#f4efe2", "tolerance": 0.04 } }, "material": "boards" }
+  ],
+  "mars-habitat": [
+    { "when": { "colour": { "hex": "#e8e4dc", "tolerance": 0.04 } }, "material": "panels" },
+    { "when": { "colour": { "hex": "#d8d4cc", "tolerance": 0.04 } }, "material": "panels" },
+    { "when": { "colour": { "hex": "#e8a040", "tolerance": 0.04 } }, "material": "steel" },
+    { "when": { "colour": { "hex": "#c8c0b8", "tolerance": 0.04 } }, "material": "steel" },
+    { "when": { "colour": { "hex": "#b8b4ac", "tolerance": 0.04 } }, "material": "concrete" }
+  ],
+  "roadhouse": [
+    { "when": { "colour": { "hex": "#b8bcc4", "tolerance": 0.04 } }, "material": "cladding" },
+    { "when": { "colour": { "hex": "#c83a3a", "tolerance": 0.04 } }, "material": "steel" },
+    { "when": { "colour": { "hex": "#8a8a86", "tolerance": 0.04 } }, "material": "concrete" },
+    { "when": { "colour": { "hex": "#f4f4f4", "tolerance": 0.04 } }, "material": "render" },
+    { "when": { "colour": { "hex": "#f0d8b0", "tolerance": 0.04 } }, "material": "render" },
+    { "when": { "colour": { "hex": "#5a544c", "tolerance": 0.04 } }, "material": "forecourt" },
+    { "when": { "colour": { "hex": "#6a645c", "tolerance": 0.04 } }, "material": "forecourt" }
+  ],
+  "watchtower*": [
+    { "when": { "colour": { "hex": "#6a4e36", "tolerance": 0.04 } }, "material": "timber-post" },
+    { "when": { "colour": { "hex": "#8a6a48", "tolerance": 0.04 } }, "material": "boards" },
+    { "when": { "colour": { "hex": "#846544", "tolerance": 0.04 } }, "material": "boards" }
+  ],
+  "london:london-eye": [{ "when": { "colour": { "hsv": { "s": [0, 0.12] }, "luma": [0.5, 1] } }, "material": "steelwork" }],
+  "london:tower-of-london": [
+    { "when": { "colour": { "hsv": { "h": [15, 75], "s": [0.03, 0.36] }, "luma": [0.4, 1] } }, "material": "rubble" },
+    { "when": { "colour": { "hsv": { "h": [195, 225], "s": [0.1, 0.25] }, "luma": [0.3, 0.55] } }, "material": "lead-roof" }
+  ],
+  "london:albert-bridge*": [
+    { "when": { "colour": { "hsv": { "s": [0, 0.14] }, "luma": [0.7, 1] } }, "material": "painted-iron" }
+  ],
+  "london:chelsea-bridge*": [
+    { "when": { "colour": { "hsv": { "s": [0, 0.14] }, "luma": [0.7, 1] } }, "material": "painted-iron" }
+  ],
+  "london:railway-bridge*": [
+    { "when": { "colour": { "hsv": { "s": [0, 0.12] }, "luma": [0.7, 1] } }, "material": "painted-iron" },
+    { "when": { "colour": { "hsv": { "h": [10, 50], "s": [0.12, 0.4] }, "luma": [0.25, 0.55] } }, "material": "brickwork" },
+    { "when": { "colour": { "hsv": { "s": [0, 0.14] }, "luma": [0.4, 0.7] } }, "material": "portland" }
+  ],
+  "london:millennium-bridge*": [{ "when": { "colour": { "hsv": { "s": [0, 0.2] }, "luma": [0.35, 1] } }, "material": "steelwork" }],
+  "london:battersea-power-station": [{ "when": { "colour": { "hsv": { "s": [0, 0.08] }, "luma": [0.8, 1] } }, "material": "concrete" }],
+  "london:hms-belfast": [{ "when": { "colour": { "luma": [0.15, 1] } }, "material": "plating" }],
+  "london:victoria-memorial": [
+    { "when": { "colour": { "hsv": { "s": [0.4, 1] } } }, "keep": true },
+    { "when": { "colour": { "hsv": { "s": [0, 0.1] }, "luma": [0.6, 1] } }, "material": "portland" }
+  ],
+  "london:*": [
+    { "when": { "model": ["black-cab*", "routemaster*", "river-bus", "thames-*", "chimney-pot", "dormer", "pavilion-dormer", "flag*", "house-stack", "mast", "stack*", "phone-box", "traffic-signal", "belisha-beacon", "piccadilly-lights*", "*island-cottage*", "city-hall", "the-gherkin*", "the-shard", "the-walkie-talkie*", "leadenhall-building", "us-embassy", "bt-tower", "eros-*", "*-far", "london-eye", "hms-belfast", "lloyds-building"] }, "keep": true },
+    { "when": { "model": "victoria-memorial", "colour": { "hsv": { "s": [0.4, 1] } } }, "keep": true },
+    { "when": { "model": "peace-pagoda", "colour": { "hsv": { "h": [0, 35], "s": [0.28, 0.62] } } }, "keep": true },
+    { "when": { "model": "*bridge*", "colour": { "hsv": { "h": [185, 250] } }, "normal": { "y": [0.25, 1] } }, "keep": true },
+    { "when": { "model": "buckingham-palace", "colour": { "hsv": { "s": [0.45, 1] } }, "at": { "y": [-5, 3.5] } }, "keep": true },
+    { "when": { "model": "buckingham-palace", "colour": { "luma": [0, 0.3] }, "at": { "y": [-5, 3.5] } }, "keep": true },
+    { "when": { "span": [0, 0.5] }, "keep": true },
+    { "when": { "colour": { "hsv": { "h": [8, 30], "s": [0.35, 0.78] }, "luma": [0.25, 0.75] }, "normal": { "y": [0.25, 0.97] } }, "material": "tile-roof" },
+    { "when": { "colour": { "hsv": { "h": [345, 6], "s": [0.55, 1] }, "luma": [0.12, 0.8] } }, "material": "painted-iron" },
+    { "when": { "colour": { "hsv": { "h": [130, 175], "s": [0.3, 1] }, "luma": [0.12, 0.8] } }, "material": "painted-iron" },
+    { "when": { "colour": { "hsv": { "h": [0, 35], "s": [0.28, 0.62] }, "luma": [0.15, 0.62] } }, "material": "brickwork" },
+    { "when": { "colour": { "hsv": { "h": [185, 250], "s": [0.06, 0.5] }, "luma": [0.18, 0.7] }, "normal": { "y": [0.25, 1] } }, "material": "slate-roof" },
+    { "when": { "colour": { "hsv": { "h": [30, 55], "s": [0.36, 0.6] }, "luma": [0.4, 0.8] } }, "material": "portland" },
+    { "when": { "colour": { "hsv": { "h": [15, 75], "s": [0.03, 0.36] }, "luma": [0.55, 1] } }, "material": "portland" }
+  ],
+  "richmond:*": [
+    { "when": { "span": [0, 0.5] }, "keep": true },
+    { "when": { "colour": { "hsv": { "h": [8, 30], "s": [0.35, 0.78] }, "luma": [0.25, 0.75] }, "normal": { "y": [0.25, 0.97] } }, "material": "tile-roof" },
+    { "when": { "colour": { "hsv": { "h": [345, 6], "s": [0.55, 1] }, "luma": [0.12, 0.8] } }, "material": "painted-iron" },
+    { "when": { "colour": { "hsv": { "h": [130, 175], "s": [0.3, 1] }, "luma": [0.12, 0.8] } }, "material": "painted-iron" },
+    { "when": { "colour": { "hsv": { "h": [0, 35], "s": [0.28, 0.62] }, "luma": [0.15, 0.62] } }, "material": "brickwork" },
+    { "when": { "colour": { "hsv": { "h": [185, 250], "s": [0.06, 0.5] }, "luma": [0.18, 0.7] }, "normal": { "y": [0.25, 1] } }, "material": "slate-roof" },
+    { "when": { "colour": { "hsv": { "h": [30, 55], "s": [0.36, 0.6] }, "luma": [0.4, 0.8] } }, "material": "portland" },
+    { "when": { "colour": { "hsv": { "h": [15, 75], "s": [0.03, 0.36] }, "luma": [0.55, 1] } }, "material": "portland" }
+  ],
+  "velora:boathouse": [
+    { "when": { "colour": { "hsv": { "h": [25, 40], "s": [0.35, 0.6] } } }, "material": "boards" },
+    { "when": { "colour": { "hsv": { "h": [90, 110], "s": [0.25, 0.45] } } }, "material": "boards" },
+    { "when": { "colour": { "hsv": { "s": [0, 0.15] }, "luma": [0.2, 0.4] } }, "material": "roof-metal" }
+  ],
+  "velora:campanile": [
+    { "when": { "colour": { "hsv": { "h": [30, 45], "s": [0.1, 0.25] }, "luma": [0.75, 1] } }, "material": "stonework" },
+    { "when": { "colour": { "hsv": { "h": [10, 25], "s": [0.5, 0.8] } } }, "material": "roof-tile" }
+  ],
+  "velora:capo-bianco-light": [
+    { "when": { "colour": { "hsv": { "s": [0, 0.08] }, "luma": [0.85, 1] } }, "material": "render-wall" },
+    { "when": { "colour": { "hsv": { "h": [25, 60], "s": [0.05, 0.14] }, "luma": [0.4, 0.7] } }, "material": "stonework" }
+  ],
+  "velora:cappella-del-colle": [
+    { "when": { "colour": { "hsv": { "s": [0, 0.08] }, "luma": [0.85, 1] } }, "material": "render-wall" },
+    { "when": { "colour": { "hsv": { "h": [5, 20], "s": [0.5, 0.8] } } }, "material": "roof-tile" },
+    { "when": { "colour": { "hsv": { "h": [25, 50], "s": [0.05, 0.16] }, "luma": [0.5, 0.75] } }, "material": "rubble-wall" }
+  ],
+  "velora:faro-lighthouse": [
+    { "when": { "colour": { "hex": "#3b3b40", "tolerance": 0.04 } }, "material": "metalwork" },
+    { "when": { "colour": { "hex": "#d13b3b", "tolerance": 0.04 } }, "material": "render-wall" },
+    { "when": { "colour": { "hex": "#f5f5f2", "tolerance": 0.04 } }, "material": "render-wall" },
+    { "when": { "colour": { "hex": "#a8a39e", "tolerance": 0.04 } }, "material": "stonework" }
+  ],
+  "velora:fuego-array": [
+    { "when": { "colour": { "hsv": { "s": [0, 0.06] }, "luma": [0.85, 1] } }, "material": "metalwork" },
+    { "when": { "colour": { "hex": "#8c949c", "tolerance": 0.05 } }, "material": "plating" },
+    { "when": { "colour": { "hex": "#a8a399", "tolerance": 0.04 } }, "material": "concrete" }
+  ],
+  "velora:funivia-del-geant": [
+    { "when": { "colour": { "hsv": { "h": [195, 225], "s": [0.05, 0.12] }, "luma": [0.45, 0.7] } }, "material": "metalwork" },
+    { "when": { "colour": { "hex": "#e8b821", "tolerance": 0.04 } }, "material": "metalwork" },
+    { "when": { "colour": { "hex": "#7a3b29", "tolerance": 0.04 } }, "material": "boards" },
+    { "when": { "colour": { "hex": "#9e9991", "tolerance": 0.04 } }, "material": "concrete" }
+  ],
+  "velora:molo-nuovo": [
+    { "when": { "colour": { "hsv": { "h": [175, 190], "s": [0.6, 1] } } }, "material": "metalwork" },
+    { "when": { "colour": { "hsv": { "s": [0.45, 1] }, "luma": [0.2, 0.9] } }, "material": "containers" },
+    { "when": { "colour": { "hsv": { "s": [0, 0.06] }, "luma": [0.85, 1] } }, "material": "metalwork" }
+  ],
+  "velora:mulino-otto": [
+    { "when": { "part": "sails" }, "keep": true },
+    { "when": { "colour": { "hex": "#4a3626", "tolerance": 0.04 } }, "material": "boards" },
+    { "when": { "colour": { "hsv": { "h": [35, 50], "s": [0.08, 0.2] }, "luma": [0.8, 1] } }, "material": "render-wall" },
+    { "when": { "colour": { "hex": "#9e968a", "tolerance": 0.04 } }, "material": "rubble-wall" }
+  ],
+  "velora:olympus-base": [
+    { "when": { "colour": { "hex": "#8f8f91", "tolerance": 0.04 } }, "material": "plating" },
+    { "when": { "colour": { "hsv": { "h": [30, 45], "s": [0.03, 0.08] }, "luma": [0.75, 0.95] } }, "material": "plating" },
+    { "when": { "colour": { "hex": "#c9c7c2", "tolerance": 0.04 } }, "material": "metalwork" },
+    { "when": { "colour": { "hex": "#ababa8", "tolerance": 0.04 } }, "material": "metalwork" }
+  ],
+  "velora:onion-dome-church": [
+    { "when": { "colour": { "hsv": { "h": [150, 170], "s": [0.25, 0.45] } } }, "material": "copper" },
+    { "when": { "colour": { "hsv": { "s": [0, 0.1] }, "luma": [0.85, 1] } }, "material": "render-wall" },
+    { "when": { "colour": { "hex": "#6b4a3b", "tolerance": 0.04 } }, "material": "shingles" }
+  ],
+  "velora:osservatorio-geant": [
+    { "when": { "colour": { "hsv": { "h": [195, 215], "s": [0, 0.08] }, "luma": [0.8, 1] } }, "material": "plating" },
+    { "when": { "colour": { "hex": "#a8a399", "tolerance": 0.04 } }, "material": "stonework" },
+    { "when": { "colour": { "hex": "#965e52", "tolerance": 0.04 } }, "material": "render-wall" },
+    { "when": { "colour": { "hex": "#9e8075", "tolerance": 0.04 } }, "material": "render-wall" }
+  ],
+  "velora:picnic-spot": [
+    { "when": { "colour": { "hex": "#7d7a73", "tolerance": 0.04 } }, "material": "rubble-wall" },
+    { "when": { "colour": { "hsv": { "h": [25, 35], "s": [0.4, 0.6] } } }, "material": "timber" }
+  ],
+  "velora:pulse-tower": [{ "when": { "colour": { "luma": [0, 0.3] } }, "material": "plating" }],
+  "velora:rocca-di-trefoglio": [
+    { "when": { "colour": { "hsv": { "h": [30, 50], "s": [0.15, 0.36] }, "luma": [0.45, 1] } }, "material": "rubble-wall" }
+  ],
+  "velora:secca-wind-farm": [
+    { "when": { "colour": { "hex": "#f2f2ed", "tolerance": 0.04 } }, "material": "metalwork" },
+    { "when": { "colour": { "hex": "#e8bf21", "tolerance": 0.04 } }, "material": "metalwork" },
+    { "when": { "colour": { "hex": "#8f949c", "tolerance": 0.04 } }, "material": "plating" }
+  ],
+  "velora:town-hall": [
+    { "when": { "colour": { "hsv": { "h": [12, 22], "s": [0.55, 0.75] } } }, "material": "brickwork" },
+    { "when": { "colour": { "hsv": { "s": [0, 0.1] }, "luma": [0.85, 1] } }, "material": "stonework" },
+    { "when": { "colour": { "hex": "#595e6b", "tolerance": 0.04 } }, "material": "roof-slate" }
+  ],
+  "velora:viewpoint": [
+    { "when": { "colour": { "hex": "#292929", "tolerance": 0.04 } }, "material": "metalwork" },
+    { "when": { "colour": { "hex": "#7a593b", "tolerance": 0.04 } }, "material": "timber" }
+  ],
+  "velora:village-chapel": [
+    { "when": { "colour": { "hsv": { "s": [0, 0.06] }, "luma": [0.85, 1] } }, "material": "render-wall" },
+    { "when": { "colour": { "hsv": { "h": [205, 220], "s": [0.6, 0.9] } } }, "material": "copper" }
+  ],
+  "london:somerset-house": [
+    { "when": { "colour": { "hsv": { "h": [195, 225], "s": [0, 0.1] }, "luma": [0.85, 1] } }, "material": "portland" }
+  ],
+  "london:the-cenotaph": [{ "when": { "colour": { "hsv": { "s": [0, 0.05] }, "luma": [0.75, 1] } }, "material": "portland" }],
+  "london:st-paul-s-cathedral": [
+    { "when": { "colour": { "hsv": { "h": [195, 225], "s": [0.05, 0.2] }, "luma": [0.35, 0.7] } }, "material": "lead-roof" }
+  ],
+  "london:thames-tour-boat": [
+    { "when": { "colour": { "hex": "#f2f4f6", "tolerance": 0.04 } }, "material": "superstructure" },
+    { "when": { "colour": { "hex": "#1e4e9a", "tolerance": 0.04 } }, "material": "plating" }
+  ],
+  "london:thames-barge-and-tug": [
+    { "when": { "colour": { "hex": "#2a2422", "tolerance": 0.04 } }, "material": "plating" },
+    { "when": { "colour": { "hex": "#5a5048", "tolerance": 0.04 } }, "material": "hatch-boards" },
+    { "when": { "colour": { "hex": "#7a3a2a", "tolerance": 0.04 } }, "material": "plating" },
+    { "when": { "colour": { "hex": "#e8e2d2", "tolerance": 0.04 } }, "material": "superstructure" }
+  ],
+  "london:thames-river-bus-coded": [
+    { "when": { "colour": { "hex": "#1a2a44", "tolerance": 0.04 } }, "material": "plating" },
+    { "when": { "colour": { "hex": "#eef0f2", "tolerance": 0.04 } }, "material": "superstructure" },
+    { "when": { "colour": { "hex": "#1e2a36", "tolerance": 0.04 } }, "material": "plating" }
+  ],
+  "$materials": {
+    "base": {
+      "pickup/paint": { "surface": "painted-metal", "tile": 0.7, "contrast": 0.15, "color": "#2e5a8a" },
+      "pickup/tread": { "surface": "rubber", "tile": 0.75 },
+      "pickup/steel": { "surface": "painted-metal", "tile": 0.7, "contrast": 0.4 },
+      "pickup/trim": { "surface": "painted-metal", "tile": 0.7, "contrast": 0.3 },
+      "pickup/glass": { "color": "#ffffff", "roughness": 0.15 },
+      "pickup-rusty/rust": { "surface": "rust-metal", "tile": 1.2, "contrast": 0.6 },
+      "pickup-rusty/tread": { "surface": "rubber", "tile": 0.75 },
+      "tractor/paint": { "surface": "painted-metal", "tile": 0.7, "contrast": 0.2, "color": "#c23b22" },
+      "tractor/tyre": { "surface": "rubber", "tile": 0.75 },
+      "tractor/dark": { "surface": "painted-metal", "tile": 0.7, "contrast": 0.5 },
+      "tractor/seat": { "surface": "painted-metal", "tile": 0.7, "contrast": 0.3 },
+      "mars-rover/panels": { "surface": "metal-plates", "tile": 1.5, "contrast": 0.6 },
+      "mars-rover/steel": { "surface": "painted-metal", "tile": 0.7, "contrast": 0.4 },
+      "mars-rover/wheel": { "surface": "metal-plates", "tile": 0.8, "contrast": 0.6 },
+      "mars-rover/drape-tracks": { "surface": "gravel", "tile": 1.9, "contrast": 0.8 },
+      "mars-rover-small/panels": { "surface": "metal-plates", "tile": 1, "contrast": 0.6 },
+      "mars-rover-small/wheel": { "surface": "rubber", "tile": 0.75 },
+      "light-cycle-*/shell": { "surface": "metal-plates", "tile": 1.2, "contrast": 0.9 },
+      "fishing-boat/paint": { "surface": "planks-weathered", "tile": 1, "grain": "z", "contrast": 0.5, "color": "#e7e7e7" },
+      "fishing-boat/boards": { "surface": "planks-weathered", "tile": 1, "grain": "z", "contrast": 0.6 },
+      "rowing-boat/paint": { "surface": "planks-weathered", "tile": 1, "grain": "z", "contrast": 0.5, "color": "#2e6fb0" },
+      "rowing-boat/timber": { "surface": "timber", "tile": 0.8, "grain": "z" },
+      "rowing-boat-upturned/paint": { "surface": "planks-weathered", "tile": 1, "grain": "z", "contrast": 0.5, "color": "#c8402e" },
+      "rowing-boat-upturned/timber": { "surface": "timber", "tile": 0.8, "grain": "z" },
+      "dinghy/paint": { "surface": "planks-weathered", "tile": 1, "grain": "z", "contrast": 0.5, "color": "#e7e7e7" },
+      "dinghy/timber": { "surface": "timber", "tile": 0.8, "grain": "z" },
+      "beach-boat/paint": { "surface": "planks-weathered", "tile": 1, "grain": "z", "contrast": 0.5, "color": "#d94a3a" },
+      "beach-boat/timber": { "surface": "timber", "tile": 0.8, "grain": "z" },
+      "yacht-sailing/paint": { "surface": "painted-planks", "tile": 1.2, "grain": "z", "contrast": 0.4, "color": "#1f3a5f" },
+      "yacht-sailing/paint-sail": { "surface": "canvas", "tile": 0.6, "contrast": 0.8, "color": "#f4f1ea" },
+      "yacht-sailing/boards": { "surface": "planks-weathered", "tile": 1, "grain": "z", "contrast": 0.6 },
+      "yacht-sailing/spar": { "surface": "timber", "tile": 0.8 },
+      "ferry/superstructure": { "surface": "painted-metal", "tile": 0.7, "contrast": 0.2 },
+      "ferry/plating": { "surface": "hull-plates", "tile": 2.5, "contrast": 0.6 },
+      "ferry/deck": { "surface": "planks-weathered", "tile": 1.6, "grain": "z" },
+      "airship/envelope": { "surface": "canvas", "tile": 1.5, "contrast": 1 },
+      "airship/gondola": { "surface": "metal-plates", "tile": 1.5, "contrast": 0.6 },
+      "airship/glass": { "color": "#ffffff", "roughness": 0.15 },
+      "balloon-1/paint": { "surface": "canvas", "tile": 1, "contrast": 0.7, "color": "#d8342e" },
+      "balloon-1/accent": { "surface": "canvas", "tile": 1, "contrast": 0.7, "color": "#f4e9d0" },
+      "balloon-1/wicker": { "surface": "thatch", "tile": 0.5, "contrast": 0.8 },
+      "balloon-2/paint": { "surface": "canvas", "tile": 1, "contrast": 0.7, "color": "#2e6fb0" },
+      "balloon-2/accent": { "surface": "canvas", "tile": 1, "contrast": 0.7, "color": "#f4e9d0" },
+      "balloon-2/paint-band": { "surface": "canvas", "tile": 1, "contrast": 0.7, "color": "#1b8a8c" },
+      "balloon-2/wicker": { "surface": "thatch", "tile": 0.5, "contrast": 0.8 },
+      "balloon-3/paint": { "surface": "canvas", "tile": 1, "contrast": 0.7, "color": "#e8862a" },
+      "balloon-3/accent": { "surface": "canvas", "tile": 1, "contrast": 0.7, "color": "#7a3f8c" },
+      "balloon-3/paint-band": { "surface": "canvas", "tile": 1, "contrast": 0.7, "color": "#f4e9d0" },
+      "balloon-3/wicker": { "surface": "thatch", "tile": 0.5, "contrast": 0.8 },
+      "balloon-4/paint": { "surface": "canvas", "tile": 1, "contrast": 0.7, "color": "#2f8f5b" },
+      "balloon-4/accent": { "surface": "canvas", "tile": 1, "contrast": 0.7, "color": "#e8c44a" },
+      "balloon-4/wicker": { "surface": "thatch", "tile": 0.5, "contrast": 0.8 },
+      "balloon-5/paint": { "surface": "canvas", "tile": 1, "contrast": 0.7, "color": "#f4e9d0" },
+      "balloon-5/accent": { "surface": "canvas", "tile": 1, "contrast": 0.7, "color": "#d8342e" },
+      "balloon-5/paint-band": { "surface": "canvas", "tile": 1, "contrast": 0.7, "color": "#1f3a5f" },
+      "balloon-5/wicker": { "surface": "thatch", "tile": 0.5, "contrast": 0.8 },
+      "motel/render": { "surface": "render", "tile": 1.5, "contrast": 0.8 },
+      "motel/roof": { "surface": "slates", "tile": 2, "contrast": 0.6 },
+      "motel/concrete": { "surface": "concrete", "tile": 2.7 },
+      "motel/trim": { "surface": "painted-metal", "tile": 0.7, "contrast": 0.3 },
+      "motel/glass": { "color": "#ffffff", "roughness": 0.15 },
+      "wind-turbine/steel": { "surface": "painted-metal", "tile": 1.0, "contrast": 0.2 },
+      "boat-on-trailer/paint": { "surface": "planks-weathered", "tile": 1, "grain": "z", "contrast": 0.5, "color": "#f2f0ea" },
+      "boat-on-trailer/timber": { "surface": "timber", "tile": 0.8, "grain": "x" },
+      "boat-on-trailer/steel": { "surface": "painted-metal", "tile": 0.7, "contrast": 0.4 },
+      "boat-on-trailer/tread": { "surface": "rubber", "tile": 0.75 },
+      "moored-yacht/paint": { "surface": "painted-metal", "tile": 0.7, "contrast": 0.25, "color": "#e7e7e7" },
+      "moored-yacht/gelcoat": { "surface": "painted-metal", "tile": 0.7, "contrast": 0.15 },
+      "moored-yacht/spar": { "surface": "painted-metal", "tile": 0.7, "contrast": 0.3 },
+      "moored-yacht/boards": { "surface": "planks-weathered", "tile": 1, "grain": "z", "contrast": 0.6 },
+      "yacht/hull": { "surface": "painted-metal", "tile": 0.7, "contrast": 0.3, "color": "#f4f2ec" },
+      "yacht/boot": { "surface": "painted-metal", "tile": 0.7, "contrast": 0.4, "color": "#1f3a5f" },
+      "yacht/deck": { "surface": "planks-weathered", "tile": 1, "grain": "z", "contrast": 0.6, "color": "#c9a26b" },
+      "yacht/cabin": { "surface": "painted-metal", "tile": 0.7, "contrast": 0.15, "color": "#f4f2ec" },
+      "yacht/sail": { "surface": "canvas", "tile": 0.6, "contrast": 0.8, "color": "#f7f3e6" },
+      "yacht/spar": { "surface": "painted-metal", "tile": 0.7, "contrast": 0.3, "color": "#b9bdc4" },
+      "barge/hull": { "surface": "metal-plates", "tile": 2.5, "contrast": 0.6, "color": "#1d1e22" },
+      "barge/boot": { "surface": "painted-metal", "tile": 0.7, "contrast": 0.4, "color": "#7a2e22" },
+      "barge/deck": { "surface": "metal-plates", "tile": 2, "contrast": 0.5, "color": "#4a4d52" },
+      "barge/cargo": { "surface": "corrugated", "tile": 1.8, "contrast": 0.8, "color": "#f2b90f" },
+      "barge/cargo_b": { "surface": "corrugated", "tile": 1.8, "contrast": 0.8, "color": "#d99a0b" },
+      "barge/post": { "surface": "painted-metal", "tile": 0.7, "contrast": 0.4, "color": "#c9cdd4" },
+      "arch-*/frame": { "surface": "painted-metal", "tile": 2, "contrast": 0.15 },
+      "fork-gantry/steel": { "surface": "metal-plates", "tile": 1.5, "contrast": 0.5 },
+      "bunting/cloth": { "surface": "canvas", "tile": 0.3, "contrast": 0.8 },
+      "beach-hut/paint": { "surface": "painted-planks", "tile": 1.6, "rotate": 90, "contrast": 0.55, "color": "#5bd1f0" },
+      "beach-hut/trim": { "surface": "painted-planks", "tile": 1.6, "contrast": 0.4 },
+      "beach-hut/deck": { "surface": "planks-weathered", "tile": 1.6 },
+      "beach-hut/timber": { "surface": "timber", "tile": 0.8 },
+      "beach-hut/roof": { "surface": "slates", "tile": 1.5, "contrast": 0.6 },
+      "beach-hut/glass": { "color": "#ffffff", "roughness": 0.15 },
+      "country-church/stone": { "surface": "stone-wall", "tile": 2.5, "contrast": 0.7 },
+      "country-church/slate": { "surface": "slates", "tile": 3, "contrast": 0.8 },
+      "country-windmill/render": { "surface": "render", "tile": 1.5, "contrast": 0.8 },
+      "country-windmill/stone": { "surface": "stone-wall", "tile": 1.6, "contrast": 0.7 },
+      "country-windmill/straw": { "surface": "thatch", "tile": 0.8, "contrast": 0.8 },
+      "country-windmill/timber": { "surface": "timber", "tile": 0.8 },
+      "country-windmill/sailcloth": { "surface": "canvas", "tile": 0.6, "contrast": 0.8 },
+      "dish-mast/steel": { "surface": "painted-metal", "tile": 1.0, "contrast": 0.2 },
+      "forest-cabin*/logs": { "surface": "timber", "tile": 0.8, "rotate": 90 },
+      "forest-cabin*/boards": { "surface": "planks-dark", "tile": 2, "contrast": 0.8 },
+      "forest-cabin*/door": { "surface": "planks-dark", "tile": 2, "contrast": 0.8 },
+      "forest-cabin*/stone": { "surface": "stone-wall", "tile": 1.5, "contrast": 0.7 },
+      "harbour-crane/steel": { "surface": "painted-metal-worn", "tile": 1.0, "contrast": 0.5 },
+      "harbour-crane/plating": { "surface": "metal-plates", "tile": 1.5, "contrast": 0.6 },
+      "harbour-light/steel": { "surface": "painted-metal", "tile": 0.7, "contrast": 0.5 },
+      "harbour-light/render": { "surface": "render-rough", "tile": 1, "contrast": 0.8 },
+      "harbour-light/stone": { "surface": "stone-rustic", "tile": 3, "contrast": 0.8 },
+      "kiosk/roof-boards": { "surface": "planks-weathered", "tile": 1, "contrast": 0.4 },
+      "kiosk/boards": { "surface": "planks-weathered", "tile": 1, "contrast": 0.4 },
+      "mars-habitat/panels": { "surface": "metal-plates", "tile": 2, "contrast": 0.5 },
+      "mars-habitat/steel": { "surface": "painted-metal", "tile": 0.7, "contrast": 0.4 },
+      "mars-habitat/concrete": { "surface": "kerb", "tile": 1.5, "contrast": 0.6 },
+      "roadhouse/cladding": { "surface": "corrugated", "tile": 1.8, "contrast": 0.8 },
+      "roadhouse/steel": { "surface": "painted-metal", "tile": 0.7, "contrast": 0.5 },
+      "roadhouse/concrete": { "surface": "kerb", "tile": 1, "contrast": 0.6 },
+      "roadhouse/render": { "surface": "render-rough", "tile": 1, "contrast": 0.8 },
+      "roadhouse/forecourt": { "surface": "kerb", "tile": 2, "contrast": 0.6 },
+      "watchtower*/timber-post": { "surface": "timber", "tile": 0.8 },
+      "watchtower*/boards": { "surface": "planks-weathered", "tile": 1, "contrast": 0.6 }
+    },
+    "london": {
+      "portland": { "surface": "stone-blocks", "tile": 2.4, "contrast": 0.5 },
+      "rubble": { "surface": "stone-wall", "tile": 3, "contrast": 0.6 },
+      "brickwork": { "surface": "brick", "tile": 1, "contrast": 1 },
+      "slate-roof": { "surface": "slates", "tile": 2.4, "contrast": 0.9 },
+      "tile-roof": { "surface": "roof-tiles", "tile": 3, "contrast": 0.9 },
+      "painted-iron": { "surface": "painted-metal", "tile": 0.7, "contrast": 0.5 },
+      "steelwork": { "surface": "painted-metal", "tile": 0.7, "contrast": 0.25 },
+      "concrete": { "surface": "kerb", "tile": 1, "contrast": 0.5 },
+      "plating": { "surface": "metal-plates", "tile": 2.5, "contrast": 0.6 },
+      "battersea-bridge/portland": { "surface": "stone-rustic", "tile": 3, "contrast": 0.6 },
+      "blackfriars-bridge*/portland": { "surface": "stone-rustic", "tile": 3, "contrast": 0.6 },
+      "chelsea-bridge*/portland": { "surface": "stone-rustic", "tile": 3, "contrast": 0.6 },
+      "lambeth-bridge*/portland": { "surface": "stone-rustic", "tile": 3, "contrast": 0.6 },
+      "railway-bridge*/portland": { "surface": "stone-rustic", "tile": 3, "contrast": 0.6 },
+      "southwark-bridge*/portland": { "surface": "stone-rustic", "tile": 3, "contrast": 0.6 },
+      "tower-bridge-deck/portland": { "surface": "stone-rustic", "tile": 3, "contrast": 0.6 },
+      "vauxhall-bridge*/portland": { "surface": "stone-rustic", "tile": 3, "contrast": 0.6 },
+      "westminster-bridge*/portland": { "surface": "stone-rustic", "tile": 3, "contrast": 0.6 },
+      "railway-bridge*/brickwork": { "surface": "brick-yellow", "tile": 2, "contrast": 0.8 },
+      "vauxhall-bridge*/brickwork": { "surface": "brick-yellow", "tile": 2, "contrast": 0.8 },
+      "westminster-abbey/brickwork": { "surface": "brick-old", "tile": 2, "contrast": 0.9 },
+      "battersea-power-station/brickwork": { "surface": "brick-old", "tile": 2, "contrast": 0.9 },
+      "a-richmond-park-gate/brickwork": { "surface": "brick-old", "tile": 2, "contrast": 0.9 },
+      "richmond-gate/brickwork": { "surface": "brick-old", "tile": 2, "contrast": 0.9 },
+      "tower-bridge/iron": { "surface": "painted-metal", "tile": 0.7, "contrast": 0.35, "color": "#6fb2e2" },
+      "tower-bridge/iron-white": { "surface": "painted-metal", "tile": 0.7, "contrast": 0.3, "color": "#f1f4f7" },
+      "lead-roof": { "surface": "painted-metal", "tile": 0.7, "contrast": 0.3 },
+      "superstructure": { "surface": "painted-metal", "tile": 0.7, "contrast": 0.2 },
+      "hatch-boards": { "surface": "planks-weathered", "tile": 1, "contrast": 0.6 },
+      "routemaster/body": { "surface": "painted-metal", "tile": 0.7, "contrast": 0.15, "color": "#d0202a" },
+      "routemaster/roof": { "surface": "painted-metal", "tile": 0.7, "contrast": 0.2, "color": "#e9e6df" },
+      "routemaster/tyre": { "surface": "rubber", "tile": 0.75, "color": "#121215" },
+      "routemaster/hub": { "surface": "painted-metal", "tile": 0.7, "contrast": 0.3, "color": "#9a2026" },
+      "black-cab/body": { "surface": "painted-metal", "tile": 0.7, "contrast": 0.15, "color": "#23252c" },
+      "black-cab/bumper": { "surface": "rubber", "tile": 0.75, "color": "#2e3036" },
+      "black-cab/tyre": { "surface": "rubber", "tile": 0.75, "color": "#121215" },
+      "black-cab/hub": { "surface": "painted-metal", "tile": 0.7, "contrast": 0.3, "color": "#a8adb6" },
+      "river-bus/hull": { "surface": "metal-plates", "tile": 2, "contrast": 0.55, "color": "#14233b" },
+      "river-bus/deck": { "surface": "metal-plates", "tile": 2, "contrast": 0.5, "color": "#6e7378" },
+      "river-bus/white": { "surface": "painted-metal", "tile": 0.7, "contrast": 0.2, "color": "#f1f2f0" }
+    },
+    "richmond": {
+      "portland": { "surface": "stone-blocks", "tile": 2.4, "contrast": 0.5 },
+      "rubble": { "surface": "stone-wall", "tile": 3, "contrast": 0.6 },
+      "brickwork": { "surface": "brick-old", "tile": 2, "contrast": 0.9 },
+      "slate-roof": { "surface": "slates", "tile": 2.4, "contrast": 0.9 },
+      "tile-roof": { "surface": "roof-tiles", "tile": 3, "contrast": 0.9 },
+      "painted-iron": { "surface": "painted-metal", "tile": 0.7, "contrast": 0.5 },
+      "steelwork": { "surface": "painted-metal", "tile": 0.7, "contrast": 0.25 },
+      "concrete": { "surface": "kerb", "tile": 1, "contrast": 0.5 },
+      "plating": { "surface": "metal-plates", "tile": 2.5, "contrast": 0.6 },
+      "lead-roof": { "surface": "painted-metal", "tile": 0.7, "contrast": 0.3 }
+    },
+    "velora": {
+      "render-wall": { "surface": "render", "tile": 1.5, "contrast": 0.8 },
+      "stonework": { "surface": "stone-blocks", "tile": 2.4, "contrast": 0.6 },
+      "rubble-wall": { "surface": "stone-wall", "tile": 2.5, "contrast": 0.8 },
+      "roof-tile": { "surface": "roof-tiles", "tile": 3, "contrast": 0.9 },
+      "roof-slate": { "surface": "slates", "tile": 2.4, "contrast": 0.9 },
+      "roof-metal": { "surface": "corrugated", "tile": 1.8, "contrast": 0.7 },
+      "brickwork": { "surface": "brick", "tile": 1, "contrast": 1 },
+      "boards": { "surface": "planks-weathered", "tile": 1, "contrast": 0.6 },
+      "shingles": { "surface": "roof-shingles", "tile": 1.4, "contrast": 1.1 },
+      "timber": { "surface": "timber", "tile": 0.8, "grain": "x" },
+      "metalwork": { "surface": "painted-metal", "tile": 0.7, "contrast": 0.2 },
+      "plating": { "surface": "metal-plates", "tile": 2, "contrast": 0.55 },
+      "containers": { "surface": "corrugated", "tile": 6, "contrast": 0.8 },
+      "copper": { "surface": "painted-metal", "tile": 0.7, "contrast": 0.4 },
+      "concrete": { "surface": "kerb", "tile": 1, "contrast": 0.5 },
+      "capo-bianco-light/render-wall": { "surface": "render-rough", "tile": 1, "contrast": 0.8 },
+      "faro-lighthouse/render-wall": { "surface": "render-rough", "tile": 1, "contrast": 0.8 },
+      "osservatorio-geant/render-wall": { "surface": "render-rough", "tile": 1, "contrast": 0.8 },
+      "mulino-otto/render-wall": { "surface": "plaster-old", "tile": 1, "contrast": 0.6 },
+      "cappella-del-colle/roof-tile": { "surface": "roof-tiles-old", "tile": 1.5, "contrast": 0.8 },
+      "boathouse/roof-metal": { "surface": "corrugated-rusty", "tile": 1.8, "contrast": 0.7 },
+      "rocca-di-trefoglio/rubble-wall": { "surface": "stone-coursed", "tile": 1.7, "contrast": 0.7 },
+      "velora-car/paint": { "surface": "painted-metal", "tile": 0.7, "contrast": 0.15, "color": "#e9dfc8" },
+      "velora-car/tyre": { "surface": "rubber", "tile": 0.75, "color": "#121215" },
+      "velora-car/hub": { "surface": "painted-metal", "tile": 0.7, "contrast": 0.4, "color": "#c9cdd4" },
+      "starship/steel": { "surface": "metal-plates", "tile": 3, "contrast": 0.4, "color": "#b9bec6" },
+      "cable-car-cabin/paint": { "surface": "painted-metal", "tile": 0.7, "contrast": 0.25, "color": "#c8322e" }
+    }
+  }
+}

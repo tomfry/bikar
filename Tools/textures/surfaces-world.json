@@ -1,0 +1,661 @@
+{
+  "$about": "Bikar's scenes (Base/models/scenes), street furniture (street) and country props (country). Applied by Tools/textures/apply_surfaces.py after a bake (docs/textures.md, 'Naming surfaces'). The names are textured once each in Base/materials.json, shared by every model that uses them. A farmstead's houses and barn (its footing parts) are left to the villages' own building materials. $materials gives some models a variant of a shared name, as <model>/<name> (weathered timber on the farms, dark boards on the alpine huts and barns, coursed and rock-faced stone, worn paint out in the weather).",
+  "$colours": {
+    "wood": { "hsv": { "h": [18, 42], "s": [0.33, 0.7], "v": [0.18, 0.62] } },
+    "wood-grey": { "hsv": { "h": [18, 42], "s": [0.15, 0.33], "v": [0.22, 0.52] } },
+    "wood-light": { "hsv": { "h": [26, 42], "s": [0.28, 0.56], "v": [0.62, 0.9] } },
+    "straw": { "hsv": { "h": [37, 50], "s": [0.42, 0.7], "v": [0.55, 0.95] } },
+    "stone": { "hsv": { "h": [20, 60], "s": [0.03, 0.15], "v": [0.45, 0.82] } },
+    "stone-warm": { "hsv": { "h": [30, 50], "s": [0.12, 0.3], "v": [0.5, 0.9] } },
+    "galv": { "hsv": { "h": [190, 245], "s": [0.0, 0.13], "v": [0.38, 0.76] } },
+    "iron": { "hsv": { "s": [0.0, 0.25], "v": [0.0, 0.3] } },
+    "white": { "hsv": { "s": [0.0, 0.08], "v": [0.86, 1.0] } }
+  },
+  "$sets": {
+    "wood": [
+      { "when": { "colour": ["wood", "wood-grey"], "shape": "post" }, "material": "timber-post" },
+      { "when": { "colour": ["wood", "wood-grey"], "along": "x" }, "material": "timber-x" },
+      { "when": { "colour": ["wood", "wood-grey"], "along": "z" }, "material": "timber-z" },
+      { "when": { "colour": ["wood", "wood-grey"] }, "material": "timber-post" }
+    ],
+    "sawn": [
+      { "when": { "colour": "wood-light", "shape": "post" }, "material": "timber-post" },
+      { "when": { "colour": "wood-light", "along": "x" }, "material": "timber-x" },
+      { "when": { "colour": "wood-light", "along": "z" }, "material": "timber-z" }
+    ],
+    "drape-wood": [
+      { "when": { "material": "drape", "colour": ["wood", "wood-grey", "wood-light"], "along": "x" }, "material": "drape-timber-x" },
+      { "when": { "material": "drape", "colour": ["wood", "wood-grey", "wood-light"], "along": "z" }, "material": "drape-timber-z" },
+      { "when": { "material": "drape", "colour": ["wood", "wood-grey", "wood-light"] }, "material": "drape-timber" }
+    ],
+    "planks": [
+      { "when": { "colour": ["wood", "wood-grey", "wood-light"], "shape": "post" }, "material": "timber-post" },
+      { "when": { "colour": ["wood", "wood-grey", "wood-light"], "shape": ["slab", "beam"], "along": "x" }, "material": "planks-x" },
+      { "when": { "colour": ["wood", "wood-grey", "wood-light"], "shape": ["slab", "beam"], "along": "z" }, "material": "planks-z" },
+      { "when": { "colour": ["wood", "wood-grey", "wood-light"] }, "material": "planks" }
+    ],
+    "logs": [
+      { "when": { "colour": ["wood", "wood-grey"], "along": "x" }, "material": "logs-x" },
+      { "when": { "colour": ["wood", "wood-grey"], "along": "z" }, "material": "logs-z" },
+      { "when": { "colour": ["wood", "wood-grey"] }, "material": "logs" }
+    ],
+    "painted": [
+      { "when": { "shape": "post" }, "material": "painted-post" },
+      { "when": { "along": "x" }, "material": "painted-planks-x" },
+      { "when": { "along": "z" }, "material": "painted-planks-z" },
+      { "when": {}, "material": "painted-planks" }
+    ],
+    "stone-walls": [
+      { "when": { "colour": ["stone", "stone-warm"] }, "material": "stone" }
+    ],
+    "straw": [
+      { "when": { "colour": "straw" }, "material": "straw" }
+    ],
+    "metal": [
+      { "when": { "colour": "galv" }, "material": "steel" },
+      { "when": { "colour": "iron" }, "material": "iron" }
+    ]
+  },
+  "beehive": [
+    { "use": "wood" },
+    { "when": { "colour": "#8a8078" }, "material": "steel", "note": "the lid" }
+  ],
+  "bike-rack": [{ "use": "metal" }],
+  "bollard": [{ "when": { "colour": "#2a2a30" }, "material": "iron" }],
+  "cafe-table": [{ "when": { "colour": "#2a2a30" }, "material": "iron" }],
+  "fingerpost-arm": [{ "when": { "colour": "#f2f2ee" }, "material": "painted-planks-z" }],
+  "fingerpost-arm-alpine": [{ "when": { "colour": "#f4d03a" }, "material": "painted-planks-z" }],
+  "fingerpost-arm-coast": [{ "when": { "colour": "#f2f2ee" }, "material": "painted-planks-z" }],
+  "fingerpost-arm-desert": [{ "when": { "colour": "#2e6a4a" }, "material": "painted-planks-z" }],
+  "fingerpost-arm-forest": [{ "use": "wood" }],
+  "fingerpost-arm-mars": [{ "when": { "colour": "#e6e4de" }, "material": "painted-planks-z" }],
+  "fish-stall": [
+    { "use": "metal" },
+    { "use": "planks" }
+  ],
+  "flagpole": [
+    { "when": { "colour": "#e8e8ec" }, "material": "steel" },
+    { "when": { "colour": "#a8a49a" }, "material": "concrete" }
+  ],
+  "fountain": [{ "when": { "colour": ["#d8d0c0", "#d3cbbc"] }, "material": "granite" }],
+  "fountain-tiered": [{ "when": { "colour": ["#d8d0c0", "#d3cbbc"] }, "material": "granite" }],
+  "hay-bale": [{ "use": "straw" }],
+  "log-pile": [{ "use": "logs" }],
+  "marker-light": [{ "when": { "colour": "#c8c0b8" }, "material": "concrete" }],
+  "market-stall": [{ "use": "planks" }],
+  "maypole": [
+    { "when": { "colour": "#e8e0d0" }, "material": "painted-post" },
+    { "use": "wood" }
+  ],
+  "planter": [{ "when": { "colour": "#b8745a" }, "material": "terracotta" }],
+  "quay-bollard": [{ "when": { "colour": "#2a2a30" }, "material": "iron" }],
+  "quay-crates": [
+    { "when": { "colour": "#c8a070" }, "material": "planks" },
+    { "when": { "colour": "#3a6a9a" }, "material": "painted-planks" }
+  ],
+  "quay-table": [{ "when": { "colour": "#3a3a3a" }, "material": "iron" }],
+  "round-bale": [{ "use": "straw" }],
+  "scene-alp-hut": [
+    { "when": { "colour": "#a8a49a" }, "material": "stone" },
+    { "when": { "colour": ["#a09c93", "#8f8b83", "#98948b"] }, "material": "stone" },
+    { "when": { "colour": "#7a4e2c" }, "material": "planks" },
+    { "when": { "colour": "#4a3a30" }, "material": "shingles" },
+    { "when": { "colour": "#3a2a1e" }, "material": "planks" },
+    { "when": { "colour": "#b8302a" }, "material": "painted-planks" },
+    { "when": { "colour": ["#7a5a3a", "#b69165", "#c9a070"] }, "material": "logs-x" },
+    { "when": { "colour": "#e8e8e8" }, "material": "steel" },
+    { "use": "metal" },
+    { "use": "wood" }
+  ],
+  "scene-alp-hut-snow": [
+    { "when": { "colour": "#a8a49a" }, "material": "stone" },
+    { "when": { "colour": "#a09c93" }, "material": "stone" },
+    { "when": { "colour": "#7a4e2c" }, "material": "planks" },
+    { "when": { "colour": "#3a2a1e" }, "material": "planks" },
+    { "when": { "colour": "#b8302a" }, "material": "painted-planks" },
+    { "when": { "colour": ["#7a5a3a", "#c9a070"] }, "material": "logs-x" },
+    { "when": { "colour": "#e8e8e8" }, "material": "steel" },
+    { "use": "metal" },
+    { "use": "wood" }
+  ],
+  "scene-antenna-mast": [{ "when": { "colour": "#3a3a4a" }, "material": "iron" }],
+  "scene-avalanche-fences": [
+    { "use": "drape-wood" },
+    { "use": "wood" }
+  ],
+  "scene-beach-day": [
+    { "when": { "colour": "#f4f2ec" }, "material": "painted-planks" },
+    { "when": { "colour": "#c9a66b" }, "material": "timber-post" }
+  ],
+  "scene-bridgehead": [
+    { "when": { "colour": "#24262a" }, "material": "iron" },
+    { "when": { "colour": "#f2f2ee", "shape": "post" }, "material": "painted-post" },
+    { "use": "wood" }
+  ],
+  "scene-cactus-stand": [
+    { "when": { "part": "stand-*", "colour": { "hsv": { "h": [20, 32], "s": [0.4, 0.6], "v": [0.6, 0.8] } } }, "material": "rock-red" },
+    { "when": { "colour": ["#d8cfbe", "#ede6d6"] }, "material": "render" }
+  ],
+  "scene-cargo-yard": [
+    { "when": { "colour": ["#e6e4de", "#e8a040", "#9a9690"], "shape": "block" }, "material": "corrugated" },
+    { "when": { "colour": "#c4c3bd" }, "material": "concrete" },
+    { "when": { "colour": "#2a2b30" }, "material": "iron" }
+  ],
+  "scene-charge-dock": [{ "when": { "colour": ["#2a2a3a", "#10101a"] }, "material": "iron" }],
+  "scene-coast-sign": [
+    { "when": { "colour": "#f2f2ee", "shape": "post" }, "material": "painted-post" },
+    { "when": { "colour": "#b8b0a0" }, "material": "granite" },
+    { "use": "drape-wood" },
+    { "use": "wood" }
+  ],
+  "scene-cow-pasture": [
+    { "use": "drape-wood" },
+    { "when": { "material": "drape", "colour": "galv" }, "material": "drape-steel" },
+    { "when": { "colour": "#e8d8d0" }, "material": "stone-dressed" },
+    { "use": "metal" },
+    { "use": "wood" }
+  ],
+  "scene-dish-cluster": [{ "when": { "colour": "#8a8c90" }, "material": "steel" }],
+  "scene-dry-wash": [
+    { "use": "drape-wood" },
+    { "when": { "colour": ["#f2f2ee", "#e0303a"], "shape": "post" }, "material": "painted-post" },
+    { "when": { "colour": "#1e1e22" }, "material": "iron" }
+  ],
+  "scene-farmstead": [
+    { "when": { "part": "footing-*" }, "keep": true, "note": "the house and the barn: the villages' own building materials" },
+    { "when": { "material": "drape", "colour": "galv" }, "material": "drape-steel" },
+    { "use": "stone-walls" },
+    { "use": "straw" },
+    { "use": "metal" },
+    { "use": "wood" }
+  ],
+  "scene-farmstead-alpine": [
+    { "when": { "part": "footing-*" }, "keep": true, "note": "the house and the barn: the villages' own building materials" },
+    { "when": { "material": "drape", "colour": "galv" }, "material": "drape-steel" },
+    { "when": { "colour": ["stone", "stone-warm"] }, "material": "stone-mossy" },
+    { "use": "straw" },
+    { "use": "metal" },
+    { "use": "wood" }
+  ],
+  "scene-farmstead-warm": [
+    { "when": { "part": "footing-*" }, "keep": true, "note": "the house and the barn: the villages' own building materials" },
+    { "when": { "material": "drape", "colour": "galv" }, "material": "drape-steel" },
+    { "use": "stone-walls" },
+    { "use": "straw" },
+    { "use": "metal" },
+    { "use": "wood" }
+  ],
+  "scene-feeding-rack": [
+    { "when": { "colour": "#4a5a3a" }, "material": "planks-z", "note": "the roof" },
+    { "use": "straw" },
+    { "use": "wood" }
+  ],
+  "scene-fingerpost": [
+    { "when": { "colour": "#f2f2ee", "shape": "post" }, "material": "painted-post" },
+    { "when": { "colour": ["#d8d0c0", "#b8b0a0"] }, "material": "granite" },
+    { "when": { "colour": ["#1e1e22", "#3a3a3a"] }, "material": "iron" },
+    { "use": "wood" }
+  ],
+  "scene-fingerpost-alpine": [
+    { "when": { "colour": ["#d8d0c0", "#b8b0a0"] }, "material": "granite" },
+    { "when": { "colour": "#6a4a32" }, "material": "logs-z" },
+    { "use": "metal" }
+  ],
+  "scene-fingerpost-coast": [
+    { "when": { "colour": "#f2f2ee", "shape": "post" }, "material": "painted-post" },
+    { "when": { "colour": ["#d8d0c0", "#b8b0a0"] }, "material": "granite" },
+    { "when": { "colour": "#3a3a3a" }, "material": "iron" },
+    { "use": "wood" }
+  ],
+  "scene-fingerpost-desert": [
+    { "when": { "colour": ["#d8d0c0", "#b8b0a0"] }, "material": "granite" },
+    { "use": "metal" }
+  ],
+  "scene-fingerpost-forest": [
+    { "when": { "colour": ["#d8d0c0", "#b8b0a0"] }, "material": "granite" },
+    { "when": { "colour": "#6a4a32" }, "material": "logs-z" },
+    { "use": "wood" }
+  ],
+  "scene-fingerpost-mars": [{ "when": { "colour": "#c8c0b8" }, "material": "concrete" }],
+  "scene-fingerpost-neon": [{ "when": { "colour": "#1a1a26" }, "material": "iron" }],
+  "scene-fingerpost-snow": [
+    { "when": { "colour": ["#d8d0c0", "#b8b0a0"] }, "material": "granite" },
+    { "use": "metal" }
+  ],
+  "scene-fishers-beach": [
+    { "use": "drape-wood" },
+    { "when": { "colour": ["#e8e0c8", "#e8b33a", "#2e6fb8"], "shape": "block" }, "material": "painted-planks-x", "note": "the boats' hulls" },
+    { "when": { "colour": ["#b9b29f", "#b98e2c"] }, "material": "planks-x", "note": "their thwarts" },
+    { "when": { "colour": ["#9a7b4f", "#b89868", "#5a4a3a"] }, "material": "planks" },
+    { "when": { "colour": "#6e7276" }, "material": "steel" },
+    { "use": "wood" }
+  ],
+  "scene-footbridge": [
+    { "use": "drape-wood" },
+    { "when": { "colour": { "hsv": { "h": [30, 60], "s": [0.04, 0.12], "v": [0.5, 0.62] } } }, "material": "rock", "note": "the stepping stones" },
+    { "when": { "colour": "#a8a49a" }, "material": "stone-dressed" },
+    { "when": { "colour": "#8e8a80" }, "material": "stone-dressed" },
+    { "when": { "colour": "#c8302a" }, "material": "painted-planks" },
+    { "use": "wood" }
+  ],
+  "scene-forestry-sign": [
+    { "when": { "colour": "#6a4a32" }, "material": "logs-x" },
+    { "when": { "colour": "#2e5a36" }, "material": "painted-planks" },
+    { "use": "wood" }
+  ],
+  "scene-fuel-stop": [
+    { "when": { "part": "footing-*", "colour": ["#efe2c4", "#d8ccb0"] }, "material": "render" },
+    { "when": { "colour": ["#efe2c4", "#d8ccb0"] }, "material": "painted-metal" },
+    { "when": { "colour": "#b8b4ac" }, "material": "concrete" },
+    { "when": { "colour": ["#b5553a", "#8a8680"] }, "material": "concrete", "note": "the shop's flat roof" },
+    { "when": { "colour": "#5a3a2a" }, "material": "planks" },
+    { "when": { "colour": { "hsv": { "s": [0.0, 0.03], "v": [0.85, 0.96] } }, "shape": ["block", "panel"] }, "material": "painted-metal", "note": "the fuel tank" },
+    { "use": "metal" },
+    { "use": "wood" }
+  ],
+  "scene-greenhouse": [
+    { "when": { "colour": "#e6e4de" }, "material": "painted-metal" },
+    { "when": { "colour": "#9a9690", "not": { "facing": "down" } }, "material": "concrete" }
+  ],
+  "scene-groynes": [
+    { "when": { "colour": "#b9b29f" }, "material": "stone-dressed" },
+    { "use": "planks" }
+  ],
+  "scene-hay-barn": [
+    { "when": { "colour": "#938f89" }, "material": "corrugated" },
+    { "when": { "colour": "#9a9690" }, "material": "stone-dressed", "note": "the staddle stones" },
+    { "when": { "colour": "#5a5048" }, "material": "corrugated" },
+    { "use": "straw" },
+    { "use": "planks" }
+  ],
+  "scene-hay-barn-snow": [
+    { "when": { "colour": "#938f89" }, "material": "corrugated" },
+    { "when": { "colour": "#9a9690" }, "material": "stone-dressed", "note": "the staddle stones" },
+    { "use": "straw" },
+    { "use": "planks" }
+  ],
+  "scene-hay-cart": [
+    { "use": "straw" },
+    { "when": { "colour": "#6e7276" }, "material": "steel" },
+    { "use": "planks" }
+  ],
+  "scene-holo-board": [{ "when": { "colour": ["#10101a", "#2a2a3a"] }, "material": "iron" }],
+  "scene-ibex-rocks": [
+    { "when": { "colour": { "hsv": { "h": [25, 60], "s": [0.04, 0.13], "v": [0.33, 0.62] } } }, "material": "rock" }
+  ],
+  "scene-ibex-rocks-snow": [
+    { "when": { "colour": { "hsv": { "h": [25, 60], "s": [0.04, 0.13], "v": [0.33, 0.62] } } }, "material": "rock" }
+  ],
+  "scene-jetty": [
+    { "when": { "colour": ["#8a6a48", "#91704c", "#93714d"], "facing": ["up", "down"] }, "material": "planks-z", "note": "the deck" },
+    { "when": { "colour": "#2e6fb8" }, "material": "painted-planks-x", "note": "the boat" },
+    { "when": { "colour": "#f2f2ee", "shape": "post" }, "material": "painted-post" },
+    { "use": "planks" }
+  ],
+  "scene-landing-pad": [
+    { "when": { "colour": ["#4a4640", "#5e5a54", "#c8c4bc"] }, "material": "concrete" },
+    { "when": { "material": "drape", "colour": "#c8c0b8" }, "material": "drape-concrete" },
+    { "when": { "colour": "#c8c0b8" }, "material": "concrete" },
+    { "when": { "colour": "#8a8c90" }, "material": "steel" },
+    { "when": { "colour": ["#2a2b30", "#36373d"] }, "material": "iron" }
+  ],
+  "scene-lobster-pots": [
+    { "when": { "colour": ["#9a7b4f", "#b89868"] }, "material": "planks" },
+    { "use": "wood" }
+  ],
+  "scene-marmots": [
+    { "when": { "colour": { "hsv": { "h": [25, 60], "s": [0.04, 0.13], "v": [0.4, 0.62] } } }, "material": "rock" },
+    { "when": { "part": "stand-1", "colour": { "hsv": { "h": [28, 35], "s": [0.38, 0.44], "v": [0.44, 0.52] } } }, "material": "gravel", "note": "the burrow's mound" }
+  ],
+  "scene-marmots-snow": [
+    { "when": { "colour": { "hsv": { "h": [25, 60], "s": [0.04, 0.13], "v": [0.4, 0.62] } } }, "material": "rock" },
+    { "when": { "part": "stand-1", "colour": { "hsv": { "h": [28, 35], "s": [0.38, 0.44], "v": [0.44, 0.52] } } }, "material": "gravel", "note": "the burrow's mound" }
+  ],
+  "scene-mile-marker": [
+    { "when": { "colour": "#f2f2ee", "shape": "post" }, "material": "painted-post" },
+    { "use": "metal" }
+  ],
+  "scene-milk-stand": [
+    { "when": { "colour": ["#b0b4b8", "#8a8e92"] }, "material": "steel" },
+    { "when": { "colour": "#82694d" }, "material": "planks-x" },
+    { "use": "wood" }
+  ],
+  "scene-mushroom-bank": [{ "use": "drape-wood" }],
+  "scene-net-rack": [
+    { "use": "drape-wood" },
+    { "when": { "colour": ["#b89868", "#8a7048"] }, "material": "planks" },
+    { "use": "wood" }
+  ],
+  "scene-orchard": [
+    { "when": { "colour": "#5e4630", "shape": "post" }, "material": "logs", "note": "the trunks" },
+    { "when": { "colour": ["#b89060", "#5a4630", "#71583d"] }, "material": "planks", "note": "the crates" },
+    { "use": "sawn" },
+    { "use": "wood" }
+  ],
+  "scene-orchard-warm": [
+    { "when": { "colour": "#5e4630", "shape": "post" }, "material": "logs", "note": "the trunks" },
+    { "when": { "colour": ["#b89060", "#5a4630", "#71583d"] }, "material": "planks", "note": "the crates" },
+    { "use": "sawn" },
+    { "use": "wood" }
+  ],
+  "scene-pipe-rack": [{ "when": { "colour": ["#34343f", "#15151f"] }, "material": "iron" }],
+  "scene-pipe-run": [
+    { "when": { "colour": "#8a8680" }, "material": "concrete" },
+    { "when": { "colour": "#d8d4cc", "not": { "shape": "beam" } }, "material": "concrete" }
+  ],
+  "scene-produce-stall": [
+    { "when": { "colour": "#b89060" }, "material": "planks" },
+    { "use": "planks" }
+  ],
+  "scene-promenade": [
+    { "when": { "colour": { "hsv": { "h": [35, 50], "s": [0.06, 0.16], "v": [0.78, 0.95] } } }, "material": "stone-dressed", "note": "the sea wall and its coping" },
+    { "when": { "colour": "#1f3a34" }, "material": "iron", "note": "the railings and lamps" },
+    { "when": { "colour": "#2e6fb8" }, "material": "painted-planks-z", "note": "the benches' slats" },
+    { "when": { "colour": "#f2f2ee", "shape": "post" }, "material": "painted-post" },
+    { "when": { "colour": ["#6e7276", "#c8ccd0"] }, "material": "steel" }
+  ],
+  "scene-rock-stacks": [
+    { "when": { "colour": { "hsv": { "h": [5, 30], "s": [0.4, 0.78], "v": [0.4, 0.9] } } }, "material": "rock-red" }
+  ],
+  "scene-rover-tracks": [{ "when": { "colour": "#c8c0b8" }, "material": "concrete" }],
+  "scene-rover-tracks-left": [{ "when": { "colour": "#c8c0b8" }, "material": "concrete" }],
+  "scene-rusty-truck": [
+    { "when": { "material": "drape", "colour": "#6a5a48" }, "material": "drape-rust" },
+    { "when": { "colour": "#6a5a48" }, "material": "rust" },
+    { "when": { "colour": ["#9aa8a8", "#d8c8a8", "#a88a78"] }, "material": "rust-paint", "note": "the hoardings' faded sheets" },
+    { "when": { "colour": { "hsv": { "h": [38, 45], "s": [0.4, 0.5], "v": [0.6, 0.7] } } }, "material": "straw" }
+  ],
+  "scene-sample-cache": [
+    { "when": { "colour": "#e6e4de" }, "material": "painted-metal" },
+    { "when": { "colour": "#8a8c90" }, "material": "steel" },
+    { "when": { "colour": { "hsv": { "h": [10, 22], "s": [0.55, 0.7], "v": [0.45, 0.6] } } }, "material": "rock-red" }
+  ],
+  "scene-sawmill": [
+    { "when": { "part": "footing-*", "colour": "#7a4a3a" }, "material": "corrugated", "note": "the shed's roof" },
+    { "when": { "colour": ["#6a4a32", "#6b4b33", "#6e4d34", "#6d4c34", "#664730"] }, "material": "logs-z" },
+    { "when": { "colour": "#2e6a3a", "shape": "slab" }, "material": "corrugated" },
+    { "when": { "colour": ["#222226", "#2c2c31"] }, "material": "iron" },
+    { "when": { "colour": ["#5a5e62", "#c8ccd0"] }, "material": "steel" },
+    { "when": { "colour": "#2e5a36" }, "material": "painted-planks" },
+    { "use": "sawn" },
+    { "use": "wood" }
+  ],
+  "scene-scarecrow": [
+    { "use": "straw" },
+    { "when": { "colour": "#6a5238" }, "material": "timber-post" }
+  ],
+  "scene-sheep-fold": [
+    { "use": "stone-walls" },
+    { "use": "drape-wood" },
+    { "use": "wood" }
+  ],
+  "scene-sheep-fold-warm": [
+    { "use": "stone-walls" },
+    { "use": "drape-wood" },
+    { "use": "wood" }
+  ],
+  "scene-shrine": [
+    { "when": { "colour": "#f2eee2" }, "material": "render", "note": "the whitewashed shrine" },
+    { "when": { "colour": "#d8cfbe" }, "material": "granite" },
+    { "when": { "colour": "#b5553a" }, "material": "tiles" }
+  ],
+  "scene-shrine-alpine": [
+    { "when": { "colour": "#4a3a30" }, "material": "shingles" },
+    { "use": "wood" }
+  ],
+  "scene-sign-cluster": [{ "when": { "colour": ["#10101a", "#2a2a3a"] }, "material": "iron" }],
+  "scene-ski-lift": [
+    { "when": { "colour": "#8a9096" }, "material": "steel" },
+    { "when": { "colour": ["#b8302a", "#d8302a"], "not": { "shape": "post" } }, "material": "painted-metal" },
+    { "when": { "colour": "#2a2c30" }, "material": "iron" },
+    { "when": { "colour": "#7a4e2c" }, "material": "planks" }
+  ],
+  "scene-ski-lift-snow": [
+    { "when": { "colour": "#8a9096" }, "material": "steel" },
+    { "when": { "colour": ["#b8302a", "#d8302a"], "not": { "shape": "post" } }, "material": "painted-metal" },
+    { "when": { "colour": "#2a2c30" }, "material": "iron" },
+    { "when": { "colour": "#7a4e2c" }, "material": "planks" }
+  ],
+  "scene-snow-cat": [
+    { "when": { "colour": "#24262a" }, "material": "iron", "note": "the tracks" },
+    { "when": { "colour": ["#f07a2a", "#c8302a", "#2e6a9a"] }, "material": "painted-metal" },
+    { "when": { "colour": "#9a9ea4" }, "material": "steel" }
+  ],
+  "scene-snowman": [{ "when": { "colour": "#4a3a2a" }, "material": "timber-x" }],
+  "scene-stumps": [
+    { "when": { "colour": ["#7a5a3a", "#6a4a32"] }, "material": "logs" },
+    { "when": { "colour": "#9a9ca4" }, "material": "steel" },
+    { "when": { "colour": "wood-light", "facing": "side" }, "material": "timber-post" }
+  ],
+  "scene-summit": [
+    { "when": { "colour": ["#d8d0c0", "#d0c8b9"] }, "material": "granite" },
+    { "use": "wood" }
+  ],
+  "scene-summit-alpine": [
+    { "when": { "colour": "#b8b4ac" }, "material": "stone-dressed" },
+    { "when": { "material": "drape", "colour": "#8a8e92" }, "material": "drape-gravel" },
+    { "when": { "colour": { "hsv": { "h": [25, 60], "s": [0.03, 0.13], "v": [0.45, 0.62] } } }, "material": "rock" },
+    { "when": { "colour": "#8a8e92" }, "material": "rock" },
+    { "use": "wood" }
+  ],
+  "scene-summit-desert": [
+    { "when": { "material": "drape", "colour": "#8a8e92" }, "material": "drape-gravel" },
+    { "when": { "colour": { "hsv": { "h": [15, 32], "s": [0.45, 0.75], "v": [0.55, 0.85] } } }, "material": "rock-red" }
+  ],
+  "scene-summit-snow": [
+    { "when": { "colour": "#b8b4ac" }, "material": "stone-dressed" },
+    { "when": { "material": "drape", "colour": "#8a8e92" }, "material": "drape-gravel" },
+    { "when": { "colour": { "hsv": { "h": [25, 60], "s": [0.03, 0.13], "v": [0.45, 0.62] } } }, "material": "rock" },
+    { "when": { "colour": "#8a8e92" }, "material": "rock" },
+    { "use": "wood" }
+  ],
+  "scene-timber-landing": [
+    { "when": { "colour": { "hsv": { "h": [22, 30], "s": [0.5, 0.56], "v": [0.37, 0.45] } }, "along": "x" }, "material": "logs-x" },
+    { "when": { "colour": { "hsv": { "h": [22, 30], "s": [0.5, 0.56], "v": [0.37, 0.45] } }, "along": "z" }, "material": "logs-z" },
+    { "use": "wood" }
+  ],
+  "scene-trough-gate": [
+    { "use": "stone-walls" },
+    { "use": "drape-wood" },
+    { "when": { "material": "drape", "colour": "galv" }, "material": "drape-steel" },
+    { "use": "wood" }
+  ],
+  "scene-trough-gate-warm": [
+    { "use": "stone-walls" },
+    { "use": "drape-wood" },
+    { "when": { "material": "drape", "colour": "galv" }, "material": "drape-steel" },
+    { "use": "wood" }
+  ],
+  "scene-tumbleweeds": [{ "when": { "colour": "#8a7a62", "shape": "post" }, "material": "timber-post" }],
+  "scene-vent-stack": [{ "when": { "colour": ["#34343f", "#15151f"] }, "material": "iron" }],
+  "scene-vine-hut": [
+    { "when": { "colour": "#c9b89a" }, "material": "stone-dressed", "note": "the hut's walls" },
+    { "when": { "colour": "#b5553a" }, "material": "tiles", "note": "its roof" },
+    { "when": { "colour": "#8a5a34" }, "material": "terracotta", "note": "the jars" },
+    { "when": { "colour": "#b89060" }, "material": "planks", "note": "the crates" },
+    { "use": "wood" }
+  ],
+  "scene-way-sign": [
+    { "when": { "colour": "#f2f2ee", "not": { "shape": "post" } }, "material": "painted-planks" },
+    { "when": { "colour": { "hsv": { "h": [25, 60], "s": [0.04, 0.13], "v": [0.45, 0.62] } } }, "material": "rock" },
+    { "use": "metal" }
+  ],
+  "scene-way-sign-snow": [
+    { "when": { "colour": "#f2f2ee", "not": { "shape": "post" } }, "material": "painted-planks" },
+    { "when": { "colour": { "hsv": { "h": [25, 60], "s": [0.04, 0.13], "v": [0.45, 0.62] } } }, "material": "rock" },
+    { "when": { "colour": "#24262a" }, "material": "iron" },
+    { "use": "metal" }
+  ],
+  "scene-weather-station": [
+    { "when": { "colour": "#e6e4de", "shape": ["block", "panel"] }, "material": "painted-planks", "note": "the louvred screen" },
+    { "when": { "colour": "#e6e4de" }, "material": "painted-post" },
+    { "when": { "colour": "#8a8c90" }, "material": "steel" }
+  ],
+  "scene-well": [
+    { "when": { "colour": ["#a89e8a", "#9c9380"] }, "material": "stone-dressed" },
+    { "when": { "colour": "#4e5660" }, "material": "slate" },
+    { "use": "metal" },
+    { "use": "wood" }
+  ],
+  "scene-well-alpine": [
+    { "when": { "colour": ["#8f8b86", "#9a9690"] }, "material": "stone-mossy" },
+    { "when": { "colour": "#4a3a30" }, "material": "shingles" },
+    { "use": "metal" },
+    { "use": "wood" }
+  ],
+  "scene-well-warm": [
+    { "when": { "colour": ["#ab9e86", "#b8aa90"] }, "material": "stone-dressed" },
+    { "when": { "colour": "#b5553a" }, "material": "tiles" },
+    { "use": "metal" },
+    { "use": "wood" }
+  ],
+  "scene-wind-pump": [
+    { "when": { "material": "drape", "colour": "#8a8e92" }, "material": "drape-concrete" },
+    { "when": { "colour": ["#9aa4a8", "#8f989c", "#939ca0", "#75787c"] }, "material": "steel" },
+    { "use": "metal" }
+  ],
+  "scene-wood-store": [
+    { "when": { "colour": ["#7a5a3a", "#6a4a32"], "shape": ["block", "beam"] }, "material": "logs-x" },
+    { "when": { "colour": "#4a3a30" }, "material": "planks-x", "note": "the roof" },
+    { "use": "wood" }
+  ],
+  "scene-wood-store-snow": [
+    { "when": { "colour": ["#7a5a3a", "#6a4a32"], "shape": ["block", "beam"] }, "material": "logs-x" },
+    { "when": { "colour": "#c9a66b" }, "material": "planks" },
+    { "use": "wood" }
+  ],
+  "snow-pole": [{ "when": { "colour": ["#e0203a", "#f4f4f4"] }, "material": "painted-post" }],
+  "square-paving-22x28": [
+    { "when": { "facing": "up", "colour": "#cfc4ae" }, "material": "cobbles" },
+    { "when": { "colour": "#b8ae98" }, "material": "stone-dressed" }
+  ],
+  "square-paving-22x28-grey": [
+    { "when": { "facing": "up", "colour": "#9a9890" }, "material": "cobbles" },
+    { "when": { "colour": "#b8ae98" }, "material": "stone-dressed" }
+  ],
+  "square-paving-28x34": [
+    { "when": { "facing": "up", "colour": "#cfc4ae" }, "material": "cobbles" },
+    { "when": { "colour": "#b8ae98" }, "material": "stone-dressed" }
+  ],
+  "street-lamp-alpine": [{ "use": "wood" }],
+  "street-lamp-city": [{ "use": "metal" }],
+  "street-lamp-coast": [{ "use": "metal" }],
+  "street-lamp-ornate": [{ "use": "metal" }],
+  "street-lamp-village": [{ "use": "metal" }],
+  "trough": [
+    { "when": { "colour": ["#a8a49c", "#a09c95"] }, "material": "granite" },
+    { "when": { "colour": "#6a6a70" }, "material": "iron", "note": "the spout" }
+  ],
+  "village-bench": [
+    { "use": "metal" },
+    { "use": "wood" }
+  ],
+  "vine-post": [{ "use": "wood" }],
+  "warning-sign": [{ "when": { "colour": "#9a9aa0" }, "material": "steel" }],
+  "washing-line": [{ "use": "wood" }],
+  "$materials": {
+    "base": {
+      "fish-stall/steel": { "surface": "painted-metal-worn", "tile": 1.5, "contrast": 0.4 },
+      "quay-bollard/iron": { "surface": "painted-metal-worn", "tile": 1.5, "contrast": 0.4 },
+      "quay-table/iron": { "surface": "painted-metal-worn", "tile": 1.5, "contrast": 0.4 },
+      "scene-alp-hut-snow/planks": { "surface": "planks-dark", "tile": 2, "contrast": 0.8 },
+      "scene-alp-hut-snow/steel": { "surface": "painted-metal-worn", "tile": 1.5, "contrast": 0.4 },
+      "scene-alp-hut/planks": { "surface": "planks-dark", "tile": 2, "contrast": 0.8 },
+      "scene-alp-hut/steel": { "surface": "painted-metal-worn", "tile": 1.5, "contrast": 0.4 },
+      "scene-avalanche-fences/drape-timber-x": { "surface": "timber-weathered", "tile": 0.8, "grain": "x" },
+      "scene-avalanche-fences/drape-timber-z": { "surface": "timber-weathered", "tile": 0.8, "grain": "z" },
+      "scene-avalanche-fences/timber-post": { "surface": "timber-weathered", "tile": 0.8 },
+      "scene-cactus-stand/render": { "surface": "plaster-old", "tile": 1, "contrast": 0.6 },
+      "scene-cargo-yard/corrugated": { "surface": "corrugated", "tile": 6 },
+      "scene-cargo-yard/iron": { "surface": "painted-metal-worn", "tile": 1.5, "contrast": 0.4 },
+      "scene-coast-sign/drape-timber-z": { "surface": "timber-weathered", "tile": 0.8, "grain": "z" },
+      "scene-coast-sign/timber-post": { "surface": "timber-weathered", "tile": 0.8 },
+      "scene-coast-sign/timber-x": { "surface": "timber-weathered", "tile": 0.8, "grain": "x" },
+      "scene-cow-pasture/drape-steel": { "surface": "painted-metal-worn", "tile": 1.5, "contrast": 0.4 },
+      "scene-cow-pasture/drape-timber-x": { "surface": "timber-weathered", "tile": 0.8, "grain": "x" },
+      "scene-cow-pasture/drape-timber-z": { "surface": "timber-weathered", "tile": 0.8, "grain": "z" },
+      "scene-cow-pasture/steel": { "surface": "painted-metal-worn", "tile": 1.5, "contrast": 0.4 },
+      "scene-cow-pasture/timber-post": { "surface": "timber-weathered", "tile": 0.8 },
+      "scene-dry-wash/drape-timber-x": { "surface": "timber-weathered", "tile": 0.8, "grain": "x" },
+      "scene-dry-wash/drape-timber-z": { "surface": "timber-weathered", "tile": 0.8, "grain": "z" },
+      "scene-dry-wash/iron": { "surface": "painted-metal-worn", "tile": 1.5, "contrast": 0.4 },
+      "scene-farmstead-alpine/drape-steel": { "surface": "painted-metal-worn", "tile": 1.5, "contrast": 0.4 },
+      "scene-farmstead-alpine/steel": { "surface": "painted-metal-worn", "tile": 1.5, "contrast": 0.4 },
+      "scene-farmstead-alpine/timber-post": { "surface": "timber-weathered", "tile": 0.8 },
+      "scene-farmstead-warm/drape-steel": { "surface": "painted-metal-worn", "tile": 1.5, "contrast": 0.4 },
+      "scene-farmstead-warm/steel": { "surface": "painted-metal-worn", "tile": 1.5, "contrast": 0.4 },
+      "scene-farmstead-warm/timber-post": { "surface": "timber-weathered", "tile": 0.8 },
+      "scene-farmstead/drape-steel": { "surface": "painted-metal-worn", "tile": 1.5, "contrast": 0.4 },
+      "scene-farmstead/steel": { "surface": "painted-metal-worn", "tile": 1.5, "contrast": 0.4 },
+      "scene-farmstead/stone": { "surface": "stone-coursed", "tile": 1.7, "contrast": 0.6 },
+      "scene-farmstead/timber-post": { "surface": "timber-weathered", "tile": 0.8 },
+      "scene-feeding-rack/planks-z": { "surface": "planks-dark", "tile": 2, "grain": "z", "contrast": 0.8 },
+      "scene-fishers-beach/drape-timber": { "surface": "timber-weathered", "tile": 0.8 },
+      "scene-fishers-beach/drape-timber-x": { "surface": "timber-weathered", "tile": 0.8, "grain": "x" },
+      "scene-fishers-beach/steel": { "surface": "painted-metal-worn", "tile": 1.5, "contrast": 0.4 },
+      "scene-fishers-beach/timber-post": { "surface": "timber-weathered", "tile": 0.8 },
+      "scene-fishers-beach/timber-x": { "surface": "timber-weathered", "tile": 0.8, "grain": "x" },
+      "scene-fishers-beach/timber-z": { "surface": "timber-weathered", "tile": 0.8, "grain": "z" },
+      "scene-footbridge/drape-timber-x": { "surface": "timber-weathered", "tile": 0.8, "grain": "x" },
+      "scene-footbridge/timber-post": { "surface": "timber-weathered", "tile": 0.8 },
+      "scene-footbridge/timber-z": { "surface": "timber-weathered", "tile": 0.8, "grain": "z" },
+      "scene-groynes/stone-dressed": { "surface": "stone-rustic", "tile": 3, "contrast": 0.8 },
+      "scene-groynes/timber-post": { "surface": "timber-weathered", "tile": 0.8 },
+      "scene-hay-barn-snow/corrugated": { "surface": "corrugated-rusty", "tile": 1.8 },
+      "scene-hay-barn-snow/planks": { "surface": "planks-dark", "tile": 2, "contrast": 0.8 },
+      "scene-hay-barn-snow/planks-x": { "surface": "planks-dark", "tile": 2, "grain": "x", "contrast": 0.8 },
+      "scene-hay-barn/corrugated": { "surface": "corrugated-rusty", "tile": 1.8 },
+      "scene-hay-barn/planks": { "surface": "planks-dark", "tile": 2, "contrast": 0.8 },
+      "scene-hay-barn/planks-x": { "surface": "planks-dark", "tile": 2, "grain": "x", "contrast": 0.8 },
+      "scene-hay-barn/timber-post": { "surface": "timber-weathered", "tile": 0.8 },
+      "scene-hay-cart/steel": { "surface": "painted-metal-worn", "tile": 1.5, "contrast": 0.4 },
+      "scene-hay-cart/timber-post": { "surface": "timber-weathered", "tile": 0.8 },
+      "scene-lobster-pots/timber-post": { "surface": "timber-weathered", "tile": 0.8 },
+      "scene-lobster-pots/timber-z": { "surface": "timber-weathered", "tile": 0.8, "grain": "z" },
+      "scene-milk-stand/steel": { "surface": "painted-metal-worn", "tile": 1.5, "contrast": 0.4 },
+      "scene-mushroom-bank/drape-timber-z": { "surface": "timber-weathered", "tile": 0.8, "grain": "z" },
+      "scene-net-rack/drape-timber-z": { "surface": "timber-weathered", "tile": 0.8, "grain": "z" },
+      "scene-net-rack/timber-post": { "surface": "timber-weathered", "tile": 0.8 },
+      "scene-promenade/stone-dressed": { "surface": "stone-rustic", "tile": 3, "contrast": 0.8 },
+      "scene-sawmill/corrugated": { "surface": "corrugated-rusty", "tile": 1.8 },
+      "scene-sawmill/iron": { "surface": "painted-metal-worn", "tile": 1.5, "contrast": 0.4 },
+      "scene-sawmill/steel": { "surface": "painted-metal-worn", "tile": 1.5, "contrast": 0.4 },
+      "scene-scarecrow/timber-post": { "surface": "timber-weathered", "tile": 0.8 },
+      "scene-sheep-fold-warm/drape-timber-z": { "surface": "timber-weathered", "tile": 0.8, "grain": "z" },
+      "scene-sheep-fold-warm/timber-post": { "surface": "timber-weathered", "tile": 0.8 },
+      "scene-sheep-fold-warm/timber-z": { "surface": "timber-weathered", "tile": 0.8, "grain": "z" },
+      "scene-sheep-fold/drape-timber-z": { "surface": "timber-weathered", "tile": 0.8, "grain": "z" },
+      "scene-sheep-fold/stone": { "surface": "stone-coursed", "tile": 1.7, "contrast": 0.6 },
+      "scene-sheep-fold/timber-post": { "surface": "timber-weathered", "tile": 0.8 },
+      "scene-sheep-fold/timber-z": { "surface": "timber-weathered", "tile": 0.8, "grain": "z" },
+      "scene-shrine/render": { "surface": "render-rough", "tile": 1, "contrast": 0.9 },
+      "scene-ski-lift-snow/iron": { "surface": "painted-metal-worn", "tile": 1.5, "contrast": 0.4 },
+      "scene-ski-lift-snow/painted-metal": { "surface": "painted-metal-worn", "tile": 2, "contrast": 0.4 },
+      "scene-ski-lift-snow/planks": { "surface": "planks-dark", "tile": 2, "contrast": 0.8 },
+      "scene-ski-lift-snow/steel": { "surface": "painted-metal-worn", "tile": 1.5, "contrast": 0.4 },
+      "scene-ski-lift/iron": { "surface": "painted-metal-worn", "tile": 1.5, "contrast": 0.4 },
+      "scene-ski-lift/painted-metal": { "surface": "painted-metal-worn", "tile": 2, "contrast": 0.4 },
+      "scene-ski-lift/planks": { "surface": "planks-dark", "tile": 2, "contrast": 0.8 },
+      "scene-ski-lift/steel": { "surface": "painted-metal-worn", "tile": 1.5, "contrast": 0.4 },
+      "scene-snow-cat/iron": { "surface": "painted-metal-worn", "tile": 1.5, "contrast": 0.4 },
+      "scene-snow-cat/painted-metal": { "surface": "painted-metal-worn", "tile": 2, "contrast": 0.4 },
+      "scene-snow-cat/steel": { "surface": "painted-metal-worn", "tile": 1.5, "contrast": 0.4 },
+      "scene-summit-alpine/stone-dressed": { "surface": "stone-rustic", "tile": 3, "contrast": 0.8 },
+      "scene-summit-snow/stone-dressed": { "surface": "stone-rustic", "tile": 3, "contrast": 0.8 },
+      "scene-trough-gate-warm/drape-steel": { "surface": "painted-metal-worn", "tile": 1.5, "contrast": 0.4 },
+      "scene-trough-gate-warm/drape-timber-x": { "surface": "timber-weathered", "tile": 0.8, "grain": "x" },
+      "scene-trough-gate-warm/timber-post": { "surface": "timber-weathered", "tile": 0.8 },
+      "scene-trough-gate/drape-steel": { "surface": "painted-metal-worn", "tile": 1.5, "contrast": 0.4 },
+      "scene-trough-gate/drape-timber-z": { "surface": "timber-weathered", "tile": 0.8, "grain": "z" },
+      "scene-trough-gate/stone": { "surface": "stone-coursed", "tile": 1.7, "contrast": 0.6 },
+      "scene-trough-gate/timber-post": { "surface": "timber-weathered", "tile": 0.8 },
+      "scene-vine-hut/tiles": { "surface": "roof-tiles-old", "tile": 1.5, "contrast": 0.7 },
+      "scene-well-warm/tiles": { "surface": "roof-tiles-old", "tile": 1.5, "contrast": 0.7 },
+      "scene-wind-pump/steel": { "surface": "painted-metal-worn", "tile": 1.5, "contrast": 0.4 },
+      "scene-wood-store-snow/planks": { "surface": "planks-dark", "tile": 2, "contrast": 0.8 },
+      "scene-wood-store/planks-x": { "surface": "planks-dark", "tile": 2, "grain": "x", "contrast": 0.8 },
+      "vine-post/timber-post": { "surface": "timber-weathered", "tile": 0.8 },
+      "washing-line/timber-post": { "surface": "timber-weathered", "tile": 0.8 }
+    }
+  }
+}

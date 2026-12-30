@@ -1,0 +1,296 @@
+{
+  "format": "bikar-workout",
+  "version": 1,
+  "id": "hard-90",
+  "name": "Hard Day",
+  "focus": "anaerobic",
+  "summary": "6 × 3 min VO₂, then two sets of 30 s on, 30 s off",
+  "note": "VO₂ efforts and short repeats in one session: a properly hard day.",
+  "order": 23,
+  "steps": [
+    {
+      "type": "warmup", "duration": "10:00", "from": 45, "to": 72,
+      "calls": [
+        { "at": 3, "text": "WARM UP", "detail": "Hard day: 3-min efforts, then 30/30s", "say": "Warm up easy. It's a hard day: six three-minute efforts, then two sets of thirty-thirties." },
+        { "at": "1:30", "text": "SPIN THE LEGS", "detail": "Light gear. Let them warm through" },
+        { "at": "3:00", "text": "LOOSEN UP", "detail": "Shoulders down, elbows soft" },
+        { "at": "4:30", "text": "BREATHE DEEP", "detail": "Full breaths. Open the lungs" },
+        { "at": "6:00", "text": "DRINK", "detail": "Fluids now. You'll need them" },
+        { "at": "7:30", "text": "THE PLAN", "detail": "6 × 3 min at 114%, then 2 sets of 30/30" },
+        { "at": "8:50", "text": "OPENERS NEXT", "detail": "Two quick spin-ups to prime the legs" }
+      ]
+    },
+    {
+      "type": "warmup", "duration": "0:20", "power": 95, "cue": "spin", "cadence": 100,
+      "calls": [
+        { "at": 0, "text": "OPENER", "detail": "20 s quick at 100 rpm", "say": "Opener. Quick feet." }
+      ]
+    },
+    { "type": "warmup", "duration": "0:40", "power": 60, "calls": [] },
+    {
+      "type": "warmup", "duration": "0:20", "power": 95, "cue": "spin", "cadence": 100,
+      "calls": [
+        { "at": 0, "text": "ONE MORE OPENER", "detail": "100 rpm, sharper. Then the work starts", "say": "One more opener. Then the work starts." }
+      ]
+    },
+    { "type": "warmup", "duration": "0:40", "power": 60, "calls": [] },
+    {
+      "type": "set",
+      "steps": [
+        {
+          "type": "work", "duration": "3:00", "power": 115, "label": "VO₂",
+          "calls": [
+            { "before": 15, "text": "EFFORT 1 OF 6", "detail": "3 min at 114%. Controlled start", "say": "First effort in fifteen. Three minutes, controlled start." },
+            { "at": 0, "text": "GO!", "detail": "3 min at 114%", "say": "Go!" },
+            { "at": "1:00", "style": "info", "text": "SETTLE", "detail": "Rhythmic breathing. Stay seated" },
+            { "at": "2:00", "text": "LAST MINUTE", "detail": "Now it bites. Hold 114%", "say": "Last minute." },
+            { "toGo": 30, "text": "30 SECONDS", "detail": "Hold the power", "say": "Thirty seconds." },
+            { "toGo": 10, "text": "10 SECONDS", "detail": "Nearly there" }
+          ]
+        },
+        {
+          "type": "rest", "duration": "3:00", "power": 50,
+          "calls": [
+            { "at": 3, "text": "ONE DONE", "detail": "Spin easy. Three minutes", "say": "One done. Spin easy." },
+            { "at": "1:00", "text": "DRINK", "detail": "Sip while it's easy" },
+            { "at": "2:00", "style": "info", "text": "RESET", "detail": "Heart rate down, mind on the next" }
+          ]
+        },
+        {
+          "type": "work", "duration": "3:00", "power": 115, "label": "VO₂",
+          "calls": [
+            { "before": 15, "text": "EFFORT 2 OF 6", "detail": "Same again. Breathe from the start", "say": "Effort 2 in fifteen." },
+            { "at": 0, "text": "GO!", "detail": "3 min at 114%", "say": "Go!" },
+            { "at": "1:00", "style": "info", "text": "BREATHE", "detail": "Breathe out hard. Relax your face" },
+            { "at": "2:00", "text": "LAST MINUTE", "detail": "Stay on it. Don't fade", "say": "Last minute." },
+            { "toGo": 30, "text": "30 SECONDS", "detail": "Hold the power", "say": "Thirty seconds." },
+            { "toGo": 10, "text": "10 SECONDS", "detail": "Nearly there" }
+          ]
+        },
+        {
+          "type": "rest", "duration": "3:00", "power": 50,
+          "calls": [
+            { "at": 3, "text": "TWO DONE", "detail": "Spin easy. Long breaths", "say": "Two done." },
+            { "at": "1:00", "text": "SHAKE OUT", "detail": "Loosen your hands and shoulders" },
+            { "at": "2:00", "style": "info", "text": "NEXT ONE", "detail": "Same pace. Same calm start" }
+          ]
+        },
+        {
+          "type": "work", "duration": "3:00", "power": 115, "label": "VO₂",
+          "calls": [
+            { "before": 15, "text": "EFFORT 3 OF 6", "detail": "Commit from the first pedal", "say": "Effort 3 in fifteen." },
+            { "at": 0, "text": "GO!", "detail": "3 min at 114%", "say": "Go!" },
+            { "at": "1:00", "style": "info", "text": "FORM", "detail": "Quiet upper body. Legs do the work" },
+            { "at": "2:00", "text": "LAST MINUTE", "detail": "Halfway through the set after this", "say": "Last minute." },
+            { "toGo": 30, "text": "30 SECONDS", "detail": "Hold the power", "say": "Thirty seconds." },
+            { "toGo": 10, "text": "10 SECONDS", "detail": "Nearly there" }
+          ]
+        },
+        {
+          "type": "rest", "duration": "3:00", "power": 50,
+          "calls": [
+            { "at": 3, "text": "HALFWAY", "detail": "Three done, three to go", "say": "Halfway. Three done, three to go." },
+            { "at": "1:00", "text": "DRINK", "detail": "Breathe it down" },
+            { "at": "2:00", "style": "info", "text": "GET READY", "detail": "Breathing settled? Same pace again" }
+          ]
+        },
+        {
+          "type": "work", "duration": "3:00", "power": 115, "label": "VO₂",
+          "calls": [
+            { "before": 15, "text": "EFFORT 4 OF 6", "detail": "Past halfway. Stay strong", "say": "Effort 4 in fifteen." },
+            { "at": 0, "text": "GO!", "detail": "3 min at 114%", "say": "Go!" },
+            { "at": "1:00", "style": "info", "text": "STAY CALM", "detail": "Hard, but you're in control" },
+            { "at": "2:00", "text": "LAST MINUTE", "detail": "It hurts because it's working", "say": "Last minute." },
+            { "toGo": 30, "text": "30 SECONDS", "detail": "Hold the power", "say": "Thirty seconds." },
+            { "toGo": 10, "text": "10 SECONDS", "detail": "Nearly there" }
+          ]
+        },
+        {
+          "type": "rest", "duration": "3:00", "power": 50,
+          "calls": [
+            { "at": 3, "text": "FOUR DONE", "detail": "Two left. Spin easy", "say": "Four done. Two left." },
+            { "at": "1:00", "text": "STAY LOOSE", "detail": "Relax. Easy pedalling" },
+            { "at": "2:00", "style": "info", "text": "NEXT ONE", "detail": "Five of six. Keep it going" }
+          ]
+        },
+        {
+          "type": "work", "duration": "3:00", "power": 115, "label": "VO₂",
+          "calls": [
+            { "before": 15, "text": "EFFORT 5 OF 6", "detail": "Two left. One at a time", "say": "Effort 5 in fifteen." },
+            { "at": 0, "text": "GO!", "detail": "3 min at 114%", "say": "Go!" },
+            { "at": "1:00", "style": "info", "text": "FOCUS", "detail": "Count strokes, not seconds" },
+            { "at": "2:00", "text": "LAST MINUTE", "detail": "One more after this", "say": "Last minute." },
+            { "toGo": 30, "text": "30 SECONDS", "detail": "Hold the power", "say": "Thirty seconds." },
+            { "toGo": 10, "text": "10 SECONDS", "detail": "Nearly there" }
+          ]
+        },
+        {
+          "type": "rest", "duration": "3:00", "power": 50,
+          "calls": [
+            { "at": 3, "text": "ONE LEFT", "detail": "Recover well. Last of the set next", "say": "One left in this set." },
+            { "at": "1:00", "text": "DRINK", "detail": "Sip, then settle" },
+            { "at": "2:00", "style": "info", "text": "LAST OF THE SET", "detail": "One more, then ten minutes easy" }
+          ]
+        },
+        {
+          "type": "work", "duration": "3:00", "power": 115, "label": "VO₂",
+          "calls": [
+            { "before": 15, "text": "EFFORT 6 OF 6", "detail": "Last of the set. Make it count", "say": "Effort 6 in fifteen." },
+            { "at": 0, "text": "LAST REP · GO!", "detail": "Last of the 3-minute set. All in", "say": "Last rep of the set! All in!" },
+            { "at": "1:00", "text": "LAST OF THE SET", "detail": "Hold it. Ten easy minutes after this" },
+            { "at": "2:00", "text": "LAST MINUTE", "detail": "Dig deep. Then ten easy minutes", "say": "Last minute." },
+            { "toGo": 30, "text": "30 SECONDS", "detail": "Hold the power", "say": "Thirty seconds." },
+            { "toGo": 10, "text": "10 SECONDS", "detail": "Nearly there" }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "steady", "duration": "10:00", "power": 65, "label": "Endurance",
+      "calls": [
+        { "at": 3, "style": "relax", "text": "3-MIN SET DONE", "detail": "18 minutes hard. Now 10 easy", "say": "Six efforts done! Ten easy minutes now." },
+        { "at": "1:40", "text": "ENDURANCE", "detail": "Easy, steady. Let the legs recover" },
+        { "at": "3:20", "text": "DRINK", "detail": "Get plenty of fluid in" },
+        { "at": "5:00", "text": "EAT", "detail": "A bite of food if you have it" },
+        { "at": "6:40", "text": "BREATHE", "detail": "Long, slow breaths. Recharge" },
+        { "at": "8:20", "text": "30/30s NEXT", "detail": "6 × 30 s on, 30 s off. Twice", "say": "Thirty-thirties next. Six of them, twice." }
+      ]
+    },
+    {
+      "type": "set",
+      "steps": [
+        {
+          "type": "work", "duration": "0:30", "power": 140, "cue": "sprint", "label": "30 on", "free": true,
+          "calls": [
+            { "before": 15, "text": "30/30s · SET 1", "detail": "30 s at 140%, 30 s easy. Six times", "say": "Thirty-thirties in fifteen. Thirty seconds hard, thirty easy, six times." },
+            { "at": 0, "text": "GO · 1 OF 6", "detail": "30 s at 140%. Snap into it", "say": "Go!" },
+            { "at": 15, "text": "HOLD IT", "detail": "15 seconds. Stay seated" }
+          ]
+        },
+        { "type": "rest", "duration": "0:30", "power": 50, "calls": [] },
+        {
+          "type": "work", "duration": "0:30", "power": 140, "cue": "sprint", "label": "30 on", "free": true,
+          "calls": [
+            { "at": 0, "text": "GO · 2 OF 6", "detail": "Fast feet. Breathe out hard", "say": "Go!" }
+          ]
+        },
+        { "type": "rest", "duration": "0:30", "power": 50, "calls": [] },
+        {
+          "type": "work", "duration": "0:30", "power": 140, "cue": "sprint", "label": "30 on", "free": true,
+          "calls": [
+            { "at": 0, "text": "GO · 3 OF 6", "detail": "The middle of the set", "say": "Go!" },
+            { "at": 15, "text": "STAY ON IT", "detail": "Relax your face, drive the legs" }
+          ]
+        },
+        { "type": "rest", "duration": "0:30", "power": 50, "calls": [] },
+        {
+          "type": "work", "duration": "0:30", "power": 140, "cue": "sprint", "label": "30 on", "free": true,
+          "calls": [
+            { "at": 0, "text": "GO · 4 OF 6", "detail": "Past halfway. Hold the form", "say": "Go!" }
+          ]
+        },
+        { "type": "rest", "duration": "0:30", "power": 50, "calls": [] },
+        {
+          "type": "work", "duration": "0:30", "power": 140, "cue": "sprint", "label": "30 on", "free": true,
+          "calls": [
+            { "at": 0, "text": "GO · 5 OF 6", "detail": "Two left. Dig in", "say": "Go!" },
+            { "at": 15, "text": "DIG IN", "detail": "15 more seconds" }
+          ]
+        },
+        { "type": "rest", "duration": "0:30", "power": 50, "calls": [] },
+        {
+          "type": "work", "duration": "0:30", "power": 140, "cue": "sprint", "label": "30 on", "free": true,
+          "calls": [
+            { "at": 0, "text": "LAST REP · GO!", "detail": "Last of the set. All of it", "say": "Last rep of the set! Go!" },
+            { "at": 15, "text": "15 SECONDS", "detail": "Then five minutes easy", "say": "Fifteen seconds, then five minutes easy." }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "rest", "duration": "5:00", "power": 55,
+      "calls": [
+        { "at": 3, "text": "SET DONE", "detail": "Five minutes easy. One set left", "say": "Set done. Five minutes easy, then one more." },
+        { "at": "1:10", "text": "DRINK", "detail": "Plenty of fluid now" },
+        { "at": "2:30", "text": "BREATHE IT DOWN", "detail": "Let your heart rate come right down" },
+        { "at": "3:45", "style": "info", "text": "LAST SET NEXT", "detail": "Six more. This is the one", "say": "The last set's next. Six more." }
+      ]
+    },
+    {
+      "type": "set",
+      "steps": [
+        {
+          "type": "work", "duration": "0:30", "power": 140, "cue": "sprint", "label": "30 on", "free": true,
+          "calls": [
+            { "before": 15, "text": "LAST SET", "detail": "Six more 30/30s. Finish the day", "say": "Last set in fifteen. Six more, and the hard day's done." },
+            { "at": 0, "text": "LAST SET · GO!", "detail": "30 s at 140%. Same as before", "say": "Last set! Go!" },
+            { "at": 15, "text": "HOLD IT", "detail": "Strong legs, quiet upper body" }
+          ]
+        },
+        { "type": "rest", "duration": "0:30", "power": 50, "calls": [] },
+        {
+          "type": "work", "duration": "0:30", "power": 140, "cue": "sprint", "label": "30 on", "free": true,
+          "calls": [
+            { "at": 0, "text": "GO · 2 OF 6", "detail": "Stay sharp. Same power", "say": "Go!" },
+            { "at": 15, "text": "STAY ON IT", "detail": "Don't let it fade" }
+          ]
+        },
+        { "type": "rest", "duration": "0:30", "power": 50, "calls": [] },
+        {
+          "type": "work", "duration": "0:30", "power": 140, "cue": "sprint", "label": "30 on", "free": true,
+          "calls": [
+            { "at": 0, "text": "GO · 3 OF 6", "detail": "The middle of the last set", "say": "Go!" },
+            { "at": 15, "text": "HALFWAY", "detail": "Halfway through the last set", "say": "Halfway through the last set." }
+          ]
+        },
+        { "type": "rest", "duration": "0:30", "power": 50, "calls": [] },
+        {
+          "type": "work", "duration": "0:30", "power": 140, "cue": "sprint", "label": "30 on", "free": true,
+          "calls": [
+            { "at": 0, "text": "GO · 4 OF 6", "detail": "Three left. Dig in", "say": "Go!" },
+            { "at": 15, "text": "DIG IN", "detail": "It's working. Hold it", "say": "Dig in." }
+          ]
+        },
+        { "type": "rest", "duration": "0:30", "power": 50, "calls": [] },
+        {
+          "type": "work", "duration": "0:30", "power": 140, "cue": "sprint", "label": "30 on", "free": true,
+          "calls": [
+            { "at": 0, "text": "GO · 5 OF 6", "detail": "Two left. Heavy legs: push anyway", "say": "Go!" },
+            { "at": 15, "text": "PUSH", "detail": "One more after this", "say": "Push! One more after this." }
+          ]
+        },
+        { "type": "rest", "duration": "0:30", "power": 50, "calls": [] },
+        {
+          "type": "work", "duration": "0:30", "power": 140, "cue": "sprint", "label": "30 on", "free": true,
+          "calls": [
+            { "at": 0, "text": "LAST ONE · GO!", "detail": "The last 30 s of the day. Everything", "say": "Last one! Everything you have left!" },
+            { "at": 15, "text": "15 SECONDS!", "detail": "Empty the tank", "say": "Fifteen seconds! Empty the tank!" }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "steady", "duration": "12:00", "power": 65, "label": "Endurance",
+      "calls": [
+        { "at": 3, "style": "relax", "text": "HARD DAY DONE", "detail": "All the work's done. 12 easy minutes", "say": "That's the hard day done! Twelve easy minutes now." },
+        { "at": "1:40", "text": "SPIN IT OUT", "detail": "Easy gear, flush the legs" },
+        { "at": "3:20", "text": "DRINK", "detail": "Refuel: drink and eat" },
+        { "at": "5:00", "text": "ENDURANCE", "detail": "Easy, steady. Chat pace" },
+        { "at": "6:40", "text": "BREATHE", "detail": "Long, slow breaths" },
+        { "at": "8:20", "text": "RELAX", "detail": "Loose hands, soft elbows" },
+        { "at": "10:20", "text": "NEARLY HOME", "detail": "Cool-down next" }
+      ]
+    },
+    {
+      "type": "cooldown", "duration": "7:00", "from": 60, "to": 40,
+      "calls": [
+        { "at": 3, "text": "COOL DOWN", "detail": "18 hard efforts. A proper hard day", "say": "Cool down. Eighteen hard efforts. That was a proper hard day." },
+        { "at": "1:40", "text": "WHAT YOU BUILT", "detail": "Going deep, recovering, going again", "say": "That's going deep, recovering, and going again." },
+        { "at": "3:20", "text": "STRETCH", "detail": "Sit up tall, roll your shoulders" },
+        { "at": "4:50", "text": "DRINK", "detail": "Refuel now. Protein too" },
+        { "toGo": "1:00", "text": "ALMOST DONE", "detail": "One minute. Breathe out" }
+      ]
+    }
+  ],
+  "finish": { "text": "WORKOUT COMPLETE", "detail": "Hard Day · 18 efforts", "say": "Workout complete. A proper hard day." }
+}

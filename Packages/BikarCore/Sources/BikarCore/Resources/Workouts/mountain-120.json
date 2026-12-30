@@ -1,0 +1,182 @@
+{
+  "format": "bikar-workout",
+  "version": 1,
+  "id": "mountain-120",
+  "name": "Mountain Stage",
+  "focus": "climbing",
+  "summary": "Three long climbs, two steep ramps and a summit finish",
+  "note": "Long climbs, steep ramps and a summit finish: a mountain stage indoors.",
+  "order": 26,
+  "steps": [
+    {
+      "type": "warmup", "duration": "14:00", "from": 45, "to": 72,
+      "calls": [
+        { "at": 3, "text": "MOUNTAIN STAGE", "detail": "Three climbs, two ramps, a summit", "say": "It's a mountain stage. Three long climbs, two steep ramps and a summit finish. Warm up easy." },
+        { "at": "1:40", "text": "SPIN THE LEGS", "detail": "Light gear. Long day ahead" },
+        { "at": "3:20", "text": "LOOSEN UP", "detail": "Relax your lower back and shoulders" },
+        { "at": "5:00", "text": "BREATHE", "detail": "Slow, full breaths" },
+        { "at": "6:40", "text": "DRINK", "detail": "Start drinking early" },
+        { "at": "8:20", "text": "LOW CADENCE", "detail": "Climbs at 80 rpm, ramps at 72. Seated", "say": "The climbs are at eighty rpm, the ramps at seventy-two. Seated." },
+        { "at": "10:00", "text": "PACE IT", "detail": "The summit is two hours away. Patience" },
+        { "at": "12:00", "text": "OPENER NEXT", "detail": "One quick spin-up to wake the legs" }
+      ]
+    },
+    {
+      "type": "warmup", "duration": "0:20", "power": 95, "cue": "spin", "cadence": 100,
+      "calls": [
+        { "at": 0, "text": "OPENER", "detail": "20 s quick at 100 rpm", "say": "Opener. Quick feet." }
+      ]
+    },
+    { "type": "warmup", "duration": "0:40", "power": 60, "calls": [] },
+    {
+      "type": "work", "duration": "15:00", "power": 90, "cue": "climb", "cadence": 80, "label": "First climb",
+      "calls": [
+        { "before": 15, "text": "FIRST CLIMB", "detail": "15 min at 90%, 80 rpm. Seated", "say": "First climb in fifteen. Fifteen minutes at eighty rpm." },
+        { "at": 0, "text": "CLIMB!", "detail": "90% · 80 rpm · steady pace", "say": "Climb! Settle into a steady pace." },
+        { "at": "1:30", "style": "info", "text": "80 RPM", "detail": "Seated, round strokes. Find a rhythm", "say": "Eighty rpm. Find a rhythm." },
+        { "at": "3:30", "style": "info", "text": "BREATHE", "detail": "Belly breaths. Relax your grip" },
+        { "at": "5:30", "style": "info", "text": "STILL HIPS", "detail": "No rocking. Power from the legs" },
+        { "at": "7:30", "text": "HALFWAY UP", "detail": "7½ min climbed. Steady", "say": "Halfway up." },
+        { "at": "9:30", "style": "info", "text": "DRINK", "detail": "A sip on the climb" },
+        { "at": "11:30", "style": "info", "text": "FORM CHECK", "detail": "Shoulders down, elbows soft" },
+        { "at": "13:20", "text": "NEARLY THERE", "detail": "The top is close. Hold 80 rpm" },
+        { "toGo": 30, "text": "30 SECONDS", "detail": "Crest it smoothly" },
+        { "toGo": 10, "text": "10 SECONDS", "detail": "Over the top" }
+      ]
+    },
+    {
+      "type": "rest", "duration": "5:00", "power": 55,
+      "calls": [
+        { "at": 3, "text": "OVER THE TOP", "detail": "Descend: spin easy for five minutes", "say": "Over the top. Spin easy on the descent." },
+        { "at": "1:10", "text": "DRINK", "detail": "Drink on the descent" },
+        { "at": "2:30", "text": "EAT", "detail": "Fuel for the next climb" },
+        { "at": "3:45", "style": "info", "text": "NEXT: CLIMB 2", "detail": "15 min at 92%. A touch harder" }
+      ]
+    },
+    {
+      "type": "work", "duration": "15:00", "power": 92, "cue": "climb", "cadence": 80, "label": "Second climb",
+      "calls": [
+        { "before": 15, "text": "SECOND CLIMB", "detail": "15 min at 92%, 80 rpm", "say": "Second climb in fifteen. A touch harder." },
+        { "at": 0, "text": "CLIMB!", "detail": "92% · 80 rpm · stay seated", "say": "Climb!" },
+        { "at": "1:30", "style": "info", "text": "SETTLE", "detail": "Find the rhythm again. 80 rpm" },
+        { "at": "3:30", "style": "info", "text": "BREATHE", "detail": "Long breaths out" },
+        { "at": "5:30", "style": "info", "text": "STAY SEATED", "detail": "Resist standing. Smooth and round" },
+        { "at": "7:30", "text": "HALFWAY UP", "detail": "7½ min to the top", "say": "Halfway up." },
+        { "at": "9:30", "style": "info", "text": "DRINK", "detail": "Sip while you climb" },
+        { "at": "11:30", "text": "DIG IN", "detail": "Heavy legs. That's the mountain", "say": "Dig in." },
+        { "at": "13:20", "text": "NEARLY THERE", "detail": "Over the top soon. Hold it" },
+        { "toGo": 30, "text": "30 SECONDS", "detail": "Crest it" },
+        { "toGo": 10, "text": "10 SECONDS", "detail": "Over the top" }
+      ]
+    },
+    {
+      "type": "rest", "duration": "5:00", "power": 55,
+      "calls": [
+        { "at": 3, "text": "OVER THE TOP", "detail": "Two climbs done. Spin easy", "say": "Two climbs done. Spin easy." },
+        { "at": "1:10", "text": "DRINK", "detail": "Plenty of fluid" },
+        { "at": "2:30", "text": "EAT", "detail": "A bite now for the climbs ahead" },
+        { "at": "3:45", "style": "info", "text": "NEXT: CLIMB 3", "detail": "12 min at 95%. Steeper" }
+      ]
+    },
+    {
+      "type": "work", "duration": "12:00", "power": 95, "cue": "climb", "cadence": 78, "label": "Third climb",
+      "calls": [
+        { "before": 15, "text": "THIRD CLIMB", "detail": "12 min at 95%, 78 rpm. Steeper", "say": "Third climb in fifteen. Steeper." },
+        { "at": 0, "text": "CLIMB!", "detail": "95% · 78 rpm · steeper now", "say": "Climb! Steeper now." },
+        { "at": "1:30", "style": "info", "text": "78 RPM", "detail": "Steeper gradient. Keep it round" },
+        { "at": "3:30", "style": "info", "text": "BREATHE", "detail": "Deep and steady. Stay calm" },
+        { "at": "5:00", "text": "HALFWAY", "detail": "Halfway through the stage", "say": "Halfway through the stage!" },
+        { "at": "7:00", "text": "HOLD IT", "detail": "Strong and seated. Don't fade" },
+        { "at": "9:00", "text": "STAY ON IT", "detail": "Three minutes to the top", "say": "Three minutes to the top." },
+        { "at": "10:30", "text": "NEARLY THERE", "detail": "The top is in sight" },
+        { "toGo": 30, "text": "30 SECONDS", "detail": "Crest it" },
+        { "toGo": 10, "text": "10 SECONDS", "detail": "Over the top" }
+      ]
+    },
+    {
+      "type": "rest", "duration": "6:00", "power": 60,
+      "calls": [
+        { "at": 3, "text": "THREE CLIMBS DONE", "detail": "Six minutes easy. Ramps next", "say": "Three climbs done! Six easy minutes, then the ramps." },
+        { "at": "1:20", "text": "DRINK", "detail": "Get fluid in" },
+        { "at": "2:40", "text": "EAT", "detail": "Last food before the finale" },
+        { "at": "4:00", "style": "info", "text": "STEEP RAMPS NEXT", "detail": "Two × 6 min at 103%, 72 rpm", "say": "Steep ramps next. Two of them, six minutes each." }
+      ]
+    },
+    {
+      "type": "set",
+      "steps": [
+        {
+          "type": "work", "duration": "6:00", "power": 103, "cue": "climb", "cadence": 72, "label": "Steep ramp",
+          "calls": [
+            { "before": 15, "text": "STEEP RAMP 1", "detail": "6 min at 103%, 72 rpm. Grind it", "say": "Steep ramp in fifteen. Six minutes, seventy-two rpm." },
+            { "at": 0, "text": "RAMP · CLIMB!", "detail": "103% · 72 rpm · heavy and seated", "say": "Climb! Heavy and seated." },
+            { "at": "1:00", "style": "info", "text": "72 RPM", "detail": "Heavy legs, low cadence. Push through", "say": "Seventy-two rpm. Push through." },
+            { "at": "3:00", "text": "HALFWAY UP", "detail": "3 min done. Stay seated", "say": "Halfway up." },
+            { "at": "4:30", "text": "GRIND IT", "detail": "Over threshold. Keep turning" },
+            { "toGo": 30, "text": "30 SECONDS", "detail": "Nearly over the top" },
+            { "toGo": 10, "text": "10 SECONDS", "detail": "Over!" }
+          ]
+        },
+        {
+          "type": "rest", "duration": "4:00", "power": 55,
+          "calls": [
+            { "at": 3, "text": "OVER THE TOP", "detail": "Spin easy. One more ramp", "say": "Over the top. One more ramp." },
+            { "at": "1:10", "text": "DRINK", "detail": "Sip and breathe it down" },
+            { "at": "2:30", "text": "STAY LOOSE", "detail": "Shake out your hands and shoulders" }
+          ]
+        },
+        {
+          "type": "work", "duration": "6:00", "power": 103, "cue": "climb", "cadence": 72, "label": "Steep ramp",
+          "calls": [
+            { "before": 15, "text": "STEEP RAMP 2", "detail": "Same again. Then the valley", "say": "Second ramp in fifteen. Then the valley." },
+            { "at": 0, "text": "LAST RAMP · CLIMB!", "detail": "103% · 72 rpm · grind it out", "say": "Last ramp! Grind it out!" },
+            { "at": "1:00", "style": "info", "text": "SETTLE", "detail": "72 rpm. Find the grind again" },
+            { "at": "3:00", "text": "HALFWAY UP", "detail": "3 min left on the ramps", "say": "Halfway up. Three minutes left on the ramps." },
+            { "at": "4:30", "text": "DIG IN", "detail": "Last steep pitch. Hold it", "say": "Dig in." },
+            { "toGo": 30, "text": "30 SECONDS", "detail": "Then the valley road" },
+            { "toGo": 10, "text": "10 SECONDS", "detail": "Over the top" }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "steady", "duration": "20:00", "power": 68, "label": "Valley road",
+      "calls": [
+        { "at": 3, "style": "relax", "text": "VALLEY ROAD", "detail": "20 min easy. Save it for the summit", "say": "The valley road. Twenty easy minutes. Save it for the summit." },
+        { "at": "1:40", "text": "RECOVER", "detail": "Easy spin. Let the legs come back" },
+        { "at": "3:20", "text": "DRINK", "detail": "Plenty of fluid now" },
+        { "at": "5:00", "text": "EAT", "detail": "Last food before the summit" },
+        { "at": "6:40", "text": "RELAX", "detail": "Loose hands, soft elbows" },
+        { "at": "8:20", "text": "BREATHE", "detail": "Long, slow breaths" },
+        { "at": "10:00", "text": "FORM CHECK", "detail": "Smooth circles, still hips" },
+        { "at": "11:40", "text": "DRINK", "detail": "Keep sipping" },
+        { "at": "13:20", "text": "STAY STEADY", "detail": "All-day pace. Patience" },
+        { "at": "15:00", "text": "STRETCH", "detail": "Stand for a few strokes, then sit" },
+        { "at": "16:40", "text": "SUMMIT SOON", "detail": "2 min at 110% to finish the stage", "say": "The summit's coming. Two minutes to finish the stage." },
+        { "at": "18:20", "text": "GET READY", "detail": "Fresh legs for the summit" }
+      ]
+    },
+    {
+      "type": "work", "duration": "2:00", "power": 110, "cue": "climb", "label": "Summit finish",
+      "calls": [
+        { "before": 15, "text": "SUMMIT FINISH", "detail": "2 minutes. The last climb of the day", "say": "Summit finish in fifteen! Two minutes, the last climb of the day." },
+        { "at": 0, "text": "SUMMIT · LAST ONE!", "detail": "110% · everything to the top", "say": "Summit finish! Everything to the top! Go!" },
+        { "at": 45, "text": "DIG DEEP", "detail": "The finish line is on the summit", "say": "Dig deep! The finish is on the summit!" },
+        { "toGo": 30, "text": "30 SECONDS!", "detail": "Out of the saddle. Drive!", "say": "Thirty seconds! Out of the saddle and drive!" },
+        { "toGo": 10, "text": "10 SECONDS!", "detail": "Over the top! Empty it!", "say": "Ten seconds! Empty it!" }
+      ]
+    },
+    {
+      "type": "cooldown", "duration": "9:00", "from": 60, "to": 40,
+      "calls": [
+        { "at": 3, "text": "ON THE SUMMIT", "detail": "Three climbs, two ramps, a summit", "say": "You're on the summit! Three climbs, two ramps and a summit finish." },
+        { "at": "1:40", "text": "SPIN IT OUT", "detail": "Easy gear. Let your heart rate fall" },
+        { "at": "3:20", "text": "WHAT YOU BUILT", "detail": "The strength for long mountain days", "say": "That's the strength for long days in the mountains." },
+        { "at": "5:00", "text": "STRETCH", "detail": "Sit up tall, roll your shoulders" },
+        { "at": "6:40", "text": "DRINK", "detail": "Refuel: drink and eat well" },
+        { "toGo": "1:00", "text": "ALMOST DONE", "detail": "One minute. Breathe out" }
+      ]
+    }
+  ],
+  "finish": { "text": "STAGE COMPLETE", "detail": "Mountain Stage · summit reached", "say": "Stage complete. Summit reached." }
+}

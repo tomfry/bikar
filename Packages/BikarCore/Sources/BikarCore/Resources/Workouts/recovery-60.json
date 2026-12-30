@@ -1,0 +1,130 @@
+{
+  "format": "bikar-workout",
+  "version": 1,
+  "id": "recovery-60",
+  "name": "Sunday Paper",
+  "focus": "recovery",
+  "summary": "An easy hour with five short spin-ups",
+  "note": "An hour of easy spinning: long enough to feel better, easy enough to cost nothing.",
+  "order": 38,
+  "steps": [
+    {
+      "type": "warmup", "duration": "8:00", "from": 45, "to": 60,
+      "calls": [
+        { "at": 3, "text": "WARM UP", "detail": "An easy hour. Settle in", "say": "Warm up easy. An easy hour today." },
+        { "at": "1:30", "text": "SPIN THE LEGS", "detail": "Light gear, quick and easy" },
+        { "at": "3:00", "text": "LOOSEN UP", "detail": "Drop your shoulders, soft hands" },
+        { "at": "4:30", "text": "BREATHE DEEP", "detail": "Long, slow breaths as it warms up" },
+        { "at": "6:00", "text": "DRINK", "detail": "A few sips before the work starts" },
+        { "at": "6:50", "text": "THE PLAN", "detail": "Easy hour, five short spin-ups", "say": "An easy hour, with five short spin-ups." }
+      ]
+    },
+    {
+      "type": "steady", "duration": "21:00", "power": 56, "label": "Easy",
+      "calls": [
+        { "at": 3, "text": "EASY HOUR", "detail": "56%. You could read the paper", "say": "Easy now. You could read the paper at this pace." },
+        { "at": "1:40", "text": "WHY IT HELPS", "detail": "Easy miles help you recover" },
+        { "at": "3:20", "text": "BREATHE", "detail": "Slow and calm" },
+        { "at": "5:00", "text": "FIND A RHYTHM", "detail": "Smooth, even pedalling" },
+        { "at": "6:40", "text": "RELAX", "detail": "Loose hands, soft elbows" },
+        { "at": "8:20", "text": "DRINK", "detail": "Little and often" },
+        { "at": "10:00", "text": "BREATHE", "detail": "Calm and steady. You could chat" },
+        { "at": "11:40", "text": "FORM CHECK", "detail": "Knees in line, smooth circles" },
+        { "at": "13:20", "text": "STAY SMOOTH", "detail": "Even pressure through every stroke" },
+        { "at": "15:00", "text": "EAT SOMETHING", "detail": "A bite every half hour on long rides" },
+        { "at": "16:40", "text": "SHOULDERS DOWN", "detail": "Let the tension go" },
+        { "at": "18:20", "text": "CADENCE", "detail": "85 to 95 rpm. Light and quick" },
+        { "at": "20:00", "text": "SIT BACK", "detail": "Weight on the sit bones, not the hands" }
+      ]
+    },
+    {
+      "type": "set",
+      "steps": [
+        {
+          "type": "work", "duration": "0:20", "power": 70, "cue": "spin", "cadence": 110, "label": "Spin-up",
+          "calls": [
+            { "before": 15, "text": "SPIN-UP 1 OF 5", "detail": "20 s at 110 rpm. Quick, not hard", "say": "First spin-up in fifteen. Twenty seconds at seventy percent." },
+            { "at": 0, "text": "SPIN IT UP!", "detail": "70% · 110 rpm", "say": "Spin it up!" }
+          ]
+        },
+        {
+          "type": "rest", "duration": "5:00", "power": 54,
+          "calls": [
+            { "at": 3, "text": "SPIN-UP 1 DONE", "detail": "Spin easy. Five minutes to recover", "say": "Spin-up one done. Spin easy." },
+            { "at": "1:18", "text": "STAY LOOSE", "detail": "Easy gear, quick legs" },
+            { "at": "2:33", "text": "SPIN EASY", "detail": "Let the legs refill" },
+            { "at": "3:48", "text": "DRINK", "detail": "Sip while it's easy" }
+          ]
+        },
+        {
+          "type": "work", "duration": "0:20", "power": 70, "cue": "spin", "cadence": 110, "label": "Spin-up",
+          "calls": [
+            { "before": 15, "text": "SPIN-UP 2 OF 5", "detail": "20 s at 70% · 110 rpm", "say": "Spin-up two in fifteen." },
+            { "at": 0, "text": "SPIN IT UP!", "detail": "70% · 110 rpm", "say": "Spin it up!" }
+          ]
+        },
+        {
+          "type": "rest", "duration": "5:00", "power": 54,
+          "calls": [
+            { "at": 3, "text": "SPIN-UP 2 DONE", "detail": "Spin easy. Five minutes to recover", "say": "Spin-up two done. Spin easy." },
+            { "at": "1:18", "text": "SHAKE OUT", "detail": "Loose hands, relaxed shoulders" },
+            { "at": "2:33", "text": "BREATHE", "detail": "Slow it right down" },
+            { "at": "3:48", "text": "STAY LOOSE", "detail": "Easy gear, quick legs" }
+          ]
+        },
+        {
+          "type": "work", "duration": "0:20", "power": 70, "cue": "spin", "cadence": 110, "label": "Spin-up",
+          "calls": [
+            { "before": 15, "text": "SPIN-UP 3 OF 5", "detail": "20 s at 70% · 110 rpm", "say": "Spin-up three in fifteen." },
+            { "at": 0, "text": "SPIN IT UP!", "detail": "70% · 110 rpm", "say": "Spin it up!" }
+          ]
+        },
+        {
+          "type": "rest", "duration": "5:00", "power": 54,
+          "calls": [
+            { "at": 3, "text": "SPIN-UP 3 DONE", "detail": "Spin easy. Five minutes to recover", "say": "Spin-up three done. Spin easy." },
+            { "at": "1:18", "text": "DRINK", "detail": "Sip while it's easy" },
+            { "at": "2:33", "style": "info", "text": "RESET", "detail": "Mind on the next one" },
+            { "at": "3:48", "text": "SHAKE OUT", "detail": "Loose hands, relaxed shoulders" }
+          ]
+        },
+        {
+          "type": "work", "duration": "0:20", "power": 70, "cue": "spin", "cadence": 110, "label": "Spin-up",
+          "calls": [
+            { "before": 15, "text": "SPIN-UP 4 OF 5", "detail": "20 s at 70% · 110 rpm", "say": "Spin-up four in fifteen." },
+            { "at": 0, "text": "SPIN IT UP!", "detail": "70% · 110 rpm", "say": "Spin it up!" }
+          ]
+        },
+        {
+          "type": "rest", "duration": "5:00", "power": 54,
+          "calls": [
+            { "at": 3, "text": "ONE LEFT", "detail": "Recover well. The last is the big one", "say": "One left. Recover well." },
+            { "at": "1:18", "text": "STAY LOOSE", "detail": "Easy gear, quick legs" },
+            { "at": "2:33", "text": "SPIN EASY", "detail": "Let the legs refill" },
+            { "at": "3:48", "text": "DRINK", "detail": "Sip while it's easy" }
+          ]
+        },
+        {
+          "type": "work", "duration": "0:20", "power": 70, "cue": "spin", "cadence": 110, "label": "Spin-up",
+          "calls": [
+            { "before": 15, "text": "LAST SPIN-UP", "detail": "20 s at 70% · 110 rpm", "say": "Last one in fifteen. Make it count." },
+            { "at": 0, "text": "LAST ONE · SPIN IT UP!", "detail": "70% · 110 rpm", "say": "Last one! Make it count." }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "cooldown", "duration": "9:20", "from": 60, "to": 40,
+      "calls": [
+        { "at": 3, "text": "COOL DOWN", "detail": "An easy hour, done right", "say": "Cool down. An easy hour, done right." },
+        { "at": "1:40", "text": "WHAT YOU BUILT", "detail": "Recovery is when the fitness lands", "say": "Recovery is when the fitness from hard days lands." },
+        { "at": "3:10", "text": "SPIN IT OUT", "detail": "Easy gear. Let your heart rate fall" },
+        { "at": "4:40", "text": "STRETCH", "detail": "Sit up tall, roll your shoulders" },
+        { "at": "6:10", "text": "DRINK", "detail": "Start refuelling now" },
+        { "at": "7:40", "text": "BREATHE OUT", "detail": "Long, slow breaths" },
+        { "toGo": "1:00", "text": "ALMOST DONE", "detail": "One minute. Easy spin" }
+      ]
+    }
+  ],
+  "finish": { "text": "RIDE COMPLETE", "detail": "Sunday Paper · an easy hour", "say": "Ride complete. An easy hour." }
+}

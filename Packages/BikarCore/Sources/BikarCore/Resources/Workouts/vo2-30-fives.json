@@ -1,0 +1,92 @@
+{
+  "format": "bikar-workout",
+  "version": 1,
+  "id": "vo2-30-fives",
+  "name": "High Fives",
+  "focus": "vo2",
+  "summary": "3 × 5 min at 108%, 2:30 easy between",
+  "note": "Five-minute efforts hold you near your aerobic ceiling for a long time: a lot of VO₂ work for half an hour.",
+  "order": 108,
+  "steps": [
+    {
+      "type": "warmup", "duration": "4:00", "from": 45, "to": 75,
+      "calls": [
+        { "at": 3, "text": "WARM UP", "detail": "Three 5-minute VO₂ efforts today", "say": "Warm up easy. Three five-minute efforts today." },
+        { "at": "1:30", "text": "SPIN THE LEGS", "detail": "Light gear, quick and easy" },
+        { "at": "2:50", "text": "THE PLAN", "detail": "5 min at 108%, 2:30 easy. Three times", "say": "Five minutes at a hundred and eight percent, three times." }
+      ]
+    },
+    {
+      "type": "warmup", "duration": "0:20", "power": 95, "cue": "spin", "cadence": 100,
+      "calls": [
+        { "at": 0, "text": "OPENER", "detail": "20 s quick at 100 rpm", "say": "Opener. Quick feet." }
+      ]
+    },
+    { "type": "warmup", "duration": "0:40", "power": 60, "calls": [] },
+    {
+      "type": "set",
+      "steps": [
+        {
+          "type": "work", "duration": "5:00", "power": 108, "label": "VO₂",
+          "calls": [
+            { "before": 15, "text": "EFFORT 1 OF 3", "detail": "5 min at 108%. Controlled start", "say": "First effort in fifteen. Five minutes at a hundred and eight percent." },
+            { "at": 0, "text": "GO!", "detail": "108% for five minutes", "say": "Go!" },
+            { "at": "2:30", "text": "HALFWAY", "detail": "Hold it right there", "say": "Halfway. Hold it." },
+            { "at": "1:00", "text": "BREATHE", "detail": "Out hard, in deep" },
+            { "at": "4:00", "style": "info", "text": "STAY SEATED", "detail": "Power through the pedals" },
+            { "toGo": 30, "text": "30 SECONDS", "detail": "Hold it to the end", "say": "Thirty seconds." },
+            { "toGo": 10, "text": "10 SECONDS", "detail": "Nearly there" }
+          ]
+        },
+        {
+          "type": "rest", "duration": "2:30", "power": 50,
+          "calls": [
+            { "at": 3, "text": "EFFORT 1 DONE", "detail": "Spin easy. Two minutes thirty to recover", "say": "Effort one done. Spin easy." },
+            { "at": "1:18", "text": "DRINK", "detail": "Sip while it's easy" }
+          ]
+        },
+        {
+          "type": "work", "duration": "5:00", "power": 108, "label": "VO₂",
+          "calls": [
+            { "before": 15, "text": "EFFORT 2 OF 3", "detail": "5 min at 108%", "say": "Effort two in fifteen." },
+            { "at": 0, "text": "GO!", "detail": "108% for five minutes", "say": "Go!" },
+            { "at": "2:30", "text": "HALFWAY", "detail": "Hold it right there", "say": "Halfway. Hold it." },
+            { "at": "1:00", "text": "HOLD IT", "detail": "Don't let it fade" },
+            { "at": "4:00", "style": "info", "text": "RELAX THE FACE", "detail": "Tension costs watts" },
+            { "toGo": 30, "text": "30 SECONDS", "detail": "Hold it to the end", "say": "Thirty seconds." },
+            { "toGo": 10, "text": "10 SECONDS", "detail": "Nearly there" }
+          ]
+        },
+        {
+          "type": "rest", "duration": "2:30", "power": 50,
+          "calls": [
+            { "at": 3, "text": "ONE LEFT", "detail": "Recover well. The last is the big one", "say": "One left. Recover well." },
+            { "at": "1:18", "text": "SHAKE OUT", "detail": "Loose hands, relaxed shoulders" }
+          ]
+        },
+        {
+          "type": "work", "duration": "5:00", "power": 108, "label": "VO₂",
+          "calls": [
+            { "before": 15, "text": "LAST ONE", "detail": "5 min at 108%", "say": "Last one in fifteen. Make it count." },
+            { "at": 0, "text": "LAST ONE · GO!", "detail": "108% for five minutes", "say": "Last one! Make it count." },
+            { "at": "2:30", "text": "HALFWAY", "detail": "Half of the last effort. Dig in", "say": "Halfway. Dig in." },
+            { "at": "1:00", "text": "BREATHE", "detail": "Out hard, in deep" },
+            { "at": "4:00", "text": "STAY STRONG", "detail": "Every minute here counts" },
+            { "toGo": 30, "text": "30 SECONDS!", "detail": "The last 30 of the work. Hold it", "say": "Thirty seconds! The last of the work!" },
+            { "toGo": 10, "text": "10 SECONDS!", "detail": "Empty the tank", "say": "Ten seconds! Empty the tank!" }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "cooldown", "duration": "5:00", "from": 60, "to": 40,
+      "calls": [
+        { "at": 3, "text": "COOL DOWN", "detail": "15 minutes near your ceiling", "say": "Cool down. Fifteen minutes near your ceiling." },
+        { "at": "1:40", "text": "WHAT YOU BUILT", "detail": "Long efforts up high lift your ceiling", "say": "Long efforts near the top lift your aerobic ceiling." },
+        { "at": "3:10", "text": "SPIN IT OUT", "detail": "Easy gear. Let your heart rate fall" },
+        { "toGo": "1:00", "text": "ALMOST DONE", "detail": "One minute. Easy spin" }
+      ]
+    }
+  ],
+  "finish": { "text": "WORKOUT COMPLETE", "detail": "High Fives · three fives", "say": "Workout complete. Three high fives." }
+}

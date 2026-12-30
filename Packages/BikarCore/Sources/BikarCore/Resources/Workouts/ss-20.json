@@ -1,0 +1,47 @@
+{
+  "format": "bikar-workout",
+  "version": 1,
+  "id": "ss-20",
+  "name": "Quick Fix",
+  "focus": "sweet-spot",
+  "summary": "10 min of sweet spot in a short session",
+  "note": "When twenty minutes is all there is: one block just under threshold.",
+  "order": 55,
+  "steps": [
+    {
+      "type": "warmup", "duration": "5:00", "from": 45, "to": 72,
+      "calls": [
+        { "at": 3, "text": "WARM UP", "detail": "One sweet spot block. Short and good", "say": "Warm up easy. One sweet spot block today." },
+        { "at": "1:30", "text": "SPIN THE LEGS", "detail": "Light gear, quick and easy" },
+        { "at": "3:00", "text": "LOOSEN UP", "detail": "Drop your shoulders, soft hands" },
+        { "at": "3:50", "text": "THE PLAN", "detail": "10 min at 90%. Hard but controlled", "say": "Ten minutes at ninety percent." }
+      ]
+    },
+    {
+      "type": "work", "duration": "10:00", "power": 90, "label": "Sweet spot",
+      "calls": [
+        { "before": 15, "text": "LAST BLOCK", "detail": "10 min at 90%. Controlled start", "say": "Last one in fifteen. Make it count." },
+        { "at": 0, "text": "LAST ONE · GO!", "detail": "90% for ten minutes", "say": "Last one! Make it count." },
+        { "at": "5:00", "text": "HALFWAY", "detail": "Half of the last effort. Dig in", "say": "Halfway. Dig in." },
+        { "at": "1:00", "text": "RELAX UP TOP", "detail": "Loose shoulders, still upper body" },
+        { "at": "2:30", "text": "SMOOTH", "detail": "Round pedal strokes, even pressure" },
+        { "at": "4:00", "text": "DRINK", "detail": "A sip now, while it's steady" },
+        { "at": "5:30", "text": "NEARLY THERE", "detail": "The last of the work" },
+        { "at": "7:00", "text": "LAST ONE", "detail": "Make it your best" },
+        { "at": "8:30", "text": "DIG IN", "detail": "This is where it counts" },
+        { "toGo": 30, "text": "30 SECONDS!", "detail": "The last 30 of the work. Hold it", "say": "Thirty seconds! The last of the work!" },
+        { "toGo": 10, "text": "10 SECONDS!", "detail": "Empty the tank", "say": "Ten seconds! Empty the tank!" }
+      ]
+    },
+    {
+      "type": "cooldown", "duration": "5:00", "from": 60, "to": 40,
+      "calls": [
+        { "at": 3, "text": "COOL DOWN", "detail": "Ten minutes of sweet spot. Done", "say": "Cool down. Ten minutes of sweet spot." },
+        { "at": "1:40", "text": "WHAT YOU BUILT", "detail": "Short sessions still add up", "say": "Short sessions like this still add up." },
+        { "at": "3:10", "text": "SPIN IT OUT", "detail": "Easy gear. Let your heart rate fall" },
+        { "toGo": "1:00", "text": "ALMOST DONE", "detail": "One minute. Easy spin" }
+      ]
+    }
+  ],
+  "finish": { "text": "WORKOUT COMPLETE", "detail": "Quick Fix · 10 min sweet spot", "say": "Workout complete. A quick fix." }
+}

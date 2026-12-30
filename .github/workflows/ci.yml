@@ -1,0 +1,169 @@
+# Tests on every push and pull request. In a private copy of the repository it runs only by hand (Actions > CI > Run
+# workflow): macOS minutes are billed on private repositories and free on public ones.
+#
+# The network (Packages/BikarNetwork) and the content (Content) are submodules, repositories of their own. This workflow
+# holds no token, so both have to be readable without signing in; the first job checks that and says so if one isn't.
+name: CI
+
+permissions:
+  contents: read
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  submodules:
+    name: The submodules can be read
+    if: github.event_name == 'workflow_dispatch' || !github.event.repository.private
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Read each without signing in
+        env:
+          GIT_TERMINAL_PROMPT: "0"
+        run: |
+          for repo in tomfry/bikar-network tomfry/bikar-content; do
+            if ! git ls-remote "https://github.com/$repo.git" HEAD; then
+              echo "::error::$repo can't be read without signing in: it's private, and this workflow has no token for it. Nothing can be built until it's public."
+              exit 1
+            fi
+          done
+
+  packages:
+    name: Packages (network, core, trainers)
+    needs: submodules
+    runs-on: macos-26
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          submodules: recursive
+          persist-credentials: false
+      - name: Xcode 26
+        run: sudo xcode-select -s "$(ls -d /Applications/Xcode_26*.app | sort -V | tail -1)" && xcodebuild -version
+      - name: The network (BikarNet, BikarWire, the relay)
+        run: swift test --package-path Packages/BikarNetwork
+      - name: Texture surfaces (Tools/textures/apply_surfaces.py and its rules)
+        run: python3 -I Tools/textures/test_apply_surfaces.py
+      # Named, not Packages/*: BikarApp and BikarEngine need UIKit, which `swift test` hasn't got on the Mac. The app's job
+      # builds and tests them.
+      - name: The shared code (BikarCore)
+        run: swift test --package-path Packages/BikarCore
+      - name: Trainers (BikarTrainers)
+        run: swift test --package-path Packages/BikarTrainers
+
+  shared:
+    name: Shared code on the Mac
+    needs: submodules
+    runs-on: macos-26
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          submodules: recursive
+          persist-credentials: false
+      - name: Xcode 26
+        run: sudo xcode-select -s "$(ls -d /Applications/Xcode_26*.app | sort -V | tail -1)" && xcodebuild -version
+      - name: XcodeGen
+        run: brew install xcodegen && xcodegen generate
+      - name: BikarSharedTests
+        run: |
+          set -o pipefail
+          xcodebuild test -project Bikar.xcodeproj -scheme BikarSharedTests -destination "platform=macOS" \
+            CODE_SIGNING_ALLOWED=NO | tail -80
+
+  server:
+    name: Bikar Server and the bikar tool
+    needs: submodules
+    runs-on: macos-26
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          submodules: recursive
+          persist-credentials: false
+      - name: Xcode 26
+        run: sudo xcode-select -s "$(ls -d /Applications/Xcode_26*.app | sort -V | tail -1)" && xcodebuild -version
+      - name: XcodeGen
+        run: brew install xcodegen && xcodegen generate
+      - name: Their tests (which start neither)
+        run: |
+          set -o pipefail
+          xcodebuild test -project Bikar.xcodeproj -scheme BikarToolsTests -destination "platform=macOS" | tail -80
+      - name: Build both, as they're run
+        run: |
+          set -o pipefail
+          for scheme in BikarMonitor bikar-cli; do
+            xcodebuild build -project Bikar.xcodeproj -scheme "$scheme" -destination "platform=macOS" -configuration Release \
+              -derivedDataPath build/mac ONLY_ACTIVE_ARCH=YES | tail -40
+          done
+      - name: Bikar's own maps
+        run: build/mac/Build/Products/Release/bikar map check --packs
+
+  maps:
+    name: Bikar Maps
+    needs: submodules
+    runs-on: macos-26
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          submodules: recursive
+          persist-credentials: false
+      - name: Xcode 26
+        run: sudo xcode-select -s "$(ls -d /Applications/Xcode_26*.app | sort -V | tail -1)" && xcodebuild -version
+      - name: XcodeGen
+        run: brew install xcodegen && xcodegen generate
+      # Signed to run locally ("-"), which needs no account: its tests run inside the app.
+      - name: Build and test
+        run: |
+          set -o pipefail
+          xcodebuild test -project Bikar.xcodeproj -scheme BikarMaps -destination "platform=macOS,variant=Mac Catalyst" | tail -80
+
+  catalyst:
+    name: Bikar for the Mac (Catalyst)
+    needs: submodules
+    runs-on: macos-26
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          submodules: recursive
+          persist-credentials: false
+      - name: Xcode 26
+        run: sudo xcode-select -s "$(ls -d /Applications/Xcode_26*.app | sort -V | tail -1)" && xcodebuild -version
+      - name: XcodeGen
+        run: brew install xcodegen && xcodegen generate
+      - name: Build
+        run: |
+          set -o pipefail
+          xcodebuild build -project Bikar.xcodeproj -scheme Bikar -destination "platform=macOS,variant=Mac Catalyst" \
+            CODE_SIGNING_ALLOWED=NO | tail -40
+
+  app:
+    name: App unit tests (iPhone simulator)
+    needs: submodules
+    runs-on: macos-26
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          submodules: recursive
+          persist-credentials: false
+      - name: Xcode 26
+        run: sudo xcode-select -s "$(ls -d /Applications/Xcode_26*.app | sort -V | tail -1)" && xcodebuild -version
+      - name: XcodeGen
+        run: brew install xcodegen && xcodegen generate
+      - name: BikarTests
+        run: |
+          set -o pipefail
+          SIM=$(xcrun simctl list devices available | grep -m1 -oE "iPhone [0-9]+ Pro \(([0-9A-F-]+)\)" | grep -oE "[0-9A-F-]{36}")
+          xcodebuild test -project Bikar.xcodeproj -scheme Bikar -destination "platform=iOS Simulator,id=$SIM" \
+            -only-testing:BikarTests CODE_SIGNING_ALLOWED=NO | tail -120

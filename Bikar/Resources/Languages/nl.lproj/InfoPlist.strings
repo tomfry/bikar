@@ -1,0 +1,21 @@
+/*
+ Bikar: Dutch (Nederlands).
+ Machine-translated on 2026-11-14 from the English (en.lproj). Native speakers are welcome to improve it:
+ change the text right of = (never the key on the left), keep every %@ and %lld, and send a pull request.
+ See Bikar/Resources/Languages/README.md.
+*/
+
+/* iOS asks this when Bikar first looks for a trainer or heart-rate monitor. ERG is a trainer mode: keep it as ERG. */
+"NSBluetoothAlwaysUsageDescription" = "Bikar maakt verbinding met je slimme fietstrainer en hartslagmeter om vermogen en cadans te lezen en de ERG-weerstand in te stellen.";
+
+/* iOS asks this the first time Bikar saves a ride's screenshots to Photos. */
+"NSPhotoLibraryAddUsageDescription" = "Bikar zet drie screenshots van elke rit in je foto's, zodat je ze bij de rit op Strava kunt zetten.";
+
+/* iOS asks this the first time you ride with others on the same Wi-Fi. */
+"NSLocalNetworkUsageDescription" = "Rijden met anderen zoekt renners op je wifi, zodat je kunt racen tegen de mensen in de kamer.";
+
+/* iOS asks this when you turn on saving rides to Apple Health. */
+"NSHealthUpdateUsageDescription" = "Bikar bewaart elke rit in Gezondheid als indoorfietstraining, met energie, afstand, hartslag, vermogen en cadans.";
+
+/* iOS asks this when you turn on Apple Health: what Bikar reads from it. */
+"NSHealthShareUsageDescription" = "Bikar leest je gewicht om je profiel bij te werken, en je trainingen zodat het nooit dezelfde rit twee keer opslaat.";

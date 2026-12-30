@@ -1,0 +1,145 @@
+{
+  "format": "bikar-plan",
+  "version": 1,
+  "id": "climbs-and-sportives",
+  "name": "Climbs and Sportives",
+  "summary": "Twelve weeks to a big day out: long rides and long climbs",
+  "note": "For a sportive, a mountain trip or a hilly century. Four weeks of base, four of building with seated climbing and threshold, then three of peaking with harder climbs and VO₂ efforts, and a last week to taper. The long ride grows nearly every week. Tests in weeks one, five and nine keep the targets right as you get fitter.",
+  "goal": "climbing",
+  "order": 3,
+  "hours": [5, 12],
+  "days": [3, 6],
+  "weeks": [
+    {
+      "phase": "Base", "load": 0.8,
+      "sessions": [
+        { "kind": "test", "note": "Sets every target in the plan. Ride it fresh." },
+        { "kind": "endurance", "long": true, "share": 2.2 },
+        { "kind": "sweet-spot" },
+        { "kind": "tempo" },
+        { "kind": "endurance" },
+        { "kind": "recovery", "share": 0.6 }
+      ]
+    },
+    {
+      "phase": "Base", "load": 0.9,
+      "sessions": [
+        { "kind": "endurance", "long": true, "share": 2.4 },
+        { "kind": "sweet-spot" },
+        { "kind": "climbing", "note": "Low cadence, seated: the strength long climbs need." },
+        { "kind": "tempo" },
+        { "kind": "endurance" },
+        { "kind": "recovery", "share": 0.6 }
+      ]
+    },
+    {
+      "phase": "Base", "load": 1.0,
+      "sessions": [
+        { "kind": "endurance", "long": true, "share": 2.6 },
+        { "kind": "climbing" },
+        { "kind": "sweet-spot" },
+        { "kind": "tempo" },
+        { "kind": "endurance" },
+        { "kind": "recovery", "share": 0.6 }
+      ]
+    },
+    {
+      "phase": "Recovery", "load": 0.6,
+      "sessions": [
+        { "kind": "endurance", "long": true, "share": 1.8 },
+        { "kind": "sweet-spot", "minutes": [30, 60] },
+        { "kind": "endurance" },
+        { "kind": "recovery", "share": 0.6 }
+      ]
+    },
+    {
+      "phase": "Build", "load": 0.9,
+      "note": "Retest, then threshold joins the climbing.",
+      "sessions": [
+        { "kind": "test" },
+        { "kind": "endurance", "long": true, "share": 2.4 },
+        { "kind": "climbing" },
+        { "kind": "threshold" },
+        { "kind": "endurance" },
+        { "kind": "recovery", "share": 0.6 }
+      ]
+    },
+    {
+      "phase": "Build", "load": 1.0,
+      "sessions": [
+        { "kind": "endurance", "long": true, "share": 2.6 },
+        { "kind": "climbing" },
+        { "kind": "threshold" },
+        { "kind": "sweet-spot" },
+        { "kind": "endurance" },
+        { "kind": "recovery", "share": 0.6 }
+      ]
+    },
+    {
+      "phase": "Build", "load": 1.1,
+      "note": "The hardest week of the build.",
+      "sessions": [
+        { "kind": "endurance", "long": true, "share": 2.8 },
+        { "kind": "climbing" },
+        { "kind": "vo2", "note": "Hard efforts for the steep pitches." },
+        { "kind": "threshold" },
+        { "kind": "endurance" },
+        { "kind": "recovery", "share": 0.6 }
+      ]
+    },
+    {
+      "phase": "Recovery", "load": 0.65,
+      "sessions": [
+        { "kind": "endurance", "long": true, "share": 1.8 },
+        { "kind": "climbing", "minutes": [30, 60] },
+        { "kind": "endurance" },
+        { "kind": "recovery", "share": 0.6 }
+      ]
+    },
+    {
+      "phase": "Peak", "load": 1.0,
+      "note": "A last test, then the sharpest weeks.",
+      "sessions": [
+        { "kind": "test" },
+        { "kind": "endurance", "long": true, "share": 2.8 },
+        { "kind": "climbing" },
+        { "kind": "vo2" },
+        { "kind": "endurance" },
+        { "kind": "recovery", "share": 0.6 }
+      ]
+    },
+    {
+      "phase": "Peak", "load": 1.1,
+      "note": "The longest ride of the plan: ride it at your event's pace.",
+      "sessions": [
+        { "kind": "endurance", "long": true, "share": 3 },
+        { "kind": "climbing" },
+        { "kind": "threshold" },
+        { "kind": "vo2" },
+        { "kind": "tempo" },
+        { "kind": "recovery", "share": 0.6 }
+      ]
+    },
+    {
+      "phase": "Peak", "load": 1.0,
+      "sessions": [
+        { "kind": "endurance", "long": true, "share": 2.6 },
+        { "kind": "climbing" },
+        { "kind": "vo2" },
+        { "kind": "sweet-spot" },
+        { "kind": "endurance" },
+        { "kind": "recovery", "share": 0.6 }
+      ]
+    },
+    {
+      "phase": "Taper", "load": 0.55,
+      "note": "Event week: less riding, a little intensity, fresh legs.",
+      "sessions": [
+        { "kind": "vo2", "minutes": [30, 45], "note": "Short and sharp: openers for the big day." },
+        { "kind": "endurance" },
+        { "kind": "recovery", "share": 0.6 },
+        { "kind": "endurance", "long": true, "share": 1.2, "note": "Your event, or a long steady ride." }
+      ]
+    }
+  ]
+}

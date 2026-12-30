@@ -1,0 +1,125 @@
+{
+  "format": "bikar-workout",
+  "version": 1,
+  "id": "tempo-60-heavy",
+  "name": "Heavy Tempo",
+  "focus": "tempo",
+  "summary": "4 × 8 min tempo at 70 rpm, 3 min easy between",
+  "note": "Tempo at a low cadence builds the muscular strength to push big gears for a long time.",
+  "order": 52,
+  "steps": [
+    {
+      "type": "warmup", "duration": "8:00", "from": 45, "to": 72,
+      "calls": [
+        { "at": 3, "text": "WARM UP", "detail": "Heavy tempo: low cadence, firm pace", "say": "Warm up easy. Heavy tempo today: low cadence." },
+        { "at": "1:30", "text": "SPIN THE LEGS", "detail": "Light gear, quick and easy" },
+        { "at": "3:00", "text": "LOOSEN UP", "detail": "Drop your shoulders, soft hands" },
+        { "at": "4:30", "text": "BREATHE DEEP", "detail": "Long, slow breaths as it warms up" },
+        { "at": "6:00", "text": "DRINK", "detail": "A few sips before the work starts" },
+        { "at": "6:50", "text": "THE PLAN", "detail": "8 min at 82% and 70 rpm. Four times", "say": "Eight minutes at tempo and seventy rpm, four times." }
+      ]
+    },
+    {
+      "type": "warmup", "duration": "0:20", "power": 95, "cue": "spin", "cadence": 100,
+      "calls": [
+        { "at": 0, "text": "OPENER", "detail": "20 s quick at 100 rpm", "say": "Opener. Quick feet." }
+      ]
+    },
+    { "type": "warmup", "duration": "0:40", "power": 60, "calls": [] },
+    {
+      "type": "set",
+      "steps": [
+        {
+          "type": "work", "duration": "8:00", "power": 82, "cadence": 70, "label": "Heavy tempo",
+          "calls": [
+            { "before": 15, "text": "BLOCK 1 OF 4", "detail": "8 min at 82%, 70 rpm. Stay seated", "say": "First block in fifteen. Eight minutes at eighty-two percent." },
+            { "at": 0, "text": "GO!", "detail": "82% · 70 rpm", "say": "Go!" },
+            { "at": "4:00", "text": "HALFWAY", "detail": "Hold it right there", "say": "Halfway. Hold it." },
+            { "at": "1:00", "style": "info", "text": "70 RPM", "detail": "Hold the cadence. Round, even strokes" },
+            { "at": "2:30", "text": "GRIND", "detail": "Steady torque. No rocking" },
+            { "at": "5:30", "style": "info", "text": "BREATHE", "detail": "Belly breaths. Shoulders low" },
+            { "at": "7:00", "style": "info", "text": "STAY ROUND", "detail": "Pull through the bottom too" },
+            { "toGo": 30, "text": "30 SECONDS", "detail": "Hold it to the end", "say": "Thirty seconds." },
+            { "toGo": 10, "text": "10 SECONDS", "detail": "Nearly there" }
+          ]
+        },
+        {
+          "type": "rest", "duration": "3:00", "power": 55, "cadence": 95,
+          "calls": [
+            { "at": 3, "text": "BLOCK 1 DONE", "detail": "Spin easy at 95 rpm", "say": "Block one done. Spin easy." },
+            { "at": "1:18", "text": "DRINK", "detail": "Sip while it's easy" }
+          ]
+        },
+        {
+          "type": "work", "duration": "8:00", "power": 82, "cadence": 70, "label": "Heavy tempo",
+          "calls": [
+            { "before": 15, "text": "BLOCK 2 OF 4", "detail": "8 min at 82% · 70 rpm", "say": "Block two in fifteen." },
+            { "at": 0, "text": "GO!", "detail": "82% · 70 rpm", "say": "Go!" },
+            { "at": "4:00", "text": "HALFWAY", "detail": "Hold it right there", "say": "Halfway. Hold it." },
+            { "at": "1:00", "style": "info", "text": "70 RPM", "detail": "Hold the cadence. Round, even strokes" },
+            { "at": "2:30", "style": "info", "text": "HEAD UP", "detail": "Eyes on the road ahead" },
+            { "at": "5:30", "style": "info", "text": "SEATED", "detail": "Hands on the tops, chest open" },
+            { "at": "7:00", "text": "PUSH THROUGH", "detail": "Drive over the top of the stroke" },
+            { "toGo": 30, "text": "30 SECONDS", "detail": "Hold it to the end", "say": "Thirty seconds." },
+            { "toGo": 10, "text": "10 SECONDS", "detail": "Nearly there" }
+          ]
+        },
+        {
+          "type": "rest", "duration": "3:00", "power": 55, "cadence": 95,
+          "calls": [
+            { "at": 3, "text": "BLOCK 2 DONE", "detail": "Spin easy at 95 rpm", "say": "Block two done. Spin easy." },
+            { "at": "1:18", "text": "SHAKE OUT", "detail": "Loose hands, relaxed shoulders" }
+          ]
+        },
+        {
+          "type": "work", "duration": "8:00", "power": 82, "cadence": 70, "label": "Heavy tempo",
+          "calls": [
+            { "before": 15, "text": "BLOCK 3 OF 4", "detail": "8 min at 82% · 70 rpm", "say": "Block three in fifteen." },
+            { "at": 0, "text": "GO!", "detail": "82% · 70 rpm", "say": "Go!" },
+            { "at": "4:00", "text": "HALFWAY", "detail": "Hold it right there", "say": "Halfway. Hold it." },
+            { "at": "1:00", "style": "info", "text": "70 RPM", "detail": "Hold the cadence. Round, even strokes" },
+            { "at": "2:30", "text": "GRIND", "detail": "Steady torque. No rocking" },
+            { "at": "5:30", "style": "info", "text": "BREATHE", "detail": "Belly breaths. Shoulders low" },
+            { "at": "7:00", "style": "info", "text": "STAY ROUND", "detail": "Pull through the bottom too" },
+            { "toGo": 30, "text": "30 SECONDS", "detail": "Hold it to the end", "say": "Thirty seconds." },
+            { "toGo": 10, "text": "10 SECONDS", "detail": "Nearly there" }
+          ]
+        },
+        {
+          "type": "rest", "duration": "3:00", "power": 55, "cadence": 95,
+          "calls": [
+            { "at": 3, "text": "ONE LEFT", "detail": "Spin easy at 95 rpm", "say": "One left. Recover well." },
+            { "at": "1:18", "text": "STAY LOOSE", "detail": "Easy gear, quick legs" }
+          ]
+        },
+        {
+          "type": "work", "duration": "8:00", "power": 82, "cadence": 70, "label": "Heavy tempo",
+          "calls": [
+            { "before": 15, "text": "LAST BLOCK", "detail": "8 min at 82% · 70 rpm", "say": "Last one in fifteen. Make it count." },
+            { "at": 0, "text": "LAST ONE · GO!", "detail": "82% · 70 rpm", "say": "Last one! Make it count." },
+            { "at": "4:00", "text": "HALFWAY", "detail": "Half of the last effort. Dig in", "say": "Halfway. Dig in." },
+            { "at": "1:00", "text": "70 RPM", "detail": "Hold the cadence. Round, even strokes" },
+            { "at": "2:30", "text": "HEAD UP", "detail": "Eyes on the road ahead" },
+            { "at": "5:30", "text": "STAY ON IT", "detail": "Don't let the power drift" },
+            { "at": "7:00", "text": "STAY STRONG", "detail": "Every minute here counts" },
+            { "toGo": 30, "text": "30 SECONDS!", "detail": "The last 30 of the work. Hold it", "say": "Thirty seconds! The last of the work!" },
+            { "toGo": 10, "text": "10 SECONDS!", "detail": "Empty the tank", "say": "Ten seconds! Empty the tank!" }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "cooldown", "duration": "10:00", "from": 60, "to": 40,
+      "calls": [
+        { "at": 3, "text": "COOL DOWN", "detail": "Four heavy blocks. Strong legs", "say": "Cool down. Four heavy blocks." },
+        { "at": "1:40", "text": "WHAT YOU BUILT", "detail": "Low cadence builds pedalling strength", "say": "Low cadence work builds pedalling strength." },
+        { "at": "3:10", "text": "SPIN IT OUT", "detail": "Easy gear. Let your heart rate fall" },
+        { "at": "4:40", "text": "STRETCH", "detail": "Sit up tall, roll your shoulders" },
+        { "at": "6:10", "text": "DRINK", "detail": "Start refuelling now" },
+        { "at": "7:40", "text": "BREATHE OUT", "detail": "Long, slow breaths" },
+        { "toGo": "1:00", "text": "ALMOST DONE", "detail": "One minute. Easy spin" }
+      ]
+    }
+  ],
+  "finish": { "text": "WORKOUT COMPLETE", "detail": "Heavy Tempo · four blocks", "say": "Workout complete. Four heavy blocks." }
+}

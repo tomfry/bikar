@@ -1,0 +1,170 @@
+{
+  "format": "bikar-workout",
+  "version": 1,
+  "id": "cadence-30",
+  "name": "Rev Counter",
+  "focus": "cadence",
+  "summary": "Cadence ladders up to 120 rpm, then big-gear efforts at 65 rpm",
+  "note": "Fast legs at a light load, then a big gear: drills for a smooth, even pedal stroke at any cadence.",
+  "order": 27,
+  "steps": [
+    {
+      "type": "warmup", "duration": "5:00", "from": 45, "to": 68,
+      "calls": [
+        { "at": 3, "text": "WARM UP", "detail": "Cadence drills today: fast feet, big gears", "say": "Warm up easy. It's all about cadence today: fast feet, then big gears." },
+        { "at": "1:15", "text": "SPIN THE LEGS", "detail": "Light gear. Let them warm through" },
+        { "at": "2:30", "text": "LOOSEN UP", "detail": "Shoulders down, hands soft on the bars" },
+        { "at": "3:45", "text": "THE PLAN", "detail": "Three ladders: 100, 110, then 120 rpm", "say": "Three ladders: a hundred, a hundred and ten, then a hundred and twenty rpm. The power stays easy." }
+      ]
+    },
+    {
+      "type": "set",
+      "steps": [
+        {
+          "type": "work", "duration": "1:00", "power": 70, "cue": "spin", "cadence": 100, "label": "Spin",
+          "calls": [
+            { "before": 15, "text": "LADDER 1 OF 3", "detail": "100, 110, then 120 rpm. Power stays at 70%", "say": "First ladder in fifteen. Same power, faster legs." },
+            { "at": 0, "text": "100 RPM", "detail": "Light pressure, quick feet", "say": "A hundred rpm." },
+            { "at": 30, "text": "STAY SMOOTH", "detail": "Hips still. No bouncing on the saddle" }
+          ]
+        },
+        {
+          "type": "work", "duration": "1:00", "power": 70, "cue": "spin", "cadence": 110, "label": "Spin",
+          "calls": [
+            { "at": 0, "text": "110 RPM", "detail": "Faster legs. Same power", "say": "A hundred and ten." },
+            { "at": 30, "text": "QUIET HANDS", "detail": "Let the legs do the work" }
+          ]
+        },
+        {
+          "type": "work", "duration": "0:30", "power": 70, "cue": "spin", "cadence": 120, "label": "Spin",
+          "calls": [
+            { "at": 0, "text": "120 RPM", "detail": "Top rung. Spin as smooth as you can", "say": "A hundred and twenty. Top rung." },
+            { "at": 15, "text": "15 MORE", "detail": "Bouncing? Ease the cadence a touch" }
+          ]
+        },
+        {
+          "type": "rest", "duration": "1:30", "power": 55,
+          "calls": [
+            { "at": 3, "text": "EASE BACK", "detail": "Normal cadence. Let the legs settle", "say": "Ease back. Nice and easy." },
+            { "at": 45, "text": "DRINK", "detail": "A sip while it's easy" }
+          ]
+        },
+        {
+          "type": "work", "duration": "1:00", "power": 70, "cue": "spin", "cadence": 100, "label": "Spin",
+          "calls": [
+            { "before": 15, "text": "LADDER 2 OF 3", "detail": "Same again. Smoother this time", "say": "Ladder two in fifteen." },
+            { "at": 0, "text": "100 RPM", "detail": "Light pressure, quick feet" },
+            { "at": 30, "text": "PULL THROUGH", "detail": "Sweep your foot back at the bottom" }
+          ]
+        },
+        {
+          "type": "work", "duration": "1:00", "power": 70, "cue": "spin", "cadence": 110, "label": "Spin",
+          "calls": [
+            { "at": 0, "text": "110 RPM", "detail": "Faster legs. Same power", "say": "A hundred and ten." },
+            { "at": 30, "text": "CIRCLES", "detail": "Pedal circles, not squares" }
+          ]
+        },
+        {
+          "type": "work", "duration": "0:30", "power": 70, "cue": "spin", "cadence": 120, "label": "Spin",
+          "calls": [
+            { "at": 0, "text": "120 RPM", "detail": "Top rung. Spin as smooth as you can", "say": "A hundred and twenty. Top rung." },
+            { "at": 15, "text": "HOLD THE SPEED", "detail": "Smooth to the end" }
+          ]
+        },
+        {
+          "type": "rest", "duration": "1:30", "power": 55,
+          "calls": [
+            { "at": 3, "text": "EASE BACK", "detail": "One more ladder to come", "say": "Ease back." },
+            { "at": 45, "text": "FIND YOUR FORM", "detail": "Smooth beats fast. Speed comes later" }
+          ]
+        },
+        {
+          "type": "work", "duration": "1:00", "power": 70, "cue": "spin", "cadence": 100, "label": "Spin",
+          "calls": [
+            { "before": 15, "text": "LAST LADDER", "detail": "One more climb up the rev counter", "say": "Last ladder in fifteen." },
+            { "at": 0, "text": "100 RPM", "detail": "Light pressure, quick feet" },
+            { "at": 30, "text": "RELAX", "detail": "Loose ankles, quiet upper body" }
+          ]
+        },
+        {
+          "type": "work", "duration": "1:00", "power": 70, "cue": "spin", "cadence": 110, "label": "Spin",
+          "calls": [
+            { "at": 0, "text": "110 RPM", "detail": "Faster legs. Same power", "say": "A hundred and ten." },
+            { "at": 30, "text": "STAY SEATED", "detail": "Keep the bounce out of it" }
+          ]
+        },
+        {
+          "type": "work", "duration": "0:30", "power": 70, "cue": "spin", "cadence": 120, "label": "Spin",
+          "calls": [
+            { "at": 0, "text": "120 RPM", "detail": "Top rung. Spin as smooth as you can", "say": "A hundred and twenty. Top rung." },
+            { "at": 15, "text": "TOP OF THE LADDER", "detail": "15 seconds. Light and fast" }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "rest", "duration": "2:00", "power": 55,
+      "calls": [
+        { "at": 3, "text": "LADDERS DONE", "detail": "Spin easy. Big gears next", "say": "Ladders done. Big gears next." },
+        { "at": 50, "text": "DRINK", "detail": "Get some fluid in" },
+        { "at": "1:20", "style": "info", "text": "BIG GEARS", "detail": "3 × 90 s at 80%, 65 rpm. Stay seated", "say": "Next, three big-gear efforts at sixty-five rpm. Stay seated." }
+      ]
+    },
+    {
+      "type": "set",
+      "steps": [
+        {
+          "type": "work", "duration": "1:30", "power": 80, "cue": "climb", "cadence": 65, "label": "Big gear",
+          "calls": [
+            { "before": 15, "text": "BIG GEAR 1 OF 3", "detail": "90 s at 65 rpm. Seated and steady", "say": "First big gear in fifteen. Seated and steady." },
+            { "at": 0, "text": "LAST SET · BIG GEAR", "detail": "80% at 65 rpm. Push down and round", "say": "Last set. Big gear, sixty-five rpm." },
+            { "at": 30, "text": "65 RPM", "detail": "Slow legs, steady pressure. Still hips" },
+            { "toGo": 30, "text": "30 SECONDS", "detail": "Strong and smooth to the end" }
+          ]
+        },
+        {
+          "type": "rest", "duration": "1:00", "power": 55,
+          "calls": [
+            { "at": 3, "text": "SPIN IT OUT", "detail": "Quick and light. Flush the legs", "say": "Spin it out." }
+          ]
+        },
+        {
+          "type": "work", "duration": "1:30", "power": 80, "cue": "climb", "cadence": 65, "label": "Big gear",
+          "calls": [
+            { "before": 15, "text": "BIG GEAR 2 OF 3", "detail": "Same again. Smooth all the way round", "say": "Big gear two in fifteen." },
+            { "at": 0, "text": "BIG GEAR · GO", "detail": "80% at 65 rpm. Stay in the saddle", "say": "Go. Big gear." },
+            { "at": 30, "text": "PUSH AND PULL", "detail": "Feel the whole circle of the stroke" },
+            { "toGo": 30, "text": "30 SECONDS", "detail": "Keep the cadence at 65" }
+          ]
+        },
+        {
+          "type": "rest", "duration": "1:00", "power": 55,
+          "calls": [
+            { "at": 3, "text": "ONE LEFT", "detail": "Light gear, fast legs. Shake it out", "say": "One left." }
+          ]
+        },
+        {
+          "type": "work", "duration": "1:30", "power": 80, "cue": "climb", "cadence": 65, "label": "Big gear",
+          "calls": [
+            { "before": 15, "text": "LAST ONE", "detail": "90 seconds. The strongest of the three", "say": "Last one in fifteen. Make it the strongest." },
+            { "at": 0, "text": "LAST ONE · GO!", "detail": "80% at 65 rpm. Big and steady", "say": "Last one. Go!" },
+            { "at": 30, "text": "DIG IN", "detail": "Steady pressure. Don't let it rush", "say": "Dig in." },
+            { "toGo": 30, "text": "30 SECONDS", "detail": "Hold 65 rpm to the end", "say": "Thirty seconds." },
+            { "toGo": 12, "text": "ALMOST THERE", "detail": "Smooth to the finish" }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "cooldown", "duration": "6:00", "from": 60, "to": 40,
+      "calls": [
+        { "at": 3, "text": "WORK DONE", "detail": "Fast feet and big gears, all done", "say": "That's the work done. Good drills." },
+        { "at": "1:20", "text": "SPIN IT OUT", "detail": "Let the cadence fall where it likes" },
+        { "at": "2:40", "text": "WHAT YOU BUILT", "detail": "A smoother stroke at any cadence", "say": "That's a smoother pedal stroke, at any cadence." },
+        { "at": "4:00", "text": "DRINK", "detail": "Top up while you spin" },
+        { "toGo": "1:00", "text": "ALMOST DONE", "detail": "One minute. Sit up and breathe" }
+      ]
+    }
+  ],
+  "finish": { "text": "WORKOUT COMPLETE", "detail": "Rev Counter · smooth at every speed", "say": "Workout complete. Smooth at every speed." }
+}

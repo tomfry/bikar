@@ -1,0 +1,21 @@
+/*
+ Bikar: Malay (Bahasa Melayu).
+ Machine-translated on 2026-11-14 from the English (en.lproj). Native speakers are welcome to improve it:
+ change the text right of = (never the key on the left), keep every %@ and %lld, and send a pull request.
+ See Bikar/Resources/Languages/README.md.
+*/
+
+/* iOS asks this when Bikar first looks for a trainer or heart-rate monitor. ERG is a trainer mode: keep it as ERG. */
+"NSBluetoothAlwaysUsageDescription" = "Bikar menyambung ke trainer pintar dan monitor kadar denyutan jantung anda untuk membaca kuasa dan kadens serta menetapkan rintangan ERG.";
+
+/* iOS asks this the first time Bikar saves a ride's screenshots to Photos. */
+"NSPhotoLibraryAddUsageDescription" = "Bikar menambah tiga tangkapan skrin bagi setiap kayuhan ke foto anda, supaya anda boleh meletakkannya pada kayuhan di Strava.";
+
+/* iOS asks this the first time you ride with others on the same Wi-Fi. */
+"NSLocalNetworkUsageDescription" = "Berkayuh bersama orang lain mencari penunggang di Wi-Fi anda supaya anda boleh berlumba dengan orang di dalam bilik yang sama.";
+
+/* iOS asks this when you turn on saving rides to Apple Health. */
+"NSHealthUpdateUsageDescription" = "Bikar menyimpan setiap kayuhan ke Kesihatan sebagai latihan berbasikal dalaman, dengan tenaga, jarak, kadar denyutan jantung, kuasa dan kadensnya.";
+
+/* iOS asks this when you turn on Apple Health: what Bikar reads from it. */
+"NSHealthShareUsageDescription" = "Bikar membaca berat anda untuk memastikan profil anda dikemas kini, dan latihan anda supaya ia tidak pernah menyimpan kayuhan yang sama dua kali.";

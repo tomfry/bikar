@@ -1,0 +1,73 @@
+{
+  "format": "bikar-workout",
+  "version": 1,
+  "id": "ss-30",
+  "name": "Honey Pot",
+  "focus": "sweet-spot",
+  "summary": "2 × 8 min sweet spot, 3 min easy between",
+  "note": "Two sweet spot blocks: the most threshold-building you can fit in half an hour.",
+  "order": 4,
+  "steps": [
+    {
+      "type": "warmup", "duration": "7:00", "from": 45, "to": 72,
+      "calls": [
+        { "at": 3, "text": "WARM UP", "detail": "Two 8-minute sweet spot blocks today", "say": "Warm up easy. Two eight-minute sweet spot blocks today." },
+        { "at": "1:20", "text": "SPIN THE LEGS", "detail": "Light and easy. Let them warm through" },
+        { "at": "2:40", "text": "LOOSEN UP", "detail": "Shoulders down, soft elbows" },
+        { "at": "4:00", "text": "BREATHE", "detail": "Deep, slow breaths. Settle in" },
+        { "at": "5:20", "text": "SWEET SPOT", "detail": "90%: hard, but you stay in control", "say": "Sweet spot is hard but controlled. Finish each block knowing you had a bit more." }
+      ]
+    },
+    {
+      "type": "set",
+      "steps": [
+        {
+          "type": "work", "duration": "8:00", "power": 90, "label": "Sweet spot",
+          "calls": [
+            { "before": 15, "text": "BLOCK 1 OF 2", "detail": "8 min at 90%. Build into it", "say": "First block in fifteen. Eight minutes. Build into it." },
+            { "at": 0, "text": "GO!", "detail": "Settle at 90%. Find your rhythm", "say": "Go. Settle in and find your rhythm." },
+            { "at": "1:15", "style": "info", "text": "FIND YOUR CADENCE", "detail": "Around 90 rpm, smooth and even" },
+            { "at": "2:45", "style": "info", "text": "BREATHE", "detail": "Long, steady breaths. Don't pant", "say": "Long, steady breaths." },
+            { "at": "4:00", "text": "HALFWAY", "detail": "4 min done. Hold it right there", "say": "Halfway. Hold it right there." },
+            { "at": "5:30", "style": "info", "text": "RELAX UP TOP", "detail": "Loose shoulders, still upper body" },
+            { "at": "6:45", "text": "STAY FOCUSED", "detail": "The last part is where it pays off", "say": "Stay focused. This is where it pays off." },
+            { "toGo": 30, "text": "30 SECONDS", "detail": "Hold it smooth to the end", "say": "Thirty seconds." },
+            { "toGo": 10, "text": "10 SECONDS", "detail": "Nice and steady to the line" }
+          ]
+        },
+        {
+          "type": "rest", "duration": "3:00", "power": 55,
+          "calls": [
+            { "at": 3, "text": "BLOCK 1 DONE", "detail": "Spin easy. Three minutes to reset", "say": "Block one done. Spin easy, three minutes to reset." },
+            { "at": "1:00", "text": "DRINK", "detail": "Get some fluid in while it's easy" },
+            { "at": "2:00", "style": "info", "text": "ONE MORE", "detail": "Same 8 minutes. Same calm start", "say": "One more block. Same calm start." }
+          ]
+        },
+        {
+          "type": "work", "duration": "8:00", "power": 90, "label": "Sweet spot",
+          "calls": [
+            { "before": 15, "text": "LAST BLOCK", "detail": "Same again. Finish stronger than you start", "say": "Last block in fifteen. Finish stronger than you start." },
+            { "at": 0, "text": "LAST ONE · GO!", "detail": "8 minutes. Make it your best block", "say": "Last one. Make it your best block. Go!" },
+            { "at": "1:15", "style": "info", "text": "SETTLE IN", "detail": "You know this pace. Lock onto it" },
+            { "at": "2:45", "style": "info", "text": "STILL HIPS", "detail": "Steady pressure all the way round" },
+            { "at": "4:00", "text": "HALFWAY", "detail": "4 minutes left of the work", "say": "Halfway through the last block. Four minutes left of the work." },
+            { "at": "5:30", "text": "DIG IN", "detail": "This is where sweet spot works", "say": "Dig in. This is where it works." },
+            { "at": "6:45", "text": "BRING IT HOME", "detail": "Last minute or so. Strong to the end", "say": "Bring it home." },
+            { "toGo": 30, "text": "30 SECONDS!", "detail": "Last 30 of the day. Hold it", "say": "Thirty seconds. The last thirty of the day!" },
+            { "toGo": 10, "text": "10 SECONDS!", "detail": "Finish it strong", "say": "Ten seconds! Finish it strong!" }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "cooldown", "duration": "4:00", "from": 60, "to": 40,
+      "calls": [
+        { "at": 3, "text": "WORK DONE", "detail": "16 minutes of sweet spot in the bank", "say": "That's the work done. Sixteen minutes of sweet spot in the bank." },
+        { "at": "1:20", "text": "SPIN IT OUT", "detail": "Easy gear. Breathe it down" },
+        { "at": "2:30", "text": "WHY IT WORKS", "detail": "Threshold gains for less fatigue", "say": "Sweet spot gets you most of the gains of threshold work, for less fatigue." },
+        { "toGo": "1:00", "text": "ALMOST DONE", "detail": "One minute. Sit up and breathe" }
+      ]
+    }
+  ],
+  "finish": { "text": "WORKOUT COMPLETE", "detail": "Honey Pot · 16 min of sweet spot", "say": "Workout complete. Sixteen minutes of sweet spot." }
+}

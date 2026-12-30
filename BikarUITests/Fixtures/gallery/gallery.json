@@ -1,0 +1,108 @@
+{
+  "format": "bikar-gallery",
+  "version": 1,
+  "serial": 4,
+  "issued": 1794734441,
+  "updated": "2026-11-15",
+  "maintainer": "c860e79533a0dffde32135c67e64856773e5a85c64faec1f32a7e997e7a61206",
+  "signature": "708d08b48b620608e62f4d1fabc5724e9620e6d2d4a7e1935cd96957b2c5efd6140de9c8c6b994e4cc8cad07b45f42d735578fdca068af8bc9f6e47130ac770e",
+  "curators": [
+    {
+      "name": "Test Curator",
+      "key": "89fabdff193465bf429adc19b2b5b4e95a7e1e468d37e51444ec84e824a18383",
+      "since": 1794734441,
+      "maintainer": "c860e79533a0dffde32135c67e64856773e5a85c64faec1f32a7e997e7a61206",
+      "signature": "4129268eb1851869a3af20da26858cccada7f8591c1d953fc72c84047f1bfaa6b90277e51049f326d64d3c4b1553454c1324b06950fa9f3ae99751fd57e7b404"
+    }
+  ],
+  "tallies": [],
+  "maps": [
+    {
+      "id": "55a72061d4964ce65db0687d20e11d8bc27890e8775b4266d89f598ea0d3ecc7",
+      "slug": "box-hill",
+      "name": "Box Hill Circuit",
+      "version": 1,
+      "author": { "name": "Bikar Maps" },
+      "status": "community",
+      "reviewer": "89fabdff193465bf429adc19b2b5b4e95a7e1e468d37e51444ec84e824a18383",
+      "license": "ODbL-1.0",
+      "added": 1794734441,
+      "tags": ["climbing", "real-place"],
+      "bytes": 1325367,
+      "urls": ["https://www.bikar.app/hubfs/bikar/downloads/box-hill-test.bikarwad"],
+      "preview": {
+        "url": "https://www.bikar.app/hubfs/bikar/gallery/55a72061d496.png",
+        "sha256": "3c7f731e6d7c37b89d33d8271a3ef5feddae672449baf004394449ee60f4c295"
+      },
+      "blurb": "Surrey's most-ridden climb, on the circuit the 2012 road races lapped. Up the Zig Zag Road's hairpins, along the top past the viewpoint and the café stop, through Box Hill village and Headley, down Mill Way to Leatherhead and back along the River Mole. The roads are OpenStreetMap's and the ground is the Environment Agency's LIDAR, so every bend and every metre of climbing is where it is.",
+      "routes": [
+        {
+          "id": "box-hill",
+          "name": "Box Hill Circuit",
+          "length": 17010,
+          "climb": 253,
+          "segments": [
+            { "name": "Zig Zag Road", "kind": "kom", "start": 926, "end": 3562 },
+            { "name": "Box Hill", "kind": "kom", "start": 3964, "end": 4482 },
+            { "name": "Mickleham Sprint", "kind": "sprint", "start": 16562, "end": 17010 }
+          ],
+          "profile": [40, 37.2, 34.7, 35.3, 44, 58.4, 71.1, 87.4, 102.4, 116.6, 129.5, 143.1, 156.6, 169.7, 175.3, 179.5, 186.3, 192.7, 199, 204.4, 204.9, 203.6, 199.1, 202.1, 203, 196.6, 189.5, 182.9, 175.1, 172.5, 182.4, 181, 183.9, 187.1, 183.1, 170.6, 152.7, 132.1, 149.1, 160.3, 142.9, 124.2, 107.2, 96.3, 89.1, 86.1, 85.3, 80.5, 69.7, 58.8, 48, 37.5, 39.9, 42.2, 41, 34.1, 32.5, 31.7, 33, 36.3, 40.5, 42.3, 43.1, 40]
+        }
+      ]
+    },
+    {
+      "id": "304ee2ad6154903acecbe4ecefcb16dadd4a25e9b35a6ce07b1f8e178ac68c70",
+      "slug": "inferno-run",
+      "name": "Inferno Run",
+      "version": 5,
+      "author": { "name": "Bikar Maps", "key": "9833ac799e04f8ac4249c74b7f6a53260e80baffb60a00e005bdbe06048c43bb" },
+      "status": "checked",
+      "license": "CC-BY-4.0",
+      "added": 1794734285,
+      "tags": ["climbing", "crit", "fantasy"],
+      "bytes": 1402208,
+      "urls": ["https://www.bikar.app/hubfs/bikar/downloads/inferno-run-5.bikarwad"],
+      "preview": {
+        "url": "https://www.bikar.app/hubfs/bikar/gallery/304ee2ad6154.png",
+        "sha256": "52b30e3f35b6fdc3d6aaf56450ffe9701765b43ff7ae32f0838aea5fec922274"
+      },
+      "previous": { "id": "ed40752b0840ff8c07eb33ccd79280d3b61ef08d54af4de159d2847712ec2c4b", "version": 4 },
+      "blurb": "Three rides from an outpost on a grey waste into Hell. Inferno Run goes through the base and its gate, up the Molten Stair and back through the keep; the Reactor Ring is a floodlit crit round the coolant pool; the Ashfall Ascent climbs Cinderhold's switchbacks and its lava tube to the crater's rim and runs down through the ash to the Burning Shore. Creatures cheer; its own riders race you. Pixel art drawn for Bikar in the spirit of 90s shooters: copy it, change it, make your own.",
+      "routes": [
+        {
+          "id": "inferno-run",
+          "name": "Inferno Run",
+          "length": 8100,
+          "climb": 168,
+          "segments": [
+            { "name": "Molten Stair", "kind": "kom", "start": 2500, "end": 5050 },
+            { "name": "Hall of Pillars", "kind": "sprint", "start": 6350, "end": 6850 }
+          ],
+          "profile": [40, 40, 40, 40, 40, 40, 40, 40, 40, 41.7, 45.6, 48.3, 44.7, 40.9, 40, 40, 40, 40, 40, 40, 42.9, 48, 53.1, 59.4, 67.1, 74.9, 82.6, 90.3, 99, 108, 117, 126, 135.2, 145.4, 155.7, 166, 176.3, 184.9, 191.3, 197.7, 199.5, 199.5, 196, 187, 178, 169, 160, 149.1, 137.6, 126, 121.5, 121.5, 121.5, 121.4, 113.1, 101.6, 90, 78.5, 67.9, 57.6, 48.5, 40.9, 40, 40]
+        },
+        {
+          "id": "reactor-ring",
+          "name": "Reactor Ring",
+          "length": 2100,
+          "climb": 19,
+          "segments": [
+            { "name": "Coolant Ramp", "kind": "kom", "start": 400, "end": 900 },
+            { "name": "Reactor Sprint", "kind": "sprint", "start": 1700, "end": 1900 }
+          ],
+          "profile": [40, 40, 40, 40, 40, 40, 40, 40, 40, 40, 40, 40, 40.4, 41.4, 42.7, 44, 45.3, 46.7, 48, 49.3, 50.7, 52, 53.3, 54.7, 56, 57.3, 58.6, 59.1, 58.6, 57.3, 56, 54.7, 53.3, 52, 50.7, 49.3, 48, 46.7, 45.3, 44, 42.7, 41.4, 40.4, 40, 40, 40, 40, 40, 40, 40, 40, 40, 40, 40, 40, 40, 40, 40, 40, 40, 40, 40, 40, 40]
+        },
+        {
+          "id": "ashfall-ascent",
+          "name": "Ashfall Ascent",
+          "length": 17430,
+          "climb": 362,
+          "segments": [
+            { "name": "Cinderhold", "kind": "kom", "start": 2901, "end": 10402 },
+            { "name": "Burning Shore", "kind": "sprint", "start": 14803, "end": 15203 }
+          ],
+          "profile": [40, 40, 40, 40, 40, 40.7, 46.2, 48.3, 42.7, 40, 40, 45.7, 56.8, 67.8, 78.9, 92.5, 106.3, 120.1, 134, 147.8, 162.3, 177.5, 192.7, 207.9, 223.2, 238.3, 252.1, 266, 279.8, 293.6, 307.5, 320.4, 332.9, 345.3, 357.8, 368.6, 375.5, 382.4, 386.6, 386.6, 381.4, 359.3, 337.2, 313.2, 285.5, 257.8, 230.2, 200.5, 170.1, 139.6, 113.8, 88.9, 65.7, 43.3, 40, 40.2, 42.9, 45.6, 43.6, 40.8, 40, 40, 40, 40]
+        }
+      ]
+    }
+  ]
+}

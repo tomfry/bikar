@@ -1,0 +1,7 @@
+// Shared build settings. Your own signing team and bundle id go in Local.xcconfig (not shared),
+// made by copying Local.xcconfig.example.
+BIKAR_TEAM =
+BIKAR_BUNDLE_ID = org.bikar.app
+// No Strava secret reaches the app: Bikar's Strava app is signed in through a helper on
+// bikar.app, which holds it. .env (never committed) only feeds that helper's secrets.
+#include? "Local.xcconfig"

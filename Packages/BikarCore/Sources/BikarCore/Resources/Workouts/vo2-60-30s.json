@@ -1,0 +1,278 @@
+{
+  "format": "bikar-workout",
+  "version": 1,
+  "id": "vo2-60-30s",
+  "name": "Thirty Thirty",
+  "focus": "vo2",
+  "summary": "3 sets of 8 × 30 s at 125%, 30 s easy",
+  "note": "Short on, short off: lots of time near your limit with breathing kept high.",
+  "order": 70,
+  "steps": [
+    {
+      "type": "warmup", "duration": "9:00", "from": 45, "to": 72,
+      "calls": [
+        { "at": 3, "text": "WARM UP", "detail": "Three sets of 30 on, 30 off", "say": "Warm up easy. Three sets of thirty on, thirty off." },
+        { "at": "1:30", "text": "SPIN THE LEGS", "detail": "Light gear, quick and easy" },
+        { "at": "3:00", "text": "LOOSEN UP", "detail": "Drop your shoulders, soft hands" },
+        { "at": "4:30", "text": "BREATHE DEEP", "detail": "Long, slow breaths as it warms up" },
+        { "at": "6:00", "text": "DRINK", "detail": "A few sips before the work starts" },
+        { "at": "7:50", "text": "THE PLAN", "detail": "30 s at 125%, 30 s easy. Eight times", "say": "Thirty seconds hard, thirty easy, eight times a set." }
+      ]
+    },
+    {
+      "type": "warmup", "duration": "0:20", "power": 95, "cue": "spin", "cadence": 100,
+      "calls": [
+        { "at": 0, "text": "OPENER", "detail": "20 s quick at 100 rpm", "say": "Opener. Quick feet." }
+      ]
+    },
+    { "type": "warmup", "duration": "0:40", "power": 60, "calls": [] },
+    {
+      "type": "set",
+      "steps": [
+        {
+          "type": "work", "duration": "0:30", "power": 125, "label": "30 on",
+          "calls": [
+            { "before": 15, "text": "SET 1 OF 3", "detail": "8 × 30 s at 125%. Even pacing", "say": "Set one in fifteen." },
+            { "at": 0, "text": "GO · 1 OF 8", "detail": "125% for thirty seconds", "say": "Go!" },
+            { "at": 15, "style": "info", "text": "SETTLE", "detail": "Deep, rhythmic breathing" }
+          ]
+        },
+        { "type": "rest", "duration": "0:30", "power": 50, "calls": [] },
+        {
+          "type": "work", "duration": "0:30", "power": 125, "label": "30 on",
+          "calls": [
+            { "at": 0, "text": "GO · 2 OF 8", "detail": "125% for thirty seconds", "say": "Go!" },
+            { "at": 15, "style": "info", "text": "STAY SEATED", "detail": "Power through the pedals" }
+          ]
+        },
+        { "type": "rest", "duration": "0:30", "power": 50, "calls": [] },
+        {
+          "type": "work", "duration": "0:30", "power": 125, "label": "30 on",
+          "calls": [
+            { "at": 0, "text": "GO · 3 OF 8", "detail": "125% for thirty seconds", "say": "Go!" },
+            { "at": 15, "text": "HOLD IT", "detail": "Don't let it fade" }
+          ]
+        },
+        { "type": "rest", "duration": "0:30", "power": 50, "calls": [] },
+        {
+          "type": "work", "duration": "0:30", "power": 125, "label": "30 on",
+          "calls": [
+            { "at": 0, "text": "GO · 4 OF 8", "detail": "125% for thirty seconds", "say": "Go!" },
+            { "at": 15, "style": "info", "text": "SETTLE", "detail": "Deep, rhythmic breathing" }
+          ]
+        },
+        { "type": "rest", "duration": "0:30", "power": 50, "calls": [] },
+        {
+          "type": "work", "duration": "0:30", "power": 125, "label": "30 on",
+          "calls": [
+            { "at": 0, "text": "GO · 5 OF 8", "detail": "125% for thirty seconds", "say": "Go!" },
+            { "at": 15, "style": "info", "text": "STAY SEATED", "detail": "Power through the pedals" }
+          ]
+        },
+        { "type": "rest", "duration": "0:30", "power": 50, "calls": [] },
+        {
+          "type": "work", "duration": "0:30", "power": 125, "label": "30 on",
+          "calls": [
+            { "at": 0, "text": "GO · 6 OF 8", "detail": "125% for thirty seconds", "say": "Go!" },
+            { "at": 15, "text": "HOLD IT", "detail": "Don't let it fade" }
+          ]
+        },
+        { "type": "rest", "duration": "0:30", "power": 50, "calls": [] },
+        {
+          "type": "work", "duration": "0:30", "power": 125, "label": "30 on",
+          "calls": [
+            { "at": 0, "text": "GO · 7 OF 8", "detail": "125% for thirty seconds", "say": "Go!" },
+            { "at": 15, "style": "info", "text": "SETTLE", "detail": "Deep, rhythmic breathing" }
+          ]
+        },
+        { "type": "rest", "duration": "0:30", "power": 50, "calls": [] },
+        {
+          "type": "work", "duration": "0:30", "power": 125, "label": "30 on",
+          "calls": [
+            { "at": 0, "text": "GO · 8 OF 8", "detail": "125% for thirty seconds", "say": "Go!" },
+            { "at": 15, "style": "info", "text": "STAY SEATED", "detail": "Power through the pedals" }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "rest", "duration": "5:00", "power": 50,
+      "calls": [
+        { "at": 3, "text": "SET 1 DONE", "detail": "5 minutes easy before the next set", "say": "Set one done. Spin easy." },
+        { "at": "1:18", "text": "DRINK", "detail": "Sip while it's easy" },
+        { "at": "2:33", "style": "info", "text": "RESET", "detail": "Mind on the next one" },
+        { "at": "3:48", "text": "SHAKE OUT", "detail": "Loose hands, relaxed shoulders" }
+      ]
+    },
+    {
+      "type": "set",
+      "steps": [
+        {
+          "type": "work", "duration": "0:30", "power": 125, "label": "30 on",
+          "calls": [
+            { "before": 15, "text": "SET 2 OF 3", "detail": "8 × 30 s at 125%. Even pacing", "say": "Set two in fifteen." },
+            { "at": 0, "text": "GO · 1 OF 8", "detail": "125% for thirty seconds", "say": "Go!" },
+            { "at": 15, "text": "BREATHE", "detail": "Out hard, in deep" }
+          ]
+        },
+        { "type": "rest", "duration": "0:30", "power": 50, "calls": [] },
+        {
+          "type": "work", "duration": "0:30", "power": 125, "label": "30 on",
+          "calls": [
+            { "at": 0, "text": "GO · 2 OF 8", "detail": "125% for thirty seconds", "say": "Go!" },
+            { "at": 15, "text": "COUNT STROKES", "detail": "Not seconds" }
+          ]
+        },
+        { "type": "rest", "duration": "0:30", "power": 50, "calls": [] },
+        {
+          "type": "work", "duration": "0:30", "power": 125, "label": "30 on",
+          "calls": [
+            { "at": 0, "text": "GO · 3 OF 8", "detail": "125% for thirty seconds", "say": "Go!" },
+            { "at": 15, "style": "info", "text": "RELAX THE FACE", "detail": "Tension costs watts" }
+          ]
+        },
+        { "type": "rest", "duration": "0:30", "power": 50, "calls": [] },
+        {
+          "type": "work", "duration": "0:30", "power": 125, "label": "30 on",
+          "calls": [
+            { "at": 0, "text": "GO · 4 OF 8", "detail": "125% for thirty seconds", "say": "Go!" },
+            { "at": 15, "text": "BREATHE", "detail": "Out hard, in deep" }
+          ]
+        },
+        { "type": "rest", "duration": "0:30", "power": 50, "calls": [] },
+        {
+          "type": "work", "duration": "0:30", "power": 125, "label": "30 on",
+          "calls": [
+            { "at": 0, "text": "GO · 5 OF 8", "detail": "125% for thirty seconds", "say": "Go!" },
+            { "at": 15, "text": "COUNT STROKES", "detail": "Not seconds" }
+          ]
+        },
+        { "type": "rest", "duration": "0:30", "power": 50, "calls": [] },
+        {
+          "type": "work", "duration": "0:30", "power": 125, "label": "30 on",
+          "calls": [
+            { "at": 0, "text": "GO · 6 OF 8", "detail": "125% for thirty seconds", "say": "Go!" },
+            { "at": 15, "style": "info", "text": "RELAX THE FACE", "detail": "Tension costs watts" }
+          ]
+        },
+        { "type": "rest", "duration": "0:30", "power": 50, "calls": [] },
+        {
+          "type": "work", "duration": "0:30", "power": 125, "label": "30 on",
+          "calls": [
+            { "at": 0, "text": "GO · 7 OF 8", "detail": "125% for thirty seconds", "say": "Go!" },
+            { "at": 15, "text": "BREATHE", "detail": "Out hard, in deep" }
+          ]
+        },
+        { "type": "rest", "duration": "0:30", "power": 50, "calls": [] },
+        {
+          "type": "work", "duration": "0:30", "power": 125, "label": "30 on",
+          "calls": [
+            { "at": 0, "text": "GO · 8 OF 8", "detail": "125% for thirty seconds", "say": "Go!" },
+            { "at": 15, "text": "COUNT STROKES", "detail": "Not seconds" }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "rest", "duration": "5:00", "power": 50,
+      "calls": [
+        { "at": 3, "text": "SET 2 DONE", "detail": "5 minutes easy before the next set", "say": "Set two done. Spin easy." },
+        { "at": "1:18", "text": "SPIN EASY", "detail": "Let the legs refill" },
+        { "at": "2:33", "text": "DRINK", "detail": "Sip while it's easy" },
+        { "at": "3:48", "style": "info", "text": "RESET", "detail": "Mind on the next one" }
+      ]
+    },
+    {
+      "type": "set",
+      "steps": [
+        {
+          "type": "work", "duration": "0:30", "power": 125, "label": "30 on",
+          "calls": [
+            { "before": 15, "text": "LAST SET", "detail": "30 s at 125%", "say": "Last set in fifteen." },
+            { "at": 0, "text": "LAST SET · GO!", "detail": "125% for thirty seconds", "say": "Last set! Go!" },
+            { "at": 15, "style": "info", "text": "STAY SEATED", "detail": "Power through the pedals" }
+          ]
+        },
+        { "type": "rest", "duration": "0:30", "power": 50, "calls": [] },
+        {
+          "type": "work", "duration": "0:30", "power": 125, "label": "30 on",
+          "calls": [
+            { "at": 0, "text": "GO · 2 OF 8", "detail": "125% for thirty seconds", "say": "Go!" },
+            { "at": 15, "text": "HOLD IT", "detail": "Don't let it fade" }
+          ]
+        },
+        { "type": "rest", "duration": "0:30", "power": 50, "calls": [] },
+        {
+          "type": "work", "duration": "0:30", "power": 125, "label": "30 on",
+          "calls": [
+            { "at": 0, "text": "GO · 3 OF 8", "detail": "125% for thirty seconds", "say": "Go!" },
+            { "at": 15, "style": "info", "text": "SETTLE", "detail": "Deep, rhythmic breathing" }
+          ]
+        },
+        { "type": "rest", "duration": "0:30", "power": 50, "calls": [] },
+        {
+          "type": "work", "duration": "0:30", "power": 125, "label": "30 on",
+          "calls": [
+            { "at": 0, "text": "GO · 4 OF 8", "detail": "125% for thirty seconds", "say": "Go!" },
+            { "at": 15, "style": "info", "text": "STAY SEATED", "detail": "Power through the pedals" }
+          ]
+        },
+        { "type": "rest", "duration": "0:30", "power": 50, "calls": [] },
+        {
+          "type": "work", "duration": "0:30", "power": 125, "label": "30 on",
+          "calls": [
+            { "at": 0, "text": "GO · 5 OF 8", "detail": "125% for thirty seconds", "say": "Go!" },
+            { "at": 15, "text": "HOLD IT", "detail": "Don't let it fade" }
+          ]
+        },
+        { "type": "rest", "duration": "0:30", "power": 50, "calls": [] },
+        {
+          "type": "work", "duration": "0:30", "power": 125, "label": "30 on",
+          "calls": [
+            { "at": 0, "text": "GO · 6 OF 8", "detail": "125% for thirty seconds", "say": "Go!" },
+            { "at": 15, "style": "info", "text": "SETTLE", "detail": "Deep, rhythmic breathing" }
+          ]
+        },
+        { "type": "rest", "duration": "0:30", "power": 50, "calls": [] },
+        {
+          "type": "work", "duration": "0:30", "power": 125, "label": "30 on",
+          "calls": [
+            { "at": 0, "text": "GO · 7 OF 8", "detail": "125% for thirty seconds", "say": "Go!" },
+            { "at": 15, "style": "info", "text": "STAY SEATED", "detail": "Power through the pedals" }
+          ]
+        },
+        { "type": "rest", "duration": "0:30", "power": 50, "calls": [] },
+        {
+          "type": "work", "duration": "0:30", "power": 125, "label": "30 on",
+          "calls": [
+            { "at": 0, "text": "LAST ONE · GO!", "detail": "125% for thirty seconds", "say": "Last one! Make it count." },
+            { "at": 15, "text": "STAY STRONG", "detail": "Every minute here counts" }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "steady", "duration": "10:00", "power": 65, "label": "Endurance",
+      "calls": [
+        { "at": 3, "text": "ENDURANCE", "detail": "65%: steady to the end", "say": "Endurance now." },
+        { "at": "1:40", "text": "FIND A RHYTHM", "detail": "Smooth, even pedalling" },
+        { "at": "3:20", "text": "RELAX", "detail": "Loose hands, soft elbows" },
+        { "at": "5:00", "text": "DRINK", "detail": "Little and often" },
+        { "at": "6:40", "text": "BREATHE", "detail": "Calm and steady. You could chat" },
+        { "at": "8:20", "text": "FORM CHECK", "detail": "Knees in line, smooth circles" }
+      ]
+    },
+    {
+      "type": "cooldown", "duration": "7:30", "from": 60, "to": 40,
+      "calls": [
+        { "at": 3, "text": "COOL DOWN", "detail": "24 efforts. Lungs well worked", "say": "Cool down. Twenty-four efforts done." },
+        { "at": "1:40", "text": "WHAT YOU BUILT", "detail": "Short repeats keep breathing high", "say": "Short repeats keep your breathing high for longer." },
+        { "at": "3:10", "text": "SPIN IT OUT", "detail": "Easy gear. Let your heart rate fall" },
+        { "at": "4:40", "text": "STRETCH", "detail": "Sit up tall, roll your shoulders" },
+        { "at": "6:10", "text": "DRINK", "detail": "Start refuelling now" },
+        { "toGo": "1:00", "text": "ALMOST DONE", "detail": "One minute. Easy spin" }
+      ]
+    }
+  ],
+  "finish": { "text": "WORKOUT COMPLETE", "detail": "Thirty Thirty · 24 efforts", "say": "Workout complete. Twenty-four efforts." }
+}

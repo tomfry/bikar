@@ -1,0 +1,577 @@
+name: Bikar
+options:
+  bundleIdPrefix: org.bikar
+  deploymentTarget:
+    iOS: "18.0"
+    macOS: "15.0"
+  createIntermediateGroups: true
+  # Bikar Models copies this folder in as it is; it's git-ignored, so a fresh checkout hasn't got it (empty will do).
+  preGenCommand: mkdir -p Tools/ModelViewer/Generated
+  # English is the source; every language is its own folder in Bikar/Resources/Languages (its README.md).
+  developmentLanguage: en
+configFiles:
+  Debug: Config/Bikar.xcconfig
+  Release: Config/Bikar.xcconfig
+packages:
+  # Bikar's network: BikarNet (the peer-to-peer layer), BikarWire (what Bikar's apps say over it) and the relay, in its
+  # own repository (bikar-network), here as a git submodule (`git submodule update --init`); `swift test` in that folder.
+  BikarNetwork:
+    path: Packages/BikarNetwork
+  # Everything that isn't a screen, a sound or Bluetooth (courses, maps, physics, workouts, the calendar, race rules,
+  # bots, Bikar's messages), shared by the app, the monitor and the CLI; its tests are `swift test` in that folder.
+  BikarCore:
+    path: Packages/BikarCore
+  # Smart trainers and heart-rate sensors over Bluetooth (FTMS, Cycling Power, Heart Rate, and a driver for each trainer
+  # with calls of its own: Packages/BikarTrainers/Sources/BikarTrainers/Drivers); its tests are `swift test` in that folder.
+  BikarTrainers:
+    path: Packages/BikarTrainers
+  # The graphics and game engine (Packages/BikarEngine): builds a ride's world from a map and draws it. No maps in it.
+  BikarEngine:
+    path: Packages/BikarEngine
+  # The app itself, which Bikar and Bikar Maps both link (Packages/BikarApp): BikarApp, what it does (its model, rides on
+  # your own and with others, the maps you add, the services, storage and sound), and BikarUI, what you see (every
+  # screen). It brings the riders' voices (FluidAudio: free on-device neural voices, Kokoro, Apache-2.0).
+  BikarApp:
+    path: Packages/BikarApp
+settings:
+  base:
+    SWIFT_VERSION: "6.0"
+    # Team and bundle id come from Config/Local.xcconfig (not shared); see Config/Local.xcconfig.example.
+    DEVELOPMENT_TEAM: $(BIKAR_TEAM)
+    CODE_SIGN_STYLE: Automatic
+    MARKETING_VERSION: "0.9.12"
+    CURRENT_PROJECT_VERSION: "1"
+targets:
+  Bikar:
+    type: application
+    platform: iOS
+    # The same app on the Mac through Mac Catalyst: the iPad interface in a resizable window.
+    supportedDestinations: [iOS, macCatalyst]
+    sources:
+      - path: Bikar
+        excludes: ["Resources/Kit/**", "Resources/Languages/README.md"]
+      # Bikar's own look and the built-in maps (Content/, the bikar-content repository), kept as folders so their
+      # paths survive into the app: Base/ is the base's (`base:<name>`, laid out as a map's folder: models/ in folders by
+      # kind, OBJ and the Blender-made USDZ, found by name through `ModelFolder`; materials.json and the other books at
+      # its top), Maps/<map>/ a built-in map's own (`london:<name>`, `velora:<name>`: models/*.obj and materials.json).
+      - path: Content/Base
+        type: folder
+      - path: Content/Maps
+        type: folder
+      # The community maps Bikar carries, packed (.bikarwad), and the cities' data (streets, buildings, trees): loose
+      # at the top of the app, where CustomMaps and CityData look for them.
+      - path: Content/ExampleMaps
+        buildPhase: resources
+      - path: Content/Cities
+        buildPhase: resources
+      # The kit's jersey designs (AGENTS.md, "Jerseys"): jerseys.json and its pictures, as a folder (`jerseys/` in the
+      # app). The script that draws them (Resources/Kit/tools) isn't part of the app.
+      - path: Bikar/Resources/Kit/jerseys
+        type: folder
+      # (And what Bikar's own bots wear of them.)
+      - path: Bikar/Resources/Kit/bots.json
+        buildPhase: resources
+    dependencies:
+      # The workouts that come with the app are a resource of this package (Packages/BikarCore/Sources/BikarCore/
+      # Resources/Workouts, docs/workout-format.md), copied into the app with it.
+      - package: BikarCore
+      # Everything but the app's @main: what it does, and what you see.
+      - package: BikarApp
+        product: BikarApp
+      - package: BikarApp
+        product: BikarUI
+    # Every model file the app carries (OBJ text: the base's and the built-in maps', 60 MB of it) compressed to LZFSE
+    # (`.objz`, about a seventh of the size), once the folders above are copied in; ModelLibrary reads either. The
+    # checkout keeps plain OBJ, which the map tools, the bakes and `bikar map check` read. A compressed file whose
+    # model has gone from the checkout since the last build goes too.
+    postBuildScripts:
+      - name: Compress the models
+        basedOnDependencyAnalysis: false
+        script: |
+          set -e
+          res="${TARGET_BUILD_DIR}/${UNLOCALIZED_RESOURCES_FOLDER_PATH}"
+          src="${SRCROOT}/Content"
+          find "$res" -name '*.obj' -type f -print0 | while IFS= read -r -d '' f; do
+            /usr/bin/compression_tool -encode -a lzfse -i "$f" -o "${f}z"
+            rm "$f"
+          done
+          find "$res" -name '*.objz' -type f -print0 | while IFS= read -r -d '' z; do
+            rel="${z#$res/}"
+            if [ -d "$(dirname "$src/$rel")" ] && [ ! -f "$src/${rel%z}" ]; then rm "$z"; fi
+          done
+    info:
+      path: Bikar/Info.plist
+      properties:
+        # An iPhone draws more than 60 frames a second only for an app that says this (Ultra's 120 on ProMotion).
+        CADisableMinimumFrameDurationOnPhone: true
+        CFBundleDisplayName: Bikar
+        # bikar://race/<code>: a private race's link (and its QR code) opens the race in the app.
+        CFBundleURLTypes:
+          - CFBundleURLName: $(PRODUCT_BUNDLE_IDENTIFIER).race
+            CFBundleURLSchemes: [bikar]
+        # Map files (.bikarwad: a zip of a map's folder, AGENTS.md) open in Bikar from Files, AirDrop, Mail and Safari
+        # (Packages/BikarApp/Sources/BikarApp/Services/CustomMaps.swift). The type is Bikar's own, so it's declared here,
+        # as plain data (not a zip, or Files would unzip it rather than offer Bikar).
+        CFBundleDocumentTypes:
+          - CFBundleTypeName: Bikar map
+            CFBundleTypeRole: Viewer
+            LSHandlerRank: Owner
+            LSItemContentTypes: [org.bikar.bikarwad]
+        UTExportedTypeDeclarations:
+          - UTTypeIdentifier: org.bikar.bikarwad
+            UTTypeDescription: Bikar map
+            UTTypeConformsTo: [public.data, public.content]
+            UTTypeTagSpecification:
+              public.filename-extension: [bikarwad]
+              public.mime-type: [application/x-bikarwad]
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        # The wordmark centred on the app's night colour (Tools/launch/launch-logo.swift draws it). The app's own startup
+        # screen (Packages/BikarApp/Sources/BikarApp/App/Startup.swift) then carries on from it, the wordmark in the same
+        # place.
+        UILaunchScreen:
+          UIColorName: LaunchBackground
+          UIImageName: LaunchLogo
+        NSBluetoothAlwaysUsageDescription: Bikar connects to your smart trainer, heart-rate monitor, power meter and shifters to read power and cadence, set ERG resistance and change gears.
+        NSPhotoLibraryAddUsageDescription: Bikar adds three screenshots of each ride to your photos, so you can put them on the ride in Strava.
+        # Apple Health (iPhone and iPad; Packages/BikarApp/Sources/BikarApp/Services/AppleHealth.swift): rides saved as
+        # cycling workouts, weight read.
+        NSHealthUpdateUsageDescription: Bikar saves each ride to Health as an indoor cycling workout, with its energy, distance, heart rate, power and cadence.
+        NSHealthShareUsageDescription: Bikar reads your weight to keep your profile up to date, and your workouts so it never saves the same ride twice.
+        # Local network: riders in the room (Ride with others), trainers with Wi-Fi or Ethernet (Wahoo Direct Connect) and
+        # shifters that speak OpenBikeControl on the network (Packages/BikarTrainers).
+        NSLocalNetworkUsageDescription: Bikar finds riders on your Wi-Fi so you can race the people in the room, and trainers and shifters on your network.
+        NSBonjourServices: [_bikar._udp, _wahoo-fitness-tnp._tcp, _openbikecontrol._tcp]
+        UIBackgroundModes: [bluetooth-central, audio]
+        # Documents/Workouts is where riders put workout files of their own: shown in the Files app as Bikar › Workouts.
+        UIFileSharingEnabled: true
+        LSSupportsOpeningDocumentsInPlace: true
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+          - UIInterfaceOrientationLandscapeLeft
+          - UIInterfaceOrientationLandscapeRight
+        # iPad: every orientation, so it works in a stand either way up and in Split View, Slide Over and Stage Manager.
+        UISupportedInterfaceOrientations~ipad:
+          - UIInterfaceOrientationPortrait
+          - UIInterfaceOrientationPortraitUpsideDown
+          - UIInterfaceOrientationLandscapeLeft
+          - UIInterfaceOrientationLandscapeRight
+        UIApplicationSceneManifest:
+          UIApplicationSupportsMultipleScenes: false
+        UIUserInterfaceStyle: Dark
+        UIStatusBarStyle: UIStatusBarStyleLightContent
+        ITSAppUsesNonExemptEncryption: false
+        LSApplicationQueriesSchemes: [spotify]
+        # The Mac App Store category (ignored on iPhone and iPad).
+        LSApplicationCategoryType: public.app-category.healthcare-fitness
+    # Progress (XP, badges, records, kit) syncs between your devices through iCloud's key-value store
+    # (Packages/BikarApp/Sources/BikarApp/Storage/ProgressSync.swift). Rides sync through an iCloud Drive container, one
+    # pair of files per ride (Packages/BikarApp/Sources/BikarApp/Storage/RideHistorySync.swift). The first signed build
+    # with this container needs -allowProvisioningUpdates (or Xcode's Signing & Capabilities) so the App ID picks it up.
+    entitlements:
+      path: Bikar/Bikar.entitlements
+      properties:
+        com.apple.developer.ubiquity-kvstore-identifier: $(TeamIdentifierPrefix)$(CFBundleIdentifier)
+        com.apple.developer.icloud-container-identifiers: [iCloud.$(CFBundleIdentifier)]
+        com.apple.developer.icloud-services: [CloudDocuments]
+        com.apple.developer.ubiquity-container-identifiers: [iCloud.$(CFBundleIdentifier)]
+        # Apple Health, iPhone and iPad only (the App ID needs the HealthKit capability for signed builds). Mac profiles
+        # never carry HealthKit, so the Mac build signs with Bikar-Mac.entitlements instead (below).
+        com.apple.developer.healthkit: true
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: $(BIKAR_BUNDLE_ID)
+        # The Mac build's entitlements: the same iCloud entries as Bikar.entitlements, without HealthKit (keep them in step).
+        "CODE_SIGN_ENTITLEMENTS[sdk=macosx*]": Bikar/Bikar-Mac.entitlements
+        # The icon is Bikar/Resources/AppIcon.icon (Icon Composer's layers, Liquid Glass on iOS and macOS 26; drawn by
+        # Tools/icons/bikar-icon.swift), a resource of the app as it's inside Bikar/. Xcode makes the icons for iOS 18
+        # from it, and the Mac's for macOS 15 from the asset catalog's AppIcon, the same picture flat.
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+        # One universal app: iPhone (1) and iPad (2). The Mac build uses the iPad interface, scaled for the Mac.
+        TARGETED_DEVICE_FAMILY: "1,2"
+        ENABLE_PREVIEWS: YES
+        # Mac Catalyst keeps the iOS bundle id: one App Store record (universal purchase) and the same iCloud
+        # key-value store, so progress syncs with the iPhone and iPad.
+        DERIVE_MACCATALYST_PRODUCT_BUNDLE_IDENTIFIER: NO
+        # The Mac build is sandboxed. These add the sandbox entitlements to the Mac build only (the iOS
+        # entitlements stay as above): Bluetooth for the trainer and heart-rate sensor; network out and in
+        # for riding with others (UDP sockets, Bonjour _bikar._udp, the DHT); saving a ride's .tcx file
+        # where you choose; and adding each ride's screenshots to Photos (RideShots).
+        "ENABLE_APP_SANDBOX[sdk=macosx*]": YES
+        "ENABLE_RESOURCE_ACCESS_BLUETOOTH[sdk=macosx*]": YES
+        "ENABLE_RESOURCE_ACCESS_PHOTO_LIBRARY[sdk=macosx*]": YES
+        "ENABLE_OUTGOING_NETWORK_CONNECTIONS[sdk=macosx*]": YES
+        "ENABLE_INCOMING_NETWORK_CONNECTIONS[sdk=macosx*]": YES
+        "ENABLE_USER_SELECTED_FILES[sdk=macosx*]": readwrite
+      configs:
+        # The world is generated procedurally on the phone; unoptimised Swift is far too slow for it.
+        Debug:
+          SWIFT_OPTIMIZATION_LEVEL: "-O"
+  BikarTests:
+    type: bundle.unit-test
+    platform: iOS
+    supportedDestinations: [iOS, macCatalyst]
+    sources:
+      - path: BikarTests
+      # The Blender models' USDZ as the app read them before they were OBJ (the parity tests check the files against it).
+      - path: Tools/ModelViewer/ModelAssetUSDZ.swift
+    dependencies:
+      - target: Bikar
+    settings:
+      base:
+        GENERATE_INFOPLIST_FILE: YES
+        PRODUCT_BUNDLE_IDENTIFIER: $(BIKAR_BUNDLE_ID).tests
+  BikarUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    sources:
+      - path: BikarUITests
+        # Read from the repository by path (MapGalleryUITests), not from the bundle.
+        excludes: ["Fixtures/**"]
+    dependencies:
+      - target: Bikar
+    settings:
+      base:
+        GENERATE_INFOPLIST_FILE: YES
+        PRODUCT_BUNDLE_IDENTIFIER: $(BIKAR_BUNDLE_ID).uitests
+        TEST_TARGET_NAME: Bikar
+  # A read-only window on the peer-to-peer network: who's riding where.
+  BikarMonitor:
+    type: application
+    platform: macOS
+    sources:
+      - path: Monitor
+        excludes: ["Tests/**"]
+      # What it shares with `bikar node`: the hold on a ledger folder, and the identity on disk.
+      - path: Tools/bikar/Shared
+    dependencies:
+      - package: BikarNetwork
+        product: BikarNet
+      - package: BikarCore
+    # Bikar's own maps, which its bots and the calendar ride (BuiltInPacks reads them): the index and each pack's
+    # map.json, into the app's Maps/ folder as the iOS app has them (not the packs' models, which it never draws).
+    postCompileScripts:
+      - name: Built-in maps
+        script: |
+          set -e
+          dst="${TARGET_BUILD_DIR}/${UNLOCALIZED_RESOURCES_FOLDER_PATH}/Maps"
+          mkdir -p "$dst"
+          cp "${SRCROOT}/Content/Maps/maps.json" "$dst/maps.json"
+          for pack in velora london richmond; do
+            mkdir -p "$dst/$pack"
+            cp "${SRCROOT}/Content/Maps/$pack/map.json" "$dst/$pack/map.json"
+          done
+        inputFiles:
+          - $(SRCROOT)/Content/Maps/maps.json
+          - $(SRCROOT)/Content/Maps/velora/map.json
+          - $(SRCROOT)/Content/Maps/london/map.json
+          - $(SRCROOT)/Content/Maps/richmond/map.json
+        outputFiles:
+          - $(TARGET_BUILD_DIR)/$(UNLOCALIZED_RESOURCES_FOLDER_PATH)/Maps/maps.json
+          - $(TARGET_BUILD_DIR)/$(UNLOCALIZED_RESOURCES_FOLDER_PATH)/Maps/velora/map.json
+          - $(TARGET_BUILD_DIR)/$(UNLOCALIZED_RESOURCES_FOLDER_PATH)/Maps/london/map.json
+          - $(TARGET_BUILD_DIR)/$(UNLOCALIZED_RESOURCES_FOLDER_PATH)/Maps/richmond/map.json
+    info:
+      path: Monitor/Info.plist
+      properties:
+        CFBundleDisplayName: Bikar Server
+        CFBundleName: Bikar Server
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        LSApplicationCategoryType: public.app-category.utilities
+        NSLocalNetworkUsageDescription: Bikar Server finds riders on your network.
+        NSBonjourServices: [_bikar._udp]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: $(BIKAR_BUNDLE_ID).monitor
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        CODE_SIGN_STYLE: Manual
+        CODE_SIGN_IDENTITY: "-"
+        DEVELOPMENT_TEAM: ""
+        # Sandboxed and hardened: it's the one Bikar app the internet can reach unasked (a relay on a forwarded port).
+        CODE_SIGN_ENTITLEMENTS: Monitor/BikarMonitor.entitlements
+        ENABLE_HARDENED_RUNTIME: YES
+        SWIFT_OPTIMIZATION_LEVEL: "-O"
+  # A window for looking at the authored models (Tools/models): pick one, turn it round; it reloads when rebuilt.
+  BikarModels:
+    type: application
+    platform: macOS
+    sources:
+      - path: Tools/ModelViewer
+        excludes: ["*.txt", "Generated/**", "Info.plist", "Tests/**"]
+      # The app's own models, exported from its code (one file each, and their catalog.json), kept as a folder.
+      - path: Tools/ModelViewer/Generated
+        type: folder
+        optional: true
+      # Bikar's own models, materials and textures, for a Mac without the source checkout (the download from bikar.app;
+      # ModelsSource reads the checkout's Content when it's there).
+      - path: Content/Base
+        type: folder
+        buildPhase: resources
+    dependencies:
+      - package: BikarCore
+      # The models' reader (OBJ, textures, materials), as the app reads them: BikarEngine's BikarModelKit.
+      - package: BikarEngine
+        product: BikarModelKit
+    # The icon (AppIcon.icns, drawn by Tools/icons/make-models-icns.sh): CFBundleIconFile isn't one of the INFOPLIST_KEY_ settings
+    # Xcode knows, so it goes in a small Info.plist, merged with the generated one.
+    info:
+      path: Tools/ModelViewer/Info.plist
+      properties:
+        CFBundleIconFile: AppIcon
+    settings:
+      base:
+        PRODUCT_NAME: Bikar Models
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_CFBundleDisplayName: Bikar Models
+        PRODUCT_BUNDLE_IDENTIFIER: $(BIKAR_BUNDLE_ID).models
+        CODE_SIGN_STYLE: Manual
+        CODE_SIGN_IDENTITY: "-"
+        DEVELOPMENT_TEAM: ""
+        ENABLE_HARDENED_RUNTIME: NO
+        SWIFT_OPTIMIZATION_LEVEL: "-O"
+  # Bikar Maps: the map studio (BikarMaps/README.md). Opens, views, edits, checks and test-rides maps, and makes new ones
+  # from a GPX track and OpenStreetMap. A Mac Catalyst app with the Mac's own controls (device family 6), linking the
+  # app's own code (Packages/BikarApp: its model, rides and screens), so a map looks and rides here exactly as it does in
+  # Bikar. It carries Bikar's resources too (its languages and asset catalog, the kit's jerseys, Content), which that
+  # code reads from the app's own bundle.
+  BikarMaps:
+    type: application
+    platform: iOS
+    supportedDestinations: [macCatalyst]
+    sources:
+      - path: Bikar/Resources/Assets.xcassets
+      - path: Bikar/Resources/Languages
+        excludes: ["README.md"]
+      - path: Content/Base
+        type: folder
+      - path: Content/Maps
+        type: folder
+      # The community maps Bikar carries, packed (.bikarwad), and the cities' data (streets, buildings, trees): loose
+      # at the top of the app, where CustomMaps and CityData look for them.
+      - path: Content/ExampleMaps
+        buildPhase: resources
+      - path: Content/Cities
+        buildPhase: resources
+      - path: Bikar/Resources/Kit/jerseys
+        type: folder
+      - path: Bikar/Resources/Kit/bots.json
+        buildPhase: resources
+      - path: BikarMaps
+        excludes: ["README.md", "Info.plist", "*.entitlements"]
+    dependencies:
+      - package: BikarNetwork
+        product: BikarNet
+      - package: BikarCore
+      - package: BikarTrainers
+      - package: BikarEngine
+        product: BikarEngine
+      - package: BikarApp
+        product: BikarApp
+      - package: BikarApp
+        product: BikarUI
+    # The community maps (Content/community/maps/<name>/, but those Bikar carries already packed in Content/ExampleMaps) as
+    # Examples in the sidebar: each packed fresh as <name>.bikarwad, as `bikar map pack` packs it (its files at the top,
+    # no tools/ or preview pictures, no folder entries).
+    postCompileScripts:
+      - name: Community maps
+        basedOnDependencyAnalysis: false
+        script: |
+          set -e
+          dst="${TARGET_BUILD_DIR}/${UNLOCALIZED_RESOURCES_FOLDER_PATH}"
+          mkdir -p "$dst"
+          for dir in "${SRCROOT}"/Content/community/maps/*/; do
+            name=$(basename "$dir")
+            [ -f "${SRCROOT}/Content/ExampleMaps/$name.bikarwad" ] && continue
+            [ -f "$dir/map.json" ] || continue
+            rm -f "$dst/$name.bikarwad"
+            (cd "$dir" && /usr/bin/zip -q -X -D -r "$dst/$name.bikarwad" . -x 'tools/*' -x '*.DS_Store' -x '__MACOSX/*' -x 'preview-profile.png' -x 'preview-map.png')
+          done
+    info:
+      path: BikarMaps/Info.plist
+      properties:
+        CFBundleDisplayName: Bikar Maps
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        # Opens map files (Bikar owns the type; this app is an editor of it) and GPX tracks (to make a map from).
+        CFBundleDocumentTypes:
+          - CFBundleTypeName: Bikar map
+            CFBundleTypeRole: Editor
+            LSHandlerRank: Alternate
+            LSItemContentTypes: [org.bikar.bikarwad]
+          - CFBundleTypeName: GPX track
+            CFBundleTypeRole: Viewer
+            LSHandlerRank: Alternate
+            LSItemContentTypes: [com.topografix.gpx]
+        UTImportedTypeDeclarations:
+          - UTTypeIdentifier: org.bikar.bikarwad
+            UTTypeDescription: Bikar map
+            UTTypeConformsTo: [public.data, public.content]
+            UTTypeTagSpecification:
+              public.filename-extension: [bikarwad]
+              public.mime-type: [application/x-bikarwad]
+          - UTTypeIdentifier: com.topografix.gpx
+            UTTypeDescription: GPX track
+            UTTypeConformsTo: [public.xml]
+            UTTypeTagSpecification:
+              public.filename-extension: [gpx]
+              public.mime-type: [application/gpx+xml]
+        NSBluetoothAlwaysUsageDescription: Bikar Maps connects to your smart trainer and heart-rate monitor for test rides.
+        NSLocalNetworkUsageDescription: Test races find riders on your Wi-Fi.
+        NSBonjourServices: [_bikar._udp]
+        UIApplicationSceneManifest:
+          UIApplicationSupportsMultipleScenes: true
+        LSApplicationCategoryType: public.app-category.developer-tools
+        ITSAppUsesNonExemptEncryption: false
+    settings:
+      base:
+        PRODUCT_NAME: Bikar Maps
+        PRODUCT_BUNDLE_IDENTIFIER: $(BIKAR_BUNDLE_ID).maps
+        DERIVE_MACCATALYST_PRODUCT_BUNDLE_IDENTIFIER: NO
+        SUPPORTS_MACCATALYST: YES
+        # The Mac's own controls and sizes ("Optimize Interface for Mac"), not the iPad's scaled.
+        TARGETED_DEVICE_FAMILY: "6"
+        ASSETCATALOG_COMPILER_APPICON_NAME: MapsIcon
+        # Signed to run on this Mac. Sandboxed, so what Bikar's own code keeps in Application Support (maps, rides,
+        # settings) stays in this app's container; the library folder, ~/Documents/Bikar Maps, is let in by name, and
+        # anything else by choosing it (Open, Export).
+        CODE_SIGN_ENTITLEMENTS: BikarMaps/BikarMaps.entitlements
+        CODE_SIGN_STYLE: Manual
+        CODE_SIGN_IDENTITY: "-"
+        DEVELOPMENT_TEAM: ""
+        PROVISIONING_PROFILE_SPECIFIER: ""
+        SWIFT_OPTIMIZATION_LEVEL: "-O"
+  # Bikar Maps' own tests (Swift Testing): making maps from GPX and OpenStreetMap, the editors' changes to a map's files.
+  BikarMapsTests:
+    type: bundle.unit-test
+    platform: iOS
+    supportedDestinations: [macCatalyst]
+    sources:
+      - path: BikarMapsTests
+    dependencies:
+      - target: BikarMaps
+    settings:
+      base:
+        SUPPORTS_MACCATALYST: YES
+        TARGETED_DEVICE_FAMILY: "6"
+        DERIVE_MACCATALYST_PRODUCT_BUNDLE_IDENTIFIER: NO
+        PRODUCT_BUNDLE_IDENTIFIER: $(BIKAR_BUNDLE_ID).maps.tests
+        GENERATE_INFOPLIST_FILE: YES
+        CODE_SIGN_STYLE: Manual
+        CODE_SIGN_IDENTITY: "-"
+        DEVELOPMENT_TEAM: ""
+        PROVISIONING_PROFILE_SPECIFIER: ""
+        TEST_HOST: "$(BUILT_PRODUCTS_DIR)/Bikar Maps.app/Contents/MacOS/Bikar Maps"
+        BUNDLE_LOADER: $(TEST_HOST)
+  # Command-line tools: the swarm simulator, the scale test, map checks and the moderation keys.
+  bikar:
+    type: tool
+    platform: macOS
+    sources:
+      - path: Tools/bikar
+        excludes: ["Tests/**"]
+      # Bikar Maps' map makers (a GPX track and OpenStreetMap into a map's files): Foundation only, shared with the app.
+      - path: BikarMaps/Create/Core
+      - path: BikarMaps/Create/OSM
+    dependencies:
+      - package: BikarNetwork
+        product: BikarNet
+      - package: BikarCore
+    settings:
+      base:
+        PRODUCT_NAME: bikar
+        PRODUCT_BUNDLE_IDENTIFIER: $(BIKAR_BUNDLE_ID).cli
+        CODE_SIGN_STYLE: Manual
+        CODE_SIGN_IDENTITY: "-"
+        DEVELOPMENT_TEAM: ""
+        ENABLE_HARDENED_RUNTIME: NO
+        SWIFT_OPTIMIZATION_LEVEL: "-O"
+  # The server's, the command-line tools' and Bikar Models' own tests, on the Mac: they compile the files they test, so nothing is launched
+  # (Bikar Server above all), and work in temporary folders with keys made for the test.
+  BikarToolsTests:
+    type: bundle.unit-test
+    platform: macOS
+    sources:
+      - path: Tools/bikar/Shared
+      - path: Tools/bikar/Core
+      - path: Tools/bikar/Tests
+      # Everything of Bikar Server but the app itself: its panes are drawn (made-up riders, nothing running) for pictures.
+      - path: Monitor
+        excludes: ["BikarMonitorApp.swift", "Assets.xcassets", "*.plist", "*.entitlements"]
+      - path: Tools/ModelViewer/MaterialsSave.swift
+      - path: Tools/ModelViewer/BuildReport.swift
+      - path: Tools/ModelViewer/Tests
+    dependencies:
+      - package: BikarNetwork
+        product: BikarNet
+      - package: BikarCore
+    settings:
+      base:
+        GENERATE_INFOPLIST_FILE: YES
+        PRODUCT_BUNDLE_IDENTIFIER: $(BIKAR_BUNDLE_ID).tools.tests
+        CODE_SIGN_STYLE: Manual
+        CODE_SIGN_IDENTITY: "-"
+        DEVELOPMENT_TEAM: ""
+schemes:
+  Bikar:
+    build:
+      targets:
+        Bikar: all
+        BikarTests: [test]
+        BikarUITests: [test]
+    test:
+      targets:
+        - BikarTests
+        - BikarUITests
+      # The unit tests' host app is muted too (every test run is; UI tests pass -bikar-mute themselves).
+      commandLineArguments:
+        "-bikar-mute": true
+  BikarMonitor:
+    build:
+      targets:
+        BikarMonitor: all
+    run:
+      config: Debug
+  # Not "bikar": on a case-insensitive disk its scheme file would overwrite the app's Bikar.xcscheme.
+  bikar-cli:
+    build:
+      targets:
+        bikar: all
+    run:
+      config: Debug
+  BikarToolsTests:
+    build:
+      targets:
+        BikarToolsTests: [test]
+    test:
+      targets:
+        - BikarToolsTests
+  BikarModels:
+    build:
+      targets:
+        BikarModels: all
+    run:
+      config: Debug
+  BikarMaps:
+    build:
+      targets:
+        BikarMaps: all
+        BikarMapsTests: [test]
+    test:
+      targets:
+        - BikarMapsTests
+      commandLineArguments:
+        "-bikar-mute": true
+    run:
+      config: Debug
+  # Fast tests of the shared code (maps, protocol, names, scoring, workouts, peers and bots racing in memory) on the
+  # Mac: BikarCore's own tests, the same ones `swift test` runs in Packages/BikarCore. XcodeGen wants a target of the
+  # project's own in every scheme, so this one also builds the CLI (a few files on top of BikarCore).
+  BikarSharedTests:
+    build:
+      targets:
+        bikar: [test]
+    test:
+      targets:
+        - package: BikarCore/BikarCoreTests

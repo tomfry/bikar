@@ -1,0 +1,115 @@
+{
+  "format": "bikar-workout",
+  "version": 1,
+  "id": "faststart-30",
+  "name": "Flying Start",
+  "focus": "vo2",
+  "summary": "3 × 4 min: a 1 min fast start at 125%, then 3 min at 108%",
+  "note": "A hard start gets your breathing up fast, so more of each effort is spent near your aerobic ceiling.",
+  "order": 31,
+  "steps": [
+    {
+      "type": "warmup", "duration": "6:00", "from": 45, "to": 75,
+      "calls": [
+        { "at": 3, "text": "WARM UP", "detail": "Three VO₂ efforts with a fast start", "say": "Warm up easy. Three hard efforts today, each with a fast start." },
+        { "at": "1:30", "text": "SPIN THE LEGS", "detail": "Easy gear. Let them warm through" },
+        { "at": "3:00", "text": "LOOSEN UP", "detail": "Relax the shoulders, soft hands" },
+        { "at": "4:30", "text": "HOW IT WORKS", "detail": "1 min at 125%, then hold 108% for 3", "say": "Each one starts with a minute at a hundred and twenty-five percent, then holds a hundred and eight." }
+      ]
+    },
+    {
+      "type": "warmup", "duration": "0:20", "power": 95, "cue": "spin", "cadence": 100,
+      "calls": [
+        { "at": 0, "text": "OPENER", "detail": "20 s quick at 100 rpm", "say": "Opener. Quick feet." }
+      ]
+    },
+    { "type": "warmup", "duration": "0:40", "power": 60, "calls": [] },
+    {
+      "type": "set",
+      "steps": [
+        {
+          "type": "work", "duration": "1:00", "power": 125, "label": "Fast start",
+          "calls": [
+            { "before": 15, "text": "EFFORT 1 OF 3", "detail": "Fast start first: 1 min at 125%", "say": "First effort in fifteen. Fast start." },
+            { "at": 0, "text": "FAST START!", "detail": "125% for a minute. Get it up quickly", "say": "Go! Fast start." },
+            { "at": 30, "text": "30 MORE", "detail": "Breathing hard already: that's the idea", "say": "Thirty more. Breathing hard is the idea." },
+            { "toGo": 15, "text": "SETTLE IN 15", "detail": "Then hold 108% for three minutes" }
+          ]
+        },
+        {
+          "type": "work", "duration": "3:00", "power": 108, "label": "Hold",
+          "calls": [
+            { "at": 0, "style": "push", "text": "HOLD · 108%", "detail": "3 minutes. Settle and breathe deep", "say": "Now hold it. Three minutes." },
+            { "at": 45, "text": "STEADY", "detail": "Long, deep breaths. Stay seated" },
+            { "at": "1:30", "text": "HALFWAY", "detail": "90 seconds left. Hold the power", "say": "Halfway." },
+            { "toGo": 30, "text": "30 SECONDS", "detail": "Hold it smooth to the end", "say": "Thirty seconds." }
+          ]
+        },
+        {
+          "type": "rest", "duration": "3:00", "power": 50,
+          "calls": [
+            { "at": 3, "text": "EFFORT 1 DONE", "detail": "Spin easy. Three minutes to recover", "say": "Effort one done. Spin easy." },
+            { "at": "1:00", "text": "DRINK", "detail": "Get some fluid in while it's easy" },
+            { "at": "2:00", "style": "info", "text": "TWO MORE", "detail": "Same again. Hit the start hard", "say": "Two more. Same again." }
+          ]
+        },
+        {
+          "type": "work", "duration": "1:00", "power": 125, "label": "Fast start",
+          "calls": [
+            { "before": 15, "text": "EFFORT 2 OF 3", "detail": "1 min at 125%, then hold", "say": "Effort two in fifteen." },
+            { "at": 0, "text": "FAST START!", "detail": "125%. Get the breathing going", "say": "Go! Fast start." },
+            { "at": 30, "text": "30 MORE", "detail": "Quick feet. Drive it" },
+            { "toGo": 15, "text": "SETTLE IN 15", "detail": "Then 3 min at 108%" }
+          ]
+        },
+        {
+          "type": "work", "duration": "3:00", "power": 108, "label": "Hold",
+          "calls": [
+            { "at": 0, "style": "push", "text": "HOLD · 108%", "detail": "Settle. Breathe through it", "say": "Now hold it." },
+            { "at": 45, "text": "RELAX UP TOP", "detail": "Loose shoulders, still hips" },
+            { "at": "1:30", "text": "HALFWAY", "detail": "This is VO₂ max work. Stay with it", "say": "Halfway. Stay with it." },
+            { "toGo": 30, "text": "30 SECONDS", "detail": "Hold it to the end", "say": "Thirty seconds." }
+          ]
+        },
+        {
+          "type": "rest", "duration": "3:00", "power": 50,
+          "calls": [
+            { "at": 3, "text": "TWO DONE", "detail": "Spin easy. One left", "say": "Two done. One left." },
+            { "at": "1:00", "text": "DRINK", "detail": "Breathe it down" },
+            { "at": "2:00", "style": "info", "text": "LAST ONE NEXT", "detail": "Make the last one the best", "say": "The last one's next. Make it the best." }
+          ]
+        },
+        {
+          "type": "work", "duration": "1:00", "power": 125, "label": "Fast start",
+          "calls": [
+            { "before": 15, "text": "LAST EFFORT", "detail": "Fast start, then hold. All of it", "say": "Last effort in fifteen. Fast start, then hold." },
+            { "at": 0, "text": "FAST START!", "detail": "125%. One last time", "say": "Go! Last fast start." },
+            { "at": 30, "text": "30 MORE", "detail": "Lungs full, legs turning" },
+            { "toGo": 15, "text": "FINAL HOLD IN 15", "detail": "Three minutes and you're done", "say": "Final hold in fifteen." }
+          ]
+        },
+        {
+          "type": "work", "duration": "3:00", "power": 108, "label": "Hold",
+          "calls": [
+            { "at": 0, "text": "FINAL HOLD · GO!", "detail": "108% for 3 minutes. Last of the day", "say": "Final hold. Three minutes. Go!" },
+            { "at": 30, "text": "SETTLE IN", "detail": "Deep breaths. Find the rhythm" },
+            { "at": "1:30", "text": "HALFWAY", "detail": "90 seconds left of the work", "say": "Halfway. Ninety seconds left." },
+            { "toGo": "1:00", "text": "ONE MINUTE", "detail": "Everything you have left", "say": "One minute. Everything you have left." },
+            { "toGo": 30, "text": "30 SECONDS!", "detail": "Last 30 of the day. Hold it", "say": "Thirty seconds!" },
+            { "toGo": 12, "text": "ALMOST THERE", "detail": "Empty the tank", "say": "Empty the tank!" }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "cooldown", "duration": "5:00", "from": 60, "to": 40,
+      "calls": [
+        { "at": 3, "text": "WORK DONE", "detail": "12 minutes of VO₂ work in the bank", "say": "That's the work done. Twelve hard minutes in the bank." },
+        { "at": "1:20", "text": "SPIN IT OUT", "detail": "Easy gear. Let the heart rate fall" },
+        { "at": "2:40", "text": "WHY IT WORKS", "detail": "The fast start gets your lungs going", "say": "The fast start gets your oxygen uptake up quickly, so more of each effort counts." },
+        { "toGo": "1:00", "text": "ALMOST DONE", "detail": "One minute. Breathe and relax" }
+      ]
+    }
+  ],
+  "finish": { "text": "WORKOUT COMPLETE", "detail": "Flying Start · three strong efforts", "say": "Workout complete. Three flying starts." }
+}

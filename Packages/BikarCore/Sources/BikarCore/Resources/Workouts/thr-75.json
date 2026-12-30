@@ -1,0 +1,112 @@
+{
+  "format": "bikar-workout",
+  "version": 1,
+  "id": "thr-75",
+  "name": "Two by Twenty",
+  "focus": "threshold",
+  "summary": "2 × 20 min at threshold, the classic",
+  "note": "Two long threshold blocks: the classic test of staying power at your limit.",
+  "order": 18,
+  "steps": [
+    {
+      "type": "warmup", "duration": "10:00", "from": 45, "to": 72,
+      "calls": [
+        { "at": 3, "text": "WARM UP", "detail": "Two by twenty: the classic. Ease in", "say": "Warm up easy. Two by twenty today. The classic." },
+        { "at": "1:30", "text": "SPIN THE LEGS", "detail": "Light gear, easy pressure" },
+        { "at": "3:00", "text": "LOOSEN UP", "detail": "Relax your shoulders and grip" },
+        { "at": "4:30", "text": "BREATHE", "detail": "Slow, full breaths as it warms" },
+        { "at": "6:00", "text": "DRINK", "detail": "A few sips before the work starts" },
+        { "at": "7:30", "text": "PACING", "detail": "97% for 20 min. Even, not heroic", "say": "Ninety-seven percent for twenty minutes. Even pacing, not heroics." },
+        { "at": "8:50", "text": "OPENERS NEXT", "detail": "Two short spin-ups to wake the legs" }
+      ]
+    },
+    {
+      "type": "warmup", "duration": "0:20", "power": 95, "cue": "spin", "cadence": 100,
+      "calls": [
+        { "at": 0, "text": "OPENER", "detail": "20 s quick at 100 rpm", "say": "Opener. Quick feet." }
+      ]
+    },
+    { "type": "warmup", "duration": "0:40", "power": 60, "calls": [] },
+    {
+      "type": "warmup", "duration": "0:20", "power": 95, "cue": "spin", "cadence": 100,
+      "calls": [
+        { "at": 0, "text": "ONE MORE OPENER", "detail": "100 rpm, a touch sharper. Then we start", "say": "One more opener. Then we start." }
+      ]
+    },
+    { "type": "warmup", "duration": "0:40", "power": 60, "calls": [] },
+    {
+      "type": "set",
+      "steps": [
+        {
+          "type": "work", "duration": "20:00", "power": 97, "label": "Threshold",
+          "calls": [
+            { "before": 15, "text": "FIRST TWENTY", "detail": "20 min at 97%. Start under, not over", "say": "First twenty in fifteen. Start a touch under, not over." },
+            { "at": 0, "text": "GO!", "detail": "97% · settle in for 20 minutes", "say": "Go. Settle in for twenty minutes." },
+            { "at": "1:00", "style": "info", "text": "EASY START", "detail": "Ease up to target. No spikes" },
+            { "at": "3:00", "style": "info", "text": "FIND YOUR CADENCE", "detail": "85-95 rpm, whatever feels smooth" },
+            { "at": "5:00", "text": "5 MINUTES IN", "detail": "Settled? This is the pace. Hold it", "say": "Five minutes in. This is the pace." },
+            { "at": "7:00", "style": "info", "text": "RELAX UP TOP", "detail": "Loose shoulders, soft elbows" },
+            { "at": "9:00", "style": "info", "text": "BREATHE", "detail": "Deep and steady. Don't pant" },
+            { "at": "10:00", "text": "HALFWAY", "detail": "10 min done. Same again", "say": "Halfway. Ten minutes done, same again." },
+            { "at": "12:00", "style": "info", "text": "DRINK", "detail": "Quick sip. Keep the pressure on" },
+            { "at": "14:00", "style": "info", "text": "FORM CHECK", "detail": "Knees in line, ankles loose" },
+            { "at": "16:00", "text": "FOUR MINUTES", "detail": "Now it's mental. Stay on it", "say": "Four minutes. Now it's mental. Stay on it." },
+            { "at": "18:00", "text": "TWO MINUTES", "detail": "Hold the line. Strong finish", "say": "Two minutes." },
+            { "toGo": 30, "text": "30 SECONDS", "detail": "Smooth to the end", "say": "Thirty seconds." },
+            { "toGo": 10, "text": "10 SECONDS", "detail": "First twenty done in ten" }
+          ]
+        },
+        {
+          "type": "rest", "duration": "6:00", "power": 55,
+          "calls": [
+            { "at": 3, "text": "FIRST TWENTY DONE", "detail": "Six minutes easy. Spin it out", "say": "First twenty done. Six minutes easy." },
+            { "at": "1:10", "text": "DRINK", "detail": "Get plenty in now" },
+            { "at": "2:30", "text": "BREATHE IT DOWN", "detail": "Let your heart rate fall" },
+            { "at": "4:00", "style": "info", "text": "STAY LOOSE", "detail": "Shake out your hands, roll your shoulders" }
+          ]
+        },
+        {
+          "type": "work", "duration": "20:00", "power": 97, "label": "Threshold",
+          "calls": [
+            { "before": 15, "text": "LAST TWENTY", "detail": "The second twenty. This is the one", "say": "Last twenty in fifteen. This is the one." },
+            { "at": 0, "text": "LAST ONE · GO!", "detail": "20 minutes. Same calm start", "say": "Last one. Same calm start. Go!" },
+            { "at": "1:00", "style": "info", "text": "SETTLE IN", "detail": "You know this pace. Find it again" },
+            { "at": "3:00", "style": "info", "text": "SMOOTH", "detail": "Even pressure all the way round" },
+            { "at": "5:00", "text": "5 MINUTES IN", "detail": "15 to go. One minute at a time", "say": "Five minutes in. One minute at a time." },
+            { "at": "7:00", "style": "info", "text": "RELAX", "detail": "Unclench your hands and jaw" },
+            { "at": "9:00", "style": "info", "text": "BREATHE", "detail": "Long breaths out. Stay in control" },
+            { "at": "10:00", "text": "HALFWAY", "detail": "10 minutes left of the work", "say": "Halfway. Ten minutes left of the work." },
+            { "at": "12:00", "text": "DIG IN", "detail": "This is where threshold grows", "say": "Dig in. This is where threshold grows." },
+            { "at": "14:00", "text": "STAY ON IT", "detail": "Don't let the power drift" },
+            { "at": "16:00", "text": "FOUR MINUTES", "detail": "Lift your focus. Strong to the end", "say": "Four minutes. Lift your focus." },
+            { "at": "18:00", "text": "TWO MINUTES", "detail": "The last two of the work. Everything", "say": "Two minutes! The last two minutes of the work!" },
+            { "toGo": 30, "text": "30 SECONDS!", "detail": "Last 30. Hold it, hold it", "say": "Thirty seconds! Hold it!" },
+            { "toGo": 10, "text": "10 SECONDS!", "detail": "Finish it strong", "say": "Ten seconds! Finish it strong!" }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "steady", "duration": "10:00", "power": 68, "label": "Endurance",
+      "calls": [
+        { "at": 3, "style": "relax", "text": "TWO BY TWENTY DONE", "detail": "40 min at threshold. Now ride easy", "say": "Two by twenty, done! Forty minutes at threshold." },
+        { "at": "1:40", "text": "ENDURANCE", "detail": "Easy, steady pace. Flush the legs" },
+        { "at": "3:20", "text": "DRINK", "detail": "Top up your fluids" },
+        { "at": "5:00", "text": "SPIN", "detail": "Quicker cadence, lighter pressure" },
+        { "at": "7:00", "text": "BREATHE", "detail": "Long, slow breaths" },
+        { "at": "8:40", "text": "NEARLY HOME", "detail": "Cool-down next" }
+      ]
+    },
+    {
+      "type": "cooldown", "duration": "7:00", "from": 60, "to": 40,
+      "calls": [
+        { "at": 3, "text": "COOL DOWN", "detail": "The classic, ridden. Well done", "say": "Cool down. The classic, ridden." },
+        { "at": "1:30", "text": "WHAT YOU BUILT", "detail": "Two by twenty lifts your hour power", "say": "Two by twenty lifts the power you can hold for an hour." },
+        { "at": "3:20", "text": "SPIN IT OUT", "detail": "Easy gear. Let everything settle" },
+        { "at": "4:40", "text": "STRETCH", "detail": "Sit up tall, roll your shoulders" },
+        { "toGo": "1:00", "text": "ALMOST DONE", "detail": "One minute. Breathe out" }
+      ]
+    }
+  ],
+  "finish": { "text": "WORKOUT COMPLETE", "detail": "Two by Twenty · the classic", "say": "Workout complete. Two by twenty, done." }
+}

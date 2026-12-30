@@ -1,0 +1,165 @@
+{
+  "format": "bikar-workout",
+  "version": 1,
+  "id": "pyramid-45",
+  "name": "The Pyramid",
+  "focus": "vo2",
+  "summary": "1-2-3-4-3-2-1 min hard, 2 min easy between",
+  "note": "Efforts that build and then shorten: hard VO₂ work that never gets stale.",
+  "order": 11,
+  "steps": [
+    {
+      "type": "warmup", "duration": "7:00", "from": 45, "to": 72,
+      "calls": [
+        { "at": 3, "text": "WARM UP", "detail": "A pyramid: 1 up to 4 min and back down", "say": "Warm up easy. A pyramid today: one minute up to four, and back down." },
+        { "at": "1:30", "text": "SPIN THE LEGS", "detail": "Light gear. Easy pressure" },
+        { "at": "3:00", "text": "LOOSEN UP", "detail": "Shoulders down, soft grip" },
+        { "at": "4:30", "text": "BREATHE DEEP", "detail": "Full breaths. Get the lungs ready" },
+        { "at": "5:50", "text": "PACING", "detail": "Every step is 108%. Pace the long ones", "say": "Every step is the same power. Pace the long ones." }
+      ]
+    },
+    {
+      "type": "warmup", "duration": "0:20", "power": 95, "cue": "spin", "cadence": 100,
+      "calls": [
+        { "at": 0, "text": "OPENER", "detail": "20 s quick at 100 rpm", "say": "Opener. Quick feet." }
+      ]
+    },
+    { "type": "warmup", "duration": "0:40", "power": 60, "calls": [] },
+    {
+      "type": "set",
+      "steps": [
+        {
+          "type": "work", "duration": "1:00", "power": 108, "label": "1 min",
+          "calls": [
+            { "before": 15, "text": "1 MINUTE", "detail": "The first step. Nice and controlled", "say": "One minute in fifteen. Nice and controlled." },
+            { "at": 0, "text": "GO!", "detail": "1 min at 108%", "say": "Go! One minute." },
+            { "at": 30, "text": "HOLD IT", "detail": "Breathe out hard, stay seated" },
+            { "toGo": 10, "text": "10 SECONDS", "detail": "Smooth to the end" }
+          ]
+        },
+        {
+          "type": "rest", "duration": "2:00", "power": 50,
+          "calls": [
+            { "at": 3, "text": "STEP 1 DONE", "detail": "Spin easy. Two minutes", "say": "Step one done. Spin easy." },
+            { "at": 55, "style": "info", "text": "DRINK", "detail": "Sip while it's easy" }
+          ]
+        },
+        {
+          "type": "work", "duration": "2:00", "power": 108, "label": "2 min",
+          "calls": [
+            { "before": 15, "text": "2 MINUTES", "detail": "Up a step. Same power, twice as long", "say": "Two minutes in fifteen." },
+            { "at": 0, "text": "GO!", "detail": "2 min at 108%", "say": "Go! 2 minutes." },
+            { "at": 45, "style": "info", "text": "BREATHE", "detail": "Deep and rhythmic. Don't hold it" },
+            { "toGo": 30, "text": "30 SECONDS", "detail": "Hold the power" },
+            { "toGo": 10, "text": "10 SECONDS", "detail": "Nearly there" }
+          ]
+        },
+        {
+          "type": "rest", "duration": "2:00", "power": 50,
+          "calls": [
+            { "at": 3, "text": "STEP 2 DONE", "detail": "Spin easy and breathe", "say": "Step two done." },
+            { "at": 55, "style": "info", "text": "RESET", "detail": "Shake out your hands, loosen up" }
+          ]
+        },
+        {
+          "type": "work", "duration": "3:00", "power": 108, "label": "3 min",
+          "calls": [
+            { "before": 15, "text": "3 MINUTES", "detail": "Halfway up. Settle early", "say": "Three minutes in fifteen. Settle early." },
+            { "at": 0, "text": "GO!", "detail": "3 min at 108%", "say": "Go! 3 minutes." },
+            { "at": "1:00", "style": "info", "text": "SETTLE", "detail": "Smooth pedal stroke, still shoulders" },
+            { "at": "1:45", "text": "HOLD 108%", "detail": "Halfway up the pyramid" },
+            { "toGo": 30, "text": "30 SECONDS", "detail": "Keep it steady" },
+            { "toGo": 10, "text": "10 SECONDS", "detail": "To the top of the step" }
+          ]
+        },
+        {
+          "type": "rest", "duration": "2:00", "power": 50,
+          "calls": [
+            { "at": 3, "text": "HALFWAY UP", "detail": "Spin easy. The big one is next", "say": "Halfway up. Spin easy." },
+            { "at": 55, "style": "info", "text": "4 MINUTES NEXT", "detail": "The top. Start steady, finish strong" }
+          ]
+        },
+        {
+          "type": "work", "duration": "4:00", "power": 108, "label": "4 min",
+          "calls": [
+            { "before": 15, "text": "4 MINUTES", "detail": "The top of the pyramid. The big one", "say": "The top of the pyramid in fifteen. Four minutes." },
+            { "at": 0, "text": "THE TOP · GO!", "detail": "4 min at 108%. Patience first", "say": "The top. Go! Patience first." },
+            { "at": "1:00", "style": "info", "text": "PATIENCE", "detail": "Don't fight it. Settle and breathe" },
+            { "at": "2:00", "text": "HALFWAY", "detail": "2 min done on the big one. Hold it", "say": "Halfway through the big one. Hold it." },
+            { "at": "3:00", "text": "DIG IN", "detail": "The top of the pyramid. Stay with it", "say": "Dig in. Stay with it." },
+            { "toGo": 30, "text": "30 SECONDS", "detail": "Hold on. It's downhill after this" },
+            { "toGo": 10, "text": "10 SECONDS", "detail": "Over the top!" }
+          ]
+        },
+        {
+          "type": "rest", "duration": "2:00", "power": 50,
+          "calls": [
+            { "at": 3, "text": "OVER THE TOP", "detail": "The hardest is behind you", "say": "Over the top! The hardest is behind you." },
+            { "at": 55, "style": "info", "text": "DRINK", "detail": "Get fluid in. Three steps left" }
+          ]
+        },
+        {
+          "type": "work", "duration": "3:00", "power": 108, "label": "3 min",
+          "calls": [
+            { "before": 15, "text": "3 MINUTES", "detail": "Over the top. Downhill from here", "say": "Three minutes in fifteen. It's downhill from here." },
+            { "at": 0, "text": "GO!", "detail": "3 min at 108%", "say": "Go! 3 minutes." },
+            { "at": "1:00", "style": "info", "text": "OVER THE TOP", "detail": "The longest is done. Hold your form" },
+            { "at": "1:45", "text": "STAY STRONG", "detail": "Heavy legs. Keep them turning" },
+            { "toGo": 30, "text": "30 SECONDS", "detail": "Hold steady" },
+            { "toGo": 10, "text": "10 SECONDS", "detail": "Nearly there" }
+          ]
+        },
+        {
+          "type": "rest", "duration": "2:00", "power": 50,
+          "calls": [
+            { "at": 3, "text": "ON THE WAY DOWN", "detail": "Two steps left. Spin easy", "say": "Two steps left." },
+            { "at": 55, "style": "info", "text": "STAY LOOSE", "detail": "Relax the shoulders. Breathe deep" }
+          ]
+        },
+        {
+          "type": "work", "duration": "2:00", "power": 108, "label": "2 min",
+          "calls": [
+            { "before": 15, "text": "2 MINUTES", "detail": "Two to go. Hold your form", "say": "Two minutes in fifteen. Hold your form." },
+            { "at": 0, "text": "GO!", "detail": "2 min at 108%", "say": "Go! 2 minutes." },
+            { "at": 45, "text": "FOCUS", "detail": "Only the last minute after this" },
+            { "toGo": 30, "text": "30 SECONDS", "detail": "Keep pushing" },
+            { "toGo": 10, "text": "10 SECONDS", "detail": "One more step to go" }
+          ]
+        },
+        {
+          "type": "rest", "duration": "2:00", "power": 50,
+          "calls": [
+            { "at": 3, "text": "ONE LEFT", "detail": "Spin easy. Last minute coming", "say": "One left. Spin easy." },
+            { "at": 55, "style": "info", "text": "LAST MINUTE NEXT", "detail": "One more and the pyramid's done" }
+          ]
+        },
+        {
+          "type": "work", "duration": "1:00", "power": 108, "label": "1 min",
+          "calls": [
+            { "before": 15, "text": "LAST STEP", "detail": "One minute and you're done. All in", "say": "Last step in fifteen. One minute, and you're done." },
+            { "at": 0, "text": "LAST ONE · GO!", "detail": "1 minute. Everything left", "say": "Last one! Everything left. Go!" },
+            { "at": 30, "text": "30 SECONDS!", "detail": "Last 30 of the pyramid. Dig in", "say": "Thirty seconds! Dig in!" },
+            { "toGo": 10, "text": "10 SECONDS!", "detail": "Empty the tank", "say": "Ten seconds! Empty the tank!" }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "steady", "duration": "5:00", "power": 70, "label": "Endurance",
+      "calls": [
+        { "at": 3, "style": "relax", "text": "PYRAMID DONE", "detail": "16 minutes at 108%. Now ride steady", "say": "Pyramid done! Sixteen hard minutes. Now ride steady." },
+        { "at": "1:40", "text": "ENDURANCE", "detail": "Easy, steady pace. Let it flush out" },
+        { "at": "3:20", "text": "DRINK", "detail": "Top up while you ride" }
+      ]
+    },
+    {
+      "type": "cooldown", "duration": "4:00", "from": 60, "to": 40,
+      "calls": [
+        { "at": 3, "text": "COOL DOWN", "detail": "Up and over the pyramid. Well ridden", "say": "Cool down. Up and over the pyramid. Well ridden." },
+        { "at": "1:30", "text": "WHAT YOU BUILT", "detail": "VO₂ work raises your aerobic ceiling", "say": "That kind of work raises your aerobic ceiling." },
+        { "toGo": "1:00", "text": "ALMOST DONE", "detail": "One minute. Easy spin" }
+      ]
+    }
+  ],
+  "finish": { "text": "WORKOUT COMPLETE", "detail": "The Pyramid · 16 min at 108%", "say": "Workout complete. The pyramid is done." }
+}

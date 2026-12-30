@@ -1,0 +1,60 @@
+{
+  "format": "bikar-workout",
+  "version": 1,
+  "id": "thr-30",
+  "name": "Straight Line",
+  "focus": "threshold",
+  "summary": "One 12 min block at threshold",
+  "note": "A single threshold block: short session, real work.",
+  "order": 62,
+  "steps": [
+    {
+      "type": "warmup", "duration": "8:00", "from": 45, "to": 72,
+      "calls": [
+        { "at": 3, "text": "WARM UP", "detail": "One threshold block today", "say": "Warm up easy. One threshold block today." },
+        { "at": "1:30", "text": "SPIN THE LEGS", "detail": "Light gear, quick and easy" },
+        { "at": "3:00", "text": "LOOSEN UP", "detail": "Drop your shoulders, soft hands" },
+        { "at": "4:30", "text": "BREATHE DEEP", "detail": "Long, slow breaths as it warms up" },
+        { "at": "6:00", "text": "DRINK", "detail": "A few sips before the work starts" },
+        { "at": "6:50", "text": "THRESHOLD", "detail": "On the limit, but holding. Pace it evenly", "say": "Threshold is right on the limit. Pace it evenly." }
+      ]
+    },
+    {
+      "type": "warmup", "duration": "0:20", "power": 95, "cue": "spin", "cadence": 100,
+      "calls": [
+        { "at": 0, "text": "OPENER", "detail": "20 s quick at 100 rpm", "say": "Opener. Quick feet." }
+      ]
+    },
+    { "type": "warmup", "duration": "0:40", "power": 60, "calls": [] },
+    {
+      "type": "work", "duration": "12:00", "power": 100, "label": "Threshold",
+      "calls": [
+        { "before": 15, "text": "LAST BLOCK", "detail": "12 min at 100%. Even from the start", "say": "Last one in fifteen. Make it count." },
+        { "at": 0, "text": "LAST ONE · GO!", "detail": "100% for twelve minutes", "say": "Last one! Make it count." },
+        { "at": "6:00", "text": "HALFWAY", "detail": "Half of the last effort. Dig in", "say": "Halfway. Dig in." },
+        { "at": "7:00", "text": "5 MIN TO GO", "detail": "The last of the work. Stay on it", "say": "Five minutes to go." },
+        { "at": "1:00", "text": "HOLD THE LINE", "detail": "Legs burn but hold" },
+        { "at": "2:30", "text": "STAY TALL", "detail": "Chest open, breathe from the belly" },
+        { "at": "4:00", "text": "FOCUS", "detail": "One minute at a time" },
+        { "at": "5:30", "text": "RELAX YOUR GRIP", "detail": "Power from the legs, not the arms" },
+        { "at": "8:30", "text": "LAST ONE", "detail": "Make it your best" },
+        { "at": "10:00", "text": "DIG IN", "detail": "This is where it counts" },
+        { "toGo": 30, "text": "30 SECONDS!", "detail": "The last 30 of the work. Hold it", "say": "Thirty seconds! The last of the work!" },
+        { "toGo": 10, "text": "10 SECONDS!", "detail": "Empty the tank", "say": "Ten seconds! Empty the tank!" }
+      ]
+    },
+    {
+      "type": "cooldown", "duration": "9:00", "from": 60, "to": 40,
+      "calls": [
+        { "at": 3, "text": "COOL DOWN", "detail": "12 minutes at threshold. Strong", "say": "Cool down. Twelve minutes at threshold." },
+        { "at": "1:40", "text": "WHAT YOU BUILT", "detail": "A higher threshold lifts everything", "say": "A higher threshold lifts everything." },
+        { "at": "3:10", "text": "SPIN IT OUT", "detail": "Easy gear. Let your heart rate fall" },
+        { "at": "4:40", "text": "STRETCH", "detail": "Sit up tall, roll your shoulders" },
+        { "at": "6:10", "text": "DRINK", "detail": "Start refuelling now" },
+        { "at": "7:40", "text": "BREATHE OUT", "detail": "Long, slow breaths" },
+        { "toGo": "1:00", "text": "ALMOST DONE", "detail": "One minute. Easy spin" }
+      ]
+    }
+  ],
+  "finish": { "text": "WORKOUT COMPLETE", "detail": "Straight Line · 12 at threshold", "say": "Workout complete. Twelve at threshold." }
+}

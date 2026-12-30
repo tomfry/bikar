@@ -1,0 +1,47 @@
+{
+  "format": "bikar-status",
+  "version": 1,
+  "updated": "2026-11-17",
+  "welcome": {
+    "id": "welcome-2026-11",
+    "title": "Welcome to Bikar",
+    "body": "Thanks for riding. Open Bike & sensors to pair your smart trainer, or turn on the demo bike to try everything first. Then race twelve rivals who talk back, ride an ERG workout set from your FTP, or switch to With others for a public race every 30 minutes.",
+    "link": { "title": "Getting started", "url": "https://www.bikar.app/support#need" },
+    "show": "once"
+  },
+  "latest": { "version": "0.9.3", "build": 9 },
+  "minimum": { "version": "0.9.3", "build": 9 },
+  "whatsNew": [
+    "Ease off and you slow as you would on the road: on the flat and uphill the speed goes in seconds",
+    "Join a race already under way: with nobody else in it, you race your own heat against bots",
+    "Graphics on Automatic keep the ride smooth, a level you choose stays as chosen, and riders' names stay sharp",
+    "On Detailed and Ultra: puddles and rain rings, wheel spray, sunlit leaves, a sunrise mist with shafts of sunlight, foam along the lakes and dust off the wheels",
+    "Hay meadows: grass and wild flowers across the open country",
+    "Junctions marked as real roads are, and London's side streets open onto the road",
+    "On a phone: your target beside your power, the ride's map at the top right, and a workout's steps as you go",
+    "Workouts of three, four and five hours",
+    "Woods that feel grown: undergrowth, ferns and young trees in Richmond Park, Hyde Park, Battersea and the community maps' woods",
+    "Village houses built of photographed brick, stone, render, timber and roof tiles",
+    "Races fill to 24 riders (30 in the chase) when a Bikar Server is about, so there's always a group near your level",
+    "Cheddar Gorge and The Blocklands come with Bikar, beside Inferno Run and Box Hill Circuit, and Box Hill's woods are filled in",
+    "Trainers with Wi-Fi or Ethernet connect over your network, and older trainers without FTMS now work too",
+    "Handlebar shifters change Bikar's gears, and a power meter can stand in if your trainer drops out",
+    "Bike & sensors says what's wrong when something won't connect",
+    "Bikar in 30 languages: choose yours in Settings",
+    "The Map gallery: download riders' maps in a tap, and rate the ones you've ridden",
+    "Bikar Maps for the Mac turns a ride you've recorded into a map: bikar.app/bikar-maps",
+    "Maps can lay photographs on the ground: ride Cheddar Gorge to see them",
+    "Ultra detail for the most powerful devices, and a smaller download",
+    "Count my rides: Bikar Servers keep each map's ride counts, ratings and results (Settings › Privacy)",
+    "Sun shadows from buildings and trees, and London's streets and buildings sit right on the ground"
+  ],
+  "devices": {
+    "iphone": { "download": "" },
+    "ipad": { "download": "" },
+    "mac": { "download": "https://www.bikar.app/hubfs/bikar/downloads/Bikar-0.9.3-mac.dmg" }
+  },
+  "helpers": {
+    "strava": "https://www.bikar.app/hs/serverless/bikar-strava"
+  },
+  "network": { "minimum": { "version": "0.9.3", "build": 9 } }
+}

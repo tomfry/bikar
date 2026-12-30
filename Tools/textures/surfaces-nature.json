@@ -1,0 +1,22 @@
+{
+  "$about": "Rocks' and plants' surfaces (docs/textures.md): the rocks' faces, a palm's trunk, the dead and fallen trees, the cactus. Applied by Tools/textures/apply_surfaces.py; a face's colour is its corners' mean. The trees' trunks need no names: every sway face of their full and Ultra versions is bark (their distant versions' crowns are sway too, but those are drawn in their colours). The crowd's clothes are tints and keep their names.",
+  "$colour": "mean",
+  "$colours": {
+    "snow": { "hsv": { "s": [0, 0.12], "v": [0.85, 1] } }
+  },
+  "rock": [{ "when": { "material": "plain" }, "material": "rock" }],
+  "boulder": [{ "when": { "material": "plain" }, "material": "rock" }],
+  "cairn": [{ "when": { "material": "plain" }, "material": "rock" }],
+  "mars-rock": [{ "when": { "material": "plain" }, "material": "rock" }],
+  "mars-boulder": [{ "when": { "material": "plain" }, "material": "rock" }],
+  "snow-rock": [{ "when": { "material": "plain", "not": { "colour": "snow" } }, "material": "rock" }],
+  "palm": [
+    { "note": "the trunk and the husks at the crown, brown; the fronds stay sway", "when": { "material": "sway", "colour": { "hsv": { "h": [15, 45], "s": [0.3, 0.75], "v": [0.25, 0.65] } } }, "material": "sway-bark" }
+  ],
+  "dead-tree": [{ "when": { "material": "plain" }, "material": "bark" }],
+  "fallen-trunk": [
+    { "note": "the trunk and its roots", "when": { "colour": ["#896545", "#a97f57", "#5a3a22"] }, "material": "bark" },
+    { "note": "the moss along its top", "when": { "colour": "#4e7a3a" }, "material": "moss" }
+  ],
+  "cactus": [{ "when": { "material": "plain" }, "material": "cactus" }]
+}

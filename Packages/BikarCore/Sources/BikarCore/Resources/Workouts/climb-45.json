@@ -1,0 +1,113 @@
+{
+  "format": "bikar-workout",
+  "version": 1,
+  "id": "climb-45",
+  "name": "Switchbacks",
+  "focus": "climbing",
+  "summary": "4 × 5 min seated climbs at low cadence",
+  "note": "Seated climbs at a low cadence: the strength for long hills.",
+  "order": 12,
+  "steps": [
+    {
+      "type": "warmup", "duration": "8:00", "from": 45, "to": 72,
+      "calls": [
+        { "at": 3, "text": "WARM UP", "detail": "Four seated climbs today. Ease in", "say": "Warm up easy. Four seated climbs today." },
+        { "at": "1:30", "text": "SPIN THE LEGS", "detail": "Light gear. Let them warm through" },
+        { "at": "3:00", "text": "LOOSEN UP", "detail": "Relax your lower back and shoulders" },
+        { "at": "4:30", "text": "LOW CADENCE", "detail": "Climbs are at 70 rpm. Heavy, not fast", "say": "The climbs are at seventy rpm. Heavy legs, not fast ones." },
+        { "at": "6:10", "text": "SEATED CLIMBS", "detail": "Stay in the saddle the whole way up" }
+      ]
+    },
+    {
+      "type": "set",
+      "steps": [
+        {
+          "type": "work", "duration": "5:00", "power": 93, "cue": "climb", "cadence": 70, "label": "Seated climb",
+          "calls": [
+            { "before": 15, "text": "CLIMB 1 OF 4", "detail": "5 min at 93%, 70 rpm. Seated", "say": "First climb in fifteen. Five minutes, seated, seventy rpm." },
+            { "at": 0, "text": "CLIMB!", "detail": "93% · 70 rpm · stay seated", "say": "Climb! Seventy rpm, stay seated." },
+            { "at": "1:15", "style": "info", "text": "70 RPM", "detail": "Push down and pull through. Round strokes", "say": "Seventy rpm. Round strokes." },
+            { "at": "2:30", "text": "HALFWAY UP", "detail": "2½ min done. Steady", "say": "Halfway up." },
+            { "at": "3:45", "style": "info", "text": "STILL HIPS", "detail": "No rocking. Power from the legs" },
+            { "toGo": 30, "text": "30 SECONDS", "detail": "Near the top. Hold the cadence", "say": "Thirty seconds." },
+            { "toGo": 10, "text": "10 SECONDS", "detail": "Over the top" }
+          ]
+        },
+        {
+          "type": "rest", "duration": "2:30", "power": 55,
+          "calls": [
+            { "at": 3, "text": "OVER THE TOP", "detail": "Spin easy. Light gear, quick feet", "say": "Over the top. Spin easy." },
+            { "at": "1:10", "style": "info", "text": "DRINK", "detail": "Sip some water while it's easy" }
+          ]
+        },
+        {
+          "type": "work", "duration": "5:00", "power": 93, "cue": "climb", "cadence": 70, "label": "Seated climb",
+          "calls": [
+            { "before": 15, "text": "CLIMB 2 OF 4", "detail": "Same switchback. Steady from the bottom", "say": "Climb 2 in fifteen." },
+            { "at": 0, "text": "CLIMB!", "detail": "93% · 70 rpm · stay seated", "say": "Climb! Seventy rpm, stay seated." },
+            { "at": "1:15", "style": "info", "text": "BREATHE", "detail": "Belly breaths. Relax your grip" },
+            { "at": "2:30", "text": "HALFWAY UP", "detail": "Keep the pressure even", "say": "Halfway up." },
+            { "at": "3:45", "style": "info", "text": "STAY SEATED", "detail": "Resist standing. That's the workout" },
+            { "toGo": 30, "text": "30 SECONDS", "detail": "Smooth to the summit", "say": "Thirty seconds." },
+            { "toGo": 10, "text": "10 SECONDS", "detail": "Over the top" }
+          ]
+        },
+        {
+          "type": "rest", "duration": "2:30", "power": 55,
+          "calls": [
+            { "at": 3, "text": "TWO DONE", "detail": "Spin easy. Let the legs drain", "say": "Two done. Spin easy." },
+            { "at": "1:10", "style": "info", "text": "STRETCH", "detail": "Stand for a few strokes if your back's tight" }
+          ]
+        },
+        {
+          "type": "work", "duration": "5:00", "power": 93, "cue": "climb", "cadence": 70, "label": "Seated climb",
+          "calls": [
+            { "before": 15, "text": "CLIMB 3 OF 4", "detail": "Legs heavy now. That's the training", "say": "Climb 3 in fifteen." },
+            { "at": 0, "text": "CLIMB!", "detail": "93% · 70 rpm · stay seated", "say": "Climb! Seventy rpm, stay seated." },
+            { "at": "1:15", "text": "GRIND IT OUT", "detail": "Heavy legs are the point. Keep turning" },
+            { "at": "2:30", "text": "HALFWAY UP", "detail": "Halfway up climb 3", "say": "Halfway up." },
+            { "at": "3:45", "text": "DIG IN", "detail": "One more climb after this", "say": "Dig in." },
+            { "toGo": 30, "text": "30 SECONDS", "detail": "Hold 70 rpm to the top", "say": "Thirty seconds." },
+            { "toGo": 10, "text": "10 SECONDS", "detail": "Over the top" }
+          ]
+        },
+        {
+          "type": "rest", "duration": "2:30", "power": 55,
+          "calls": [
+            { "at": 3, "text": "THREE DONE", "detail": "One climb left. Spin easy", "say": "Three done. One left." },
+            { "at": "1:10", "style": "info", "text": "DRINK", "detail": "Breathe it down. Last climb next" }
+          ]
+        },
+        {
+          "type": "work", "duration": "5:00", "power": 93, "cue": "climb", "cadence": 70, "label": "Seated climb",
+          "calls": [
+            { "before": 15, "text": "LAST CLIMB", "detail": "Five minutes to the top. Make it count", "say": "Last climb in fifteen. Make it count." },
+            { "at": 0, "text": "LAST CLIMB · GO!", "detail": "Seated, strong, all the way up", "say": "Last climb! All the way to the top. Go!" },
+            { "at": "1:15", "style": "info", "text": "LAST CLIMB", "detail": "Find the rhythm. 70 rpm, seated" },
+            { "at": "2:30", "text": "HALFWAY UP", "detail": "2½ minutes left of climbing", "say": "Halfway up the last climb." },
+            { "at": "3:45", "text": "DIG DEEP", "detail": "The summit's close. Stay on it", "say": "Dig deep. The summit's close." },
+            { "toGo": 30, "text": "30 SECONDS!", "detail": "Last 30 of climbing. Everything now", "say": "Thirty seconds! Everything now!" },
+            { "toGo": 10, "text": "10 SECONDS!", "detail": "Over the top. Empty the tank", "say": "Ten seconds! Over the top!" }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "steady", "duration": "5:00", "power": 70, "label": "Endurance",
+      "calls": [
+        { "at": 3, "style": "relax", "text": "CLIMBS DONE", "detail": "20 minutes of climbing. Now ride steady", "say": "Climbs done! Twenty minutes of climbing. Now ride steady." },
+        { "at": "1:40", "text": "SPIN IT OUT", "detail": "Quicker cadence now. Flush the legs" },
+        { "at": "3:20", "text": "ENDURANCE", "detail": "Easy, steady. Talk in full sentences" }
+      ]
+    },
+    {
+      "type": "cooldown", "duration": "4:30", "from": 60, "to": 40,
+      "calls": [
+        { "at": 3, "text": "COOL DOWN", "detail": "Four switchbacks climbed. Well done", "say": "Cool down. Four switchbacks climbed." },
+        { "at": "1:30", "text": "WHAT YOU BUILT", "detail": "Low-cadence strength for long climbs", "say": "That's low-cadence strength, for long climbs." },
+        { "toGo": "1:00", "text": "ALMOST DONE", "detail": "One minute. Easy spin" }
+      ]
+    }
+  ],
+  "finish": { "text": "WORKOUT COMPLETE", "detail": "Switchbacks · four climbs done", "say": "Workout complete. Four climbs done." }
+}

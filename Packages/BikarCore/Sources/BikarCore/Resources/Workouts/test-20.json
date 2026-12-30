@@ -1,0 +1,102 @@
+{
+  "format": "bikar-workout",
+  "version": 1,
+  "id": "test-20",
+  "name": "Twenty-Minute Test",
+  "focus": "test",
+  "summary": "A 20 min all-out test, ridden free, after a full warm-up",
+  "note": "The classic test: your threshold is about 95% of the best 20 minutes you can ride.",
+  "order": 98,
+  "steps": [
+    {
+      "type": "warmup", "duration": "10:00", "from": 45, "to": 72,
+      "calls": [
+        { "at": 3, "text": "WARM UP", "detail": "A 20-minute test today. Warm up well", "say": "Warm up easy. A twenty minute test today." },
+        { "at": "1:30", "text": "SPIN THE LEGS", "detail": "Light gear, quick and easy" },
+        { "at": "3:00", "text": "LOOSEN UP", "detail": "Drop your shoulders, soft hands" },
+        { "at": "4:30", "text": "BREATHE DEEP", "detail": "Long, slow breaths as it warms up" },
+        { "at": "6:00", "text": "DRINK", "detail": "A few sips before the work starts" },
+        { "at": "7:30", "text": "FIND YOUR RHYTHM", "detail": "Smooth pedalling, 85 to 95 rpm" },
+        { "at": "8:50", "text": "THE PLAN", "detail": "5 min hard, recover, then the test", "say": "Five minutes hard, recover, then the test." }
+      ]
+    },
+    {
+      "type": "warmup", "duration": "0:20", "power": 95, "cue": "spin", "cadence": 100,
+      "calls": [
+        { "at": 0, "text": "OPENER", "detail": "20 s quick at 100 rpm", "say": "Opener. Quick feet." }
+      ]
+    },
+    { "type": "warmup", "duration": "0:40", "power": 60, "calls": [] },
+    {
+      "type": "warmup", "duration": "0:20", "power": 95, "cue": "spin", "cadence": 100,
+      "calls": [
+        { "at": 0, "text": "ONE MORE OPENER", "detail": "20 s quick at 100 rpm", "say": "One more opener." }
+      ]
+    },
+    { "type": "warmup", "duration": "0:40", "power": 60, "calls": [] },
+    {
+      "type": "work", "duration": "5:00", "power": 105, "label": "Blow-out",
+      "calls": [
+        { "before": 15, "text": "GET READY", "detail": "5 min at 105%. Opens the legs", "say": "Effort in fifteen. Five minutes at a hundred and five percent." },
+        { "at": 0, "text": "GO!", "detail": "105% for five minutes", "say": "Go!" },
+        { "at": "2:30", "text": "HALFWAY", "detail": "Hold it right there", "say": "Halfway. Hold it." },
+        { "at": "1:00", "text": "HOLD THE LINE", "detail": "Legs burn but hold" },
+        { "at": "4:00", "style": "info", "text": "STAY TALL", "detail": "Chest open, breathe from the belly" },
+        { "toGo": 30, "text": "30 SECONDS", "detail": "Hold it to the end", "say": "Thirty seconds." },
+        { "toGo": 10, "text": "10 SECONDS", "detail": "Nearly there" }
+      ]
+    },
+    {
+      "type": "rest", "duration": "10:00", "power": 55,
+      "calls": [
+        { "at": 3, "text": "RECOVER", "detail": "Ten minutes easy before the test", "say": "Recover now. Ten minutes easy." },
+        { "at": "1:18", "text": "THE TEST", "detail": "Ridden free: you set the pace" },
+        { "at": "2:33", "text": "PACING", "detail": "Start steady. Build in the last 5 min" },
+        { "at": "3:48", "text": "DRINK", "detail": "Sip, breathe, get ready" },
+        { "at": "5:03", "text": "NEARLY TIME", "detail": "The test starts soon" },
+        { "at": "6:18", "text": "STAY LOOSE", "detail": "Easy gear, quick legs" },
+        { "at": "7:33", "text": "SPIN EASY", "detail": "Let the legs refill" },
+        { "at": "8:48", "text": "DRINK", "detail": "Sip while it's easy" }
+      ]
+    },
+    {
+      "type": "work", "duration": "20:00", "power": 100, "label": "Test", "free": true,
+      "calls": [
+        { "before": 15, "text": "THE TEST", "detail": "20 min as hard as you can hold", "say": "The test in fifteen. Pace it evenly." },
+        { "at": 0, "text": "FINAL 20 · GO!", "detail": "As hard as you can hold, 20 min", "say": "Last one! Make it count." },
+        { "at": "10:00", "text": "HALFWAY", "detail": "Half of the last effort. Dig in", "say": "Halfway. Dig in." },
+        { "at": "15:00", "text": "5 MIN TO GO", "detail": "The last of the work. Stay on it", "say": "Five minutes to go." },
+        { "at": "5:00", "text": "15 MIN TO GO", "detail": "The last of the work. Stay on it", "say": "Fifteen minutes to go." },
+        { "at": "1:00", "text": "RELAX YOUR GRIP", "detail": "Power from the legs, not the arms" },
+        { "at": "2:30", "text": "EVEN PACE", "detail": "No surges. Same watts all the way" },
+        { "at": "4:00", "text": "FIND THE RHYTHM", "detail": "Deep, steady breathing" },
+        { "at": "5:30", "text": "HOLD THE LINE", "detail": "Legs burn but hold" },
+        { "at": "7:00", "text": "STAY TALL", "detail": "Chest open, breathe from the belly" },
+        { "at": "8:30", "text": "FOCUS", "detail": "One minute at a time" },
+        { "at": "11:30", "text": "DIG IN", "detail": "This is where it counts" },
+        { "at": "13:00", "text": "STAY ON IT", "detail": "Don't let the power drift" },
+        { "at": "14:30", "text": "STAY STRONG", "detail": "Every minute here counts" },
+        { "at": "16:00", "text": "NEARLY THERE", "detail": "The last of the work" },
+        { "at": "17:30", "text": "LAST ONE", "detail": "Make it your best" },
+        { "at": "19:00", "text": "DIG IN", "detail": "This is where it counts" },
+        { "toGo": 30, "text": "30 SECONDS!", "detail": "The last 30 of the work. Hold it", "say": "Thirty seconds! The last of the work!" },
+        { "toGo": 10, "text": "10 SECONDS!", "detail": "Empty the tank", "say": "Ten seconds! Empty the tank!" }
+      ]
+    },
+    {
+      "type": "cooldown", "duration": "13:00", "from": 60, "to": 40,
+      "calls": [
+        { "at": 3, "text": "TEST DONE", "detail": "Your best 20 minutes sets your FTP", "say": "Test done. Your best twenty minutes sets your threshold." },
+        { "at": "1:40", "text": "WHAT YOU BUILT", "detail": "Your FTP is about 95% of that 20", "say": "Your threshold is about ninety-five percent of that twenty." },
+        { "at": "3:10", "text": "SPIN IT OUT", "detail": "Easy gear. Let your heart rate fall" },
+        { "at": "4:40", "text": "STRETCH", "detail": "Sit up tall, roll your shoulders" },
+        { "at": "6:10", "text": "DRINK", "detail": "Start refuelling now" },
+        { "at": "7:40", "text": "BREATHE OUT", "detail": "Long, slow breaths" },
+        { "at": "9:10", "text": "SPIN IT OUT", "detail": "Easy gear. Let your heart rate fall" },
+        { "at": "10:40", "text": "STRETCH", "detail": "Sit up tall, roll your shoulders" },
+        { "toGo": "1:00", "text": "ALMOST DONE", "detail": "One minute. Easy spin" }
+      ]
+    }
+  ],
+  "finish": { "text": "TEST COMPLETE", "detail": "Twenty-Minute Test · done", "say": "Test complete. Well paced." }
+}

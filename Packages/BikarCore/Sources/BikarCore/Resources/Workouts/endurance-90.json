@@ -1,0 +1,166 @@
+{
+  "format": "bikar-workout",
+  "version": 1,
+  "id": "endurance-90",
+  "name": "Gran Fondo Lite",
+  "focus": "endurance",
+  "summary": "Long endurance with a tempo block and five punches",
+  "note": "Long endurance with a tempo block and punches: a steady day with some bite.",
+  "order": 22,
+  "steps": [
+    {
+      "type": "warmup", "duration": "10:00", "from": 45, "to": 72,
+      "calls": [
+        { "at": 3, "text": "WARM UP", "detail": "A gran fondo: long, steady, a few punches", "say": "Warm up easy. A gran fondo today: long and steady, with a few punches at the end." },
+        { "at": "1:40", "text": "SPIN THE LEGS", "detail": "Light gear. No rush" },
+        { "at": "3:20", "text": "LOOSEN UP", "detail": "Relax your shoulders and grip" },
+        { "at": "5:00", "text": "BREATHE EASY", "detail": "Chat pace. Nothing hard yet" },
+        { "at": "6:40", "text": "DRINK", "detail": "Start drinking early on a long ride" },
+        { "at": "8:20", "text": "SETTLE IN", "detail": "25 min of endurance next" }
+      ]
+    },
+    {
+      "type": "steady", "duration": "25:00", "power": 68, "label": "Endurance",
+      "calls": [
+        { "at": 0, "text": "ENDURANCE", "detail": "68%: all-day pace for 25 min", "say": "Endurance now. All-day pace." },
+        { "at": "1:40", "text": "FIND A RHYTHM", "detail": "Comfortable cadence, 85 to 95 rpm" },
+        { "at": "3:20", "text": "RELAX", "detail": "Loose hands, soft elbows" },
+        { "at": "5:00", "text": "DRINK", "detail": "Little and often" },
+        { "at": "6:40", "text": "WHY IT WORKS", "detail": "Steady riding builds your aerobic base", "say": "Steady riding like this builds your aerobic base." },
+        { "at": "8:20", "text": "BREATHE", "detail": "Easy breathing. You could chat" },
+        { "at": "10:00", "text": "FORM CHECK", "detail": "Knees in line, smooth circles" },
+        { "at": "11:40", "text": "DRINK", "detail": "Keep sipping" },
+        { "at": "13:20", "text": "STAY SMOOTH", "detail": "Even pressure through every stroke" },
+        { "at": "15:00", "text": "EAT SOMETHING", "detail": "On a long ride, fuel before you need it" },
+        { "at": "16:40", "text": "RELAX", "detail": "Unclench your jaw. Drop your shoulders" },
+        { "at": "18:20", "text": "STEADY", "detail": "Same pace. Don't creep up" },
+        { "at": "20:00", "text": "DRINK", "detail": "Another sip" },
+        { "at": "21:40", "text": "TEMPO SOON", "detail": "10 min of tempo at 90 rpm coming", "say": "Tempo soon. Ten minutes at ninety rpm." },
+        { "at": "23:20", "text": "FIND 90 RPM", "detail": "Lift your cadence ready for tempo" }
+      ]
+    },
+    {
+      "type": "work", "duration": "10:00", "power": 80, "cadence": 90, "label": "Tempo",
+      "calls": [
+        { "before": 15, "text": "TEMPO BLOCK", "detail": "10 min at 80%, 90 rpm", "say": "Tempo block in fifteen. Ten minutes at ninety rpm." },
+        { "at": 0, "text": "TEMPO · GO!", "detail": "80% · 90 rpm. Firm and steady", "say": "Tempo. Go. Firm and steady." },
+        { "at": "1:00", "style": "info", "text": "90 RPM", "detail": "Quick, even strokes. Lock it in", "say": "Ninety rpm. Lock it in." },
+        { "at": "3:00", "style": "info", "text": "BREATHE", "detail": "A few words at a time. That's tempo" },
+        { "at": "5:00", "text": "HALFWAY", "detail": "5 min done. Hold the rhythm", "say": "Halfway through the tempo." },
+        { "at": "7:00", "style": "info", "text": "RELAX UP TOP", "detail": "Loose shoulders, still upper body" },
+        { "at": "8:30", "text": "NEARLY THERE", "detail": "90 seconds. Steady to the end" },
+        { "toGo": 30, "text": "30 SECONDS", "detail": "Then back to endurance" }
+      ]
+    },
+    {
+      "type": "steady", "duration": "20:00", "power": 70, "label": "Endurance",
+      "calls": [
+        { "at": 3, "style": "relax", "text": "HALFWAY THERE", "detail": "Tempo done. 20 min of endurance", "say": "Halfway there. Tempo done, back to steady." },
+        { "at": "1:40", "text": "SETTLE IN", "detail": "70%: easy, steady" },
+        { "at": "3:20", "text": "DRINK", "detail": "Little and often" },
+        { "at": "5:00", "text": "EAT", "detail": "A bite now keeps you going later" },
+        { "at": "6:40", "text": "RELAX", "detail": "Loose hands, soft elbows" },
+        { "at": "8:20", "text": "BREATHE", "detail": "Calm, steady breathing" },
+        { "at": "10:00", "text": "FORM CHECK", "detail": "Smooth circles, still hips" },
+        { "at": "11:40", "text": "DRINK", "detail": "Keep sipping" },
+        { "at": "13:20", "text": "STAY STEADY", "detail": "Same all-day pace" },
+        { "at": "15:00", "text": "STRETCH", "detail": "Stand for a few strokes, then sit" },
+        { "at": "16:40", "text": "PUNCHES SOON", "detail": "Five 30 s punches to finish", "say": "Punches soon. Five short ones to finish." },
+        { "at": "18:20", "text": "GET READY", "detail": "Fresh legs for the punches" }
+      ]
+    },
+    {
+      "type": "set",
+      "steps": [
+        {
+          "type": "work", "duration": "0:30", "power": 130, "cue": "sprint", "label": "Punch", "free": true,
+          "calls": [
+            { "before": 15, "text": "PUNCH 1 OF 5", "detail": "30 s hard, then back to steady", "say": "First punch in fifteen. Thirty seconds hard." },
+            { "at": 0, "text": "LAST SET · PUNCH!", "detail": "30 s hard. Five to finish", "say": "Last set! Punch it!" },
+            { "at": 15, "text": "HOLD IT", "detail": "15 more seconds" }
+          ]
+        },
+        {
+          "type": "rest", "duration": "2:30", "power": 65,
+          "calls": [
+            { "at": 3, "text": "BACK TO STEADY", "detail": "Four to go. Settle quickly", "say": "Back to steady." },
+            { "at": "1:10", "style": "info", "text": "DRINK", "detail": "A sip while it's easy" }
+          ]
+        },
+        {
+          "type": "work", "duration": "0:30", "power": 130, "cue": "sprint", "label": "Punch", "free": true,
+          "calls": [
+            { "before": 15, "text": "PUNCH 2 OF 5", "detail": "Like a short, steep rise. Attack it", "say": "Punch in fifteen." },
+            { "at": 0, "text": "PUNCH!", "detail": "30 s hard. Attack the rise", "say": "Punch it!" },
+            { "at": 15, "text": "OVER THE TOP", "detail": "Keep driving to the end" }
+          ]
+        },
+        {
+          "type": "rest", "duration": "2:30", "power": 65,
+          "calls": [
+            { "at": 3, "text": "SETTLE", "detail": "Three to go. Breathe it down", "say": "Settle. Three to go." },
+            { "at": "1:10", "style": "info", "text": "RELAX", "detail": "Loose shoulders, easy breathing" }
+          ]
+        },
+        {
+          "type": "work", "duration": "0:30", "power": 130, "cue": "sprint", "label": "Punch", "free": true,
+          "calls": [
+            { "before": 15, "text": "PUNCH 3 OF 5", "detail": "Halfway through the punches", "say": "Punch in fifteen." },
+            { "at": 0, "text": "PUNCH!", "detail": "30 s hard. Attack the rise", "say": "Punch it!" },
+            { "at": 15, "text": "STAY ON IT", "detail": "Don't ease before the end" }
+          ]
+        },
+        {
+          "type": "rest", "duration": "2:30", "power": 65,
+          "calls": [
+            { "at": 3, "text": "TWO TO GO", "detail": "Smooth again. Easy pace", "say": "Two to go." },
+            { "at": "1:10", "style": "info", "text": "DRINK", "detail": "Little and often" }
+          ]
+        },
+        {
+          "type": "work", "duration": "0:30", "power": 130, "cue": "sprint", "label": "Punch", "free": true,
+          "calls": [
+            { "before": 15, "text": "PUNCH 4 OF 5", "detail": "Heavy legs. Punch anyway", "say": "Punch in fifteen." },
+            { "at": 0, "text": "PUNCH!", "detail": "30 s hard. Attack the rise", "say": "Punch it!" },
+            { "at": 15, "text": "DIG IN", "detail": "One more after this", "say": "Dig in. One more after this." }
+          ]
+        },
+        {
+          "type": "rest", "duration": "2:30", "power": 65,
+          "calls": [
+            { "at": 3, "text": "ONE LEFT", "detail": "Recover well", "say": "One left. Recover well." },
+            { "at": "1:10", "style": "info", "text": "GET READY", "detail": "Last punch. Make it count" }
+          ]
+        },
+        {
+          "type": "work", "duration": "0:30", "power": 130, "cue": "sprint", "label": "Punch", "free": true,
+          "calls": [
+            { "before": 15, "text": "LAST PUNCH", "detail": "The last effort of the fondo", "say": "Last punch in fifteen. The last effort of the day." },
+            { "at": 0, "text": "LAST ONE · PUNCH!", "detail": "Everything left for 30 s", "say": "Last one! Everything left!" },
+            { "at": 15, "text": "15 SECONDS!", "detail": "Empty the tank", "say": "Fifteen seconds! Empty the tank!" }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "steady", "duration": "6:00", "power": 65, "label": "Endurance",
+      "calls": [
+        { "at": 3, "style": "relax", "text": "PUNCHES DONE", "detail": "Six easy minutes to roll home", "say": "Punches done! Now just roll home." },
+        { "at": "1:40", "text": "SPIN IT OUT", "detail": "Easy gear, flush the legs" },
+        { "at": "3:20", "text": "DRINK", "detail": "Start refuelling now" },
+        { "at": "5:00", "text": "NEARLY HOME", "detail": "Cool-down next" }
+      ]
+    },
+    {
+      "type": "cooldown", "duration": "6:30", "from": 60, "to": 40,
+      "calls": [
+        { "at": 3, "text": "COOL DOWN", "detail": "90 minutes: a gran fondo, ridden", "say": "Cool down. Ninety minutes, well ridden." },
+        { "at": "1:40", "text": "WHAT YOU BUILT", "detail": "Stamina for long days in the saddle", "say": "That's stamina for long days in the saddle." },
+        { "at": "3:20", "text": "STRETCH", "detail": "Sit up tall, roll your shoulders" },
+        { "at": "4:30", "text": "DRINK", "detail": "Start refuelling now" },
+        { "toGo": "1:00", "text": "ALMOST DONE", "detail": "One minute. Refuel well" }
+      ]
+    }
+  ],
+  "finish": { "text": "RIDE COMPLETE", "detail": "Gran Fondo Lite · 90 minutes", "say": "Ride complete. Ninety minutes in the saddle." }
+}

@@ -1,0 +1,143 @@
+{
+  "format": "bikar-workout",
+  "version": 1,
+  "id": "cadence-45",
+  "name": "Spin Cycle",
+  "focus": "cadence",
+  "summary": "Two cadence pyramids from 90 to 120 rpm and back",
+  "note": "Cadence climbing step by step and back down: smoothness at every speed.",
+  "order": 88,
+  "steps": [
+    {
+      "type": "warmup", "duration": "7:00", "from": 45, "to": 65,
+      "calls": [
+        { "at": 3, "text": "WARM UP", "detail": "Two cadence pyramids today", "say": "Warm up easy. Two cadence pyramids today." },
+        { "at": "1:30", "text": "SPIN THE LEGS", "detail": "Light gear, quick and easy" },
+        { "at": "3:00", "text": "LOOSEN UP", "detail": "Drop your shoulders, soft hands" },
+        { "at": "4:30", "text": "BREATHE DEEP", "detail": "Long, slow breaths as it warms up" },
+        { "at": "5:50", "text": "THE PLAN", "detail": "2 min each at 90, 100, 110, 120 rpm", "say": "Two minutes each at ninety, a hundred, a hundred and ten and a hundred and twenty." }
+      ]
+    },
+    {
+      "type": "work", "duration": "2:00", "power": 70, "cue": "spin", "cadence": 90, "label": "90 rpm",
+      "calls": [
+        { "before": 15, "text": "PYRAMID NEXT", "detail": "2 min at 90 rpm. The base", "say": "Pyramid in fifteen. Two minutes at seventy percent." },
+        { "at": 0, "text": "SPIN IT UP!", "detail": "70% · 90 rpm", "say": "Spin it up!" },
+        { "at": "1:00", "style": "info", "text": "90 RPM", "detail": "Hold the cadence. Round, even strokes" },
+        { "toGo": 30, "text": "30 SECONDS", "detail": "Hold it to the end", "say": "Thirty seconds." }
+      ]
+    },
+    {
+      "type": "work", "duration": "2:00", "power": 70, "cue": "spin", "cadence": 100, "label": "100 rpm",
+      "calls": [
+        { "at": 0, "text": "UP TO 100!", "detail": "70% · 100 rpm", "say": "Up to 100!" },
+        { "at": "1:00", "style": "info", "text": "100 RPM", "detail": "Hold the cadence. Round, even strokes" },
+        { "toGo": 30, "text": "30 SECONDS", "detail": "Hold it to the end", "say": "Thirty seconds." }
+      ]
+    },
+    {
+      "type": "work", "duration": "2:00", "power": 70, "cue": "spin", "cadence": 110, "label": "110 rpm",
+      "calls": [
+        { "at": 0, "text": "UP TO 110!", "detail": "70% · 110 rpm", "say": "Up to 110!" },
+        { "at": "1:00", "style": "info", "text": "110 RPM", "detail": "Hold the cadence. Round, even strokes" },
+        { "toGo": 30, "text": "30 SECONDS", "detail": "Hold it to the end", "say": "Thirty seconds." }
+      ]
+    },
+    {
+      "type": "work", "duration": "2:00", "power": 70, "cue": "spin", "cadence": 120, "label": "120 rpm",
+      "calls": [
+        { "at": 0, "text": "TOP: 120!", "detail": "70% · 120 rpm", "say": "Top: 120!" },
+        { "at": "1:00", "style": "info", "text": "120 RPM", "detail": "Hold the cadence. Round, even strokes" },
+        { "toGo": 30, "text": "30 SECONDS", "detail": "Hold it to the end", "say": "Thirty seconds." }
+      ]
+    },
+    {
+      "type": "work", "duration": "2:00", "power": 70, "cue": "spin", "cadence": 110, "label": "110 rpm",
+      "calls": [
+        { "at": 0, "text": "DOWN TO 110", "detail": "70% · 110 rpm", "say": "Down to 110!" },
+        { "at": "1:00", "style": "info", "text": "110 RPM", "detail": "Hold the cadence. Round, even strokes" },
+        { "toGo": 30, "text": "30 SECONDS", "detail": "Hold it to the end", "say": "Thirty seconds." }
+      ]
+    },
+    {
+      "type": "work", "duration": "2:00", "power": 70, "cue": "spin", "cadence": 100, "label": "100 rpm",
+      "calls": [
+        { "at": 0, "text": "DOWN TO 100", "detail": "70% · 100 rpm", "say": "Down to 100!" },
+        { "at": "1:00", "style": "info", "text": "100 RPM", "detail": "Hold the cadence. Round, even strokes" },
+        { "toGo": 30, "text": "30 SECONDS", "detail": "Hold it to the end", "say": "Thirty seconds." },
+        { "toGo": 10, "text": "10 SECONDS", "detail": "Nearly there" }
+      ]
+    },
+    {
+      "type": "rest", "duration": "4:00", "power": 55,
+      "calls": [
+        { "at": 3, "text": "PYRAMID DONE", "detail": "Four minutes easy", "say": "First pyramid done." },
+        { "at": "1:18", "text": "SPIN EASY", "detail": "Let the legs refill" },
+        { "at": "2:33", "text": "DRINK", "detail": "Sip while it's easy" }
+      ]
+    },
+    {
+      "type": "work", "duration": "2:00", "power": 70, "cue": "spin", "cadence": 90, "label": "90 rpm",
+      "calls": [
+        { "before": 15, "text": "PYRAMID NEXT", "detail": "2 min at 90 rpm. Again", "say": "Pyramid in fifteen. Two minutes at seventy percent." },
+        { "at": 0, "text": "SPIN IT UP!", "detail": "70% · 90 rpm", "say": "Spin it up!" },
+        { "at": "1:00", "style": "info", "text": "90 RPM", "detail": "Hold the cadence. Round, even strokes" },
+        { "toGo": 30, "text": "30 SECONDS", "detail": "Hold it to the end", "say": "Thirty seconds." }
+      ]
+    },
+    {
+      "type": "work", "duration": "2:00", "power": 70, "cue": "spin", "cadence": 100, "label": "100 rpm",
+      "calls": [
+        { "at": 0, "text": "UP TO 100!", "detail": "70% · 100 rpm", "say": "Up to 100!" },
+        { "at": "1:00", "style": "info", "text": "100 RPM", "detail": "Hold the cadence. Round, even strokes" },
+        { "toGo": 30, "text": "30 SECONDS", "detail": "Hold it to the end", "say": "Thirty seconds." }
+      ]
+    },
+    {
+      "type": "work", "duration": "2:00", "power": 70, "cue": "spin", "cadence": 110, "label": "110 rpm",
+      "calls": [
+        { "at": 0, "text": "UP TO 110!", "detail": "70% · 110 rpm", "say": "Up to 110!" },
+        { "at": "1:00", "style": "info", "text": "110 RPM", "detail": "Hold the cadence. Round, even strokes" },
+        { "toGo": 30, "text": "30 SECONDS", "detail": "Hold it to the end", "say": "Thirty seconds." }
+      ]
+    },
+    {
+      "type": "work", "duration": "2:00", "power": 70, "cue": "spin", "cadence": 120, "label": "120 rpm",
+      "calls": [
+        { "at": 0, "text": "TOP: 120!", "detail": "70% · 120 rpm", "say": "Top: 120!" },
+        { "at": "1:00", "style": "info", "text": "120 RPM", "detail": "Hold the cadence. Round, even strokes" },
+        { "toGo": 30, "text": "30 SECONDS", "detail": "Hold it to the end", "say": "Thirty seconds." }
+      ]
+    },
+    {
+      "type": "work", "duration": "2:00", "power": 70, "cue": "spin", "cadence": 110, "label": "110 rpm",
+      "calls": [
+        { "at": 0, "text": "DOWN TO 110", "detail": "70% · 110 rpm", "say": "Down to 110!" },
+        { "at": "1:00", "style": "info", "text": "110 RPM", "detail": "Hold the cadence. Round, even strokes" },
+        { "toGo": 30, "text": "30 SECONDS", "detail": "Hold it to the end", "say": "Thirty seconds." }
+      ]
+    },
+    {
+      "type": "work", "duration": "2:00", "power": 70, "cue": "spin", "cadence": 100, "label": "100 rpm",
+      "calls": [
+        { "at": 0, "text": "LAST ONE · DOWN TO 100", "detail": "70% · 100 rpm", "say": "Last one! Make it count." },
+        { "at": "1:00", "text": "100 RPM", "detail": "Hold the cadence. Round, even strokes" },
+        { "toGo": 30, "text": "30 SECONDS!", "detail": "The last 30 of the work. Hold it", "say": "Thirty seconds! The last of the work!" },
+        { "toGo": 10, "text": "10 SECONDS!", "detail": "Empty the tank", "say": "Ten seconds! Empty the tank!" }
+      ]
+    },
+    {
+      "type": "cooldown", "duration": "10:00", "from": 60, "to": 40,
+      "calls": [
+        { "at": 3, "text": "COOL DOWN", "detail": "Two pyramids. Smooth at every speed", "say": "Cool down. Two pyramids." },
+        { "at": "1:40", "text": "WHAT YOU BUILT", "detail": "Smooth at any cadence", "say": "Smooth pedalling at any cadence." },
+        { "at": "3:10", "text": "SPIN IT OUT", "detail": "Easy gear. Let your heart rate fall" },
+        { "at": "4:40", "text": "STRETCH", "detail": "Sit up tall, roll your shoulders" },
+        { "at": "6:10", "text": "DRINK", "detail": "Start refuelling now" },
+        { "at": "7:40", "text": "BREATHE OUT", "detail": "Long, slow breaths" },
+        { "toGo": "1:00", "text": "ALMOST DONE", "detail": "One minute. Easy spin" }
+      ]
+    }
+  ],
+  "finish": { "text": "WORKOUT COMPLETE", "detail": "Spin Cycle · two pyramids", "say": "Workout complete. Two pyramids." }
+}

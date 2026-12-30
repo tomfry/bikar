@@ -1,0 +1,1552 @@
+spin-20	3.0	info	EASY DOES IT	A recovery spin. Nothing hard at all	Easy does it. This is a recovery spin, nothing hard at all.
+spin-20	75.0	info	SPIN THE LEGS	Light gear. Let them turn over freely	Just spin the legs. Let them turn over freely.
+spin-20	150.0	info	LOOSEN UP	Drop your shoulders, soft grip on the bars	Loosen up. Drop your shoulders and soften your grip.
+spin-20	225.0	info	BREATHE EASY	If you can't chat, it's too hard	Breathe easy. If you can't chat, it's too hard.
+spin-20	300.0	info	QUICKER FEET	Up to 95 rpm, keep the effort tiny	Quicker feet now. Up to ninety-five, but keep the effort tiny.
+spin-20	380.0	info	SMOOTH CIRCLES	Pedal round, not down. No bouncing	Smooth circles. Pedal round, not down.
+spin-20	460.0	info	SPIN-UPS NEXT	Four 30 s bursts of quick feet	Spin-ups next. Four short bursts of quick feet.
+spin-20	525.0	info	SPIN-UP 1 OF 4	Quick feet, not more power: 115 rpm	Spin-up in fifteen. Quick feet.
+spin-20	540.0	go	SPIN IT UP!	115 rpm · fast legs, light pressure	Spin it up! Quick feet.
+spin-20	555.0	push	STAY SMOOTH	No bouncing in the saddle	Stay smooth. No bouncing.
+spin-20	573.0	relax	EASE BACK	Normal cadence. Breathe out	Ease back. Let the cadence settle.
+spin-20	620.0	info	THAT'S THE IDEA	Speed from the legs, not force	
+spin-20	645.0	info	SPIN-UP 2 OF 4	Light pressure. Let the legs fly	Spin-up in fifteen. Quick feet.
+spin-20	660.0	go	SPIN IT UP!	115 rpm · fast legs, light pressure	Spin it up! Quick feet.
+spin-20	675.0	push	PEDAL CIRCLES	Pull through the bottom of the stroke	Pedal circles.
+spin-20	693.0	relax	EASE BACK	Normal cadence. Breathe out	Ease back. Let the cadence settle.
+spin-20	740.0	info	DRINK	A sip of water while it's easy	
+spin-20	765.0	info	SPIN-UP 3 OF 4	Stay seated, keep your hips still	Spin-up in fifteen. Quick feet.
+spin-20	780.0	go	SPIN IT UP!	115 rpm · fast legs, light pressure	Spin it up! Quick feet.
+spin-20	795.0	push	RELAX	Loose upper body, quick feet	Relax. Quick feet.
+spin-20	813.0	relax	EASE BACK	Normal cadence. Breathe out	Ease back. Let the cadence settle.
+spin-20	860.0	info	ONE MORE	The last spin-up is next	One more spin-up to go.
+spin-20	885.0	info	LAST SPIN-UP	Make it your smoothest of the four	Last spin-up in fifteen. Make it your smoothest.
+spin-20	900.0	go	LAST ONE · SPIN IT UP!	115 rpm, smooth as silk	Last one! Spin it up!
+spin-20	915.0	push	FAST AND SMOOTH	Hold the speed to the end	Fast and smooth, all the way.
+spin-20	933.0	relax	COOL DOWN	Four spin-ups done. Legs feel lighter?	Cool down. Four spin-ups done. Your legs should feel lighter.
+spin-20	1020.0	relax	JUST ROLL	Let the cadence fall where it wants	
+spin-20	1110.0	relax	THAT'S RECOVERY	Easy days make the hard days count	Easy days are what make the hard days count.
+spin-20	1140.0	relax	ALMOST DONE	One minute. Stretch out on the bike	
+spin-20	1200.0	done	WORKOUT COMPLETE	Leg Spinner · fresh legs for tomorrow	That's it. Fresh legs for tomorrow.
+vo2-20	3.0	info	WARM UP	Five hard minutes coming. Start easy	Warm up easy. Five hard minutes are coming.
+vo2-20	75.0	info	SPIN THE LEGS	Light gear. Let the legs wake up	
+vo2-20	150.0	info	LOOSEN UP	Shoulders down, elbows soft, hands light	Loosen up. Shoulders down, elbows soft.
+vo2-20	225.0	info	BREATHE DEEP	Long breaths out as the effort builds	
+vo2-20	300.0	info	OPENER	20 s quick at 100 rpm to wake the legs	Opener. Twenty seconds of quick feet.
+vo2-20	345.0	info	1 MIN AT 120%	First of five. Fast but controlled	First one in fifteen. Fast, but controlled.
+vo2-20	360.0	go	GO!	Up to 120% now. VO₂ max	Go! Up to speed.
+vo2-20	390.0	push	HALF A MINUTE	Breathe deep and steady. Stay seated	Half a minute. Breathe deep.
+vo2-20	410.0	push	10 SECONDS	Hold the power to the line	Ten seconds.
+vo2-20	423.0	relax	GOOD START	Spin easy. Breathe it all out	Good start. Spin easy.
+vo2-20	465.0	info	NUMBER TWO	Same again. Breathe out hard from the start	Number two in fifteen.
+vo2-20	480.0	go	GO!	Rep 2 of 5 · 120%	Go!
+vo2-20	510.0	push	HOLD IT	Relax your face and shoulders	Hold it. Relax your face.
+vo2-20	530.0	push	10 SECONDS	Hold the power to the line	Ten seconds.
+vo2-20	543.0	relax	TWO DONE	Easy spin. Slow the breathing	Two done. Easy spin.
+vo2-20	585.0	info	NUMBER THREE	The middle one. Commit from the first pedal	Number three in fifteen. Commit to it.
+vo2-20	600.0	go	GO!	Rep 3 of 5 · 120%	Go!
+vo2-20	630.0	push	STAY ON IT	Count pedal strokes, not seconds	Stay on it.
+vo2-20	650.0	push	10 SECONDS	Hold the power to the line	Ten seconds.
+vo2-20	663.0	relax	THREE DONE	Drink if you can. Shake out your hands	Three done. Shake out your hands.
+vo2-20	705.0	info	NUMBER FOUR	This is the one that builds you	Number four in fifteen. This is the one that builds you.
+vo2-20	720.0	go	GO!	Rep 4 of 5 · 120%	Go!
+vo2-20	750.0	push	KEEP PUSHING	It hurts because it's working	Keep pushing. It's working.
+vo2-20	770.0	push	10 SECONDS	Hold the power to the line	Ten seconds.
+vo2-20	783.0	relax	ONE LEFT	Spin easy, then empty it	One left. Spin easy, then empty it.
+vo2-20	825.0	info	LAST ONE NEXT	One minute. Everything you have left	Last one in fifteen. Everything you have left.
+vo2-20	840.0	go	LAST ONE · GO!	Leave nothing in the legs	Last one! Leave nothing in the legs. Go!
+vo2-20	870.0	push	30 SECONDS!	Last half minute of the day. Dig deep	Thirty seconds! Last half minute of the day. Dig deep!
+vo2-20	890.0	push	10 SECONDS!	Empty the tank	Ten seconds! Empty the tank!
+vo2-20	903.0	relax	WORK DONE	Five minutes at VO₂ max in the bank	That's the work done. Five hard minutes in the bank.
+vo2-20	990.0	relax	SPIN IT OUT	Easy gear. Let your heart rate fall	
+vo2-20	1080.0	relax	WHAT YOU BUILT	Short, hard efforts raise your ceiling	Short, hard efforts like those raise your aerobic ceiling.
+vo2-20	1140.0	relax	ALMOST DONE	One minute. Sit up and breathe	
+vo2-20	1200.0	done	WORKOUT COMPLETE	Rush Hour · short, sharp, done	Workout complete. Short, sharp, done.
+sprint-20	3.0	info	WARM UP	Six flat-out sprints today. Ease in	Warm up easy. Six flat-out sprints today, so ease in first.
+sprint-20	80.0	info	SPIN THE LEGS	Quick, light pedalling. Wake them up	
+sprint-20	160.0	info	LOOSEN UP	Relax your grip. Sprints start loose	Loosen up. Good sprints start loose.
+sprint-20	240.0	info	OPENER	20 s quick at 100 rpm. Feel the snap	First opener. Twenty seconds of quick feet.
+sprint-20	300.0	info	ONE MORE OPENER	100 rpm again, a little harder	One more opener. Prime the legs.
+sprint-20	345.0	info	FIRST SPRINT	15 s flat out. Explode off the first stroke	First sprint in fifteen. Fifteen seconds, flat out.
+sprint-20	360.0	go	SPRINT!	Everything you've got for 15 s	Sprint! Everything you've got!
+sprint-20	378.0	relax	EASE RIGHT OFF	Spin easy. Full recovery is the point	Ease right off. Full recovery is the point.
+sprint-20	425.0	info	RECOVER FULLY	Fresh legs make fast sprints	
+sprint-20	465.0	info	SPRINT 2 OF 6	Grip the bars, brace your core	Sprint in fifteen.
+sprint-20	480.0	go	SPRINT!	Everything you've got for 15 s	Sprint! Everything you've got!
+sprint-20	498.0	relax	BREATHE	Long breaths. Let the legs refill	Breathe. Let the legs refill.
+sprint-20	545.0	info	SPRINT TIP	Stay seated to start, then stand if you like	
+sprint-20	585.0	info	SPRINT 3 OF 6	Fast start. Don't wind it up slowly	Sprint in fifteen.
+sprint-20	600.0	go	SPRINT!	Everything you've got for 15 s	Sprint! Everything you've got!
+sprint-20	618.0	relax	HALFWAY	Three down, three to go. Spin easy	Halfway. Three down, three to go.
+sprint-20	665.0	info	SPRINT TIP	Pull on the bars as you push down	
+sprint-20	705.0	info	SPRINT 4 OF 6	Drive through the whole 15 seconds	Sprint in fifteen.
+sprint-20	720.0	go	SPRINT!	Everything you've got for 15 s	Sprint! Everything you've got!
+sprint-20	738.0	relax	FOUR DONE	Sip some water while you spin	Four done. Spin easy.
+sprint-20	785.0	info	STAY LOOSE	Shake out your shoulders and hands	
+sprint-20	825.0	info	SPRINT 5 OF 6	Legs are heavy now. Sprint anyway	Sprint in fifteen.
+sprint-20	840.0	go	SPRINT!	Everything you've got for 15 s	Sprint! Everything you've got!
+sprint-20	858.0	relax	ONE LEFT	Rest properly. The last is the biggest	One left. Rest properly.
+sprint-20	905.0	info	SETTLE	Heart rate down, mind on the last one	
+sprint-20	945.0	info	LAST SPRINT	The final one. Your biggest of the day	Last sprint in fifteen. Your biggest of the day.
+sprint-20	960.0	go	LAST ONE · SPRINT!	Biggest of the day. All of it	Last one! All of it! Go!
+sprint-20	978.0	relax	SPRINTS DONE	Six all-out efforts: peak power	Sprints done. Six all-out efforts. That's how peak power grows.
+sprint-20	1055.0	relax	SPIN IT OUT	Easy gear. Let the legs flush out	
+sprint-20	1140.0	relax	ALMOST DONE	One minute. Breathe and relax	
+sprint-20	1200.0	done	WORKOUT COMPLETE	Short Fuse · six sprints done	Workout complete. Six sprints done.
+ss-30	3.0	info	WARM UP	Two 8-minute sweet spot blocks today	Warm up easy. Two eight-minute sweet spot blocks today.
+ss-30	80.0	info	SPIN THE LEGS	Light and easy. Let them warm through	
+ss-30	160.0	info	LOOSEN UP	Shoulders down, soft elbows	
+ss-30	240.0	info	BREATHE	Deep, slow breaths. Settle in	
+ss-30	320.0	info	SWEET SPOT	90%: hard, but you stay in control	Sweet spot is hard but controlled. Finish each block knowing you had a bit more.
+ss-30	405.0	info	BLOCK 1 OF 2	8 min at 90%. Build into it	First block in fifteen. Eight minutes. Build into it.
+ss-30	420.0	go	GO!	Settle at 90%. Find your rhythm	Go. Settle in and find your rhythm.
+ss-30	495.0	info	FIND YOUR CADENCE	Around 90 rpm, smooth and even	
+ss-30	585.0	info	BREATHE	Long, steady breaths. Don't pant	Long, steady breaths.
+ss-30	660.0	push	HALFWAY	4 min done. Hold it right there	Halfway. Hold it right there.
+ss-30	750.0	info	RELAX UP TOP	Loose shoulders, still upper body	
+ss-30	825.0	push	STAY FOCUSED	The last part is where it pays off	Stay focused. This is where it pays off.
+ss-30	870.0	push	30 SECONDS	Hold it smooth to the end	Thirty seconds.
+ss-30	890.0	push	10 SECONDS	Nice and steady to the line	
+ss-30	903.0	relax	BLOCK 1 DONE	Spin easy. Three minutes to reset	Block one done. Spin easy, three minutes to reset.
+ss-30	960.0	relax	DRINK	Get some fluid in while it's easy	
+ss-30	1020.0	info	ONE MORE	Same 8 minutes. Same calm start	One more block. Same calm start.
+ss-30	1065.0	info	LAST BLOCK	Same again. Finish stronger than you start	Last block in fifteen. Finish stronger than you start.
+ss-30	1080.0	go	LAST ONE · GO!	8 minutes. Make it your best block	Last one. Make it your best block. Go!
+ss-30	1155.0	info	SETTLE IN	You know this pace. Lock onto it	
+ss-30	1245.0	info	STILL HIPS	Steady pressure all the way round	
+ss-30	1320.0	push	HALFWAY	4 minutes left of the work	Halfway through the last block. Four minutes left of the work.
+ss-30	1410.0	push	DIG IN	This is where sweet spot works	Dig in. This is where it works.
+ss-30	1485.0	push	BRING IT HOME	Last minute or so. Strong to the end	Bring it home.
+ss-30	1530.0	push	30 SECONDS!	Last 30 of the day. Hold it	Thirty seconds. The last thirty of the day!
+ss-30	1550.0	push	10 SECONDS!	Finish it strong	Ten seconds! Finish it strong!
+ss-30	1563.0	relax	WORK DONE	16 minutes of sweet spot in the bank	That's the work done. Sixteen minutes of sweet spot in the bank.
+ss-30	1640.0	relax	SPIN IT OUT	Easy gear. Breathe it down	
+ss-30	1710.0	relax	WHY IT WORKS	Threshold gains for less fatigue	Sweet spot gets you most of the gains of threshold work, for less fatigue.
+ss-30	1740.0	relax	ALMOST DONE	One minute. Sit up and breathe	
+ss-30	1800.0	done	WORKOUT COMPLETE	Honey Pot · 16 min of sweet spot	Workout complete. Sixteen minutes of sweet spot.
+hills-30	3.0	info	WARM UP	Five 2-minute climbs today. Start easy	Warm up easy. Five two-minute climbs today.
+hills-30	90.0	info	SPIN THE LEGS	Light gear. Get the blood moving	
+hills-30	180.0	info	LOOSEN UP	Relax your back and shoulders	
+hills-30	270.0	info	CLIMBING TODAY	Low cadence, 75 rpm, seated and strong	The climbs are at seventy-five rpm. Seated, and strong.
+hills-30	360.0	info	OPENER	20 s quick at 100 rpm. Wake the legs	Opener. Quick feet to wake the legs.
+hills-30	405.0	info	CLIMB 1 OF 5	2 min at 105%, 75 rpm. Seated	First climb in fifteen. Two minutes, seated, seventy-five rpm.
+hills-30	420.0	go	CLIMB!	105% · 75 rpm · stay in the saddle	Climb! Settle in and drive.
+hills-30	460.0	push	75 RPM	Big gear feel. Push down and round	Seventy-five rpm. Push down and round.
+hills-30	510.0	push	30 SECONDS	Near the top. Hold the cadence	Thirty seconds.
+hills-30	530.0	push	10 SECONDS	Drive it over the top	
+hills-30	543.0	relax	OVER THE TOP	Spin easy. Light gear, quick feet	Over the top. Spin easy.
+hills-30	600.0	info	RESET	Shake out your hands, sit up tall	
+hills-30	645.0	info	CLIMB 2 OF 5	Same again. Steady from the bottom	Climb 2 in fifteen.
+hills-30	660.0	go	CLIMB!	105% · 75 rpm · stay in the saddle	Climb! Settle in and drive.
+hills-30	700.0	push	STAY SEATED	Still hips. Power from your legs	Stay seated. Still hips.
+hills-30	750.0	push	30 SECONDS	Near the top. Hold the cadence	Thirty seconds.
+hills-30	770.0	push	10 SECONDS	Drive it over the top	
+hills-30	783.0	relax	TWO DONE	Easy spin. Let the legs drain	Two done. Easy spin.
+hills-30	840.0	info	BREATHE IT DOWN	Slow your breathing before the next	
+hills-30	885.0	info	CLIMB 3 OF 5	Halfway through the climbs. Stay seated	Climb 3 in fifteen.
+hills-30	900.0	go	CLIMB!	105% · 75 rpm · stay in the saddle	Climb! Settle in and drive.
+hills-30	940.0	push	BREATHE	Deep belly breaths. Don't hold it	Breathe deep.
+hills-30	990.0	push	30 SECONDS	Near the top. Hold the cadence	Thirty seconds.
+hills-30	1010.0	push	10 SECONDS	Drive it over the top	
+hills-30	1023.0	relax	THREE DONE	Drink now. Two to go	Three done. Two to go.
+hills-30	1080.0	info	STAY RELAXED	Easy spinning clears the legs	
+hills-30	1125.0	info	CLIMB 4 OF 5	The hard one. Commit to it	Climb 4 in fifteen.
+hills-30	1140.0	go	CLIMB!	105% · 75 rpm · stay in the saddle	Climb! Settle in and drive.
+hills-30	1180.0	push	GRIND IT	Heavy legs are the point. Keep turning	Grind it. Keep turning.
+hills-30	1230.0	push	30 SECONDS	Near the top. Hold the cadence	Thirty seconds.
+hills-30	1250.0	push	10 SECONDS	Drive it over the top	
+hills-30	1263.0	relax	ONE LEFT	Recover well. Last climb's the big one	One left. Recover well.
+hills-30	1320.0	info	SETTLE	Breathing down. One more to go	
+hills-30	1365.0	info	LAST CLIMB	Two minutes. Make it the strongest	Last climb in fifteen. Make it the strongest.
+hills-30	1380.0	go	LAST CLIMB · GO!	Everything into the pedals	Last climb! Everything into the pedals. Go!
+hills-30	1420.0	push	DIG DEEP	Last climb of the day. Hold 75 rpm	Dig deep. Hold seventy-five.
+hills-30	1470.0	push	30 SECONDS!	Last 30 of climbing. Everything now	Thirty seconds! Everything now!
+hills-30	1490.0	push	10 SECONDS!	Over the top. Empty the tank	Ten seconds! Over the top!
+hills-30	1503.0	relax	CLIMBS DONE	Ten minutes above threshold, uphill	Climbs done. Ten minutes above threshold.
+hills-30	1590.0	relax	SPIN IT OUT	Quick, light pedalling: flush the legs	
+hills-30	1680.0	relax	WHAT YOU BUILT	Strength for short, steep hills	That's strength for short, steep hills.
+hills-30	1740.0	relax	ALMOST DONE	One minute. Breathe and relax	
+hills-30	1800.0	done	WORKOUT COMPLETE	Hill Repeats · five climbs done	Workout complete. Five climbs done.
+recovery-30	3.0	info	EASY SPIN	A recovery ride. Coffee-shop pace	Easy spin today. Coffee-shop pace.
+recovery-30	90.0	info	SPIN THE LEGS	Light gear. Nothing more than gentle	
+recovery-30	180.0	info	LOOSEN UP	Roll your shoulders. Soft grip	
+recovery-30	250.0	info	BREATHE EASY	If you can't chat, ease off	If you can't chat, ease off.
+recovery-30	300.0	info	SETTLE IN	12 minutes easy. Just turn the pedals	Settle in. Twelve easy minutes. Just turn the pedals.
+recovery-30	400.0	info	RELAX	Unclench your jaw. Loose hands	
+recovery-30	500.0	info	DRINK	Little sips. Recovery starts with fluid	
+recovery-30	600.0	info	SMOOTH	Even pressure all the way round	
+recovery-30	700.0	info	NICE AND EASY	Easy riding moves blood through tired legs	Easy riding moves blood through tired legs.
+recovery-30	800.0	info	BREATHE	Slow, deep breaths. Let your body reset	
+recovery-30	900.0	info	SPIN-UPS SOON	Three gentle 1-minute spin-ups	Spin-ups soon. Three gentle one-minute spin-ups.
+recovery-30	1005.0	info	SPIN-UP 1 OF 3	1 min at 105 rpm. Speed, not force	Spin-up in fifteen. Speed, not force.
+recovery-30	1020.0	go	SPIN IT UP!	105 rpm · light pressure	Spin it up! Quick feet.
+recovery-30	1050.0	info	STAY SMOOTH	No bouncing. Hips still on the saddle	Stay smooth. No bouncing.
+recovery-30	1083.0	relax	EASE BACK	Normal cadence. Nice and easy	Ease back.
+recovery-30	1140.0	info	DRINK	Recovery is the work today	
+recovery-30	1185.0	info	SPIN-UP 2 OF 3	Quick feet, quiet upper body	Spin-up in fifteen. Speed, not force.
+recovery-30	1200.0	go	SPIN IT UP!	105 rpm · light pressure	Spin it up! Quick feet.
+recovery-30	1230.0	info	LIGHT FEET	Keep the effort gentle	
+recovery-30	1263.0	relax	EASE BACK	One more spin-up to come	Ease back.
+recovery-30	1320.0	info	LEGS FEEL LIGHTER?	That's the spin-ups doing their job	
+recovery-30	1365.0	info	LAST SPIN-UP	The smoothest one yet	Last spin-up in fifteen. Smoothest one yet.
+recovery-30	1380.0	go	LAST SPIN-UP!	105 rpm, smooth as you can	Last one. Spin it up!
+recovery-30	1410.0	push	HOLD THE SPEED	Quick and smooth to the end	Hold the speed. Smooth to the end.
+recovery-30	1443.0	relax	SPIN-UPS DONE	Now just roll home	Spin-ups done. Now just roll home.
+recovery-30	1530.0	relax	EASY ROLL	Let the cadence fall where it likes	
+recovery-30	1620.0	relax	WHY IT WORKS	Easy spinning helps tired legs recover	Easy spinning like this helps tired legs recover.
+recovery-30	1740.0	relax	ALMOST DONE	One minute. Enjoy the coffee	
+recovery-30	1800.0	done	RIDE COMPLETE	Coffee Spin · legs refreshed	That's it. Legs refreshed. Enjoy the coffee.
+ou-30	3.0	info	WARM UP	Over-unders: two sets of nine minutes	Warm up easy. Over-unders today: two sets of nine minutes.
+ou-30	80.0	info	SPIN THE LEGS	Easy gear. Let them warm through	
+ou-30	160.0	info	LOOSEN UP	Drop the shoulders, relax the grip	
+ou-30	240.0	info	HOW IT WORKS	2 min just under threshold, 1 min over	Two minutes just under threshold, then one minute just over. Three times.
+ou-30	300.0	info	OPENER	20 s quick at 100 rpm	Opener. Quick feet.
+ou-30	345.0	info	SET 1 OF 2	Under first: 2 min at 95%	First set in fifteen. Under first.
+ou-30	360.0	go	UNDER · GO!	95%: just below your threshold	Go. Just below threshold.
+ou-30	420.0	info	BREATHE	Steady rhythm. This is your base pace	
+ou-30	465.0	info	OVER IN 15	Get ready to lift it to 108%	Over in fifteen.
+ou-30	480.0	go	OVER!	108% for a minute. Lift it	Over! Lift it.
+ou-30	510.0	push	HOLD IT	Breathe hard, stay seated	Hold it. Stay seated.
+ou-30	540.0	info	UNDER	Back to 95%. Recover while you work	Settle back under.
+ou-30	600.0	info	CLEAR THE BURN	Under is where you recover. Stay on it	
+ou-30	645.0	info	OVER IN 15	Get ready to lift it to 108%	Over in fifteen.
+ou-30	660.0	go	OVER!	108% for a minute. Lift it	Over! Lift it.
+ou-30	690.0	push	30 MORE	Then back under to recover	
+ou-30	720.0	info	UNDER	Back to 95%. Recover while you work	Settle back under.
+ou-30	780.0	info	ONE MORE OVER	The last over of the set is next	
+ou-30	825.0	info	OVER IN 15	Get ready to lift it to 108%	Over in fifteen.
+ou-30	840.0	go	OVER!	Last over of the set. Lift it	Over! Lift it.
+ou-30	870.0	push	30 SECONDS	Then three minutes easy	Thirty seconds, then three minutes easy.
+ou-30	890.0	push	10 SECONDS	Hold it to the end	
+ou-30	903.0	relax	SET 1 DONE	Spin easy. Three minutes to recover	Set one done. Spin easy, three minutes.
+ou-30	960.0	relax	DRINK	Breathe it down and get fluid in	
+ou-30	1020.0	info	LAST SET NEXT	The second set finishes the job	The last set's next. It finishes the job.
+ou-30	1065.0	info	LAST SET	Same pattern. Finish it strong	Last set in fifteen. Same pattern. Finish it strong.
+ou-30	1080.0	go	LAST SET · GO!	Under: 95%. Settle in quickly	Last set! Settle in. Go!
+ou-30	1140.0	info	STAY SMOOTH	Even pressure. Don't drift below 95%	
+ou-30	1185.0	info	OVER IN 15	Get ready to lift it to 108%	Over in fifteen.
+ou-30	1200.0	go	OVER!	108% for a minute. Lift it	Over! Lift it.
+ou-30	1230.0	push	HOLD IT	Legs burn: that's threshold working	Hold it.
+ou-30	1260.0	info	UNDER	Back to 95%. Recover while you work	Settle back under.
+ou-30	1320.0	push	HOLD IT	You've done this already. Stay calm	
+ou-30	1365.0	info	OVER IN 15	Get ready to lift it to 108%	Over in fifteen.
+ou-30	1380.0	go	OVER!	108% for a minute. Lift it	Over! Lift it.
+ou-30	1410.0	push	STAY STRONG	One more over after this	
+ou-30	1440.0	info	UNDER	Back to 95%. Recover while you work	Settle back under.
+ou-30	1500.0	push	FINAL UNDER	One more over and the work is done	One more over and you're done.
+ou-30	1545.0	info	LAST OVER IN 15	One minute left of the work	Last over in fifteen. One minute left of the work.
+ou-30	1560.0	go	LAST ONE · GO!	Everything for one minute	Last one! Everything for one minute!
+ou-30	1590.0	push	30 SECONDS!	Last 30 of the workout. Dig in	Thirty seconds! Dig in!
+ou-30	1610.0	push	10 SECONDS!	Empty the tank	Ten seconds! Empty the tank!
+ou-30	1623.0	relax	WORK DONE	18 minutes of over-unders. Huge	That's the work done. Eighteen minutes of over-unders.
+ou-30	1680.0	relax	WHAT YOU BUILT	Recovering while you work: race fitness	That's recovering while you work. Real race fitness.
+ou-30	1740.0	relax	ALMOST DONE	One minute. Spin it out	
+ou-30	1800.0	done	WORKOUT COMPLETE	The Seesaw · two sets done	Workout complete. Two sets of over-unders.
+thr-45	3.0	info	WARM UP	Three 8-minute blocks at threshold	Warm up easy. Three eight-minute blocks at threshold today.
+thr-45	90.0	info	SPIN THE LEGS	Light gear. Easy pressure	
+thr-45	180.0	info	LOOSEN UP	Relax your shoulders and grip	
+thr-45	270.0	info	BREATHE DEEP	Slow, full breaths as the effort rises	
+thr-45	350.0	info	THRESHOLD	On the limit, but holding. Pace it evenly	Threshold is right on the limit. Pace it evenly from the first minute.
+thr-45	420.0	info	OPENER	20 s quick at 100 rpm	Opener. Quick feet.
+thr-45	465.0	info	BLOCK 1 OF 3	8 min at 100%. Even pace from the start	First block in fifteen. Eight minutes at threshold. Even pace.
+thr-45	480.0	go	GO!	100% · settle in, don't surge	Go. Settle in, don't surge.
+thr-45	555.0	info	FIND THE RHYTHM	Deep, steady breathing. 85-95 rpm	
+thr-45	645.0	info	RELAX UP TOP	Loose shoulders, still upper body	
+thr-45	720.0	push	HALFWAY	4 min done. This is threshold	Halfway. This is threshold.
+thr-45	810.0	info	FOCUS	Just this minute. Then the next	
+thr-45	885.0	push	HOLD THE LINE	Legs burn but hold. The red line	Hold the line.
+thr-45	930.0	push	30 SECONDS	Smooth to the end	Thirty seconds.
+thr-45	950.0	push	10 SECONDS	Hold it to the line	
+thr-45	963.0	relax	BLOCK 1 DONE	Spin easy. Four minutes to recover	Block done. Spin easy, four minutes.
+thr-45	1030.0	relax	DRINK	Get some fluid in while it's easy	
+thr-45	1110.0	info	RESET	Shake out your hands. Sit up tall	
+thr-45	1185.0	info	BLOCK 2 OF 3	The middle one. Stay patient	Block 2 in fifteen. Stay patient.
+thr-45	1200.0	go	GO!	Block 2 · same steady pace	Go. Same steady pace.
+thr-45	1275.0	info	SETTLE IN	You know this pace now. Lock onto it	
+thr-45	1365.0	info	BREATHE	Long breaths out. Don't let it get ragged	
+thr-45	1440.0	push	HALFWAY	Half the threshold work is done	Halfway. Half of today's threshold work is done.
+thr-45	1530.0	info	STAY TALL	Chest open, breathe from the belly	
+thr-45	1605.0	push	STAY ON IT	Strong finish to the block	Stay on it.
+thr-45	1650.0	push	30 SECONDS	Hold steady to the end	Thirty seconds.
+thr-45	1670.0	push	10 SECONDS	Nearly there	
+thr-45	1683.0	relax	TWO DOWN	One block left. Spin easy	Two down, one to go. Spin easy.
+thr-45	1750.0	relax	DRINK	Sip, breathe, reset	
+thr-45	1830.0	info	LAST ONE NEXT	Eight minutes and you're done	The last one's next. Eight minutes and you're done.
+thr-45	1905.0	info	LAST BLOCK	8 minutes between you and done	Last block in fifteen. Eight minutes between you and done.
+thr-45	1920.0	go	LAST ONE · GO!	Make it your best block	Last one! Make it your best. Go!
+thr-45	1995.0	info	LAST BLOCK	Settle in. Same as before	
+thr-45	2085.0	info	FORM	Smooth pedal stroke. Quiet upper body	
+thr-45	2160.0	push	HALFWAY	4 minutes left of the whole workout	Halfway. Four minutes left of the whole workout.
+thr-45	2250.0	push	DIG DEEP	This is where threshold grows	Dig deep. This is where threshold grows.
+thr-45	2325.0	push	BRING IT HOME	75 seconds. Lift your focus	Bring it home.
+thr-45	2370.0	push	30 SECONDS!	Last 30 of the day. Hold it	Thirty seconds! The last thirty of the day!
+thr-45	2390.0	push	10 SECONDS!	Empty the tank	Ten seconds! Empty the tank!
+thr-45	2403.0	relax	WORK DONE	24 minutes at threshold. Brilliant	That's the work done. Twenty-four minutes at threshold.
+thr-45	2490.0	relax	SPIN IT OUT	Light gear. Let your heart rate fall	
+thr-45	2580.0	relax	WHAT YOU BUILT	A higher threshold lifts everything	Threshold work raises the power you can hold, and that lifts everything else.
+thr-45	2640.0	relax	ALMOST DONE	One minute. Sit up and breathe	
+thr-45	2700.0	done	WORKOUT COMPLETE	The Red Line · 3 × 8 at threshold	Workout complete. Three blocks at threshold.
+micro-45	3.0	info	WARM UP	Two sets of 10 × 40 s today. Ease in	Warm up easy. Two sets of ten short efforts today.
+micro-45	90.0	info	SPIN THE LEGS	Light gear. Let them warm through	
+micro-45	180.0	info	LOOSEN UP	Shoulders down, elbows soft	
+micro-45	270.0	info	BREATHE DEEP	Full breaths. Get the lungs ready	
+micro-45	350.0	info	THE PLAN	40 s at 120%, 20 s easy. Pace all ten	Forty seconds hard, twenty easy. Pace them so the tenth is as good as the first.
+micro-45	420.0	info	OPENER	20 s quick at 100 rpm	Opener. Quick feet.
+micro-45	465.0	info	SET 1 OF 2	10 × 40 s on, 20 s off. Even pace	First set in fifteen. Ten times forty on, twenty off. Pace them evenly.
+micro-45	480.0	go	GO · 1 OF 10	120%. Don't sprint it: pace all ten	Go!
+micro-45	500.0	push	SETTLE	Fast feet, controlled breathing	
+micro-45	540.0	go	GO · 2 OF 10	Smooth, seated, steady	Go!
+micro-45	600.0	go	GO · 3 OF 10	Find a rhythm you can repeat	Go!
+micro-45	620.0	push	HOLD IT	20 seconds. Stay seated	
+micro-45	660.0	go	GO · 4 OF 10	Breathe out hard on each one	Go!
+micro-45	720.0	go	GO · 5 OF 10	The middle of the set. Same pace	Go!
+micro-45	740.0	push	STAY ON IT	Count pedal strokes, not seconds	Stay on it.
+micro-45	780.0	go	GO · 6 OF 10	Past halfway. Same pace	Go!
+micro-45	840.0	go	GO · 7 OF 10	Relax your face and hands	Go!
+micro-45	860.0	push	KEEP GOING	It builds. That's the point	
+micro-45	900.0	go	GO · 8 OF 10	Three left. Hold the form	Go!
+micro-45	960.0	go	GO · 9 OF 10	Two left in this set	Go!
+micro-45	980.0	push	PUSH	Strong legs, quiet upper body	
+micro-45	1020.0	go	LAST REP · GO!	Last of the set. Finish it	Last rep of the set! Go!
+micro-45	1040.0	push	20 MORE	Then five minutes easy	Twenty more, then five minutes easy.
+micro-45	1063.0	relax	SET 1 DONE	Spin easy. Five minutes to recover	Set one done. Spin easy, five minutes.
+micro-45	1135.0	relax	DRINK	Get fluid in now while it's easy	
+micro-45	1210.0	relax	BREATHE IT DOWN	Slow breaths. Let your heart rate fall	
+micro-45	1285.0	info	NEXT: LAST SET	Ten more. Same even pace	The last set's next. Ten more, same even pace.
+micro-45	1345.0	info	LAST SET	10 more. This is where it counts	Last set in fifteen. Ten more. This is where it counts.
+micro-45	1360.0	go	LAST SET · GO!	Same pace as the first set	Last set! Go!
+micro-45	1380.0	push	FIND IT AGAIN	Rhythm and breathing, same as before	
+micro-45	1420.0	go	GO · 2 OF 10	Settle into it again	Go!
+micro-45	1440.0	push	STAY ON IT	Don't let the power drift	
+micro-45	1480.0	go	GO · 3 OF 10	Stay smooth. Breathe out hard	Go!
+micro-45	1500.0	push	STAY SEATED	Power from the legs, not the shoulders	
+micro-45	1540.0	go	GO · 4 OF 10	Hold the pace. Don't fade	Go!
+micro-45	1560.0	push	HOLD IT	The second set is the one that counts	
+micro-45	1600.0	go	GO · 5 OF 10	The middle of the last set	Go!
+micro-45	1620.0	push	HALFWAY	Halfway through the last set. Keep going	Halfway through the last set.
+micro-45	1660.0	go	GO · 6 OF 10	Five left. One at a time	Go!
+micro-45	1680.0	push	DIG IN	This is the work that counts	Dig in.
+micro-45	1720.0	go	GO · 7 OF 10	Four left. Heavy legs: keep turning	Go!
+micro-45	1740.0	push	HOLD IT	Don't let the power drift	
+micro-45	1780.0	go	GO · 8 OF 10	Three left. Dig in	Go!
+micro-45	1800.0	push	FOCUS	One at a time. Two after this	
+micro-45	1840.0	go	GO · 9 OF 10	Two left. Nearly there	Go!
+micro-45	1860.0	push	PUSH	One more after this	Push! One more after this.
+micro-45	1900.0	go	LAST ONE · GO!	Everything for 40 seconds	Last one! Everything for forty seconds!
+micro-45	1915.0	push	25 SECONDS!	The last of the hard work. Dig deep	Dig deep! Last of the hard work!
+micro-45	1930.0	push	10 SECONDS!	Empty the tank	Ten seconds! Empty the tank!
+micro-45	1943.0	relax	WORK DONE	20 efforts done. Now 8 minutes steady	That's the hard work done. Twenty efforts. Now eight minutes steady.
+micro-45	2040.0	info	ENDURANCE	Easy, steady pace. Talk in sentences	
+micro-45	2140.0	info	FLUSH THE LEGS	Steady riding clears the burn	
+micro-45	2240.0	info	DRINK	Top up your fluids	
+micro-45	2340.0	info	NEARLY HOME	Cool-down next	
+micro-45	2423.0	relax	COOL DOWN	20 × 40 s at VO₂ max. Done	Cool down. Twenty hard efforts, done.
+micro-45	2510.0	relax	SPIN IT OUT	Light gear. Breathe it all out	
+micro-45	2590.0	relax	WHAT YOU BUILT	Short repeats raise your aerobic ceiling	Short repeats like those raise your aerobic ceiling.
+micro-45	2640.0	relax	ALMOST DONE	One minute. Relax	
+micro-45	2700.0	done	WORKOUT COMPLETE	Pins and Needles · 20 efforts	Workout complete. Twenty efforts done.
+tempo-45	3.0	info	WARM UP	Three 9-minute tempo blocks today	Warm up easy. Three nine-minute tempo blocks today.
+tempo-45	90.0	info	SPIN THE LEGS	Light gear. Easy pressure	
+tempo-45	180.0	info	LOOSEN UP	Drop your shoulders. Soft hands	
+tempo-45	270.0	info	FIND 90 RPM	Tempo runs at 90 rpm. Try it now	Tempo is ridden at ninety rpm. Find it now, while it's easy.
+tempo-45	360.0	info	TEMPO	Steady and firm: a few words at a time	
+tempo-45	465.0	info	BLOCK 1 OF 3	9 min at 83%, 90 rpm. Like a metronome	First tempo block in fifteen. Nine minutes at ninety rpm. Like a metronome.
+tempo-45	480.0	go	GO!	83% · 90 rpm. Smooth and even	Go. Ninety rpm, smooth and even.
+tempo-45	555.0	info	90 RPM	Tick, tick, tick. Every stroke the same	Ninety rpm. Every stroke the same.
+tempo-45	645.0	info	BREATHE	Steady breathing. A few words at a time	
+tempo-45	750.0	push	HALFWAY	4½ min done. Same rhythm	Halfway. Same rhythm.
+tempo-45	840.0	info	RELAX UP TOP	Loose shoulders, still hips	
+tempo-45	930.0	info	HOLD THE BEAT	Don't let the cadence drift down	Hold the beat. Don't let the cadence drift.
+tempo-45	990.0	push	30 SECONDS	Smooth to the end	
+tempo-45	1023.0	relax	BLOCK 1 DONE	Two minutes easy. Keep spinning	Block done. Two minutes easy.
+tempo-45	1075.0	relax	DRINK	Sip, breathe, loosen your grip	
+tempo-45	1125.0	info	BLOCK 2 OF 3	Same rhythm. Lock it in	Block 2 in fifteen. Same rhythm.
+tempo-45	1140.0	go	GO!	Block 2 · 90 rpm	Go. Ninety rpm.
+tempo-45	1215.0	info	LOCK IT IN	90 rpm and 83%. Nothing changes	
+tempo-45	1305.0	info	DRINK	Sip while you ride. Tempo is long work	
+tempo-45	1410.0	push	HALFWAY	Half of today's tempo is done	Halfway. Half of today's tempo is done.
+tempo-45	1500.0	info	FORM CHECK	Knees tracking straight, ankles loose	
+tempo-45	1590.0	info	STAY STEADY	Strong, not hard. Hold the beat	
+tempo-45	1650.0	push	30 SECONDS	Hold the rhythm to the end	
+tempo-45	1683.0	relax	TWO DOWN	One to go. Spin easy	Two down, one to go.
+tempo-45	1735.0	relax	SHAKE OUT	Loosen your hands and shoulders	
+tempo-45	1785.0	info	LAST BLOCK	9 more minutes. Steady and strong	Last block in fifteen. Steady and strong.
+tempo-45	1800.0	go	LAST ONE · GO!	Steady and strong to the end	Last one. Steady and strong. Go!
+tempo-45	1875.0	info	LAST BLOCK	Find the rhythm again. 90 rpm	
+tempo-45	1965.0	info	STEADY	Strength comes from holding it, not forcing it	
+tempo-45	2070.0	push	HALFWAY	4½ minutes left of the work	Halfway. Four and a half minutes left of the work.
+tempo-45	2160.0	push	STAY STRONG	Firm pressure. Don't drift	
+tempo-45	2250.0	push	BRING IT HOME	90 seconds. Lift your focus	Bring it home. Ninety seconds.
+tempo-45	2310.0	push	30 SECONDS!	Last 30. Hold the beat	Thirty seconds! Hold the beat!
+tempo-45	2330.0	push	10 SECONDS!	Strong to the line	Ten seconds!
+tempo-45	2343.0	relax	WORK DONE	27 minutes of tempo. Rock steady	That's the work done. Twenty-seven minutes of tempo.
+tempo-45	2430.0	relax	SPIN IT OUT	Easy gear, let the cadence fall	
+tempo-45	2520.0	relax	WHAT YOU BUILT	Strength to hold a firm pace for hours	Tempo builds the strength to hold a firm pace for hours.
+tempo-45	2640.0	relax	ALMOST DONE	One minute. Breathe out	
+tempo-45	2700.0	done	WORKOUT COMPLETE	The Metronome · 3 × 9 tempo	Workout complete. Rock steady.
+pyramid-45	3.0	info	WARM UP	A pyramid: 1 up to 4 min and back down	Warm up easy. A pyramid today: one minute up to four, and back down.
+pyramid-45	90.0	info	SPIN THE LEGS	Light gear. Easy pressure	
+pyramid-45	180.0	info	LOOSEN UP	Shoulders down, soft grip	
+pyramid-45	270.0	info	BREATHE DEEP	Full breaths. Get the lungs ready	
+pyramid-45	350.0	info	PACING	Every step is 108%. Pace the long ones	Every step is the same power. Pace the long ones.
+pyramid-45	420.0	info	OPENER	20 s quick at 100 rpm	Opener. Quick feet.
+pyramid-45	465.0	info	1 MINUTE	The first step. Nice and controlled	One minute in fifteen. Nice and controlled.
+pyramid-45	480.0	go	GO!	1 min at 108%	Go! One minute.
+pyramid-45	510.0	push	HOLD IT	Breathe out hard, stay seated	
+pyramid-45	530.0	push	10 SECONDS	Smooth to the end	
+pyramid-45	543.0	relax	STEP 1 DONE	Spin easy. Two minutes	Step one done. Spin easy.
+pyramid-45	595.0	info	DRINK	Sip while it's easy	
+pyramid-45	645.0	info	2 MINUTES	Up a step. Same power, twice as long	Two minutes in fifteen.
+pyramid-45	660.0	go	GO!	2 min at 108%	Go! 2 minutes.
+pyramid-45	705.0	info	BREATHE	Deep and rhythmic. Don't hold it	
+pyramid-45	750.0	push	30 SECONDS	Hold the power	
+pyramid-45	770.0	push	10 SECONDS	Nearly there	
+pyramid-45	783.0	relax	STEP 2 DONE	Spin easy and breathe	Step two done.
+pyramid-45	835.0	info	RESET	Shake out your hands, loosen up	
+pyramid-45	885.0	info	3 MINUTES	Halfway up. Settle early	Three minutes in fifteen. Settle early.
+pyramid-45	900.0	go	GO!	3 min at 108%	Go! 3 minutes.
+pyramid-45	960.0	info	SETTLE	Smooth pedal stroke, still shoulders	
+pyramid-45	1005.0	push	HOLD 108%	Halfway up the pyramid	
+pyramid-45	1050.0	push	30 SECONDS	Keep it steady	
+pyramid-45	1070.0	push	10 SECONDS	To the top of the step	
+pyramid-45	1083.0	relax	HALFWAY UP	Spin easy. The big one is next	Halfway up. Spin easy.
+pyramid-45	1135.0	info	4 MINUTES NEXT	The top. Start steady, finish strong	
+pyramid-45	1185.0	info	4 MINUTES	The top of the pyramid. The big one	The top of the pyramid in fifteen. Four minutes.
+pyramid-45	1200.0	go	THE TOP · GO!	4 min at 108%. Patience first	The top. Go! Patience first.
+pyramid-45	1260.0	info	PATIENCE	Don't fight it. Settle and breathe	
+pyramid-45	1320.0	push	HALFWAY	2 min done on the big one. Hold it	Halfway through the big one. Hold it.
+pyramid-45	1380.0	push	DIG IN	The top of the pyramid. Stay with it	Dig in. Stay with it.
+pyramid-45	1410.0	push	30 SECONDS	Hold on. It's downhill after this	
+pyramid-45	1430.0	push	10 SECONDS	Over the top!	
+pyramid-45	1443.0	relax	OVER THE TOP	The hardest is behind you	Over the top! The hardest is behind you.
+pyramid-45	1495.0	info	DRINK	Get fluid in. Three steps left	
+pyramid-45	1545.0	info	3 MINUTES	Over the top. Downhill from here	Three minutes in fifteen. It's downhill from here.
+pyramid-45	1560.0	go	GO!	3 min at 108%	Go! 3 minutes.
+pyramid-45	1620.0	info	OVER THE TOP	The longest is done. Hold your form	
+pyramid-45	1665.0	push	STAY STRONG	Heavy legs. Keep them turning	
+pyramid-45	1710.0	push	30 SECONDS	Hold steady	
+pyramid-45	1730.0	push	10 SECONDS	Nearly there	
+pyramid-45	1743.0	relax	ON THE WAY DOWN	Two steps left. Spin easy	Two steps left.
+pyramid-45	1795.0	info	STAY LOOSE	Relax the shoulders. Breathe deep	
+pyramid-45	1845.0	info	2 MINUTES	Two to go. Hold your form	Two minutes in fifteen. Hold your form.
+pyramid-45	1860.0	go	GO!	2 min at 108%	Go! 2 minutes.
+pyramid-45	1905.0	push	FOCUS	Only the last minute after this	
+pyramid-45	1950.0	push	30 SECONDS	Keep pushing	
+pyramid-45	1970.0	push	10 SECONDS	One more step to go	
+pyramid-45	1983.0	relax	ONE LEFT	Spin easy. Last minute coming	One left. Spin easy.
+pyramid-45	2035.0	info	LAST MINUTE NEXT	One more and the pyramid's done	
+pyramid-45	2085.0	info	LAST STEP	One minute and you're done. All in	Last step in fifteen. One minute, and you're done.
+pyramid-45	2100.0	go	LAST ONE · GO!	1 minute. Everything left	Last one! Everything left. Go!
+pyramid-45	2130.0	push	30 SECONDS!	Last 30 of the pyramid. Dig in	Thirty seconds! Dig in!
+pyramid-45	2150.0	push	10 SECONDS!	Empty the tank	Ten seconds! Empty the tank!
+pyramid-45	2163.0	relax	PYRAMID DONE	16 minutes at 108%. Now ride steady	Pyramid done! Sixteen hard minutes. Now ride steady.
+pyramid-45	2260.0	info	ENDURANCE	Easy, steady pace. Let it flush out	
+pyramid-45	2360.0	info	DRINK	Top up while you ride	
+pyramid-45	2463.0	relax	COOL DOWN	Up and over the pyramid. Well ridden	Cool down. Up and over the pyramid. Well ridden.
+pyramid-45	2550.0	relax	WHAT YOU BUILT	VO₂ work raises your aerobic ceiling	That kind of work raises your aerobic ceiling.
+pyramid-45	2640.0	relax	ALMOST DONE	One minute. Easy spin	
+pyramid-45	2700.0	done	WORKOUT COMPLETE	The Pyramid · 16 min at 108%	Workout complete. The pyramid is done.
+climb-45	3.0	info	WARM UP	Four seated climbs today. Ease in	Warm up easy. Four seated climbs today.
+climb-45	90.0	info	SPIN THE LEGS	Light gear. Let them warm through	
+climb-45	180.0	info	LOOSEN UP	Relax your lower back and shoulders	
+climb-45	270.0	info	LOW CADENCE	Climbs are at 70 rpm. Heavy, not fast	The climbs are at seventy rpm. Heavy legs, not fast ones.
+climb-45	370.0	info	SEATED CLIMBS	Stay in the saddle the whole way up	
+climb-45	465.0	info	CLIMB 1 OF 4	5 min at 93%, 70 rpm. Seated	First climb in fifteen. Five minutes, seated, seventy rpm.
+climb-45	480.0	go	CLIMB!	93% · 70 rpm · stay seated	Climb! Seventy rpm, stay seated.
+climb-45	555.0	info	70 RPM	Push down and pull through. Round strokes	Seventy rpm. Round strokes.
+climb-45	630.0	push	HALFWAY UP	2½ min done. Steady	Halfway up.
+climb-45	705.0	info	STILL HIPS	No rocking. Power from the legs	
+climb-45	750.0	push	30 SECONDS	Near the top. Hold the cadence	Thirty seconds.
+climb-45	770.0	push	10 SECONDS	Over the top	
+climb-45	783.0	relax	OVER THE TOP	Spin easy. Light gear, quick feet	Over the top. Spin easy.
+climb-45	850.0	info	DRINK	Sip some water while it's easy	
+climb-45	915.0	info	CLIMB 2 OF 4	Same switchback. Steady from the bottom	Climb 2 in fifteen.
+climb-45	930.0	go	CLIMB!	93% · 70 rpm · stay seated	Climb! Seventy rpm, stay seated.
+climb-45	1005.0	info	BREATHE	Belly breaths. Relax your grip	
+climb-45	1080.0	push	HALFWAY UP	Keep the pressure even	Halfway up.
+climb-45	1155.0	info	STAY SEATED	Resist standing. That's the workout	
+climb-45	1200.0	push	30 SECONDS	Smooth to the summit	Thirty seconds.
+climb-45	1220.0	push	10 SECONDS	Over the top	
+climb-45	1233.0	relax	TWO DONE	Spin easy. Let the legs drain	Two done. Spin easy.
+climb-45	1300.0	info	STRETCH	Stand for a few strokes if your back's tight	
+climb-45	1365.0	info	CLIMB 3 OF 4	Legs heavy now. That's the training	Climb 3 in fifteen.
+climb-45	1380.0	go	CLIMB!	93% · 70 rpm · stay seated	Climb! Seventy rpm, stay seated.
+climb-45	1455.0	push	GRIND IT OUT	Heavy legs are the point. Keep turning	
+climb-45	1530.0	push	HALFWAY UP	Halfway up climb 3	Halfway up.
+climb-45	1605.0	push	DIG IN	One more climb after this	Dig in.
+climb-45	1650.0	push	30 SECONDS	Hold 70 rpm to the top	Thirty seconds.
+climb-45	1670.0	push	10 SECONDS	Over the top	
+climb-45	1683.0	relax	THREE DONE	One climb left. Spin easy	Three done. One left.
+climb-45	1750.0	info	DRINK	Breathe it down. Last climb next	
+climb-45	1815.0	info	LAST CLIMB	Five minutes to the top. Make it count	Last climb in fifteen. Make it count.
+climb-45	1830.0	go	LAST CLIMB · GO!	Seated, strong, all the way up	Last climb! All the way to the top. Go!
+climb-45	1905.0	info	LAST CLIMB	Find the rhythm. 70 rpm, seated	
+climb-45	1980.0	push	HALFWAY UP	2½ minutes left of climbing	Halfway up the last climb.
+climb-45	2055.0	push	DIG DEEP	The summit's close. Stay on it	Dig deep. The summit's close.
+climb-45	2100.0	push	30 SECONDS!	Last 30 of climbing. Everything now	Thirty seconds! Everything now!
+climb-45	2120.0	push	10 SECONDS!	Over the top. Empty the tank	Ten seconds! Over the top!
+climb-45	2133.0	relax	CLIMBS DONE	20 minutes of climbing. Now ride steady	Climbs done! Twenty minutes of climbing. Now ride steady.
+climb-45	2230.0	info	SPIN IT OUT	Quicker cadence now. Flush the legs	
+climb-45	2330.0	info	ENDURANCE	Easy, steady. Talk in full sentences	
+climb-45	2433.0	relax	COOL DOWN	Four switchbacks climbed. Well done	Cool down. Four switchbacks climbed.
+climb-45	2520.0	relax	WHAT YOU BUILT	Low-cadence strength for long climbs	That's low-cadence strength, for long climbs.
+climb-45	2640.0	relax	ALMOST DONE	One minute. Easy spin	
+climb-45	2700.0	done	WORKOUT COMPLETE	Switchbacks · four climbs done	Workout complete. Four climbs done.
+ss-60	3.0	info	WARM UP	Three 12-minute sweet spot blocks today	Warm up easy. Three twelve-minute sweet spot blocks today.
+ss-60	90.0	info	SPIN THE LEGS	Light gear. Easy pressure	
+ss-60	180.0	info	LOOSEN UP	Drop your shoulders. Soft hands	
+ss-60	270.0	info	BREATHE	Slow, full breaths as it warms up	
+ss-60	360.0	info	DRINK	A few sips before the work starts	
+ss-60	450.0	info	SWEET SPOT	90%: hard but controlled. No heroics	Sweet spot is hard but controlled. No heroics in the first block.
+ss-60	540.0	info	OPENER	20 s quick at 100 rpm	Opener. Quick feet.
+ss-60	585.0	info	BLOCK 1 OF 3	12 min at 90%. Build into it	First block in fifteen. Twelve minutes. Build into it.
+ss-60	600.0	go	GO!	90% · settle in, find your rhythm	Go. Settle in and find your rhythm.
+ss-60	690.0	info	FIND YOUR CADENCE	Around 90 rpm, smooth and even	
+ss-60	780.0	info	RELAX UP TOP	Loose shoulders, quiet upper body	
+ss-60	870.0	info	BREATHE	Long breaths out. Stay in control	
+ss-60	960.0	push	HALFWAY	6 min done. Hold it right there	Halfway. Hold it right there.
+ss-60	1050.0	info	DRINK	A quick sip. Keep the pressure on	
+ss-60	1140.0	info	FORM CHECK	Knees in line, ankles loose	
+ss-60	1230.0	push	STAY FOCUSED	The last two minutes count most	Stay focused. The last two minutes count most.
+ss-60	1290.0	push	30 SECONDS	Smooth to the end	Thirty seconds.
+ss-60	1310.0	push	10 SECONDS	Hold it to the line	
+ss-60	1323.0	relax	BLOCK 1 DONE	Spin easy. Four minutes to recover	Block done. Spin easy, four minutes.
+ss-60	1390.0	relax	DRINK	Get some fluid in while it's easy	
+ss-60	1470.0	info	RESET	Shake out your hands. Sit up tall	
+ss-60	1545.0	info	BLOCK 2 OF 3	The middle one. Stay patient	Block 2 in fifteen. Stay patient.
+ss-60	1560.0	go	GO!	Block 2 · same calm start	Go. Same calm start.
+ss-60	1650.0	info	SETTLE IN	You know this pace. Lock onto it	
+ss-60	1740.0	info	SMOOTH	Even pressure all the way round	
+ss-60	1830.0	info	BREATHE	Steady rhythm. Don't let it get ragged	
+ss-60	1920.0	push	HALFWAY	Half of today's sweet spot is done	Halfway. Half of today's sweet spot is done.
+ss-60	2010.0	info	DRINK	Sip and keep going	
+ss-60	2100.0	info	STAY TALL	Chest open. Breathe from the belly	
+ss-60	2190.0	push	DIG IN	Two minutes. Hold the line	Dig in. Two minutes.
+ss-60	2250.0	push	30 SECONDS	Steady to the end	Thirty seconds.
+ss-60	2270.0	push	10 SECONDS	Nearly there	
+ss-60	2283.0	relax	TWO DOWN	One block left. Spin easy	Two down, one to go. Spin easy.
+ss-60	2350.0	relax	DRINK	Sip, breathe, reset	
+ss-60	2430.0	info	LAST ONE NEXT	Twelve minutes and you're done	The last one's next. Twelve minutes and you're done.
+ss-60	2505.0	info	LAST BLOCK	12 minutes to finish the job	Last block in fifteen. Twelve minutes to finish the job.
+ss-60	2520.0	go	LAST ONE · GO!	Make it your best block	Last one! Make it your best block. Go!
+ss-60	2610.0	info	LAST BLOCK	Settle in. Same as before	
+ss-60	2700.0	info	RELAX	Loosen your grip. Save the energy	
+ss-60	2790.0	info	BREATHE	Long and steady. You're in control	
+ss-60	2880.0	push	HALFWAY	6 minutes left of the whole workout	Halfway. Six minutes left of the whole workout.
+ss-60	2970.0	push	STAY ON IT	This is where sweet spot works	Stay on it.
+ss-60	3060.0	push	DIG DEEP	3 minutes. Strong and steady	Dig deep. Three minutes.
+ss-60	3150.0	push	BRING IT HOME	Last minute and a half. Lift it	Bring it home.
+ss-60	3210.0	push	30 SECONDS!	Last 30 of the day. Hold it	Thirty seconds! The last thirty of the day!
+ss-60	3230.0	push	10 SECONDS!	Finish it strong	Ten seconds! Finish it strong!
+ss-60	3243.0	relax	WORK DONE	36 minutes of sweet spot. Big session	That's the work done. Thirty-six minutes of sweet spot.
+ss-60	3330.0	relax	SPIN IT OUT	Light gear. Let your heart rate fall	
+ss-60	3420.0	relax	WHAT YOU BUILT	Threshold gains for less fatigue	Sweet spot gets you threshold gains for less fatigue.
+ss-60	3540.0	relax	ALMOST DONE	One minute. Sit up and breathe	
+ss-60	3600.0	done	WORKOUT COMPLETE	Sweet Spot Triple · 36 minutes	Workout complete. Thirty-six minutes of sweet spot.
+vo2-60	3.0	info	WARM UP	Five 4-minute efforts at VO₂ max	Warm up easy. Five four-minute efforts today. Hard ones.
+vo2-60	90.0	info	SPIN THE LEGS	Light gear. Let them warm through	
+vo2-60	180.0	info	LOOSEN UP	Shoulders down, elbows soft	
+vo2-60	270.0	info	BREATHE DEEP	Full breaths. Open the lungs up	
+vo2-60	380.0	info	THE FURNACE	Very hard. The last minute of each bites	These are very hard. By the last minute of each, you'll be counting seconds.
+vo2-60	480.0	info	OPENER	20 s quick at 100 rpm	Opener. Quick feet.
+vo2-60	540.0	info	ONE MORE OPENER	100 rpm, a bit sharper. Prime the engine	One more opener. Prime the engine.
+vo2-60	585.0	info	EFFORT 1 OF 5	4 min at 114%. Controlled start	First effort in fifteen. Four minutes. Controlled start.
+vo2-60	600.0	go	GO!	114% · 4 minutes	Go!
+vo2-60	660.0	info	SETTLE	Deep, rhythmic breathing. Stay seated	
+vo2-60	720.0	push	HALFWAY	2 min done. Hold 114%	Halfway. Hold it.
+vo2-60	780.0	push	LAST MINUTE	Now it bites. Count it down	Last minute. Dig in.
+vo2-60	810.0	push	30 SECONDS	Hold the power	Thirty seconds.
+vo2-60	830.0	push	10 SECONDS	Nearly there	
+vo2-60	843.0	relax	EFFORT 1 DONE	Spin easy. Breathe it all out	One done. Spin easy.
+vo2-60	910.0	relax	DRINK	Get fluid in while it's easy	
+vo2-60	990.0	info	RESET	Heart rate down, mind on the next one	
+vo2-60	1065.0	info	EFFORT 2 OF 5	Same again. Breathe from the start	Effort 2 in fifteen.
+vo2-60	1080.0	go	GO!	114% · 4 minutes	Go!
+vo2-60	1140.0	info	BREATHE	Breathe out hard. Relax your face	
+vo2-60	1200.0	push	HALFWAY	Stay on it. Don't fade	Halfway. Hold it.
+vo2-60	1260.0	push	LAST MINUTE	One minute. Keep the legs turning	Last minute. Dig in.
+vo2-60	1290.0	push	30 SECONDS	Hold the power	Thirty seconds.
+vo2-60	1310.0	push	10 SECONDS	Nearly there	
+vo2-60	1323.0	relax	TWO DOWN	Spin easy. Long breaths	Two down. Long breaths.
+vo2-60	1390.0	relax	DRINK	Sip and shake out your hands	
+vo2-60	1470.0	info	STAY LOOSE	Relax the shoulders. Easy pedalling	
+vo2-60	1545.0	info	EFFORT 3 OF 5	The middle one. Commit	Effort 3 in fifteen.
+vo2-60	1560.0	go	GO!	114% · 4 minutes	Go!
+vo2-60	1620.0	info	FORM	Quiet upper body. Power from the legs	
+vo2-60	1680.0	push	HALFWAY	Halfway through the whole set too	Halfway. Hold it.
+vo2-60	1740.0	push	LAST MINUTE	Count pedal strokes, not seconds	Last minute. Dig in.
+vo2-60	1770.0	push	30 SECONDS	Hold the power	Thirty seconds.
+vo2-60	1790.0	push	10 SECONDS	Nearly there	
+vo2-60	1803.0	relax	THREE DOWN	Past halfway. Spin easy	Three down. Past halfway.
+vo2-60	1870.0	relax	DRINK	Breathe it down. Keep spinning	
+vo2-60	1950.0	info	GET READY	Two more. One at a time	
+vo2-60	2025.0	info	EFFORT 4 OF 5	This is the one that builds you	Effort 4 in fifteen.
+vo2-60	2040.0	go	GO!	114% · 4 minutes	Go!
+vo2-60	2100.0	info	STAY CALM	It's hard. Breathe through it	
+vo2-60	2160.0	push	HALFWAY	It hurts because it's working	Halfway. Hold it.
+vo2-60	2220.0	push	LAST MINUTE	Dig in. One more after this	Last minute. Dig in.
+vo2-60	2250.0	push	30 SECONDS	Hold the power	Thirty seconds.
+vo2-60	2270.0	push	10 SECONDS	Nearly there	
+vo2-60	2283.0	relax	ONE LEFT	Recover well. The last is the big one	One left. Recover well.
+vo2-60	2350.0	relax	DRINK	Sip, then settle your breathing	
+vo2-60	2430.0	info	LAST ONE NEXT	4 minutes, then the hard work's done	The last one's next. Four minutes, then you're through.
+vo2-60	2505.0	info	LAST EFFORT	4 minutes. Everything you have left	Last one in fifteen. Everything you have left.
+vo2-60	2520.0	go	LAST ONE · GO!	Leave nothing in the furnace	Last one! Leave nothing. Go!
+vo2-60	2580.0	push	LAST ONE	Settle in. Same as the others	
+vo2-60	2640.0	push	HALFWAY	2 minutes left of the hard work	Halfway. Two minutes left of the hard work.
+vo2-60	2700.0	push	LAST MINUTE!	Last minute of the day. All of it	Last minute of the day! All of it!
+vo2-60	2730.0	push	30 SECONDS!	Dig deep. Don't let it drop	Thirty seconds! Dig deep!
+vo2-60	2750.0	push	10 SECONDS!	Empty the tank	Ten seconds! Empty the tank!
+vo2-60	2763.0	relax	WORK DONE	20 minutes at VO₂ max. Brilliant	That's the hard work done. Twenty very hard minutes.
+vo2-60	2860.0	info	ENDURANCE	Easy, steady pace. Let the legs flush	
+vo2-60	2960.0	info	DRINK	Top up your fluids	
+vo2-60	3060.0	info	BREATHE	Long, slow breaths. Heart rate down	
+vo2-60	3160.0	info	NEARLY HOME	Cool-down next	
+vo2-60	3243.0	relax	COOL DOWN	Five efforts in the furnace. Done	Cool down. Five efforts in the furnace, done.
+vo2-60	3330.0	relax	WHAT YOU BUILT	A higher aerobic ceiling	Efforts like those raise your aerobic ceiling.
+vo2-60	3420.0	relax	SPIN IT OUT	Easy gear. Let everything settle	
+vo2-60	3540.0	relax	ALMOST DONE	One minute. Sit up and breathe	
+vo2-60	3600.0	done	WORKOUT COMPLETE	The Furnace · 5 × 4 at VO₂ max	Workout complete. Five efforts in the furnace.
+endurance-60	3.0	info	WARM UP	An hour on the long road. Ease in	Warm up easy. An hour on the long road today.
+endurance-60	100.0	info	SPIN THE LEGS	Light gear. No rush	
+endurance-60	200.0	info	LOOSEN UP	Relax your shoulders and grip	
+endurance-60	300.0	info	BREATHE EASY	You should be able to chat all the way	
+endurance-60	400.0	info	SETTLE IN	Endurance next: steady, all-day pace	
+endurance-60	480.0	info	ENDURANCE	68%: all-day pace for 15 minutes	Endurance now. Steady, all-day pace.
+endurance-60	580.0	info	FIND A RHYTHM	Comfortable cadence, 85 to 95 rpm	
+endurance-60	680.0	info	DRINK	Little and often. Every ten minutes	
+endurance-60	780.0	info	RELAX	Loose hands, soft elbows, still hips	
+endurance-60	880.0	info	WHY IT WORKS	Steady riding builds your aerobic base	Steady riding like this builds your aerobic base.
+endurance-60	980.0	info	BREATHE	Nose breathing if you can. Easy does it	
+endurance-60	1080.0	info	FORM CHECK	Knees in line, smooth circles	
+endurance-60	1180.0	info	DRINK	Another sip. Stay on top of it	
+endurance-60	1280.0	info	SURGES SOON	Four 20 s surges, one every 5 min	Surges soon. Four short ones, five minutes apart.
+endurance-60	1365.0	info	SURGE 1 OF 4	20 s hard, then straight back to steady	Surge in fifteen.
+endurance-60	1380.0	go	SURGE!	20 s hard. Lift it now	Surge! Lift it!
+endurance-60	1403.0	relax	BACK TO STEADY	Straight back to endurance pace	Back to steady.
+endurance-60	1490.0	info	DRINK	A sip while you settle	
+endurance-60	1580.0	info	WHY SURGES	They keep the legs sharp on long rides	
+endurance-60	1665.0	info	SURGE 2 OF 4	Snap out of the saddle if you like	Surge in fifteen.
+endurance-60	1680.0	go	SURGE!	20 s hard. Lift it now	Surge! Lift it!
+endurance-60	1703.0	relax	BACK TO STEADY	Settle the breathing quickly	Back to steady.
+endurance-60	1800.0	info	HALFWAY	30 minutes in. Same steady pace	Halfway. Thirty minutes in.
+endurance-60	1890.0	info	RELAX	Loose shoulders. All-day pace	
+endurance-60	1965.0	info	SURGE 3 OF 4	Quick jump, then settle	Surge in fifteen.
+endurance-60	1980.0	go	SURGE!	20 s hard. Lift it now	Surge! Lift it!
+endurance-60	2003.0	relax	BACK TO STEADY	One surge left. Smooth again	Back to steady. One surge left.
+endurance-60	2090.0	info	DRINK	Little and often	
+endurance-60	2180.0	info	STAY SMOOTH	Even pressure. Last surge soon	
+endurance-60	2265.0	info	LAST SURGE	The last one. Make it the sharpest	Last surge in fifteen. Make it the sharpest.
+endurance-60	2280.0	go	LAST SURGE · GO!	Sharpest of the four. 20 s	Last one! Go!
+endurance-60	2303.0	relax	BACK TO STEADY	Surges done. 15 minutes to roll home	Surges done. Fifteen steady minutes to roll home.
+endurance-60	2400.0	info	SETTLE IN	70%: same all-day pace	
+endurance-60	2500.0	info	DRINK	Keep sipping	
+endurance-60	2600.0	info	STAY SMOOTH	Even pressure through every stroke	
+endurance-60	2700.0	info	BREATHE	Relaxed and steady. You could chat	
+endurance-60	2800.0	info	FORM CHECK	Shoulders down. Unclench your jaw	
+endurance-60	2900.0	info	WHAT YOU BUILT	An hour of this builds real stamina	
+endurance-60	3000.0	info	DRINK	Last top-up of the ride	
+endurance-60	3100.0	info	NEARLY HOME	Cool-down in under two minutes	
+endurance-60	3203.0	relax	COOL DOWN	The long road, ridden. Ease right off	Cool down. The long road, ridden.
+endurance-60	3300.0	relax	SPIN IT OUT	Easy gear, let the cadence fall	
+endurance-60	3400.0	relax	WHAT YOU DID	Aerobic base: the foundation for it all	That's aerobic base. The foundation for everything else.
+endurance-60	3470.0	relax	STRETCH	Sit up tall, roll your shoulders	
+endurance-60	3540.0	relax	ALMOST DONE	One minute. Breathe out	
+endurance-60	3600.0	done	RIDE COMPLETE	Long Road · an hour of base	Ride complete. An hour of base in the bank.
+ou-60	3.0	info	WARM UP	Three sets of over-unders today	Warm up easy. Three sets of over-unders today.
+ou-60	90.0	info	SPIN THE LEGS	Light gear. Easy pressure	
+ou-60	180.0	info	LOOSEN UP	Drop the shoulders, relax the grip	
+ou-60	270.0	info	BREATHE DEEP	Full breaths. Get the lungs ready	
+ou-60	360.0	info	HOW IT WORKS	2 min just under threshold, 1 min over	Two minutes just under threshold, one minute just over. Three times a set.
+ou-60	450.0	info	THE SKILL	Recover on the unders while still working	
+ou-60	540.0	info	OPENER	20 s quick at 100 rpm	Opener. Quick feet.
+ou-60	585.0	info	SET 1 OF 3	Under first: 2 min at 95%	First set in fifteen. Under first.
+ou-60	600.0	go	UNDER · GO!	95%: just below your threshold	Go. Just below threshold.
+ou-60	660.0	info	BREATHE	Steady rhythm. This is your base pace	
+ou-60	705.0	info	OVER IN 15	Get ready to lift it to 108%	Over in fifteen.
+ou-60	720.0	go	OVER!	108% for a minute. Lift it	Over! Lift it.
+ou-60	750.0	push	HOLD IT	Breathe hard, stay seated	Hold it. Stay seated.
+ou-60	780.0	info	UNDER	Back to 95%. Recover while you work	Settle back under.
+ou-60	840.0	info	CLEAR THE BURN	Under is where you recover. Stay on it	
+ou-60	885.0	info	OVER IN 15	Get ready to lift it to 108%	Over in fifteen.
+ou-60	900.0	go	OVER!	108% for a minute. Lift it	Over! Lift it.
+ou-60	930.0	push	30 MORE	Then back under to recover	
+ou-60	960.0	info	UNDER	Back to 95%. Recover while you work	Settle back under.
+ou-60	1020.0	info	ONE MORE OVER	The last over of the set is next	
+ou-60	1065.0	info	OVER IN 15	Get ready to lift it to 108%	Over in fifteen.
+ou-60	1080.0	go	OVER!	Last over of the set. Lift it	Over! Lift it.
+ou-60	1110.0	push	30 SECONDS	Then four minutes easy	Thirty seconds, then four minutes easy.
+ou-60	1130.0	push	10 SECONDS	Hold it to the end	
+ou-60	1143.0	relax	SET 1 DONE	Spin easy. Four minutes to recover	Set one done. Spin easy, four minutes.
+ou-60	1210.0	relax	DRINK	Get some fluid in while it's easy	
+ou-60	1290.0	info	RESET	Shake out your hands. Sit up tall	
+ou-60	1365.0	info	SET 2 OF 3	Same pattern. Stay patient	Set 2 in fifteen.
+ou-60	1380.0	go	UNDER · GO!	95%: just below your threshold	Go. Just below threshold.
+ou-60	1440.0	info	SETTLE IN	You know the pattern now	
+ou-60	1485.0	info	OVER IN 15	Get ready to lift it to 108%	Over in fifteen.
+ou-60	1500.0	go	OVER!	108% for a minute. Lift it	Over! Lift it.
+ou-60	1530.0	push	HOLD IT	Breathe hard, stay seated	Hold it. Stay seated.
+ou-60	1560.0	info	UNDER	Back to 95%. Recover while you work	Settle back under.
+ou-60	1620.0	info	HALFWAY THERE	Half the over-unders are done	Halfway there. Half the over-unders are done.
+ou-60	1665.0	info	OVER IN 15	Get ready to lift it to 108%	Over in fifteen.
+ou-60	1680.0	go	OVER!	108% for a minute. Lift it	Over! Lift it.
+ou-60	1710.0	push	30 MORE	Then back under to recover	
+ou-60	1740.0	info	UNDER	Back to 95%. Recover while you work	Settle back under.
+ou-60	1800.0	info	RELAX UP TOP	Loose shoulders. One more over	
+ou-60	1845.0	info	OVER IN 15	Get ready to lift it to 108%	Over in fifteen.
+ou-60	1860.0	go	OVER!	Last over of the set. Lift it	Over! Lift it.
+ou-60	1890.0	push	30 SECONDS	Then four minutes easy	Thirty seconds, then four minutes easy.
+ou-60	1910.0	push	10 SECONDS	Hold it to the end	
+ou-60	1923.0	relax	TWO SETS DONE	One set left. Spin easy	Two sets done. One left.
+ou-60	1990.0	relax	DRINK	Sip, breathe, reset	
+ou-60	2070.0	info	LAST SET NEXT	The third set finishes the job	The last set's next. It finishes the job.
+ou-60	2145.0	info	LAST SET	The third set. Finish the job	Last set in fifteen. Finish the job.
+ou-60	2160.0	go	LAST SET · GO!	Under: 95%. The last nine minutes	Last set! The last nine minutes. Go!
+ou-60	2220.0	info	STAY SMOOTH	Same as the first two. Steady	
+ou-60	2265.0	info	OVER IN 15	Get ready to lift it to 108%	Over in fifteen.
+ou-60	2280.0	go	OVER!	108% for a minute. Lift it	Over! Lift it.
+ou-60	2310.0	push	HOLD IT	Legs burn: that's threshold working	Hold it.
+ou-60	2340.0	info	UNDER	Back to 95%. Recover while you work	Settle back under.
+ou-60	2400.0	push	HOLD IT	Don't drift below 95%	
+ou-60	2445.0	info	OVER IN 15	Get ready to lift it to 108%	Over in fifteen.
+ou-60	2460.0	go	OVER!	108% for a minute. Lift it	Over! Lift it.
+ou-60	2490.0	push	STAY STRONG	One more over after this	
+ou-60	2520.0	info	UNDER	Back to 95%. Recover while you work	Settle back under.
+ou-60	2580.0	push	FINAL UNDER	One more over and the work is done	One more over and you're done.
+ou-60	2625.0	info	LAST OVER IN 15	One minute left of the work	Last over in fifteen. One minute left of the work.
+ou-60	2640.0	go	LAST ONE · GO!	Everything for one minute	Last one! Everything for one minute!
+ou-60	2670.0	push	30 SECONDS!	Last 30 of the work. Dig in	Thirty seconds! Dig in!
+ou-60	2690.0	push	10 SECONDS!	Empty the tank	Ten seconds! Empty the tank!
+ou-60	2703.0	relax	WORK DONE	Three sets done. 9 minutes steady	That's the work done. Three sets. Now nine minutes steady.
+ou-60	2800.0	info	ENDURANCE	Easy, steady. Let the legs flush	
+ou-60	2900.0	info	DRINK	Top up your fluids	
+ou-60	3000.0	info	BREATHE	Long, slow breaths	
+ou-60	3100.0	info	STAY SMOOTH	Even pressure, easy pace	
+ou-60	3180.0	info	NEARLY HOME	Cool-down next	
+ou-60	3243.0	relax	COOL DOWN	27 minutes of over-unders. Superb	Cool down. Twenty-seven minutes of over-unders.
+ou-60	3330.0	relax	WHAT YOU BUILT	Recovering while you work: race fitness	That's recovering while you work. Real race fitness.
+ou-60	3420.0	relax	SPIN IT OUT	Easy gear. Let everything settle	
+ou-60	3540.0	relax	ALMOST DONE	One minute. Sit up and breathe	
+ou-60	3600.0	done	WORKOUT COMPLETE	Over and Under · three sets	Workout complete. Three sets of over-unders.
+race-60	3.0	info	RACE DAY	Attacks, a chase, three climbs, a sprint	It's race day. Attacks, a chase, three climbs and a sprint. Warm up easy.
+race-60	90.0	info	SPIN THE LEGS	Easy gear. Get the blood moving	
+race-60	180.0	info	LOOSEN UP	Shoulders down, soft hands	
+race-60	270.0	info	BREATHE	Calm before the start. Long breaths	
+race-60	380.0	info	RACE PLAN	Sit in when it's easy, commit when it's hard	The race plan: sit in when it's easy, commit when it's hard.
+race-60	480.0	info	OPENER	20 s at 100 rpm. Wake the legs up	Opener. Wake the legs up.
+race-60	540.0	info	LAST OPENER	100 rpm, sharp. The flag's about to drop	Last opener. The flag's about to drop.
+race-60	600.0	info	THE RACE IS ON	85%: a fast bunch. Stay with it	The race is on! Fast bunch, stay with it.
+race-60	700.0	info	STAY SHELTERED	Ride smooth and save your matches	
+race-60	800.0	info	STAY ALERT	Attacks are coming. Be ready	
+race-60	890.0	info	ATTACKS NEXT	Four 30 s attacks. Go with every one	Attacks are coming. Go with every one.
+race-60	945.0	info	ATTACK COMING	30 s all out. Go with the move	Attack coming! Go with the move.
+race-60	960.0	go	GO WITH IT!	30 s all out	Go with it!
+race-60	975.0	push	HOLD THE WHEEL	15 more seconds	
+race-60	993.0	relax	CAUGHT	Sit back in. Recover in the bunch	Caught. Sit back in.
+race-60	1035.0	info	DRINK	Quick sip while it's calm	
+race-60	1065.0	info	ANOTHER ATTACK	They're trying again. Follow	Another attack coming.
+race-60	1080.0	go	GO!	Close the gap. 30 s hard	Go! Close the gap!
+race-60	1095.0	push	STAY ON IT	Don't let the gap open	
+race-60	1113.0	relax	BACK TOGETHER	Breathe and recover. More coming	Back together. Recover.
+race-60	1155.0	info	STAY CALM	Recover fast. Racing is repeats	
+race-60	1185.0	info	COUNTER-ATTACK	Third move. Close it down	Counter-attack coming. Close it down.
+race-60	1200.0	go	GO!	Don't let them go	Go! Don't let them go!
+race-60	1215.0	push	CLOSE IT	15 seconds. Dig in	
+race-60	1233.0	relax	COVERED	Sit in. One more move to come	Covered. Sit in.
+race-60	1275.0	info	STAY ALERT	This next one sticks	
+race-60	1305.0	info	THE BIG MOVE	This one goes clear. The chase follows	The big move's coming. This one goes clear.
+race-60	1320.0	go	GO NOW!	Last attack. Then chase the break	Go now! Then straight into the chase!
+race-60	1335.0	push	15 MORE	Then the chase starts. No rest	Fifteen more, then the chase. No rest.
+race-60	1350.0	go	CHASE THE BREAK!	8 min at 92%. Bring them back	Chase the break! Eight minutes. Bring them back.
+race-60	1410.0	info	SETTLE	Find a hard rhythm you can hold	
+race-60	1500.0	info	TAKE YOUR TURN	Smooth pressure. No spikes	
+race-60	1590.0	push	HALFWAY	The gap's coming down. Keep going	Halfway. The gap's coming down.
+race-60	1680.0	push	THEY'RE IN SIGHT	Hold it. Don't ease up now	They're in sight. Don't ease up now.
+race-60	1755.0	push	NEARLY THERE	Bridge across. Last 75 seconds	
+race-60	1800.0	push	30 SECONDS	Close it down!	Thirty seconds! Close it down!
+race-60	1820.0	push	10 SECONDS	Catch them!	
+race-60	1833.0	relax	CAUGHT THEM	The break's back. Recover now	Caught them! Recover now.
+race-60	1890.0	relax	DRINK	Eat and drink: the climbs are next	
+race-60	1950.0	info	CLIMBS NEXT	Three 3-min climbs at 80 rpm	Climbs next. Three of them, three minutes each.
+race-60	1995.0	info	FIRST CLIMB	3 min at 105%, 80 rpm. Seated	First climb in fifteen. Three minutes, seated.
+race-60	2010.0	go	CLIMB!	105% · 80 rpm · seated	Climb!
+race-60	2070.0	info	80 RPM	Seated, steady pressure	
+race-60	2130.0	push	HOLD IT	One minute to the top	
+race-60	2160.0	push	30 SECONDS	Crest the top	
+race-60	2180.0	push	10 SECONDS	Over the top	
+race-60	2193.0	relax	OVER THE TOP	Recover on the descent	Over the top. Recover.
+race-60	2250.0	info	DRINK	Sip on the way down	
+race-60	2295.0	info	SECOND CLIMB	The bunch is thinning. Stay in it	Second climb in fifteen. Stay in the group.
+race-60	2310.0	go	CLIMB!	80 rpm, steady. Not into the red	Climb! Steady.
+race-60	2370.0	info	STAY IN THE GROUP	Hold the wheel. Breathe deep	
+race-60	2430.0	push	HANG ON	One minute. Don't get dropped	Hang on. One minute.
+race-60	2460.0	push	30 SECONDS	Crest the top	
+race-60	2480.0	push	10 SECONDS	Over the top	
+race-60	2493.0	relax	TWO DOWN	Sit in. One climb left	Two down. One climb left.
+race-60	2550.0	info	BREATHE	Get your breath back. Last climb	
+race-60	2595.0	info	LAST CLIMB	Over the top and the sprint's next	Last climb in fifteen.
+race-60	2610.0	go	LAST CLIMB · GO!	80 rpm. Over the top with the leaders	Last climb! Over the top with the leaders!
+race-60	2670.0	push	DIG IN	Hang on to the front group	Dig in. Hang on to the front.
+race-60	2730.0	push	LAST MINUTE	Of climbing. Everything you have	Last minute of climbing!
+race-60	2760.0	push	30 SECONDS	Crest the top	
+race-60	2780.0	push	10 SECONDS!	Over the top with them!	
+race-60	2793.0	relax	SIT IN	Climbs done. Hide in the bunch for 7 min	Climbs done. Sit in the bunch and save it for the sprint.
+race-60	2890.0	info	SAVE IT	Smallest effort possible. Stay sheltered	
+race-60	2990.0	info	DRINK	Last drink before the finish	
+race-60	3090.0	info	STAY CALM	Breathe. The sprint is coming	
+race-60	3195.0	info	FINAL SPRINT	One minute to the line. Get ready	Final sprint in fifteen! Get ready!
+race-60	3210.0	go	FINAL SPRINT · GO!	One minute. Everything to the line	Sprint for the line! Everything!
+race-60	3240.0	push	30 TO THE LINE!	Hold it. Don't sit up	Thirty to the line! Don't sit up!
+race-60	3260.0	push	10 SECONDS!	Throw the bike at the line!	Ten seconds! Throw the bike!
+race-60	3273.0	relax	WHAT A RACE	Attacks, chase, climbs and a sprint	What a race! Attacks, a chase, climbs and a sprint.
+race-60	3360.0	relax	SPIN IT OUT	Easy gear. Let your heart rate fall	
+race-60	3450.0	relax	WHAT YOU BUILT	Handling changes of pace: race fitness	Changes of pace like those are what racing is made of.
+race-60	3540.0	relax	ALMOST DONE	One minute. Warm down	
+race-60	3600.0	done	RACE COMPLETE	Race Day · every move covered	Race complete. Every move covered.
+thr-75	3.0	info	WARM UP	Two by twenty: the classic. Ease in	Warm up easy. Two by twenty today. The classic.
+thr-75	90.0	info	SPIN THE LEGS	Light gear, easy pressure	
+thr-75	180.0	info	LOOSEN UP	Relax your shoulders and grip	
+thr-75	270.0	info	BREATHE	Slow, full breaths as it warms	
+thr-75	360.0	info	DRINK	A few sips before the work starts	
+thr-75	450.0	info	PACING	97% for 20 min. Even, not heroic	Ninety-seven percent for twenty minutes. Even pacing, not heroics.
+thr-75	530.0	info	OPENERS NEXT	Two short spin-ups to wake the legs	
+thr-75	600.0	info	OPENER	20 s quick at 100 rpm	Opener. Quick feet.
+thr-75	660.0	info	ONE MORE OPENER	100 rpm, a touch sharper. Then we start	One more opener. Then we start.
+thr-75	705.0	info	FIRST TWENTY	20 min at 97%. Start under, not over	First twenty in fifteen. Start a touch under, not over.
+thr-75	720.0	go	GO!	97% · settle in for 20 minutes	Go. Settle in for twenty minutes.
+thr-75	780.0	info	EASY START	Ease up to target. No spikes	
+thr-75	900.0	info	FIND YOUR CADENCE	85-95 rpm, whatever feels smooth	
+thr-75	1020.0	push	5 MINUTES IN	Settled? This is the pace. Hold it	Five minutes in. This is the pace.
+thr-75	1140.0	info	RELAX UP TOP	Loose shoulders, soft elbows	
+thr-75	1260.0	info	BREATHE	Deep and steady. Don't pant	
+thr-75	1320.0	push	HALFWAY	10 min done. Same again	Halfway. Ten minutes done, same again.
+thr-75	1440.0	info	DRINK	Quick sip. Keep the pressure on	
+thr-75	1560.0	info	FORM CHECK	Knees in line, ankles loose	
+thr-75	1680.0	push	FOUR MINUTES	Now it's mental. Stay on it	Four minutes. Now it's mental. Stay on it.
+thr-75	1800.0	push	TWO MINUTES	Hold the line. Strong finish	Two minutes.
+thr-75	1890.0	push	30 SECONDS	Smooth to the end	Thirty seconds.
+thr-75	1910.0	push	10 SECONDS	First twenty done in ten	
+thr-75	1923.0	relax	FIRST TWENTY DONE	Six minutes easy. Spin it out	First twenty done. Six minutes easy.
+thr-75	1990.0	relax	DRINK	Get plenty in now	
+thr-75	2070.0	relax	BREATHE IT DOWN	Let your heart rate fall	
+thr-75	2160.0	info	STAY LOOSE	Shake out your hands, roll your shoulders	
+thr-75	2265.0	info	LAST TWENTY	The second twenty. This is the one	Last twenty in fifteen. This is the one.
+thr-75	2280.0	go	LAST ONE · GO!	20 minutes. Same calm start	Last one. Same calm start. Go!
+thr-75	2340.0	info	SETTLE IN	You know this pace. Find it again	
+thr-75	2460.0	info	SMOOTH	Even pressure all the way round	
+thr-75	2580.0	push	5 MINUTES IN	15 to go. One minute at a time	Five minutes in. One minute at a time.
+thr-75	2700.0	info	RELAX	Unclench your hands and jaw	
+thr-75	2820.0	info	BREATHE	Long breaths out. Stay in control	
+thr-75	2880.0	push	HALFWAY	10 minutes left of the work	Halfway. Ten minutes left of the work.
+thr-75	3000.0	push	DIG IN	This is where threshold grows	Dig in. This is where threshold grows.
+thr-75	3120.0	push	STAY ON IT	Don't let the power drift	
+thr-75	3240.0	push	FOUR MINUTES	Lift your focus. Strong to the end	Four minutes. Lift your focus.
+thr-75	3360.0	push	TWO MINUTES	The last two of the work. Everything	Two minutes! The last two minutes of the work!
+thr-75	3450.0	push	30 SECONDS!	Last 30. Hold it, hold it	Thirty seconds! Hold it!
+thr-75	3470.0	push	10 SECONDS!	Finish it strong	Ten seconds! Finish it strong!
+thr-75	3483.0	relax	TWO BY TWENTY DONE	40 min at threshold. Now ride easy	Two by twenty, done! Forty minutes at threshold.
+thr-75	3580.0	info	ENDURANCE	Easy, steady pace. Flush the legs	
+thr-75	3680.0	info	DRINK	Top up your fluids	
+thr-75	3780.0	info	SPIN	Quicker cadence, lighter pressure	
+thr-75	3900.0	info	BREATHE	Long, slow breaths	
+thr-75	4000.0	info	NEARLY HOME	Cool-down next	
+thr-75	4083.0	relax	COOL DOWN	The classic, ridden. Well done	Cool down. The classic, ridden.
+thr-75	4170.0	relax	WHAT YOU BUILT	Two by twenty lifts your hour power	Two by twenty lifts the power you can hold for an hour.
+thr-75	4280.0	relax	SPIN IT OUT	Easy gear. Let everything settle	
+thr-75	4360.0	relax	STRETCH	Sit up tall, roll your shoulders	
+thr-75	4440.0	relax	ALMOST DONE	One minute. Breathe out	
+thr-75	4500.0	done	WORKOUT COMPLETE	Two by Twenty · the classic	Workout complete. Two by twenty, done.
+ladder-75	3.0	info	WARM UP	A ladder of climbs: 5, 6, 7 and 8 min	Warm up easy. A ladder of climbs today: five, six, seven and eight minutes.
+ladder-75	90.0	info	SPIN THE LEGS	Light gear. Let them warm through	
+ladder-75	180.0	info	LOOSEN UP	Relax your lower back and shoulders	
+ladder-75	270.0	info	BREATHE	Slow, full breaths	
+ladder-75	360.0	info	LOW CADENCE	The climbs are at 75 rpm, seated	The climbs are at seventy-five rpm, seated.
+ladder-75	450.0	info	DRINK	A few sips before the climbing	
+ladder-75	560.0	info	THE PLAN	Each climb a minute longer. Pace evenly	
+ladder-75	660.0	info	OPENER	20 s quick at 100 rpm	Opener. Quick feet.
+ladder-75	705.0	info	5 MIN CLIMB	First rung. 95%, 75 rpm, seated	First rung in fifteen. Five minutes, seated.
+ladder-75	720.0	go	CLIMB!	5 min · 95% · 75 rpm	Climb!
+ladder-75	780.0	info	75 RPM	Heavy gear feel. Smooth, round strokes	Seventy-five rpm. Smooth, round strokes.
+ladder-75	870.0	push	HALFWAY UP	2½ min. Hold it steady	Halfway up.
+ladder-75	945.0	info	STILL HIPS	No rocking. Power from the legs	
+ladder-75	990.0	push	30 SECONDS	Near the top	
+ladder-75	1010.0	push	10 SECONDS	Over the top	
+ladder-75	1023.0	relax	RUNG 1 DONE	Spin easy. Quick, light feet	Rung one done. Spin easy.
+ladder-75	1080.0	relax	DRINK	Sip while it's easy	
+ladder-75	1140.0	info	RESET	Shake out your hands. Sit tall	
+ladder-75	1185.0	info	6 MIN CLIMB	A minute longer. Same steady pace	Six minutes in fifteen. Same steady pace.
+ladder-75	1200.0	go	CLIMB!	6 min · 95% · 75 rpm	Climb!
+ladder-75	1260.0	info	SETTLE	Find the rhythm again. 75 rpm	
+ladder-75	1380.0	push	HALFWAY UP	3 min done. Same pressure	Halfway up.
+ladder-75	1470.0	info	STAY SEATED	Resist standing. Keep it round	
+ladder-75	1530.0	push	30 SECONDS	Crest it smoothly	
+ladder-75	1550.0	push	10 SECONDS	Over the top	
+ladder-75	1563.0	relax	RUNG 2 DONE	Spin easy. Halfway up the ladder	Rung two done. Halfway up the ladder.
+ladder-75	1620.0	relax	STRETCH	Stand for a few strokes if your back's tight	
+ladder-75	1680.0	info	BREATHE IT DOWN	Heart rate down, mind on the next	
+ladder-75	1725.0	info	7 MIN CLIMB	Third rung. Patient on the lower slopes	Seven minutes in fifteen. Be patient early on.
+ladder-75	1740.0	go	CLIMB!	7 min · 95% · 75 rpm	Climb!
+ladder-75	1800.0	info	PATIENCE	Lower slopes: don't push too early	
+ladder-75	1890.0	info	BREATHE	Long breaths out. Stay calm	
+ladder-75	1950.0	push	HALFWAY UP	3½ min done. Keep turning	Halfway up.
+ladder-75	2040.0	push	GRIND IT	Heavy legs are the point	
+ladder-75	2130.0	push	30 SECONDS	Nearly at the top	
+ladder-75	2150.0	push	10 SECONDS	Over the top	
+ladder-75	2163.0	relax	RUNG 3 DONE	One rung left. Spin easy	Rung three done. One left.
+ladder-75	2220.0	relax	DRINK	Breathe it down. Eight minutes next	
+ladder-75	2280.0	info	BIG ONE NEXT	8 minutes. Start steady	The big one's next. Eight minutes. Start steady.
+ladder-75	2325.0	info	8 MIN CLIMB	The top rung. The longest climb	The top rung in fifteen. Eight minutes, the longest climb.
+ladder-75	2340.0	go	TOP RUNG · CLIMB!	8 min · 95% · 75 rpm	Top rung! Climb!
+ladder-75	2400.0	info	TOP RUNG	The longest one. Settle in, 75 rpm	
+ladder-75	2490.0	info	FORM	Seated, still hips, relaxed shoulders	
+ladder-75	2580.0	push	HALFWAY UP	4 min left of the ladder	Halfway up. Four minutes left of the ladder.
+ladder-75	2670.0	push	DIG IN	This is where climbing strength grows	Dig in.
+ladder-75	2745.0	push	NEARLY THERE	The summit's close. Hold 75 rpm	
+ladder-75	2790.0	push	30 SECONDS!	Top of the ladder. Everything now	Thirty seconds! Everything now!
+ladder-75	2810.0	push	10 SECONDS!	Over the top!	Ten seconds! Over the top!
+ladder-75	2823.0	relax	LADDER DONE	26 min of climbing. Now 12 easy	Ladder done! Twenty-six minutes of climbing. Now twelve easy.
+ladder-75	2920.0	info	SPIN IT OUT	Quicker cadence. Flush the legs	
+ladder-75	3020.0	info	DRINK	Refuel: eat and drink now	
+ladder-75	3120.0	info	ENDURANCE	Easy, steady. Chat pace	
+ladder-75	3220.0	info	RELAX	Loose hands, soft elbows	
+ladder-75	3320.0	info	BREATHE	Long, slow breaths. Recharge	
+ladder-75	3420.0	info	KICKS NEXT	Three 1-min kicks over the top	Kicks next. Three one-minute kicks over the top.
+ladder-75	3525.0	info	KICK 1 OF 3	1 min at 120%. Attack the top	Kicks next. One minute at a hundred and twenty percent.
+ladder-75	3540.0	go	LAST SET · KICK!	1 min at 120%. Over the top	Last set! Kick!
+ladder-75	3570.0	push	STAND AND DRIVE	Out of the saddle if it helps	
+ladder-75	3590.0	push	10 SECONDS	Over the top	
+ladder-75	3603.0	relax	OVER THE TOP	Spin easy. Two kicks left	Over the top. Two kicks left.
+ladder-75	3660.0	info	BREATHE	Slow it down. Shake out your legs	
+ladder-75	3705.0	info	KICK 2 OF 3	Same again. Stand if you want	Kick in fifteen.
+ladder-75	3720.0	go	KICK!	Over the top. 120%	Kick!
+ladder-75	3750.0	push	DIG IN	Legs are tired. Kick anyway	Dig in.
+ladder-75	3770.0	push	10 SECONDS	One more after this	
+ladder-75	3783.0	relax	ONE LEFT	Spin easy. Last kick coming	One left. Spin easy.
+ladder-75	3840.0	info	GET READY	Settle your breathing. One more	
+ladder-75	3885.0	info	LAST KICK	One minute. The last effort of the day	Last kick in fifteen. The last effort of the day.
+ladder-75	3900.0	go	LAST ONE · KICK!	Everything left, over the top	Last one! Everything left. Kick!
+ladder-75	3930.0	push	30 SECONDS!	Last 30 of the day. Empty it	Thirty seconds! Empty it!
+ladder-75	3950.0	push	10 SECONDS!	Over the top! Done!	Ten seconds! Over the top!
+ladder-75	3963.0	relax	CLIMBING DONE	A full ladder and three kicks. Superb	That's it. A full ladder and three kicks.
+ladder-75	4060.0	relax	SPIN IT OUT	Easy gear. Let your heart rate fall	
+ladder-75	4160.0	relax	WHAT YOU BUILT	Strength for long, steady climbs	That's strength for long, steady climbs.
+ladder-75	4260.0	relax	STRETCH	Sit up tall, roll your shoulders	
+ladder-75	4360.0	relax	DRINK	Start refuelling now	
+ladder-75	4440.0	relax	ALMOST DONE	One minute. Breathe out	
+ladder-75	4500.0	done	WORKOUT COMPLETE	Climber's Ladder · top rung	Workout complete. Top of the ladder.
+tempo-75	3.0	info	WARM UP	45 min of tempo, then four sprints	Warm up easy. Forty-five minutes of tempo today, then four sprints.
+tempo-75	90.0	info	SPIN THE LEGS	Light gear. Easy pressure	
+tempo-75	180.0	info	LOOSEN UP	Shoulders down, soft hands	
+tempo-75	270.0	info	FIND 90 RPM	Tempo is ridden at 90. Try it now	Tempo is ridden at ninety rpm. Find it now.
+tempo-75	360.0	info	BREATHE	Slow, full breaths	
+tempo-75	450.0	info	TEMPO	Firm and steady: a few words at a time	
+tempo-75	520.0	info	DRINK	A few sips before the work	
+tempo-75	585.0	info	BLOCK 1 OF 3	15 min at 82%, 90 rpm. Settle in	First tempo block in fifteen. Fifteen minutes at ninety rpm.
+tempo-75	600.0	go	GO!	82% · 90 rpm. Steady and strong	Go. Ninety rpm, steady and strong.
+tempo-75	660.0	info	90 RPM	Every stroke the same. Lock it in	Ninety rpm. Lock it in.
+tempo-75	770.0	info	RELAX UP TOP	Loose shoulders, quiet upper body	
+tempo-75	880.0	info	BREATHE	Steady breathing. A few words at a time	
+tempo-75	990.0	info	SMOOTH	Even pressure, top to bottom	
+tempo-75	1050.0	push	HALFWAY	7½ min done. Same rhythm	Halfway. Same rhythm.
+tempo-75	1170.0	info	DRINK	Sip while you ride	
+tempo-75	1290.0	info	FORM CHECK	Knees in line, ankles loose	
+tempo-75	1410.0	push	STAY STEADY	90 seconds left. Hold the beat	
+tempo-75	1470.0	push	30 SECONDS	Smooth to the end	
+tempo-75	1503.0	relax	BLOCK 1 DONE	Three minutes easy. Keep spinning	Block one done. Three minutes easy.
+tempo-75	1560.0	relax	DRINK	Sip, breathe, loosen your grip	
+tempo-75	1620.0	info	RESET	Mind on the next block. 90 rpm	
+tempo-75	1665.0	info	BLOCK 2 OF 3	Same rhythm. 15 more minutes	Block two in fifteen. Same rhythm.
+tempo-75	1680.0	go	GO!	Block 2 · 90 rpm	Go. Ninety rpm.
+tempo-75	1740.0	info	LOCK IT IN	82% and 90 rpm. Nothing changes	
+tempo-75	1850.0	info	SMOOTH	Even pressure all the way round	
+tempo-75	1960.0	info	DRINK	Little and often	
+tempo-75	2070.0	info	QUIET HIPS	No rocking. Let the legs do it	
+tempo-75	2130.0	push	HALFWAY	Half of today's tempo is done	Halfway. Half of today's tempo is done.
+tempo-75	2250.0	info	BREATHE	Calm and controlled	
+tempo-75	2370.0	info	STAY TALL	Chest open, shoulders relaxed	
+tempo-75	2490.0	push	HOLD THE BEAT	Don't let the cadence sag	
+tempo-75	2550.0	push	30 SECONDS	One block left after this	
+tempo-75	2583.0	relax	TWO DOWN	One tempo block left. Spin easy	Two down, one to go.
+tempo-75	2640.0	relax	DRINK	Sip, breathe, loosen your grip	
+tempo-75	2700.0	info	RESET	Mind on the next block. 90 rpm	
+tempo-75	2745.0	info	LAST TEMPO BLOCK	15 more minutes, then the sprints	Last tempo block in fifteen. Then the sprints.
+tempo-75	2760.0	go	GO!	Last tempo block · 90 rpm	Go. Last tempo block.
+tempo-75	2820.0	info	LAST BLOCK	Find the rhythm again	
+tempo-75	2930.0	info	RELAX	Loosen your grip. Save energy	
+tempo-75	3040.0	info	DRINK	Sip now. Sprints at the end	
+tempo-75	3150.0	push	STAY ON IT	The last tempo block counts most	
+tempo-75	3210.0	push	HALFWAY	7½ minutes of tempo left	Halfway. Seven and a half minutes of tempo left.
+tempo-75	3330.0	push	STAY STRONG	Firm pressure. Don't drift	
+tempo-75	3450.0	push	DIG IN	Hold the beat. Sprints soon	Dig in. Hold the beat.
+tempo-75	3570.0	push	NEARLY THERE	Then straight into four sprints	
+tempo-75	3630.0	push	30 SECONDS	Then sprint 1 straight away	Thirty seconds, then straight into the first sprint.
+tempo-75	3645.0	info	FIRST SPRINT	20 s flat out. Straight off the tempo	First sprint in fifteen! Straight off the tempo.
+tempo-75	3660.0	go	LAST SET · SPRINT!	Four sprints and you're done	Last set! Sprint!
+tempo-75	3683.0	relax	EASE RIGHT OFF	Spin easy. Recover fully	Ease right off.
+tempo-75	3730.0	info	BREATHE	Long breaths. Let the legs refill	
+tempo-75	3765.0	info	SPRINT 2 OF 4	Explode off the first pedal stroke	Sprint two in fifteen.
+tempo-75	3780.0	go	SPRINT!	20 s, everything you've got	Sprint! Everything you've got!
+tempo-75	3803.0	relax	HALFWAY	Two sprints left. Spin easy	Halfway. Two left.
+tempo-75	3850.0	info	STAY LOOSE	Shake out your shoulders	
+tempo-75	3885.0	info	SPRINT 3 OF 4	Heavy legs. Sprint anyway	Sprint three in fifteen.
+tempo-75	3900.0	go	SPRINT!	20 s, everything you've got	Sprint! Everything you've got!
+tempo-75	3923.0	relax	ONE LEFT	Rest properly. Last sprint coming	One left. Rest properly.
+tempo-75	3970.0	info	GET READY	Settle your breathing. One more	
+tempo-75	4005.0	info	LAST SPRINT	The final effort. Make it the biggest	Last sprint in fifteen. Make it the biggest.
+tempo-75	4020.0	go	LAST ONE · SPRINT!	Biggest of the day. All of it	Last one! All of it! Sprint!
+tempo-75	4043.0	relax	WORK DONE	45 min of tempo and four sprints	That's the work done. Forty-five minutes of tempo and four sprints.
+tempo-75	4140.0	relax	SPIN IT OUT	Easy gear. Let the legs flush	
+tempo-75	4240.0	relax	WHAT YOU BUILT	Tempo strength with a sharp finish	That's tempo strength, with a sharp finish.
+tempo-75	4340.0	relax	STRETCH	Sit up tall, roll your shoulders	
+tempo-75	4440.0	relax	ALMOST DONE	One minute. Breathe out	
+tempo-75	4500.0	done	WORKOUT COMPLETE	Tempo Bursts · tempo and sprints	Workout complete. Tempo and sprints, done.
+ss-90	3.0	info	WARM UP	Three 20-min sweet spot blocks today	Warm up easy. Three twenty-minute sweet spot blocks today.
+ss-90	90.0	info	SPIN THE LEGS	Light gear. Easy pressure	
+ss-90	180.0	info	LOOSEN UP	Drop your shoulders. Soft hands	
+ss-90	270.0	info	BREATHE	Slow, full breaths as it warms up	
+ss-90	360.0	info	DRINK	A few sips before the work starts	
+ss-90	450.0	info	SWEET SPOT	90%: hard but controlled. An hour of it	Sweet spot: hard, but controlled. An hour of it, in three blocks.
+ss-90	560.0	info	PACE IT	The third block should match the first	
+ss-90	660.0	info	OPENER	20 s quick at 100 rpm	Opener. Quick feet.
+ss-90	705.0	info	BLOCK 1 OF 3	20 min at 90%. Calm start	First block in fifteen. Twenty minutes, calm start.
+ss-90	720.0	go	GO!	90% · settle in, no spikes	Go. Settle in.
+ss-90	780.0	info	EASE INTO IT	Build to target over the first minute	
+ss-90	900.0	info	FIND YOUR CADENCE	Around 90 rpm, smooth and even	
+ss-90	1020.0	push	5 MIN IN	Locked in? Hold this all block	Five minutes in. Hold this all block.
+ss-90	1140.0	info	RELAX UP TOP	Loose shoulders, soft elbows	
+ss-90	1260.0	info	BREATHE	Deep and steady. In control	
+ss-90	1320.0	push	HALFWAY	10 min done. Same again	Halfway. Same again.
+ss-90	1440.0	info	DRINK	Quick sip. Keep the pressure on	
+ss-90	1560.0	info	FORM CHECK	Knees in line, ankles loose	
+ss-90	1680.0	push	FOUR MINUTES	Stay patient. Stay steady	Four minutes.
+ss-90	1800.0	push	TWO MINUTES	Strong finish to block 1	
+ss-90	1890.0	push	30 SECONDS	Smooth to the end	Thirty seconds.
+ss-90	1910.0	push	10 SECONDS	Block 1 nearly done	
+ss-90	1923.0	relax	BLOCK 1 DONE	Five minutes easy. Spin it out	Block done. Five minutes easy.
+ss-90	1990.0	relax	DRINK	Get plenty in	
+ss-90	2070.0	relax	BREATHE IT DOWN	Let your heart rate fall	
+ss-90	2145.0	info	RESET	Mind on the next block. Calm start	
+ss-90	2205.0	info	BLOCK 2 OF 3	The middle block. Stay patient	Block 2 in fifteen. Stay patient.
+ss-90	2220.0	go	GO!	Block 2 · same calm start	Go. Same calm start.
+ss-90	2280.0	info	SETTLE IN	You know this pace. Lock onto it	
+ss-90	2400.0	info	SMOOTH	Even pressure all the way round	
+ss-90	2520.0	push	5 MIN IN	15 to go. One minute at a time	
+ss-90	2640.0	info	DRINK	Little and often	
+ss-90	2760.0	info	BREATHE	Long breaths out. Don't get ragged	
+ss-90	2820.0	push	HALFWAY	Halfway through today's work	Halfway. That's half of today's work done.
+ss-90	2940.0	info	STAY TALL	Chest open. Breathe from the belly	
+ss-90	3060.0	info	RELAX	Unclench your hands and jaw	
+ss-90	3180.0	push	FOUR MINUTES	Hold the line. Stay on it	Four minutes.
+ss-90	3300.0	push	TWO MINUTES	One block left after this	
+ss-90	3390.0	push	30 SECONDS	Steady to the end	Thirty seconds.
+ss-90	3410.0	push	10 SECONDS	Nearly there	
+ss-90	3423.0	relax	TWO DOWN	One block left. Spin easy	Two down, one to go.
+ss-90	3490.0	relax	DRINK	Eat something if you need to	
+ss-90	3570.0	relax	STAY LOOSE	Shake out your hands and shoulders	
+ss-90	3645.0	info	LAST ONE NEXT	20 minutes and you're done	The last one's next. Twenty minutes and you're done.
+ss-90	3705.0	info	LAST BLOCK	20 minutes to finish the job	Last block in fifteen. Twenty minutes to finish the job.
+ss-90	3720.0	go	LAST ONE · GO!	Make it match the first two	Last one. Make it match the first two. Go!
+ss-90	3780.0	info	LAST BLOCK	Settle in. Same as before	
+ss-90	3900.0	info	SMOOTH	Round pedal strokes, quiet hips	
+ss-90	4020.0	push	5 MIN IN	15 minutes of work left	
+ss-90	4140.0	info	DRINK	Sip now. Stay fuelled	
+ss-90	4260.0	push	STAY ON IT	This is where sweet spot works	
+ss-90	4320.0	push	HALFWAY	10 minutes left of the workout	Halfway. Ten minutes left of the workout.
+ss-90	4440.0	push	DIG IN	Tired legs. Hold the pace anyway	Dig in.
+ss-90	4560.0	push	SIX MINUTES	Lift your focus. Stay steady	
+ss-90	4680.0	push	FOUR MINUTES	Strong and steady to the end	Four minutes. Strong and steady.
+ss-90	4800.0	push	TWO MINUTES	The last two of the day. Everything	Two minutes! The last two of the day!
+ss-90	4890.0	push	30 SECONDS!	Hold it, hold it	Thirty seconds! Hold it!
+ss-90	4910.0	push	10 SECONDS!	Finish it strong	Ten seconds! Finish it strong!
+ss-90	4923.0	relax	WORK DONE	An hour of sweet spot. Huge	That's the work done. An hour of sweet spot.
+ss-90	5020.0	relax	SPIN IT OUT	Easy gear. Let your heart rate fall	
+ss-90	5120.0	relax	WHAT YOU BUILT	Endurance and threshold in one	That's endurance and threshold in one session.
+ss-90	5220.0	relax	STRETCH	Sit up tall, roll your shoulders	
+ss-90	5340.0	relax	ALMOST DONE	One minute. Refuel soon	
+ss-90	5400.0	done	WORKOUT COMPLETE	Sweet Spot Endurance · 60 min	Workout complete. An hour of sweet spot.
+endurance-90	3.0	info	WARM UP	A gran fondo: long, steady, a few punches	Warm up easy. A gran fondo today: long and steady, with a few punches at the end.
+endurance-90	100.0	info	SPIN THE LEGS	Light gear. No rush	
+endurance-90	200.0	info	LOOSEN UP	Relax your shoulders and grip	
+endurance-90	300.0	info	BREATHE EASY	Chat pace. Nothing hard yet	
+endurance-90	400.0	info	DRINK	Start drinking early on a long ride	
+endurance-90	500.0	info	SETTLE IN	25 min of endurance next	
+endurance-90	600.0	info	ENDURANCE	68%: all-day pace for 25 min	Endurance now. All-day pace.
+endurance-90	700.0	info	FIND A RHYTHM	Comfortable cadence, 85 to 95 rpm	
+endurance-90	800.0	info	RELAX	Loose hands, soft elbows	
+endurance-90	900.0	info	DRINK	Little and often	
+endurance-90	1000.0	info	WHY IT WORKS	Steady riding builds your aerobic base	Steady riding like this builds your aerobic base.
+endurance-90	1100.0	info	BREATHE	Easy breathing. You could chat	
+endurance-90	1200.0	info	FORM CHECK	Knees in line, smooth circles	
+endurance-90	1300.0	info	DRINK	Keep sipping	
+endurance-90	1400.0	info	STAY SMOOTH	Even pressure through every stroke	
+endurance-90	1500.0	info	EAT SOMETHING	On a long ride, fuel before you need it	
+endurance-90	1600.0	info	RELAX	Unclench your jaw. Drop your shoulders	
+endurance-90	1700.0	info	STEADY	Same pace. Don't creep up	
+endurance-90	1800.0	info	DRINK	Another sip	
+endurance-90	1900.0	info	TEMPO SOON	10 min of tempo at 90 rpm coming	Tempo soon. Ten minutes at ninety rpm.
+endurance-90	2000.0	info	FIND 90 RPM	Lift your cadence ready for tempo	
+endurance-90	2085.0	info	TEMPO BLOCK	10 min at 80%, 90 rpm	Tempo block in fifteen. Ten minutes at ninety rpm.
+endurance-90	2100.0	go	TEMPO · GO!	80% · 90 rpm. Firm and steady	Tempo. Go. Firm and steady.
+endurance-90	2160.0	info	90 RPM	Quick, even strokes. Lock it in	Ninety rpm. Lock it in.
+endurance-90	2280.0	info	BREATHE	A few words at a time. That's tempo	
+endurance-90	2400.0	push	HALFWAY	5 min done. Hold the rhythm	Halfway through the tempo.
+endurance-90	2520.0	info	RELAX UP TOP	Loose shoulders, still upper body	
+endurance-90	2610.0	push	NEARLY THERE	90 seconds. Steady to the end	
+endurance-90	2670.0	push	30 SECONDS	Then back to endurance	
+endurance-90	2703.0	relax	HALFWAY THERE	Tempo done. 20 min of endurance	Halfway there. Tempo done, back to steady.
+endurance-90	2800.0	info	SETTLE IN	70%: easy, steady	
+endurance-90	2900.0	info	DRINK	Little and often	
+endurance-90	3000.0	info	EAT	A bite now keeps you going later	
+endurance-90	3100.0	info	RELAX	Loose hands, soft elbows	
+endurance-90	3200.0	info	BREATHE	Calm, steady breathing	
+endurance-90	3300.0	info	FORM CHECK	Smooth circles, still hips	
+endurance-90	3400.0	info	DRINK	Keep sipping	
+endurance-90	3500.0	info	STAY STEADY	Same all-day pace	
+endurance-90	3600.0	info	STRETCH	Stand for a few strokes, then sit	
+endurance-90	3700.0	info	PUNCHES SOON	Five 30 s punches to finish	Punches soon. Five short ones to finish.
+endurance-90	3800.0	info	GET READY	Fresh legs for the punches	
+endurance-90	3885.0	info	PUNCH 1 OF 5	30 s hard, then back to steady	First punch in fifteen. Thirty seconds hard.
+endurance-90	3900.0	go	LAST SET · PUNCH!	30 s hard. Five to finish	Last set! Punch it!
+endurance-90	3915.0	push	HOLD IT	15 more seconds	
+endurance-90	3933.0	relax	BACK TO STEADY	Four to go. Settle quickly	Back to steady.
+endurance-90	4000.0	info	DRINK	A sip while it's easy	
+endurance-90	4065.0	info	PUNCH 2 OF 5	Like a short, steep rise. Attack it	Punch in fifteen.
+endurance-90	4080.0	go	PUNCH!	30 s hard. Attack the rise	Punch it!
+endurance-90	4095.0	push	OVER THE TOP	Keep driving to the end	
+endurance-90	4113.0	relax	SETTLE	Three to go. Breathe it down	Settle. Three to go.
+endurance-90	4180.0	info	RELAX	Loose shoulders, easy breathing	
+endurance-90	4245.0	info	PUNCH 3 OF 5	Halfway through the punches	Punch in fifteen.
+endurance-90	4260.0	go	PUNCH!	30 s hard. Attack the rise	Punch it!
+endurance-90	4275.0	push	STAY ON IT	Don't ease before the end	
+endurance-90	4293.0	relax	TWO TO GO	Smooth again. Easy pace	Two to go.
+endurance-90	4360.0	info	DRINK	Little and often	
+endurance-90	4425.0	info	PUNCH 4 OF 5	Heavy legs. Punch anyway	Punch in fifteen.
+endurance-90	4440.0	go	PUNCH!	30 s hard. Attack the rise	Punch it!
+endurance-90	4455.0	push	DIG IN	One more after this	Dig in. One more after this.
+endurance-90	4473.0	relax	ONE LEFT	Recover well	One left. Recover well.
+endurance-90	4540.0	info	GET READY	Last punch. Make it count	
+endurance-90	4605.0	info	LAST PUNCH	The last effort of the fondo	Last punch in fifteen. The last effort of the day.
+endurance-90	4620.0	go	LAST ONE · PUNCH!	Everything left for 30 s	Last one! Everything left!
+endurance-90	4635.0	push	15 SECONDS!	Empty the tank	Fifteen seconds! Empty the tank!
+endurance-90	4653.0	relax	PUNCHES DONE	Six easy minutes to roll home	Punches done! Now just roll home.
+endurance-90	4750.0	info	SPIN IT OUT	Easy gear, flush the legs	
+endurance-90	4850.0	info	DRINK	Start refuelling now	
+endurance-90	4950.0	info	NEARLY HOME	Cool-down next	
+endurance-90	5013.0	relax	COOL DOWN	90 minutes: a gran fondo, ridden	Cool down. Ninety minutes, well ridden.
+endurance-90	5110.0	relax	WHAT YOU BUILT	Stamina for long days in the saddle	That's stamina for long days in the saddle.
+endurance-90	5210.0	relax	STRETCH	Sit up tall, roll your shoulders	
+endurance-90	5280.0	relax	DRINK	Start refuelling now	
+endurance-90	5340.0	relax	ALMOST DONE	One minute. Refuel well	
+endurance-90	5400.0	done	RIDE COMPLETE	Gran Fondo Lite · 90 minutes	Ride complete. Ninety minutes in the saddle.
+hard-90	3.0	info	WARM UP	Hard day: 3-min efforts, then 30/30s	Warm up easy. It's a hard day: six three-minute efforts, then two sets of thirty-thirties.
+hard-90	90.0	info	SPIN THE LEGS	Light gear. Let them warm through	
+hard-90	180.0	info	LOOSEN UP	Shoulders down, elbows soft	
+hard-90	270.0	info	BREATHE DEEP	Full breaths. Open the lungs	
+hard-90	360.0	info	DRINK	Fluids now. You'll need them	
+hard-90	450.0	info	THE PLAN	6 × 3 min at 114%, then 2 sets of 30/30	
+hard-90	530.0	info	OPENERS NEXT	Two quick spin-ups to prime the legs	
+hard-90	600.0	info	OPENER	20 s quick at 100 rpm	Opener. Quick feet.
+hard-90	660.0	info	ONE MORE OPENER	100 rpm, sharper. Then the work starts	One more opener. Then the work starts.
+hard-90	705.0	info	EFFORT 1 OF 6	3 min at 114%. Controlled start	First effort in fifteen. Three minutes, controlled start.
+hard-90	720.0	go	GO!	3 min at 114%	Go!
+hard-90	780.0	info	SETTLE	Rhythmic breathing. Stay seated	
+hard-90	840.0	push	LAST MINUTE	Now it bites. Hold 114%	Last minute.
+hard-90	870.0	push	30 SECONDS	Hold the power	Thirty seconds.
+hard-90	890.0	push	10 SECONDS	Nearly there	
+hard-90	903.0	relax	ONE DONE	Spin easy. Three minutes	One done. Spin easy.
+hard-90	960.0	relax	DRINK	Sip while it's easy	
+hard-90	1020.0	info	RESET	Heart rate down, mind on the next	
+hard-90	1065.0	info	EFFORT 2 OF 6	Same again. Breathe from the start	Effort 2 in fifteen.
+hard-90	1080.0	go	GO!	3 min at 114%	Go!
+hard-90	1140.0	info	BREATHE	Breathe out hard. Relax your face	
+hard-90	1200.0	push	LAST MINUTE	Stay on it. Don't fade	Last minute.
+hard-90	1230.0	push	30 SECONDS	Hold the power	Thirty seconds.
+hard-90	1250.0	push	10 SECONDS	Nearly there	
+hard-90	1263.0	relax	TWO DONE	Spin easy. Long breaths	Two done.
+hard-90	1320.0	relax	SHAKE OUT	Loosen your hands and shoulders	
+hard-90	1380.0	info	NEXT ONE	Same pace. Same calm start	
+hard-90	1425.0	info	EFFORT 3 OF 6	Commit from the first pedal	Effort 3 in fifteen.
+hard-90	1440.0	go	GO!	3 min at 114%	Go!
+hard-90	1500.0	info	FORM	Quiet upper body. Legs do the work	
+hard-90	1560.0	push	LAST MINUTE	Halfway through the set after this	Last minute.
+hard-90	1590.0	push	30 SECONDS	Hold the power	Thirty seconds.
+hard-90	1610.0	push	10 SECONDS	Nearly there	
+hard-90	1623.0	relax	HALFWAY	Three done, three to go	Halfway. Three done, three to go.
+hard-90	1680.0	relax	DRINK	Breathe it down	
+hard-90	1740.0	info	GET READY	Breathing settled? Same pace again	
+hard-90	1785.0	info	EFFORT 4 OF 6	Past halfway. Stay strong	Effort 4 in fifteen.
+hard-90	1800.0	go	GO!	3 min at 114%	Go!
+hard-90	1860.0	info	STAY CALM	Hard, but you're in control	
+hard-90	1920.0	push	LAST MINUTE	It hurts because it's working	Last minute.
+hard-90	1950.0	push	30 SECONDS	Hold the power	Thirty seconds.
+hard-90	1970.0	push	10 SECONDS	Nearly there	
+hard-90	1983.0	relax	FOUR DONE	Two left. Spin easy	Four done. Two left.
+hard-90	2040.0	relax	STAY LOOSE	Relax. Easy pedalling	
+hard-90	2100.0	info	NEXT ONE	Five of six. Keep it going	
+hard-90	2145.0	info	EFFORT 5 OF 6	Two left. One at a time	Effort 5 in fifteen.
+hard-90	2160.0	go	GO!	3 min at 114%	Go!
+hard-90	2220.0	info	FOCUS	Count strokes, not seconds	
+hard-90	2280.0	push	LAST MINUTE	One more after this	Last minute.
+hard-90	2310.0	push	30 SECONDS	Hold the power	Thirty seconds.
+hard-90	2330.0	push	10 SECONDS	Nearly there	
+hard-90	2343.0	relax	ONE LEFT	Recover well. Last of the set next	One left in this set.
+hard-90	2400.0	relax	DRINK	Sip, then settle	
+hard-90	2460.0	info	LAST OF THE SET	One more, then ten minutes easy	
+hard-90	2505.0	info	EFFORT 6 OF 6	Last of the set. Make it count	Effort 6 in fifteen.
+hard-90	2520.0	go	LAST REP · GO!	Last of the 3-minute set. All in	Last rep of the set! All in!
+hard-90	2580.0	push	LAST OF THE SET	Hold it. Ten easy minutes after this	
+hard-90	2640.0	push	LAST MINUTE	Dig deep. Then ten easy minutes	Last minute.
+hard-90	2670.0	push	30 SECONDS	Hold the power	Thirty seconds.
+hard-90	2690.0	push	10 SECONDS	Nearly there	
+hard-90	2703.0	relax	3-MIN SET DONE	18 minutes hard. Now 10 easy	Six efforts done! Ten easy minutes now.
+hard-90	2800.0	info	ENDURANCE	Easy, steady. Let the legs recover	
+hard-90	2900.0	info	DRINK	Get plenty of fluid in	
+hard-90	3000.0	info	EAT	A bite of food if you have it	
+hard-90	3100.0	info	BREATHE	Long, slow breaths. Recharge	
+hard-90	3200.0	info	30/30s NEXT	6 × 30 s on, 30 s off. Twice	Thirty-thirties next. Six of them, twice.
+hard-90	3285.0	info	30/30s · SET 1	30 s at 140%, 30 s easy. Six times	Thirty-thirties in fifteen. Thirty seconds hard, thirty easy, six times.
+hard-90	3300.0	go	GO · 1 OF 6	30 s at 140%. Snap into it	Go!
+hard-90	3315.0	push	HOLD IT	15 seconds. Stay seated	
+hard-90	3360.0	go	GO · 2 OF 6	Fast feet. Breathe out hard	Go!
+hard-90	3420.0	go	GO · 3 OF 6	The middle of the set	Go!
+hard-90	3435.0	push	STAY ON IT	Relax your face, drive the legs	
+hard-90	3480.0	go	GO · 4 OF 6	Past halfway. Hold the form	Go!
+hard-90	3540.0	go	GO · 5 OF 6	Two left. Dig in	Go!
+hard-90	3555.0	push	DIG IN	15 more seconds	
+hard-90	3600.0	go	LAST REP · GO!	Last of the set. All of it	Last rep of the set! Go!
+hard-90	3615.0	push	15 SECONDS	Then five minutes easy	Fifteen seconds, then five minutes easy.
+hard-90	3633.0	relax	SET DONE	Five minutes easy. One set left	Set done. Five minutes easy, then one more.
+hard-90	3700.0	relax	DRINK	Plenty of fluid now	
+hard-90	3780.0	relax	BREATHE IT DOWN	Let your heart rate come right down	
+hard-90	3855.0	info	LAST SET NEXT	Six more. This is the one	The last set's next. Six more.
+hard-90	3915.0	info	LAST SET	Six more 30/30s. Finish the day	Last set in fifteen. Six more, and the hard day's done.
+hard-90	3930.0	go	LAST SET · GO!	30 s at 140%. Same as before	Last set! Go!
+hard-90	3945.0	push	HOLD IT	Strong legs, quiet upper body	
+hard-90	3990.0	go	GO · 2 OF 6	Stay sharp. Same power	Go!
+hard-90	4005.0	push	STAY ON IT	Don't let it fade	
+hard-90	4050.0	go	GO · 3 OF 6	The middle of the last set	Go!
+hard-90	4065.0	push	HALFWAY	Halfway through the last set	Halfway through the last set.
+hard-90	4110.0	go	GO · 4 OF 6	Three left. Dig in	Go!
+hard-90	4125.0	push	DIG IN	It's working. Hold it	Dig in.
+hard-90	4170.0	go	GO · 5 OF 6	Two left. Heavy legs: push anyway	Go!
+hard-90	4185.0	push	PUSH	One more after this	Push! One more after this.
+hard-90	4230.0	go	LAST ONE · GO!	The last 30 s of the day. Everything	Last one! Everything you have left!
+hard-90	4245.0	push	15 SECONDS!	Empty the tank	Fifteen seconds! Empty the tank!
+hard-90	4263.0	relax	HARD DAY DONE	All the work's done. 12 easy minutes	That's the hard day done! Twelve easy minutes now.
+hard-90	4360.0	info	SPIN IT OUT	Easy gear, flush the legs	
+hard-90	4460.0	info	DRINK	Refuel: drink and eat	
+hard-90	4560.0	info	ENDURANCE	Easy, steady. Chat pace	
+hard-90	4660.0	info	BREATHE	Long, slow breaths	
+hard-90	4760.0	info	RELAX	Loose hands, soft elbows	
+hard-90	4880.0	info	NEARLY HOME	Cool-down next	
+hard-90	4983.0	relax	COOL DOWN	18 hard efforts. A proper hard day	Cool down. Eighteen hard efforts. That was a proper hard day.
+hard-90	5080.0	relax	WHAT YOU BUILT	Going deep, recovering, going again	That's going deep, recovering, and going again.
+hard-90	5180.0	relax	STRETCH	Sit up tall, roll your shoulders	
+hard-90	5270.0	relax	DRINK	Refuel now. Protein too	
+hard-90	5340.0	relax	ALMOST DONE	One minute. Breathe out	
+hard-90	5400.0	done	WORKOUT COMPLETE	Hard Day · 18 efforts	Workout complete. A proper hard day.
+endurance-120	3.0	info	WARM UP	Two hours on the road. Start gently	Warm up easy. Two hours on the road today, so start gently.
+endurance-120	100.0	info	SPIN THE LEGS	Light gear. No rush	
+endurance-120	200.0	info	LOOSEN UP	Relax shoulders and grip	
+endurance-120	300.0	info	BREATHE EASY	Chat pace. Nothing hard	
+endurance-120	400.0	info	DRINK	Start drinking early	
+endurance-120	500.0	info	THE PLAN	Endurance, with two 15-min tempo blocks	
+endurance-120	610.0	info	SETTLE IN	30 min of endurance next	
+endurance-120	720.0	info	ENDURANCE	68%: all-day pace. 30 minutes	Endurance now. All-day pace for thirty minutes.
+endurance-120	830.0	info	FIND A RHYTHM	Comfortable cadence, 85 to 95 rpm	
+endurance-120	940.0	info	RELAX	Loose hands, soft elbows	
+endurance-120	1050.0	info	DRINK	Little and often: every 10 minutes	
+endurance-120	1160.0	info	WHY IT WORKS	Long, steady rides build your engine	Long, steady rides are what build your engine.
+endurance-120	1270.0	info	BREATHE	Easy breathing. You could chat	
+endurance-120	1380.0	info	FORM CHECK	Knees in line, smooth circles	
+endurance-120	1490.0	info	EAT	Fuel early on a long ride	
+endurance-120	1600.0	info	STAY SMOOTH	Even pressure through every stroke	
+endurance-120	1710.0	info	DRINK	Another sip	
+endurance-120	1820.0	info	POSTURE	Shift your hands. Stretch your back	
+endurance-120	1930.0	info	STEADY	Same pace. Don't creep up	
+endurance-120	2040.0	info	RELAX	Unclench your jaw. Drop your shoulders	
+endurance-120	2150.0	info	DRINK	Keep it topped up	
+endurance-120	2260.0	info	TEMPO SOON	15 min of tempo at 90 rpm next	Tempo soon. Fifteen minutes at ninety rpm.
+endurance-120	2370.0	info	FIND 90 RPM	Lift the cadence ready for tempo	
+endurance-120	2440.0	info	ONE MINUTE	Tempo next. Firm and steady	
+endurance-120	2505.0	info	TEMPO BLOCK 1	15 min at 78%, 90 rpm	First tempo block in fifteen. Fifteen minutes at ninety rpm.
+endurance-120	2520.0	go	TEMPO · GO!	78% · 90 rpm. Firm and steady	Tempo. Go. Firm and steady.
+endurance-120	2610.0	info	90 RPM	Quick, even strokes. Lock it in	Ninety rpm. Lock it in.
+endurance-120	2730.0	info	BREATHE	A few words at a time. That's tempo	
+endurance-120	2850.0	info	RELAX UP TOP	Loose shoulders, still hips	
+endurance-120	2970.0	push	HALFWAY	7½ min done. Hold the rhythm	Halfway through the tempo.
+endurance-120	3090.0	info	DRINK	Sip while you ride	
+endurance-120	3210.0	info	FORM CHECK	Knees in line, ankles loose	
+endurance-120	3320.0	push	NEARLY THERE	100 seconds. Steady to the end	
+endurance-120	3390.0	push	30 SECONDS	Then back to endurance	
+endurance-120	3423.0	relax	BACK TO STEADY	Tempo 1 done. 30 easy minutes	Tempo one done. Back to steady for thirty minutes.
+endurance-120	3510.0	info	SETTLE IN	70%: easy, steady, sustainable	
+endurance-120	3600.0	info	HALFWAY	One hour down, one to go	Halfway! One hour down, one to go.
+endurance-120	3710.0	info	DRINK	Keep the fluids coming	
+endurance-120	3820.0	info	EAT	A bite now keeps you strong later	
+endurance-120	3930.0	info	RELAX	Loose hands, soft elbows	
+endurance-120	4040.0	info	BREATHE	Calm, steady breathing	
+endurance-120	4150.0	info	FORM CHECK	Smooth circles, still hips	
+endurance-120	4260.0	info	DRINK	Little and often	
+endurance-120	4370.0	info	STRETCH	Stand for a few strokes, then sit	
+endurance-120	4480.0	info	STAY STEADY	All-day pace. Patience	
+endurance-120	4590.0	info	EAT	Fuel before you need it	
+endurance-120	4700.0	info	POSTURE	Shift your hands. Relax your neck	
+endurance-120	4810.0	info	DRINK	Another sip	
+endurance-120	4920.0	info	STAY SMOOTH	Even pressure, every stroke	
+endurance-120	5030.0	info	TEMPO SOON	The last tempo block is next	Tempo soon. The last block of work.
+endurance-120	5120.0	info	FIND 90 RPM	Lift the cadence for tempo	
+endurance-120	5205.0	info	LAST TEMPO BLOCK	15 min at 80%. The last real work	Last tempo block in fifteen. The last real work of the day.
+endurance-120	5220.0	go	LAST TEMPO · GO!	80% · 90 rpm. Strong and steady	Last tempo block! Strong and steady. Go!
+endurance-120	5310.0	info	90 RPM	Find the rhythm again	
+endurance-120	5430.0	info	BREATHE	Steady breathing. You're in control	
+endurance-120	5550.0	push	STAY STRONG	Firm pressure. Don't drift	
+endurance-120	5670.0	push	HALFWAY	7½ minutes left of the work	Halfway. Seven and a half minutes of work left.
+endurance-120	5790.0	push	DIG IN	Tired legs. Hold the beat anyway	Dig in. Hold the beat.
+endurance-120	5910.0	push	3½ MINUTES	Lift your focus. Strong to the end	
+endurance-120	6020.0	push	NEARLY THERE	The last 100 seconds of work	Nearly there. The last of the work.
+endurance-120	6090.0	push	30 SECONDS!	Hold the beat to the end	Thirty seconds! Hold the beat!
+endurance-120	6110.0	push	10 SECONDS!	Finish it strong	Ten seconds! Finish it strong!
+endurance-120	6123.0	relax	WORK DONE	Both tempo blocks done. Roll home	That's the work done. Both tempo blocks. Now roll home.
+endurance-120	6220.0	info	SPIN IT OUT	Easy gear, let the cadence fall	
+endurance-120	6320.0	info	DRINK	Keep drinking	
+endurance-120	6420.0	info	RELAX	Loose shoulders, easy breathing	
+endurance-120	6520.0	info	EAT	Start refuelling for tomorrow	
+endurance-120	6620.0	info	NEARLY HOME	Cool-down next	
+endurance-120	6723.0	relax	COOL DOWN	Two hours in the saddle. Superb	Cool down. Two hours in the saddle. Superb.
+endurance-120	6820.0	relax	WHAT YOU BUILT	Endurance: the base everything sits on	Endurance is the base everything else sits on.
+endurance-120	6920.0	relax	STRETCH	Sit up tall, roll your shoulders	
+endurance-120	7030.0	relax	DRINK	Refuel well today	
+endurance-120	7140.0	relax	ALMOST DONE	One minute. Breathe out	
+endurance-120	7200.0	done	RIDE COMPLETE	The Long Haul · two hours	Ride complete. Two hours, done.
+ss-120	3.0	info	WARM UP	Four 20-min sweet spot blocks. Big day	Warm up easy. Four twenty-minute sweet spot blocks. A big day out.
+ss-120	90.0	info	SPIN THE LEGS	Light gear. Easy pressure	
+ss-120	180.0	info	LOOSEN UP	Drop your shoulders. Soft hands	
+ss-120	270.0	info	BREATHE	Slow, full breaths as it warms up	
+ss-120	360.0	info	DRINK	Start drinking early	
+ss-120	450.0	info	SWEET SPOT	88%: hard but controlled. 80 min of it	Sweet spot: hard, but controlled. Eighty minutes of it.
+ss-120	540.0	info	PACE IT	Block 4 should feel like block 1	
+ss-120	630.0	info	FUEL	Have food ready for the recoveries	
+ss-120	710.0	info	OPENERS NEXT	Two quick spin-ups to wake the legs	
+ss-120	780.0	info	OPENER	20 s quick at 100 rpm	Opener. Quick feet.
+ss-120	840.0	info	ONE MORE OPENER	100 rpm, a touch sharper. Then we start	One more opener. Then we start.
+ss-120	885.0	info	BLOCK 1 OF 4	20 min at 88%. Calm start	Block 1 in fifteen. Calm start.
+ss-120	900.0	go	GO!	88% · settle in, no spikes	Go. Settle in.
+ss-120	960.0	info	EASE INTO IT	Build to target over the first minute	
+ss-120	1080.0	info	FIND YOUR CADENCE	Around 90 rpm, smooth and even	
+ss-120	1200.0	push	5 MIN IN	Locked in? This is the pace	
+ss-120	1320.0	info	RELAX UP TOP	Loose shoulders, soft elbows	
+ss-120	1440.0	info	BREATHE	Deep and steady. In control	
+ss-120	1500.0	push	HALFWAY	Halfway through block 1	Halfway through this block.
+ss-120	1620.0	info	DRINK	Quick sip. Keep the pressure on	
+ss-120	1740.0	info	FORM CHECK	Knees in line, ankles loose	
+ss-120	1860.0	push	FOUR MINUTES	Stay patient. Long day ahead	Four minutes.
+ss-120	1980.0	push	TWO MINUTES	Steady finish to block 1	Two minutes.
+ss-120	2070.0	push	30 SECONDS	Steady to the end	Thirty seconds.
+ss-120	2090.0	push	10 SECONDS	One down in ten	
+ss-120	2103.0	relax	BLOCK 1 DONE	Five minutes easy. Spin it out	Block one done. Five minutes easy.
+ss-120	2170.0	relax	DRINK	Get plenty in	
+ss-120	2250.0	relax	EAT	A bite of food now	
+ss-120	2325.0	info	RESET	Mind on block 2. Calm start	
+ss-120	2385.0	info	BLOCK 2 OF 4	Same again. Same calm start	Block 2 in fifteen. Calm start.
+ss-120	2400.0	go	GO!	Block 2 · 88%. Calm start	Go. Settle in.
+ss-120	2460.0	info	SETTLE IN	You know this pace. Lock onto it	
+ss-120	2580.0	info	SMOOTH	Even pressure all the way round	
+ss-120	2700.0	push	5 MIN IN	15 to go. One minute at a time	
+ss-120	2820.0	info	DRINK	Little and often	
+ss-120	2940.0	info	BREATHE	Long breaths out. Stay relaxed	
+ss-120	3000.0	push	HALFWAY	Halfway through block 2	Halfway through this block.
+ss-120	3120.0	info	STAY TALL	Chest open. Breathe from the belly	
+ss-120	3240.0	info	RELAX	Unclench your hands and jaw	
+ss-120	3360.0	push	FOUR MINUTES	Hold the line	Four minutes.
+ss-120	3480.0	push	TWO MINUTES	Half the work done after this	Two minutes.
+ss-120	3570.0	push	30 SECONDS	Steady to the end	Thirty seconds.
+ss-120	3590.0	push	10 SECONDS	Halfway through the day in ten	
+ss-120	3603.0	relax	HALFWAY	Two blocks done. Spin easy	Halfway. Two blocks done.
+ss-120	3670.0	relax	DRINK	Keep the fluids coming	
+ss-120	3750.0	relax	EAT	Fuel for the second half	
+ss-120	3825.0	info	BLOCK 3 NEXT	The tough one. Stay patient	
+ss-120	3885.0	info	BLOCK 3 OF 4	The tough one. Stay patient	Block three in fifteen. This is the tough one. Stay patient.
+ss-120	3900.0	go	GO!	Block 3 · 88%. Calm start	Go. Settle in.
+ss-120	3960.0	info	SETTLE IN	Find the rhythm again	
+ss-120	4080.0	info	BREATHE	Calm and steady	
+ss-120	4200.0	push	5 MIN IN	This block builds the engine	
+ss-120	4320.0	info	DRINK	Sip now. Stay on top of it	
+ss-120	4440.0	info	FORM CHECK	Smooth circles, still hips	
+ss-120	4500.0	push	HALFWAY	Halfway through block 3	Halfway through this block.
+ss-120	4620.0	push	STAY ON IT	Heavy legs. Hold the pace	
+ss-120	4740.0	info	RELAX	Loosen your grip. Save energy	
+ss-120	4860.0	push	FOUR MINUTES	One block left after this	Four minutes.
+ss-120	4980.0	push	TWO MINUTES	Strong finish. Then one more	Two minutes.
+ss-120	5070.0	push	30 SECONDS	Steady to the end	Thirty seconds.
+ss-120	5090.0	push	10 SECONDS	Three down in ten	
+ss-120	5103.0	relax	THREE DOWN	One block left. Spin easy	Three down. One to go.
+ss-120	5170.0	relax	DRINK	Sip, breathe, reset	
+ss-120	5250.0	relax	STAY LOOSE	Shake out your hands and shoulders	
+ss-120	5325.0	info	LAST ONE NEXT	20 minutes and the day is done	The last one's next. Twenty minutes and the day is done.
+ss-120	5385.0	info	LAST BLOCK	20 minutes to finish the day	Last block in fifteen. Twenty minutes to finish the day.
+ss-120	5400.0	go	LAST ONE · GO!	Make it match the first	Last one! Make it match the first. Go!
+ss-120	5460.0	info	LAST BLOCK	Settle in. Same as before	
+ss-120	5580.0	info	SMOOTH	Round strokes, quiet hips	
+ss-120	5700.0	push	5 MIN IN	15 minutes of work left	
+ss-120	5820.0	info	DRINK	Last sips of the work	
+ss-120	5940.0	push	STAY ON IT	This is where sweet spot pays	
+ss-120	6000.0	push	HALFWAY	10 minutes left of the whole day	Halfway. Ten minutes left of the whole day.
+ss-120	6120.0	push	DIG IN	Tired legs. Hold the pace anyway	Dig in.
+ss-120	6240.0	push	SIX MINUTES	Lift your focus. Stay steady	
+ss-120	6360.0	push	FOUR MINUTES	Strong and steady to the end	Four minutes. Strong and steady.
+ss-120	6480.0	push	TWO MINUTES	The last two of the day. Everything	Two minutes! The last two of the day!
+ss-120	6570.0	push	30 SECONDS!	Hold it, hold it	Thirty seconds! Hold it!
+ss-120	6590.0	push	10 SECONDS!	Finish it strong	Ten seconds! Finish it strong!
+ss-120	6603.0	relax	WORK DONE	80 min of sweet spot. A big day	That's the work done. Eighty minutes of sweet spot. A big day.
+ss-120	6700.0	relax	SPIN IT OUT	Easy gear. Let your heart rate fall	
+ss-120	6800.0	relax	WHAT YOU BUILT	A big block of threshold fitness	That's a big block of threshold fitness.
+ss-120	6900.0	relax	STRETCH	Sit up tall, roll your shoulders	
+ss-120	7000.0	relax	DRINK	Refuel: drink and eat well	
+ss-120	7070.0	relax	EAT	Something with protein soon	
+ss-120	7140.0	relax	ALMOST DONE	One minute. Breathe out	
+ss-120	7200.0	done	WORKOUT COMPLETE	Big Day Out · 4 × 20	Workout complete. Four by twenty. What a day.
+mountain-120	3.0	info	MOUNTAIN STAGE	Three climbs, two ramps, a summit	It's a mountain stage. Three long climbs, two steep ramps and a summit finish. Warm up easy.
+mountain-120	100.0	info	SPIN THE LEGS	Light gear. Long day ahead	
+mountain-120	200.0	info	LOOSEN UP	Relax your lower back and shoulders	
+mountain-120	300.0	info	BREATHE	Slow, full breaths	
+mountain-120	400.0	info	DRINK	Start drinking early	
+mountain-120	500.0	info	LOW CADENCE	Climbs at 80 rpm, ramps at 72. Seated	The climbs are at eighty rpm, the ramps at seventy-two. Seated.
+mountain-120	600.0	info	PACE IT	The summit is two hours away. Patience	
+mountain-120	720.0	info	OPENER NEXT	One quick spin-up to wake the legs	
+mountain-120	840.0	info	OPENER	20 s quick at 100 rpm	Opener. Quick feet.
+mountain-120	885.0	info	FIRST CLIMB	15 min at 90%, 80 rpm. Seated	First climb in fifteen. Fifteen minutes at eighty rpm.
+mountain-120	900.0	go	CLIMB!	90% · 80 rpm · steady pace	Climb! Settle into a steady pace.
+mountain-120	990.0	info	80 RPM	Seated, round strokes. Find a rhythm	Eighty rpm. Find a rhythm.
+mountain-120	1110.0	info	BREATHE	Belly breaths. Relax your grip	
+mountain-120	1230.0	info	STILL HIPS	No rocking. Power from the legs	
+mountain-120	1350.0	push	HALFWAY UP	7½ min climbed. Steady	Halfway up.
+mountain-120	1470.0	info	DRINK	A sip on the climb	
+mountain-120	1590.0	info	FORM CHECK	Shoulders down, elbows soft	
+mountain-120	1700.0	push	NEARLY THERE	The top is close. Hold 80 rpm	
+mountain-120	1770.0	push	30 SECONDS	Crest it smoothly	
+mountain-120	1790.0	push	10 SECONDS	Over the top	
+mountain-120	1803.0	relax	OVER THE TOP	Descend: spin easy for five minutes	Over the top. Spin easy on the descent.
+mountain-120	1870.0	relax	DRINK	Drink on the descent	
+mountain-120	1950.0	relax	EAT	Fuel for the next climb	
+mountain-120	2025.0	info	NEXT: CLIMB 2	15 min at 92%. A touch harder	
+mountain-120	2085.0	info	SECOND CLIMB	15 min at 92%, 80 rpm	Second climb in fifteen. A touch harder.
+mountain-120	2100.0	go	CLIMB!	92% · 80 rpm · stay seated	Climb!
+mountain-120	2190.0	info	SETTLE	Find the rhythm again. 80 rpm	
+mountain-120	2310.0	info	BREATHE	Long breaths out	
+mountain-120	2430.0	info	STAY SEATED	Resist standing. Smooth and round	
+mountain-120	2550.0	push	HALFWAY UP	7½ min to the top	Halfway up.
+mountain-120	2670.0	info	DRINK	Sip while you climb	
+mountain-120	2790.0	push	DIG IN	Heavy legs. That's the mountain	Dig in.
+mountain-120	2900.0	push	NEARLY THERE	Over the top soon. Hold it	
+mountain-120	2970.0	push	30 SECONDS	Crest it	
+mountain-120	2990.0	push	10 SECONDS	Over the top	
+mountain-120	3003.0	relax	OVER THE TOP	Two climbs done. Spin easy	Two climbs done. Spin easy.
+mountain-120	3070.0	relax	DRINK	Plenty of fluid	
+mountain-120	3150.0	relax	EAT	A bite now for the climbs ahead	
+mountain-120	3225.0	info	NEXT: CLIMB 3	12 min at 95%. Steeper	
+mountain-120	3285.0	info	THIRD CLIMB	12 min at 95%, 78 rpm. Steeper	Third climb in fifteen. Steeper.
+mountain-120	3300.0	go	CLIMB!	95% · 78 rpm · steeper now	Climb! Steeper now.
+mountain-120	3390.0	info	78 RPM	Steeper gradient. Keep it round	
+mountain-120	3510.0	info	BREATHE	Deep and steady. Stay calm	
+mountain-120	3600.0	push	HALFWAY	Halfway through the stage	Halfway through the stage!
+mountain-120	3720.0	push	HOLD IT	Strong and seated. Don't fade	
+mountain-120	3840.0	push	STAY ON IT	Three minutes to the top	Three minutes to the top.
+mountain-120	3930.0	push	NEARLY THERE	The top is in sight	
+mountain-120	3990.0	push	30 SECONDS	Crest it	
+mountain-120	4010.0	push	10 SECONDS	Over the top	
+mountain-120	4023.0	relax	THREE CLIMBS DONE	Six minutes easy. Ramps next	Three climbs done! Six easy minutes, then the ramps.
+mountain-120	4100.0	relax	DRINK	Get fluid in	
+mountain-120	4180.0	relax	EAT	Last food before the finale	
+mountain-120	4260.0	info	STEEP RAMPS NEXT	Two × 6 min at 103%, 72 rpm	Steep ramps next. Two of them, six minutes each.
+mountain-120	4365.0	info	STEEP RAMP 1	6 min at 103%, 72 rpm. Grind it	Steep ramp in fifteen. Six minutes, seventy-two rpm.
+mountain-120	4380.0	go	RAMP · CLIMB!	103% · 72 rpm · heavy and seated	Climb! Heavy and seated.
+mountain-120	4440.0	info	72 RPM	Heavy legs, low cadence. Push through	Seventy-two rpm. Push through.
+mountain-120	4560.0	push	HALFWAY UP	3 min done. Stay seated	Halfway up.
+mountain-120	4650.0	push	GRIND IT	Over threshold. Keep turning	
+mountain-120	4710.0	push	30 SECONDS	Nearly over the top	
+mountain-120	4730.0	push	10 SECONDS	Over!	
+mountain-120	4743.0	relax	OVER THE TOP	Spin easy. One more ramp	Over the top. One more ramp.
+mountain-120	4810.0	relax	DRINK	Sip and breathe it down	
+mountain-120	4890.0	relax	STAY LOOSE	Shake out your hands and shoulders	
+mountain-120	4965.0	info	STEEP RAMP 2	Same again. Then the valley	Second ramp in fifteen. Then the valley.
+mountain-120	4980.0	go	LAST RAMP · CLIMB!	103% · 72 rpm · grind it out	Last ramp! Grind it out!
+mountain-120	5040.0	info	SETTLE	72 rpm. Find the grind again	
+mountain-120	5160.0	push	HALFWAY UP	3 min left on the ramps	Halfway up. Three minutes left on the ramps.
+mountain-120	5250.0	push	DIG IN	Last steep pitch. Hold it	Dig in.
+mountain-120	5310.0	push	30 SECONDS	Then the valley road	
+mountain-120	5330.0	push	10 SECONDS	Over the top	
+mountain-120	5343.0	relax	VALLEY ROAD	20 min easy. Save it for the summit	The valley road. Twenty easy minutes. Save it for the summit.
+mountain-120	5440.0	info	RECOVER	Easy spin. Let the legs come back	
+mountain-120	5540.0	info	DRINK	Plenty of fluid now	
+mountain-120	5640.0	info	EAT	Last food before the summit	
+mountain-120	5740.0	info	RELAX	Loose hands, soft elbows	
+mountain-120	5840.0	info	BREATHE	Long, slow breaths	
+mountain-120	5940.0	info	FORM CHECK	Smooth circles, still hips	
+mountain-120	6040.0	info	DRINK	Keep sipping	
+mountain-120	6140.0	info	STAY STEADY	All-day pace. Patience	
+mountain-120	6240.0	info	STRETCH	Stand for a few strokes, then sit	
+mountain-120	6340.0	info	SUMMIT SOON	2 min at 110% to finish the stage	The summit's coming. Two minutes to finish the stage.
+mountain-120	6440.0	info	GET READY	Fresh legs for the summit	
+mountain-120	6525.0	info	SUMMIT FINISH	2 minutes. The last climb of the day	Summit finish in fifteen! Two minutes, the last climb of the day.
+mountain-120	6540.0	go	SUMMIT · LAST ONE!	110% · everything to the top	Summit finish! Everything to the top! Go!
+mountain-120	6585.0	push	DIG DEEP	The finish line is on the summit	Dig deep! The finish is on the summit!
+mountain-120	6630.0	push	30 SECONDS!	Out of the saddle. Drive!	Thirty seconds! Out of the saddle and drive!
+mountain-120	6650.0	push	10 SECONDS!	Over the top! Empty it!	Ten seconds! Empty it!
+mountain-120	6663.0	relax	ON THE SUMMIT	Three climbs, two ramps, a summit	You're on the summit! Three climbs, two ramps and a summit finish.
+mountain-120	6760.0	relax	SPIN IT OUT	Easy gear. Let your heart rate fall	
+mountain-120	6860.0	relax	WHAT YOU BUILT	The strength for long mountain days	That's the strength for long days in the mountains.
+mountain-120	6960.0	relax	STRETCH	Sit up tall, roll your shoulders	
+mountain-120	7060.0	relax	DRINK	Refuel: drink and eat well	
+mountain-120	7140.0	relax	ALMOST DONE	One minute. Breathe out	
+mountain-120	7200.0	done	STAGE COMPLETE	Mountain Stage · summit reached	Stage complete. Summit reached.
+ramp-test	3.0	info	RAMP TEST	Easy warm-up, then harder every minute	Ramp test. Warm up easy, then it gets harder every minute.
+ramp-test	75.0	info	HOW IT WORKS	Ride until you can't hold the target	Ride until you can't hold the target. Then it stops by itself.
+ramp-test	150.0	info	STAY SEATED	Seated all the way, steady cadence	
+ramp-test	225.0	info	CADENCE	Pick 85-95 rpm and keep it	Pick a cadence between eighty-five and ninety-five, and keep it.
+ramp-test	300.0	go	THE RAMP STARTS	Easy for now. 6% harder every minute	The ramp starts now. Easy for now, six percent harder every minute.
+ramp-test	360.0	info	STEP 2 · 52%	Still easy. Settle your cadence	
+ramp-test	420.0	info	STEP 3 · 58%	Relaxed shoulders, light grip	Stay relaxed.
+ramp-test	480.0	info	STEP 4 · 64%	Steady breathing. Save everything	
+ramp-test	540.0	info	STEP 5 · 70%	Endurance pace. Easy-ish	Still easy-ish.
+ramp-test	600.0	info	STEP 6 · 76%	Breathing deepens. That's normal	
+ramp-test	660.0	info	STEP 7 · 82%	Tempo now. Stay smooth	Tempo. Stay smooth.
+ramp-test	720.0	info	STEP 8 · 88%	Getting harder. Keep the cadence up	
+ramp-test	780.0	info	STEP 9 · 94%	Near threshold. Seated, calm	Nearly at threshold. Stay calm.
+ramp-test	840.0	push	STEP 10 · 100%	About your current FTP. Every step counts	That's about your current threshold. Every step from here lifts your number.
+ramp-test	900.0	push	STEP 11 · 106%	Above threshold. Breathe deep and steady	Breathe deep and steady.
+ramp-test	960.0	push	STEP 12 · 112%	Relax your upper body. Drive with the legs	Drive with the legs.
+ramp-test	990.0	push	HOLD IT	30 seconds, then the next step	
+ramp-test	1020.0	push	STEP 13 · 118%	Just this minute. Don't think ahead	Just this minute.
+ramp-test	1050.0	push	HALF A MINUTE	Hold it. Cadence up	
+ramp-test	1080.0	push	STEP 14 · 124%	This is where your number grows	This is where your number grows.
+ramp-test	1110.0	push	KEEP TURNING	Every second counts	Keep turning!
+ramp-test	1140.0	push	STEP 15 · 130%	Dig in. One more minute	Dig in.
+ramp-test	1170.0	push	STAY SEATED	Hold the cadence. 30 more	
+ramp-test	1200.0	push	STEP 16 · 136%	Big effort. Keep the legs turning	Keep the legs turning.
+ramp-test	1230.0	push	HOLD IT	Don't let the cadence drop	Hold it!
+ramp-test	1260.0	push	STEP 17 · 142%	Every minute here lifts your FTP	Every minute here lifts your number.
+ramp-test	1290.0	push	30 MORE	Breathe. Push. Hold.	
+ramp-test	1320.0	push	STEP 18 · 148%	Very strong. Fight for this minute	Fight for this minute.
+ramp-test	1350.0	push	DIG DEEP	Thirty seconds at a time	Dig deep!
+ramp-test	1380.0	push	STEP 19 · 154%	Elite territory. Keep going	Elite territory.
+ramp-test	1410.0	push	HOLD ON	Half a minute	
+ramp-test	1440.0	push	STEP 20 · 160%	Extraordinary. One more step?	Extraordinary. One more?
+ramp-test	1470.0	push	KEEP PUSHING	Every second raises your number	
+ramp-test	1500.0	push	STEP 21 · 166%	Off the charts. Keep turning	Keep going!
+ramp-test	1530.0	push	HOLD IT	Thirty seconds	
+ramp-test	1560.0	push	STEP 22 · 172%	Remarkable. One more minute?	Keep going!
+ramp-test	1590.0	push	HOLD IT	Thirty seconds	
+ramp-test	1620.0	push	STEP 23 · 178%	Pure grit now. Hold it	Keep going!
+ramp-test	1650.0	push	HOLD IT	Thirty seconds	
+ramp-test	1680.0	push	STEP 24 · 184%	Nearly unheard of. Keep going	Keep going!
+ramp-test	1710.0	push	HOLD IT	Thirty seconds	
+ramp-test	1740.0	push	STEP 25 · 190%	Legendary. Still turning?	Keep going!
+ramp-test	1770.0	push	HOLD IT	Thirty seconds	
+ramp-test	1800.0	push	STEP 26 · 196%	The top of the ramp. Finish it	Keep going!
+ramp-test	1830.0	push	HOLD IT	Thirty seconds	
+ramp-test	1880.0	relax	SPIN EASY	Let your heart rate come right down	Spin easy now. Let your heart rate come right down.
+ramp-test	1960.0	relax	WHAT IT MEANS	Set it after the ride: every target fits	Set your new threshold after the ride, and every target in Bikar fits you.
+ramp-test	2040.0	relax	WELL RIDDEN	The hardest 20 minutes in training	Well ridden. That's the hardest twenty minutes in training.
+ramp-test	2100.0	relax	ALMOST DONE	One minute. Breathe out	
+ramp-test	2160.0	done	TEST COMPLETE	Ramp Test	Test complete. Well ridden.

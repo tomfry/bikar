@@ -1,0 +1,82 @@
+{
+  "format": "bikar-workout",
+  "version": 1,
+  "id": "thr-30-funnel",
+  "name": "The Funnel",
+  "focus": "threshold",
+  "summary": "8, 6 and 4 min at 95, 100 and 105%",
+  "note": "Each block shorter and harder than the last: threshold work that narrows to a sharp finish.",
+  "order": 106,
+  "steps": [
+    {
+      "type": "warmup", "duration": "4:00", "from": 45, "to": 75,
+      "calls": [
+        { "at": 3, "text": "WARM UP", "detail": "Three blocks, shorter and harder", "say": "Warm up easy. Three blocks today, each shorter and harder." },
+        { "at": "1:30", "text": "SPIN THE LEGS", "detail": "Light gear, quick and easy" },
+        { "at": "2:50", "text": "THE PLAN", "detail": "8 min at 95%, 6 at 100%, 4 at 105%", "say": "Eight minutes at ninety-five, six at a hundred, four at a hundred and five." }
+      ]
+    },
+    {
+      "type": "work", "duration": "8:00", "power": 95, "label": "Threshold",
+      "calls": [
+        { "before": 15, "text": "BLOCK 1 OF 3", "detail": "8 min at 95%. Even from the start", "say": "First block in fifteen. Eight minutes at ninety-five percent." },
+        { "at": 0, "text": "GO!", "detail": "95% for eight minutes", "say": "Go!" },
+        { "at": "4:00", "text": "HALFWAY", "detail": "Hold it right there", "say": "Halfway. Hold it." },
+        { "at": "1:00", "text": "HOLD THE LINE", "detail": "Legs burn but hold" },
+        { "at": "2:30", "style": "info", "text": "STAY TALL", "detail": "Chest open, breathe from the belly" },
+        { "at": "5:30", "text": "FOCUS", "detail": "One minute at a time" },
+        { "at": "7:00", "style": "info", "text": "RELAX YOUR GRIP", "detail": "Power from the legs, not the arms" },
+        { "toGo": 30, "text": "30 SECONDS", "detail": "Hold it to the end", "say": "Thirty seconds." },
+        { "toGo": 10, "text": "10 SECONDS", "detail": "Nearly there" }
+      ]
+    },
+    {
+      "type": "rest", "duration": "2:30", "power": 50,
+      "calls": [
+        { "at": 3, "text": "BLOCK 1 DONE", "detail": "Spin easy. 2:30 to recover", "say": "Block one done. Spin easy." },
+        { "at": "1:18", "text": "DRINK", "detail": "Sip while it's easy" }
+      ]
+    },
+    {
+      "type": "work", "duration": "6:00", "power": 100, "label": "Threshold",
+      "calls": [
+        { "before": 15, "text": "BLOCK 2 OF 3", "detail": "6 min at 100%. Right on the line", "say": "Block two in fifteen. Six minutes at threshold." },
+        { "at": 0, "text": "GO!", "detail": "100% for six minutes", "say": "Go!" },
+        { "at": "3:00", "text": "HALFWAY", "detail": "Hold it right there", "say": "Halfway. Hold it." },
+        { "at": "1:00", "style": "info", "text": "RELAX YOUR GRIP", "detail": "Power from the legs, not the arms" },
+        { "at": "2:30", "text": "EVEN PACE", "detail": "No surges. Same watts all the way" },
+        { "at": "4:00", "style": "info", "text": "FIND THE RHYTHM", "detail": "Deep, steady breathing" },
+        { "toGo": 30, "text": "30 SECONDS", "detail": "Hold it to the end", "say": "Thirty seconds." },
+        { "toGo": 10, "text": "10 SECONDS", "detail": "Nearly there" }
+      ]
+    },
+    {
+      "type": "rest", "duration": "2:30", "power": 50,
+      "calls": [
+        { "at": 3, "text": "ONE LEFT", "detail": "The shortest and hardest is next", "say": "One left. The shortest and the hardest." },
+        { "at": "1:18", "text": "SHAKE OUT", "detail": "Loose hands, relaxed shoulders" }
+      ]
+    },
+    {
+      "type": "work", "duration": "4:00", "power": 105, "label": "Threshold",
+      "calls": [
+        { "before": 15, "text": "LAST BLOCK", "detail": "4 min at 105%. Short and sharp", "say": "Last one in fifteen. Make it count." },
+        { "at": 0, "text": "LAST ONE · GO!", "detail": "105% for four minutes", "say": "Last one! Make it count." },
+        { "at": "2:00", "text": "HALFWAY", "detail": "Half of the last effort. Dig in", "say": "Halfway. Dig in." },
+        { "at": "1:00", "text": "HOLD THE LINE", "detail": "Legs burn but hold" },
+        { "at": "2:30", "text": "STAY STRONG", "detail": "Every minute here counts" },
+        { "toGo": 30, "text": "30 SECONDS!", "detail": "The last 30 of the work. Hold it", "say": "Thirty seconds! The last of the work!" },
+        { "toGo": 10, "text": "10 SECONDS!", "detail": "Empty the tank", "say": "Ten seconds! Empty the tank!" }
+      ]
+    },
+    {
+      "type": "cooldown", "duration": "3:00", "from": 60, "to": 40,
+      "calls": [
+        { "at": 3, "text": "COOL DOWN", "detail": "Through the funnel. 18 hard minutes", "say": "Cool down. Through the funnel." },
+        { "at": "1:40", "text": "WHAT YOU BUILT", "detail": "Harder as you tire builds grit", "say": "Getting harder as you tire builds grit at threshold." },
+        { "toGo": "1:00", "text": "ALMOST DONE", "detail": "One minute. Easy spin" }
+      ]
+    }
+  ],
+  "finish": { "text": "WORKOUT COMPLETE", "detail": "The Funnel · 8, 6 and 4", "say": "Workout complete. Through the funnel." }
+}

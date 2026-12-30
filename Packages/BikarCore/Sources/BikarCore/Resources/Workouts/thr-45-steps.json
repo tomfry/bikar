@@ -1,0 +1,135 @@
+{
+  "format": "bikar-workout",
+  "version": 1,
+  "id": "thr-45-steps",
+  "name": "Climbing the Wall",
+  "focus": "threshold",
+  "summary": "3 × 9 min, each 3 min at 95, 100 and 105%",
+  "note": "Blocks that step up through threshold teach you to push on when it gets harder.",
+  "order": 63,
+  "steps": [
+    {
+      "type": "warmup", "duration": "6:00", "from": 45, "to": 72,
+      "calls": [
+        { "at": 3, "text": "WARM UP", "detail": "Three blocks that climb through threshold", "say": "Warm up easy. Three blocks that climb through threshold." },
+        { "at": "1:30", "text": "SPIN THE LEGS", "detail": "Light gear, quick and easy" },
+        { "at": "3:00", "text": "LOOSEN UP", "detail": "Drop your shoulders, soft hands" },
+        { "at": "4:50", "text": "THE PLAN", "detail": "3 min at 95, 100, then 105%. Three times", "say": "Three minutes each at ninety-five, a hundred and a hundred and five." }
+      ]
+    },
+    {
+      "type": "warmup", "duration": "0:20", "power": 95, "cue": "spin", "cadence": 100,
+      "calls": [
+        { "at": 0, "text": "OPENER", "detail": "20 s quick at 100 rpm", "say": "Opener. Quick feet." }
+      ]
+    },
+    { "type": "warmup", "duration": "0:40", "power": 60, "calls": [] },
+    {
+      "type": "set",
+      "steps": [
+        {
+          "type": "work", "duration": "3:00", "power": 95, "label": "Under",
+          "calls": [
+            { "before": 15, "text": "BLOCK 1 OF 3", "detail": "9 min: 95, 100, then 105%", "say": "First block in fifteen. Three minutes at ninety-five percent." },
+            { "at": 0, "text": "GO!", "detail": "95% for three minutes", "say": "Go!" },
+            { "at": "1:00", "text": "HOLD THE LINE", "detail": "Legs burn but hold" },
+            { "toGo": 30, "text": "30 SECONDS", "detail": "Hold it to the end", "say": "Thirty seconds." }
+          ]
+        },
+        {
+          "type": "work", "duration": "3:00", "power": 100, "label": "Threshold",
+          "calls": [
+            { "at": 0, "text": "STEP UP", "detail": "100% for three minutes" },
+            { "at": "1:00", "text": "FOCUS", "detail": "One minute at a time" },
+            { "toGo": 30, "text": "30 SECONDS", "detail": "Hold it to the end", "say": "Thirty seconds." }
+          ]
+        },
+        {
+          "type": "work", "duration": "3:00", "power": 105, "label": "Over",
+          "calls": [
+            { "at": 0, "text": "TOP STEP", "detail": "105% for three minutes" },
+            { "at": "1:00", "text": "EVEN PACE", "detail": "No surges. Same watts all the way" },
+            { "toGo": 30, "text": "30 SECONDS", "detail": "Hold it to the end", "say": "Thirty seconds." },
+            { "toGo": 10, "text": "10 SECONDS", "detail": "Nearly there" }
+          ]
+        },
+        {
+          "type": "rest", "duration": "3:00", "power": 55,
+          "calls": [
+            { "at": 3, "text": "BLOCK 1 DONE", "detail": "Spin easy. Three minutes to recover", "say": "Block one done. Spin easy." },
+            { "at": "1:18", "text": "SHAKE OUT", "detail": "Loose hands, relaxed shoulders" }
+          ]
+        },
+        {
+          "type": "work", "duration": "3:00", "power": 95, "label": "Under",
+          "calls": [
+            { "before": 15, "text": "BLOCK 2 OF 3", "detail": "3 min at 95%", "say": "Block two in fifteen." },
+            { "at": 0, "text": "GO!", "detail": "95% for three minutes", "say": "Go!" },
+            { "at": "1:00", "style": "info", "text": "STAY TALL", "detail": "Chest open, breathe from the belly" },
+            { "toGo": 30, "text": "30 SECONDS", "detail": "Hold it to the end", "say": "Thirty seconds." }
+          ]
+        },
+        {
+          "type": "work", "duration": "3:00", "power": 100, "label": "Threshold",
+          "calls": [
+            { "at": 0, "text": "STEP UP", "detail": "100% for three minutes" },
+            { "at": "1:00", "style": "info", "text": "RELAX YOUR GRIP", "detail": "Power from the legs, not the arms" },
+            { "toGo": 30, "text": "30 SECONDS", "detail": "Hold it to the end", "say": "Thirty seconds." }
+          ]
+        },
+        {
+          "type": "work", "duration": "3:00", "power": 105, "label": "Over",
+          "calls": [
+            { "at": 0, "text": "TOP STEP", "detail": "105% for three minutes" },
+            { "at": "1:00", "style": "info", "text": "FIND THE RHYTHM", "detail": "Deep, steady breathing" },
+            { "toGo": 30, "text": "30 SECONDS", "detail": "Hold it to the end", "say": "Thirty seconds." },
+            { "toGo": 10, "text": "10 SECONDS", "detail": "Nearly there" }
+          ]
+        },
+        {
+          "type": "rest", "duration": "3:00", "power": 55,
+          "calls": [
+            { "at": 3, "text": "ONE LEFT", "detail": "Recover well. The last is the big one", "say": "One left. Recover well." },
+            { "at": "1:18", "text": "DRINK", "detail": "Sip while it's easy" }
+          ]
+        },
+        {
+          "type": "work", "duration": "3:00", "power": 95, "label": "Under",
+          "calls": [
+            { "before": 15, "text": "BLOCK 3 OF 3", "detail": "3 min at 95%", "say": "Block three in fifteen." },
+            { "at": 0, "text": "GO!", "detail": "95% for three minutes", "say": "Go!" },
+            { "at": "1:00", "text": "FOCUS", "detail": "One minute at a time" },
+            { "toGo": 30, "text": "30 SECONDS", "detail": "Hold it to the end", "say": "Thirty seconds." }
+          ]
+        },
+        {
+          "type": "work", "duration": "3:00", "power": 100, "label": "Threshold",
+          "calls": [
+            { "at": 0, "text": "STEP UP", "detail": "100% for three minutes" },
+            { "at": "1:00", "text": "EVEN PACE", "detail": "No surges. Same watts all the way" },
+            { "toGo": 30, "text": "30 SECONDS", "detail": "Hold it to the end", "say": "Thirty seconds." }
+          ]
+        },
+        {
+          "type": "work", "duration": "3:00", "power": 105, "label": "Over",
+          "calls": [
+            { "at": 0, "text": "LAST ONE · TOP STEP", "detail": "105% for three minutes", "say": "Last one! Make it count." },
+            { "at": "1:00", "text": "HOLD THE LINE", "detail": "Legs burn but hold" },
+            { "toGo": 30, "text": "30 SECONDS!", "detail": "The last 30 of the work. Hold it", "say": "Thirty seconds! The last of the work!" },
+            { "toGo": 10, "text": "10 SECONDS!", "detail": "Empty the tank", "say": "Ten seconds! Empty the tank!" }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "cooldown", "duration": "5:00", "from": 60, "to": 40,
+      "calls": [
+        { "at": 3, "text": "COOL DOWN", "detail": "Three walls climbed", "say": "Cool down. Three walls climbed." },
+        { "at": "1:40", "text": "WHAT YOU BUILT", "detail": "Pushing on as it rises builds grit", "say": "Pushing on as it gets harder builds grit." },
+        { "at": "3:10", "text": "SPIN IT OUT", "detail": "Easy gear. Let your heart rate fall" },
+        { "toGo": "1:00", "text": "ALMOST DONE", "detail": "One minute. Easy spin" }
+      ]
+    }
+  ],
+  "finish": { "text": "WORKOUT COMPLETE", "detail": "Climbing the Wall · done", "say": "Workout complete. Three walls climbed." }
+}

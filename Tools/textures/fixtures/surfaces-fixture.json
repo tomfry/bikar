@@ -1,0 +1,20 @@
+{
+  "$about": "The rules test_apply_surfaces.py applies to fence.obj.",
+  "$colours": {
+    "wood": { "hsv": { "h": [20, 45], "s": [0.3, 0.7], "v": [0.3, 0.8] } },
+    "grey-stone": { "rgb": { "min": [0.5, 0.5, 0.45], "max": [0.75, 0.72, 0.68] } }
+  },
+  "$sets": {
+    "timber": [
+      { "when": { "colour": "wood", "shape": "post" }, "material": "timber-post" },
+      { "when": { "colour": "wood", "along": "x" }, "material": "timber-x" },
+      { "when": { "colour": "wood", "along": "z" }, "material": "timber-z" }
+    ]
+  },
+  "fence": [
+    { "when": { "material": "drape", "colour": "wood" }, "material": "drape-timber", "note": "the path" },
+    { "use": "timber" },
+    { "when": { "colour": "grey-stone", "facing": "up" }, "material": "stone-top" },
+    { "when": { "colour": "#9b958b" }, "material": "stone" }
+  ]
+}

@@ -1,0 +1,21 @@
+/*
+ Bikar: Arabic (العربية).
+ Machine-translated on 2026-11-14 from the English (en.lproj). Native speakers are welcome to improve it:
+ change the text right of = (never the key on the left), keep every %@ and %lld, and send a pull request.
+ See Bikar/Resources/Languages/README.md.
+*/
+
+/* iOS asks this when Bikar first looks for a trainer or heart-rate monitor. ERG is a trainer mode: keep it as ERG. */
+"NSBluetoothAlwaysUsageDescription" = "يتصل Bikar بجهاز التمرين الذكي ومستشعر النبض لقراءة القدرة والإيقاع وضبط مقاومة ERG.";
+
+/* iOS asks this the first time Bikar saves a ride's screenshots to Photos. */
+"NSPhotoLibraryAddUsageDescription" = "يضيف Bikar ثلاث لقطات شاشة لكل جولة إلى صورك، لتضعها على الجولة في Strava.";
+
+/* iOS asks this the first time you ride with others on the same Wi-Fi. */
+"NSLocalNetworkUsageDescription" = "يعثر «الركوب مع الآخرين» على الدراجين في شبكة Wi-Fi لديك لتتسابق مع من في الغرفة.";
+
+/* iOS asks this when you turn on saving rides to Apple Health. */
+"NSHealthUpdateUsageDescription" = "يحفظ Bikar كل جولة في صحتي كتمرين ركوب دراجة داخلي، مع طاقته ومسافته ونبضه وقدرته وإيقاعه.";
+
+/* iOS asks this when you turn on Apple Health: what Bikar reads from it. */
+"NSHealthShareUsageDescription" = "يقرأ Bikar وزنك ليبقى ملفك الشخصي محدّثًا، وتمارينك كي لا يحفظ الجولة نفسها مرتين أبدًا.";

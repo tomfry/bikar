@@ -1,0 +1,146 @@
+{
+  "fill" : {
+    "solid" : "srgb:0.10196,0.04314,0.21176,1.00000"
+  },
+  "groups" : [
+    {
+      "layers" : [
+        {
+          "glass" : true,
+          "image-name-specializations" : [
+            {
+              "value" : "road.png"
+            },
+            {
+              "appearance" : "dark",
+              "value" : "road-dark.png"
+            }
+          ],
+          "name" : "road"
+        }
+      ],
+      "lighting" : "individual",
+      "name" : "Road",
+      "shadow" : {
+        "kind" : "neutral",
+        "opacity" : 0.5
+      },
+      "specular" : true,
+      "translucency" : {
+        "enabled" : false,
+        "value" : 0.5
+      }
+    },
+    {
+      "layers" : [
+        {
+          "glass" : false,
+          "image-name-specializations" : [
+            {
+              "value" : "floor.png"
+            },
+            {
+              "appearance" : "dark",
+              "value" : "floor-dark.png"
+            }
+          ],
+          "name" : "floor"
+        },
+        {
+          "glass" : true,
+          "image-name-specializations" : [
+            {
+              "value" : "ridges.png"
+            },
+            {
+              "appearance" : "dark",
+              "value" : "ridges-dark.png"
+            }
+          ],
+          "name" : "ridges"
+        }
+      ],
+      "lighting" : "individual",
+      "name" : "Land",
+      "shadow" : {
+        "kind" : "neutral",
+        "opacity" : 0.34999999999999998
+      },
+      "specular" : true,
+      "translucency" : {
+        "enabled" : false,
+        "value" : 0.5
+      }
+    },
+    {
+      "layers" : [
+        {
+          "glass" : true,
+          "image-name-specializations" : [
+            {
+              "value" : "sun.png"
+            },
+            {
+              "appearance" : "dark",
+              "value" : "sun-dark.png"
+            }
+          ],
+          "name" : "sun"
+        }
+      ],
+      "lighting" : "individual",
+      "name" : "Sun",
+      "shadow" : {
+        "kind" : "layer-color",
+        "opacity" : 0.59999999999999998
+      },
+      "specular" : true,
+      "translucency" : {
+        "enabled" : false,
+        "value" : 0.5
+      }
+    },
+    {
+      "layers" : [
+        {
+          "glass" : false,
+          "image-name" : "stars.png",
+          "name" : "stars"
+        },
+        {
+          "glass" : false,
+          "hidden-specializations" : [
+            {
+              "appearance" : "tinted",
+              "value" : true
+            }
+          ],
+          "image-name-specializations" : [
+            {
+              "value" : "sky.png"
+            },
+            {
+              "appearance" : "dark",
+              "value" : "sky-dark.png"
+            }
+          ],
+          "name" : "sky"
+        }
+      ],
+      "lighting" : "individual",
+      "name" : "Sky",
+      "shadow" : {
+        "kind" : "none",
+        "opacity" : 0.5
+      },
+      "specular" : false,
+      "translucency" : {
+        "enabled" : false,
+        "value" : 0.5
+      }
+    }
+  ],
+  "supported-platforms" : {
+    "squares" : "shared"
+  }
+}

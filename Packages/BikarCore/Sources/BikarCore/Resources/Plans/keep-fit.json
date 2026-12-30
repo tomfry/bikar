@@ -1,0 +1,54 @@
+{
+  "format": "bikar-plan",
+  "version": 1,
+  "id": "keep-fit",
+  "name": "Keep Fit",
+  "summary": "A four-week cycle that keeps your fitness, for as long as you like",
+  "note": "For between goals, or when you want to stay fit without chasing a number. Three steady weeks and an easier one, round and round, with a little of everything: sweet spot, VO₂, a long ride. It checks your threshold each time round, unless you've set it in the last three weeks.",
+  "goal": "maintain",
+  "order": 6,
+  "hours": [2, 8],
+  "days": [2, 5],
+  "repeat": true,
+  "weeks": [
+    {
+      "phase": "Steady", "load": 0.85,
+      "sessions": [
+        { "kind": "test", "note": "Keeps your targets right. Skipped if you've set your threshold lately." },
+        { "kind": "endurance", "long": true, "share": 1.6 },
+        { "kind": "sweet-spot" },
+        { "kind": "endurance" },
+        { "kind": "vo2", "race": true }
+      ]
+    },
+    {
+      "phase": "Steady", "load": 0.95,
+      "sessions": [
+        { "kind": "sweet-spot" },
+        { "kind": "endurance", "long": true, "share": 1.6 },
+        { "kind": "vo2", "race": true },
+        { "kind": "tempo" },
+        { "kind": "recovery", "share": 0.6 }
+      ]
+    },
+    {
+      "phase": "Steady", "load": 1.0,
+      "sessions": [
+        { "kind": "threshold" },
+        { "kind": "endurance", "long": true, "share": 1.6 },
+        { "kind": "sweet-spot" },
+        { "kind": "vo2", "race": true },
+        { "kind": "recovery", "share": 0.6 }
+      ]
+    },
+    {
+      "phase": "Easier", "load": 0.65,
+      "sessions": [
+        { "kind": "tempo" },
+        { "kind": "endurance", "long": true, "share": 1.4 },
+        { "kind": "endurance" },
+        { "kind": "recovery", "share": 0.6 }
+      ]
+    }
+  ]
+}

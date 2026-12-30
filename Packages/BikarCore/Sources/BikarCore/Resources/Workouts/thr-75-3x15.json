@@ -1,0 +1,126 @@
+{
+  "format": "bikar-workout",
+  "version": 1,
+  "id": "thr-75-3x15",
+  "name": "The Long Edge",
+  "focus": "threshold",
+  "summary": "3 × 15 min at 95%, 5 min easy between",
+  "note": "Long blocks just under threshold: the work that makes an hour at your limit possible.",
+  "order": 66,
+  "steps": [
+    {
+      "type": "warmup", "duration": "9:00", "from": 45, "to": 72,
+      "calls": [
+        { "at": 3, "text": "WARM UP", "detail": "Three 15-minute blocks near threshold", "say": "Warm up easy. Three fifteen-minute blocks near threshold." },
+        { "at": "1:30", "text": "SPIN THE LEGS", "detail": "Light gear, quick and easy" },
+        { "at": "3:00", "text": "LOOSEN UP", "detail": "Drop your shoulders, soft hands" },
+        { "at": "4:30", "text": "BREATHE DEEP", "detail": "Long, slow breaths as it warms up" },
+        { "at": "6:00", "text": "DRINK", "detail": "A few sips before the work starts" },
+        { "at": "7:50", "text": "THE PLAN", "detail": "15 min at 95%, three times", "say": "Fifteen minutes at ninety-five percent, three times." }
+      ]
+    },
+    {
+      "type": "warmup", "duration": "0:20", "power": 95, "cue": "spin", "cadence": 100,
+      "calls": [
+        { "at": 0, "text": "OPENER", "detail": "20 s quick at 100 rpm", "say": "Opener. Quick feet." }
+      ]
+    },
+    { "type": "warmup", "duration": "0:40", "power": 60, "calls": [] },
+    {
+      "type": "set",
+      "steps": [
+        {
+          "type": "work", "duration": "15:00", "power": 95, "label": "Threshold",
+          "calls": [
+            { "before": 15, "text": "BLOCK 1 OF 3", "detail": "15 min at 95%. Patient start", "say": "First block in fifteen. Fifteen minutes at ninety-five percent." },
+            { "at": 0, "text": "GO!", "detail": "95% for fifteen minutes", "say": "Go!" },
+            { "at": "7:30", "text": "HALFWAY", "detail": "Hold it right there", "say": "Halfway. Hold it." },
+            { "at": "10:00", "text": "5 MIN TO GO", "detail": "Same steady pressure", "say": "Five minutes to go." },
+            { "at": "5:00", "text": "10 MIN TO GO", "detail": "Same steady pressure", "say": "Ten minutes to go." },
+            { "at": "1:00", "text": "HOLD THE LINE", "detail": "Legs burn but hold" },
+            { "at": "2:30", "style": "info", "text": "STAY TALL", "detail": "Chest open, breathe from the belly" },
+            { "at": "4:00", "text": "FOCUS", "detail": "One minute at a time" },
+            { "at": "5:30", "style": "info", "text": "RELAX YOUR GRIP", "detail": "Power from the legs, not the arms" },
+            { "at": "7:00", "text": "EVEN PACE", "detail": "No surges. Same watts all the way" },
+            { "at": "8:30", "style": "info", "text": "FIND THE RHYTHM", "detail": "Deep, steady breathing" },
+            { "at": "11:30", "text": "HOLD THE LINE", "detail": "Legs burn but hold" },
+            { "at": "13:00", "style": "info", "text": "STAY TALL", "detail": "Chest open, breathe from the belly" },
+            { "toGo": 30, "text": "30 SECONDS", "detail": "Hold it to the end", "say": "Thirty seconds." },
+            { "toGo": 10, "text": "10 SECONDS", "detail": "Nearly there" }
+          ]
+        },
+        {
+          "type": "rest", "duration": "5:00", "power": 55,
+          "calls": [
+            { "at": 3, "text": "BLOCK 1 DONE", "detail": "Spin easy. Five minutes to recover", "say": "Block one done. Spin easy." },
+            { "at": "1:18", "text": "DRINK", "detail": "Sip while it's easy" },
+            { "at": "2:33", "style": "info", "text": "RESET", "detail": "Mind on the next one" },
+            { "at": "3:48", "text": "SHAKE OUT", "detail": "Loose hands, relaxed shoulders" }
+          ]
+        },
+        {
+          "type": "work", "duration": "15:00", "power": 95, "label": "Threshold",
+          "calls": [
+            { "before": 15, "text": "BLOCK 2 OF 3", "detail": "15 min at 95%", "say": "Block two in fifteen." },
+            { "at": 0, "text": "GO!", "detail": "95% for fifteen minutes", "say": "Go!" },
+            { "at": "7:30", "text": "HALFWAY", "detail": "Hold it right there", "say": "Halfway. Hold it." },
+            { "at": "10:00", "text": "5 MIN TO GO", "detail": "Same steady pressure", "say": "Five minutes to go." },
+            { "at": "5:00", "text": "10 MIN TO GO", "detail": "Same steady pressure", "say": "Ten minutes to go." },
+            { "at": "1:00", "style": "info", "text": "FIND THE RHYTHM", "detail": "Deep, steady breathing" },
+            { "at": "2:30", "text": "HOLD THE LINE", "detail": "Legs burn but hold" },
+            { "at": "4:00", "style": "info", "text": "STAY TALL", "detail": "Chest open, breathe from the belly" },
+            { "at": "5:30", "text": "FOCUS", "detail": "One minute at a time" },
+            { "at": "7:00", "style": "info", "text": "RELAX YOUR GRIP", "detail": "Power from the legs, not the arms" },
+            { "at": "8:30", "text": "EVEN PACE", "detail": "No surges. Same watts all the way" },
+            { "at": "11:30", "style": "info", "text": "FIND THE RHYTHM", "detail": "Deep, steady breathing" },
+            { "at": "13:00", "text": "HOLD THE LINE", "detail": "Legs burn but hold" },
+            { "toGo": 30, "text": "30 SECONDS", "detail": "Hold it to the end", "say": "Thirty seconds." },
+            { "toGo": 10, "text": "10 SECONDS", "detail": "Nearly there" }
+          ]
+        },
+        {
+          "type": "rest", "duration": "5:00", "power": 55,
+          "calls": [
+            { "at": 3, "text": "ONE LEFT", "detail": "Recover well. The last is the big one", "say": "One left. Recover well." },
+            { "at": "1:18", "text": "STAY LOOSE", "detail": "Easy gear, quick legs" },
+            { "at": "2:33", "text": "SPIN EASY", "detail": "Let the legs refill" },
+            { "at": "3:48", "text": "DRINK", "detail": "Sip while it's easy" }
+          ]
+        },
+        {
+          "type": "work", "duration": "15:00", "power": 95, "label": "Threshold",
+          "calls": [
+            { "before": 15, "text": "LAST BLOCK", "detail": "15 min at 95%", "say": "Last one in fifteen. Make it count." },
+            { "at": 0, "text": "LAST ONE · GO!", "detail": "95% for fifteen minutes", "say": "Last one! Make it count." },
+            { "at": "7:30", "text": "HALFWAY", "detail": "Half of the last effort. Dig in", "say": "Halfway. Dig in." },
+            { "at": "10:00", "text": "5 MIN TO GO", "detail": "The last of the work. Stay on it", "say": "Five minutes to go." },
+            { "at": "5:00", "text": "10 MIN TO GO", "detail": "The last of the work. Stay on it", "say": "Ten minutes to go." },
+            { "at": "1:00", "text": "EVEN PACE", "detail": "No surges. Same watts all the way" },
+            { "at": "2:30", "text": "FIND THE RHYTHM", "detail": "Deep, steady breathing" },
+            { "at": "4:00", "text": "HOLD THE LINE", "detail": "Legs burn but hold" },
+            { "at": "5:30", "text": "STAY TALL", "detail": "Chest open, breathe from the belly" },
+            { "at": "7:00", "text": "FOCUS", "detail": "One minute at a time" },
+            { "at": "8:30", "text": "DIG IN", "detail": "This is where it counts" },
+            { "at": "11:30", "text": "STAY ON IT", "detail": "Don't let the power drift" },
+            { "at": "13:00", "text": "STAY STRONG", "detail": "Every minute here counts" },
+            { "toGo": 30, "text": "30 SECONDS!", "detail": "The last 30 of the work. Hold it", "say": "Thirty seconds! The last of the work!" },
+            { "toGo": 10, "text": "10 SECONDS!", "detail": "Empty the tank", "say": "Ten seconds! Empty the tank!" }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "cooldown", "duration": "10:00", "from": 60, "to": 40,
+      "calls": [
+        { "at": 3, "text": "COOL DOWN", "detail": "45 minutes on the edge", "say": "Cool down. Forty-five minutes on the edge." },
+        { "at": "1:40", "text": "WHAT YOU BUILT", "detail": "Long threshold blocks build stamina", "say": "Long threshold blocks build stamina at your limit." },
+        { "at": "3:10", "text": "SPIN IT OUT", "detail": "Easy gear. Let your heart rate fall" },
+        { "at": "4:40", "text": "STRETCH", "detail": "Sit up tall, roll your shoulders" },
+        { "at": "6:10", "text": "DRINK", "detail": "Start refuelling now" },
+        { "at": "7:40", "text": "BREATHE OUT", "detail": "Long, slow breaths" },
+        { "toGo": "1:00", "text": "ALMOST DONE", "detail": "One minute. Easy spin" }
+      ]
+    }
+  ],
+  "finish": { "text": "WORKOUT COMPLETE", "detail": "The Long Edge · 3 × 15", "say": "Workout complete. Three long blocks." }
+}

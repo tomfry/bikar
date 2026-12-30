@@ -1,0 +1,21 @@
+/*
+ Bikar: Swahili (Kiswahili).
+ Machine-translated on 2026-11-14 from the English (en.lproj). Native speakers are welcome to improve it:
+ change the text right of = (never the key on the left), keep every %@ and %lld, and send a pull request.
+ See Bikar/Resources/Languages/README.md.
+*/
+
+/* iOS asks this when Bikar first looks for a trainer or heart-rate monitor. ERG is a trainer mode: keep it as ERG. */
+"NSBluetoothAlwaysUsageDescription" = "Bikar inaunganisha na smart trainer yako na kipima mapigo ya moyo ili kusoma nguvu na kasi ya kukanyaga na kuweka ukinzani wa ERG.";
+
+/* iOS asks this the first time Bikar saves a ride's screenshots to Photos. */
+"NSPhotoLibraryAddUsageDescription" = "Bikar inaongeza picha tatu za skrini za kila safari kwenye picha zako, ili uziweke kwenye safari katika Strava.";
+
+/* iOS asks this the first time you ride with others on the same Wi-Fi. */
+"NSLocalNetworkUsageDescription" = "Kuendesha na wengine kunatafuta waendeshaji kwenye Wi-Fi yako ili ushindane na watu walio chumbani.";
+
+/* iOS asks this when you turn on saving rides to Apple Health. */
+"NSHealthUpdateUsageDescription" = "Bikar huhifadhi kila safari kwenye Health kama zoezi la baiskeli ndani ya nyumba, pamoja na nishati, umbali, mapigo ya moyo, nguvu na kasi ya kukanyaga.";
+
+/* iOS asks this when you turn on Apple Health: what Bikar reads from it. */
+"NSHealthShareUsageDescription" = "Bikar inasoma uzito wako ili kusasisha wasifu wako, na mazoezi yako ili isihifadhi kamwe safari ileile mara mbili.";

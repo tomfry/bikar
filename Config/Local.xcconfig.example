@@ -1,0 +1,3 @@
+// Copy to Local.xcconfig and fill in your Apple developer team and a bundle id you own.
+BIKAR_TEAM = ABCDE12345
+BIKAR_BUNDLE_ID = com.example.bikar

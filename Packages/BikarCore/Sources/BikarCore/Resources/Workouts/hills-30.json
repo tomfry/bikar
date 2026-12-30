@@ -1,0 +1,121 @@
+{
+  "format": "bikar-workout",
+  "version": 1,
+  "id": "hills-30",
+  "name": "Hill Repeats",
+  "focus": "climbing",
+  "summary": "5 × 2 min climbs above threshold",
+  "note": "Short climbs above threshold build the strength to stay with the group uphill.",
+  "order": 5,
+  "steps": [
+    {
+      "type": "warmup", "duration": "6:00", "from": 45, "to": 72,
+      "calls": [
+        { "at": 3, "text": "WARM UP", "detail": "Five 2-minute climbs today. Start easy", "say": "Warm up easy. Five two-minute climbs today." },
+        { "at": "1:30", "text": "SPIN THE LEGS", "detail": "Light gear. Get the blood moving" },
+        { "at": "3:00", "text": "LOOSEN UP", "detail": "Relax your back and shoulders" },
+        { "at": "4:30", "text": "CLIMBING TODAY", "detail": "Low cadence, 75 rpm, seated and strong", "say": "The climbs are at seventy-five rpm. Seated, and strong." }
+      ]
+    },
+    {
+      "type": "warmup", "duration": "0:20", "power": 95, "cue": "spin", "cadence": 100,
+      "calls": [
+        { "at": 0, "text": "OPENER", "detail": "20 s quick at 100 rpm. Wake the legs", "say": "Opener. Quick feet to wake the legs." }
+      ]
+    },
+    { "type": "warmup", "duration": "0:40", "power": 60, "calls": [] },
+    {
+      "type": "set",
+      "steps": [
+        {
+          "type": "work", "duration": "2:00", "power": 105, "cue": "climb", "cadence": 75, "label": "Climb",
+          "calls": [
+            { "before": 15, "text": "CLIMB 1 OF 5", "detail": "2 min at 105%, 75 rpm. Seated", "say": "First climb in fifteen. Two minutes, seated, seventy-five rpm." },
+            { "at": 0, "text": "CLIMB!", "detail": "105% · 75 rpm · stay in the saddle", "say": "Climb! Settle in and drive." },
+            { "at": 40, "text": "75 RPM", "detail": "Big gear feel. Push down and round", "say": "Seventy-five rpm. Push down and round." },
+            { "toGo": 30, "text": "30 SECONDS", "detail": "Near the top. Hold the cadence", "say": "Thirty seconds." },
+            { "toGo": 10, "text": "10 SECONDS", "detail": "Drive it over the top" }
+          ]
+        },
+        {
+          "type": "rest", "duration": "2:00", "power": 50,
+          "calls": [
+            { "at": 3, "text": "OVER THE TOP", "detail": "Spin easy. Light gear, quick feet", "say": "Over the top. Spin easy." },
+            { "at": "1:00", "style": "info", "text": "RESET", "detail": "Shake out your hands, sit up tall" }
+          ]
+        },
+        {
+          "type": "work", "duration": "2:00", "power": 105, "cue": "climb", "cadence": 75, "label": "Climb",
+          "calls": [
+            { "before": 15, "text": "CLIMB 2 OF 5", "detail": "Same again. Steady from the bottom", "say": "Climb 2 in fifteen." },
+            { "at": 0, "text": "CLIMB!", "detail": "105% · 75 rpm · stay in the saddle", "say": "Climb! Settle in and drive." },
+            { "at": 40, "text": "STAY SEATED", "detail": "Still hips. Power from your legs", "say": "Stay seated. Still hips." },
+            { "toGo": 30, "text": "30 SECONDS", "detail": "Near the top. Hold the cadence", "say": "Thirty seconds." },
+            { "toGo": 10, "text": "10 SECONDS", "detail": "Drive it over the top" }
+          ]
+        },
+        {
+          "type": "rest", "duration": "2:00", "power": 50,
+          "calls": [
+            { "at": 3, "text": "TWO DONE", "detail": "Easy spin. Let the legs drain", "say": "Two done. Easy spin." },
+            { "at": "1:00", "style": "info", "text": "BREATHE IT DOWN", "detail": "Slow your breathing before the next" }
+          ]
+        },
+        {
+          "type": "work", "duration": "2:00", "power": 105, "cue": "climb", "cadence": 75, "label": "Climb",
+          "calls": [
+            { "before": 15, "text": "CLIMB 3 OF 5", "detail": "Halfway through the climbs. Stay seated", "say": "Climb 3 in fifteen." },
+            { "at": 0, "text": "CLIMB!", "detail": "105% · 75 rpm · stay in the saddle", "say": "Climb! Settle in and drive." },
+            { "at": 40, "text": "BREATHE", "detail": "Deep belly breaths. Don't hold it", "say": "Breathe deep." },
+            { "toGo": 30, "text": "30 SECONDS", "detail": "Near the top. Hold the cadence", "say": "Thirty seconds." },
+            { "toGo": 10, "text": "10 SECONDS", "detail": "Drive it over the top" }
+          ]
+        },
+        {
+          "type": "rest", "duration": "2:00", "power": 50,
+          "calls": [
+            { "at": 3, "text": "THREE DONE", "detail": "Drink now. Two to go", "say": "Three done. Two to go." },
+            { "at": "1:00", "style": "info", "text": "STAY RELAXED", "detail": "Easy spinning clears the legs" }
+          ]
+        },
+        {
+          "type": "work", "duration": "2:00", "power": 105, "cue": "climb", "cadence": 75, "label": "Climb",
+          "calls": [
+            { "before": 15, "text": "CLIMB 4 OF 5", "detail": "The hard one. Commit to it", "say": "Climb 4 in fifteen." },
+            { "at": 0, "text": "CLIMB!", "detail": "105% · 75 rpm · stay in the saddle", "say": "Climb! Settle in and drive." },
+            { "at": 40, "text": "GRIND IT", "detail": "Heavy legs are the point. Keep turning", "say": "Grind it. Keep turning." },
+            { "toGo": 30, "text": "30 SECONDS", "detail": "Near the top. Hold the cadence", "say": "Thirty seconds." },
+            { "toGo": 10, "text": "10 SECONDS", "detail": "Drive it over the top" }
+          ]
+        },
+        {
+          "type": "rest", "duration": "2:00", "power": 50,
+          "calls": [
+            { "at": 3, "text": "ONE LEFT", "detail": "Recover well. Last climb's the big one", "say": "One left. Recover well." },
+            { "at": "1:00", "style": "info", "text": "SETTLE", "detail": "Breathing down. One more to go" }
+          ]
+        },
+        {
+          "type": "work", "duration": "2:00", "power": 105, "cue": "climb", "cadence": 75, "label": "Climb",
+          "calls": [
+            { "before": 15, "text": "LAST CLIMB", "detail": "Two minutes. Make it the strongest", "say": "Last climb in fifteen. Make it the strongest." },
+            { "at": 0, "text": "LAST CLIMB · GO!", "detail": "Everything into the pedals", "say": "Last climb! Everything into the pedals. Go!" },
+            { "at": 40, "text": "DIG DEEP", "detail": "Last climb of the day. Hold 75 rpm", "say": "Dig deep. Hold seventy-five." },
+            { "toGo": 30, "text": "30 SECONDS!", "detail": "Last 30 of climbing. Everything now", "say": "Thirty seconds! Everything now!" },
+            { "toGo": 10, "text": "10 SECONDS!", "detail": "Over the top. Empty the tank", "say": "Ten seconds! Over the top!" }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "cooldown", "duration": "5:00", "from": 60, "to": 40,
+      "calls": [
+        { "at": 3, "text": "CLIMBS DONE", "detail": "Ten minutes above threshold, uphill", "say": "Climbs done. Ten minutes above threshold." },
+        { "at": "1:30", "text": "SPIN IT OUT", "detail": "Quick, light pedalling: flush the legs" },
+        { "at": "3:00", "text": "WHAT YOU BUILT", "detail": "Strength for short, steep hills", "say": "That's strength for short, steep hills." },
+        { "toGo": "1:00", "text": "ALMOST DONE", "detail": "One minute. Breathe and relax" }
+      ]
+    }
+  ],
+  "finish": { "text": "WORKOUT COMPLETE", "detail": "Hill Repeats · five climbs done", "say": "Workout complete. Five climbs done." }
+}

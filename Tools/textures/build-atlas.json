@@ -1,0 +1,21 @@
+{
+  "about": "The building materials' photo atlas (Tools/textures/build_atlas.swift): one tile per material, in ModelMaterials.buildMaterials' order. colour and normal are files in the sources folder (Tools/textures/fetch_build_photos.sh), or base:<name>.png from Base/textures. stack repeats the picture down itself that many times first, to make a wide picture square. A material with no colour keeps its drawn pattern (theme.json gives it no photograph).",
+  "tiles": [
+    { "material": "brick", "colour": "base:brick.png", "normal": "base:brick-n.png" },
+    { "material": "flint" },
+    { "material": "ashlar", "colour": "ashlar.png", "normal": "ashlar-n.png" },
+    { "material": "rubble", "colour": "base:stone-wall.png", "normal": "base:stone-wall-n.png" },
+    { "material": "render", "colour": "render.png", "normal": "render-n.png" },
+    { "material": "limewash", "colour": "limewash.png", "normal": "limewash-n.png" },
+    { "material": "weatherboard", "colour": "weatherboard.png", "normal": "weatherboard-n.png", "stack": 2 },
+    { "material": "logs", "colour": "logs.png", "normal": "logs-n.png" },
+    { "material": "battens", "colour": "base:planks-weathered.png", "normal": "base:planks-weathered-n.png" },
+    { "material": "adobe", "colour": "adobe.png", "normal": "adobe-n.png" },
+    { "material": "pantile", "colour": "pantile.png", "normal": "pantile-n.png" },
+    { "material": "slate", "colour": "slate.png", "normal": "slate-n.png" },
+    { "material": "shingle", "colour": "shingle.png", "normal": "shingle-n.png" },
+    { "material": "stone-slab", "colour": "stone-slab.png", "normal": "stone-slab-n.png" },
+    { "material": "plain-tile", "colour": "plain-tile.png", "normal": "plain-tile-n.png" },
+    { "material": "screed", "colour": "base:kerb.png", "normal": "base:kerb-n.png" }
+  ]
+}

@@ -1,0 +1,244 @@
+{
+  "format": "bikar-workout",
+  "version": 1,
+  "id": "cadence-60",
+  "name": "Pedal Clinic",
+  "focus": "cadence",
+  "summary": "Spin-ups, big-gear efforts and smooth tempo, twice through",
+  "note": "A full pedalling clinic: quick, slow and smooth, so every cadence feels natural.",
+  "order": 90,
+  "steps": [
+    {
+      "type": "warmup", "duration": "8:00", "from": 45, "to": 65,
+      "calls": [
+        { "at": 3, "text": "WARM UP", "detail": "Spin, grind and smooth, twice", "say": "Warm up easy. Spin, grind and smooth, twice through." },
+        { "at": "1:30", "text": "SPIN THE LEGS", "detail": "Light gear, quick and easy" },
+        { "at": "3:00", "text": "LOOSEN UP", "detail": "Drop your shoulders, soft hands" },
+        { "at": "4:30", "text": "BREATHE DEEP", "detail": "Long, slow breaths as it warms up" },
+        { "at": "6:00", "text": "DRINK", "detail": "A few sips before the work starts" },
+        { "at": "6:50", "text": "THE PLAN", "detail": "Spin-ups, big gear, then smooth tempo", "say": "Spin-ups, big gear, then smooth tempo." }
+      ]
+    },
+    {
+      "type": "set",
+      "steps": [
+        {
+          "type": "work", "duration": "1:00", "power": 70, "cue": "spin", "cadence": 115, "label": "Spin-up",
+          "calls": [
+            { "before": 15, "text": "SPIN-UP 1 OF 3", "detail": "1 min at 115 rpm. Light", "say": "First spin-up in fifteen. A minute at seventy percent." },
+            { "at": 0, "text": "SPIN IT UP!", "detail": "70% · 115 rpm", "say": "Spin it up!" },
+            { "at": 30, "style": "info", "text": "QUICK FEET", "detail": "Pull through the bottom" },
+            { "toGo": 10, "text": "10 SECONDS", "detail": "Nearly there" }
+          ]
+        },
+        {
+          "type": "rest", "duration": "1:00", "power": 55,
+          "calls": [
+            { "at": 3, "text": "SPIN-UP 1 DONE", "detail": "Spin easy. A minute to recover", "say": "Spin-up one done. Spin easy." }
+          ]
+        },
+        {
+          "type": "work", "duration": "1:00", "power": 70, "cue": "spin", "cadence": 115, "label": "Spin-up",
+          "calls": [
+            { "before": 15, "text": "SPIN-UP 2 OF 3", "detail": "1 min at 70% · 115 rpm", "say": "Spin-up two in fifteen." },
+            { "at": 0, "text": "SPIN IT UP!", "detail": "70% · 115 rpm", "say": "Spin it up!" },
+            { "at": 30, "text": "HOLD THE REVS", "detail": "Don't let it sag" },
+            { "toGo": 10, "text": "10 SECONDS", "detail": "Nearly there" }
+          ]
+        },
+        {
+          "type": "rest", "duration": "1:00", "power": 55,
+          "calls": [
+            { "at": 3, "text": "SPIN-UP 2 DONE", "detail": "Spin easy. A minute to recover", "say": "Spin-up two done. Spin easy." }
+          ]
+        },
+        {
+          "type": "work", "duration": "1:00", "power": 70, "cue": "spin", "cadence": 115, "label": "Spin-up",
+          "calls": [
+            { "before": 15, "text": "SPIN-UP 3 OF 3", "detail": "1 min at 70% · 115 rpm", "say": "Spin-up three in fifteen." },
+            { "at": 0, "text": "SPIN IT UP!", "detail": "70% · 115 rpm", "say": "Spin it up!" },
+            { "at": 30, "style": "info", "text": "QUICK FEET", "detail": "Pull through the bottom" },
+            { "toGo": 10, "text": "10 SECONDS", "detail": "Nearly there" }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "rest", "duration": "2:00", "power": 55,
+      "calls": [
+        { "at": 3, "text": "SPIN-UPS DONE", "detail": "Big gear next", "say": "Spin-ups done. Big gear next." },
+        { "at": "1:18", "text": "SHAKE OUT", "detail": "Loose hands, relaxed shoulders" }
+      ]
+    },
+    {
+      "type": "set",
+      "steps": [
+        {
+          "type": "work", "duration": "3:00", "power": 82, "cadence": 60, "label": "Big gear",
+          "calls": [
+            { "before": 15, "text": "BIG GEAR 1 OF 2", "detail": "3 min at 82%, 60 rpm", "say": "First big gear in fifteen. Three minutes at eighty-two percent." },
+            { "at": 0, "text": "GO!", "detail": "82% · 60 rpm", "say": "Go!" },
+            { "at": "1:00", "style": "info", "text": "60 RPM", "detail": "Hold the cadence. Round, even strokes" },
+            { "toGo": 30, "text": "30 SECONDS", "detail": "Hold it to the end", "say": "Thirty seconds." },
+            { "toGo": 10, "text": "10 SECONDS", "detail": "Nearly there" }
+          ]
+        },
+        {
+          "type": "rest", "duration": "2:00", "power": 55,
+          "calls": [
+            { "at": 3, "text": "BIG GEAR 1 DONE", "detail": "Spin easy. Two minutes to recover", "say": "Big gear one done. Spin easy." },
+            { "at": "1:18", "text": "STAY LOOSE", "detail": "Easy gear, quick legs" }
+          ]
+        },
+        {
+          "type": "work", "duration": "3:00", "power": 82, "cadence": 60, "label": "Big gear",
+          "calls": [
+            { "before": 15, "text": "BIG GEAR 2 OF 2", "detail": "3 min at 82% · 60 rpm", "say": "Big gear two in fifteen." },
+            { "at": 0, "text": "GO!", "detail": "82% · 60 rpm", "say": "Go!" },
+            { "at": "1:00", "style": "info", "text": "60 RPM", "detail": "Hold the cadence. Round, even strokes" },
+            { "toGo": 30, "text": "30 SECONDS", "detail": "Hold it to the end", "say": "Thirty seconds." },
+            { "toGo": 10, "text": "10 SECONDS", "detail": "Nearly there" }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "rest", "duration": "2:00", "power": 55,
+      "calls": [
+        { "at": 3, "text": "BIG GEAR DONE", "detail": "Smooth tempo next", "say": "Big gear done. Smooth tempo next." },
+        { "at": "1:18", "text": "DRINK", "detail": "Sip while it's easy" }
+      ]
+    },
+    {
+      "type": "work", "duration": "5:00", "power": 80, "cadence": 95, "label": "Smooth tempo",
+      "calls": [
+        { "before": 15, "text": "TEMPO NEXT", "detail": "5 min at 80%, 95 rpm", "say": "Tempo in fifteen. Five minutes at eighty percent." },
+        { "at": 0, "text": "GO!", "detail": "80% · 95 rpm", "say": "Go!" },
+        { "at": "2:30", "text": "HALFWAY", "detail": "Hold it right there", "say": "Halfway. Hold it." },
+        { "at": "1:00", "style": "info", "text": "95 RPM", "detail": "Hold the cadence. Round, even strokes" },
+        { "at": "4:00", "text": "HOLD THE REVS", "detail": "Don't let it sag" },
+        { "toGo": 30, "text": "30 SECONDS", "detail": "Hold it to the end", "say": "Thirty seconds." },
+        { "toGo": 10, "text": "10 SECONDS", "detail": "Nearly there" }
+      ]
+    },
+    {
+      "type": "rest", "duration": "3:00", "power": 55,
+      "calls": [
+        { "at": 3, "text": "ROUND 1 DONE", "detail": "Three minutes, then again", "say": "Round one done." },
+        { "at": "1:18", "text": "SHAKE OUT", "detail": "Loose hands, relaxed shoulders" }
+      ]
+    },
+    {
+      "type": "set",
+      "steps": [
+        {
+          "type": "work", "duration": "1:00", "power": 70, "cue": "spin", "cadence": 115, "label": "Spin-up",
+          "calls": [
+            { "before": 15, "text": "SPIN-UP 1 OF 3", "detail": "1 min at 115 rpm. Round two", "say": "First spin-up in fifteen. A minute at seventy percent." },
+            { "at": 0, "text": "SPIN IT UP!", "detail": "70% · 115 rpm", "say": "Spin it up!" },
+            { "at": 30, "style": "info", "text": "QUICK FEET", "detail": "Pull through the bottom" },
+            { "toGo": 10, "text": "10 SECONDS", "detail": "Nearly there" }
+          ]
+        },
+        {
+          "type": "rest", "duration": "1:00", "power": 55,
+          "calls": [
+            { "at": 3, "text": "SPIN-UP 1 DONE", "detail": "Spin easy. A minute to recover", "say": "Spin-up one done. Spin easy." }
+          ]
+        },
+        {
+          "type": "work", "duration": "1:00", "power": 70, "cue": "spin", "cadence": 115, "label": "Spin-up",
+          "calls": [
+            { "before": 15, "text": "SPIN-UP 2 OF 3", "detail": "1 min at 70% · 115 rpm", "say": "Spin-up two in fifteen." },
+            { "at": 0, "text": "SPIN IT UP!", "detail": "70% · 115 rpm", "say": "Spin it up!" },
+            { "at": 30, "text": "HOLD THE REVS", "detail": "Don't let it sag" },
+            { "toGo": 10, "text": "10 SECONDS", "detail": "Nearly there" }
+          ]
+        },
+        {
+          "type": "rest", "duration": "1:00", "power": 55,
+          "calls": [
+            { "at": 3, "text": "SPIN-UP 2 DONE", "detail": "Spin easy. A minute to recover", "say": "Spin-up two done. Spin easy." }
+          ]
+        },
+        {
+          "type": "work", "duration": "1:00", "power": 70, "cue": "spin", "cadence": 115, "label": "Spin-up",
+          "calls": [
+            { "before": 15, "text": "SPIN-UP 3 OF 3", "detail": "1 min at 70% · 115 rpm", "say": "Spin-up three in fifteen." },
+            { "at": 0, "text": "SPIN IT UP!", "detail": "70% · 115 rpm", "say": "Spin it up!" },
+            { "at": 30, "style": "info", "text": "QUICK FEET", "detail": "Pull through the bottom" },
+            { "toGo": 10, "text": "10 SECONDS", "detail": "Nearly there" }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "rest", "duration": "2:00", "power": 55,
+      "calls": [
+        { "at": 3, "text": "SPIN-UPS DONE", "detail": "Big gear next", "say": "Spin-ups done." },
+        { "at": "1:18", "text": "DRINK", "detail": "Sip while it's easy" }
+      ]
+    },
+    {
+      "type": "set",
+      "steps": [
+        {
+          "type": "work", "duration": "3:00", "power": 82, "cadence": 60, "label": "Big gear",
+          "calls": [
+            { "before": 15, "text": "BIG GEAR 1 OF 2", "detail": "3 min at 82%, 60 rpm", "say": "First big gear in fifteen. Three minutes at eighty-two percent." },
+            { "at": 0, "text": "GO!", "detail": "82% · 60 rpm", "say": "Go!" },
+            { "at": "1:00", "style": "info", "text": "60 RPM", "detail": "Hold the cadence. Round, even strokes" },
+            { "toGo": 30, "text": "30 SECONDS", "detail": "Hold it to the end", "say": "Thirty seconds." },
+            { "toGo": 10, "text": "10 SECONDS", "detail": "Nearly there" }
+          ]
+        },
+        {
+          "type": "rest", "duration": "2:00", "power": 55,
+          "calls": [
+            { "at": 3, "text": "BIG GEAR 1 DONE", "detail": "Spin easy. Two minutes to recover", "say": "Big gear one done. Spin easy." },
+            { "at": "1:18", "text": "SHAKE OUT", "detail": "Loose hands, relaxed shoulders" }
+          ]
+        },
+        {
+          "type": "work", "duration": "3:00", "power": 82, "cadence": 60, "label": "Big gear",
+          "calls": [
+            { "before": 15, "text": "BIG GEAR 2 OF 2", "detail": "3 min at 82% · 60 rpm", "say": "Big gear two in fifteen." },
+            { "at": 0, "text": "GO!", "detail": "82% · 60 rpm", "say": "Go!" },
+            { "at": "1:00", "style": "info", "text": "60 RPM", "detail": "Hold the cadence. Round, even strokes" },
+            { "toGo": 30, "text": "30 SECONDS", "detail": "Hold it to the end", "say": "Thirty seconds." },
+            { "toGo": 10, "text": "10 SECONDS", "detail": "Nearly there" }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "rest", "duration": "2:00", "power": 55,
+      "calls": [
+        { "at": 3, "text": "ONE LEFT", "detail": "Smooth tempo to finish", "say": "One left. Smooth tempo." },
+        { "at": "1:18", "text": "STAY LOOSE", "detail": "Easy gear, quick legs" }
+      ]
+    },
+    {
+      "type": "work", "duration": "5:00", "power": 80, "cadence": 95, "label": "Smooth tempo",
+      "calls": [
+        { "before": 15, "text": "LAST TEMPO", "detail": "5 min at 80%, 95 rpm", "say": "Last one in fifteen. Make it count." },
+        { "at": 0, "text": "LAST ONE · GO!", "detail": "80% · 95 rpm", "say": "Last one! Make it count." },
+        { "at": "2:30", "text": "HALFWAY", "detail": "Half of the last effort. Dig in", "say": "Halfway. Dig in." },
+        { "at": "1:00", "text": "95 RPM", "detail": "Hold the cadence. Round, even strokes" },
+        { "at": "4:00", "text": "DIG IN", "detail": "This is where it counts" },
+        { "toGo": 30, "text": "30 SECONDS!", "detail": "The last 30 of the work. Hold it", "say": "Thirty seconds! The last of the work!" },
+        { "toGo": 10, "text": "10 SECONDS!", "detail": "Empty the tank", "say": "Ten seconds! Empty the tank!" }
+      ]
+    },
+    {
+      "type": "cooldown", "duration": "5:00", "from": 60, "to": 40,
+      "calls": [
+        { "at": 3, "text": "COOL DOWN", "detail": "Quick, slow and smooth. Done", "say": "Cool down. Clinic done." },
+        { "at": "1:40", "text": "WHAT YOU BUILT", "detail": "Every cadence, natural", "say": "Every cadence should feel natural now." },
+        { "at": "3:10", "text": "SPIN IT OUT", "detail": "Easy gear. Let your heart rate fall" },
+        { "toGo": "1:00", "text": "ALMOST DONE", "detail": "One minute. Easy spin" }
+      ]
+    }
+  ],
+  "finish": { "text": "WORKOUT COMPLETE", "detail": "Pedal Clinic · two rounds", "say": "Workout complete. Two rounds." }
+}

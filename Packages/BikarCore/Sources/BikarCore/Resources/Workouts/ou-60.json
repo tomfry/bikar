@@ -1,0 +1,223 @@
+{
+  "format": "bikar-workout",
+  "version": 1,
+  "id": "ou-60",
+  "name": "Over and Under",
+  "focus": "threshold",
+  "summary": "3 sets of 2 min under, 1 min over, × 3",
+  "note": "Three sets of over-unders: holding threshold while clearing the burn.",
+  "order": 16,
+  "steps": [
+    {
+      "type": "warmup", "duration": "9:00", "from": 45, "to": 72,
+      "calls": [
+        { "at": 3, "text": "WARM UP", "detail": "Three sets of over-unders today", "say": "Warm up easy. Three sets of over-unders today." },
+        { "at": "1:30", "text": "SPIN THE LEGS", "detail": "Light gear. Easy pressure" },
+        { "at": "3:00", "text": "LOOSEN UP", "detail": "Drop the shoulders, relax the grip" },
+        { "at": "4:30", "text": "BREATHE DEEP", "detail": "Full breaths. Get the lungs ready" },
+        { "at": "6:00", "text": "HOW IT WORKS", "detail": "2 min just under threshold, 1 min over", "say": "Two minutes just under threshold, one minute just over. Three times a set." },
+        { "at": "7:30", "text": "THE SKILL", "detail": "Recover on the unders while still working" }
+      ]
+    },
+    {
+      "type": "warmup", "duration": "0:20", "power": 95, "cue": "spin", "cadence": 100,
+      "calls": [
+        { "at": 0, "text": "OPENER", "detail": "20 s quick at 100 rpm", "say": "Opener. Quick feet." }
+      ]
+    },
+    { "type": "warmup", "duration": "0:40", "power": 60, "calls": [] },
+    {
+      "type": "set",
+      "steps": [
+        {
+          "type": "work", "duration": "2:00", "power": 95, "label": "Under",
+          "calls": [
+            { "before": 15, "text": "SET 1 OF 3", "detail": "Under first: 2 min at 95%", "say": "First set in fifteen. Under first." },
+            { "at": 0, "text": "UNDER · GO!", "detail": "95%: just below your threshold", "say": "Go. Just below threshold." },
+            { "at": "1:00", "style": "info", "text": "BREATHE", "detail": "Steady rhythm. This is your base pace" }
+          ]
+        },
+        {
+          "type": "work", "duration": "1:00", "power": 108, "label": "Over",
+          "calls": [
+            { "before": 15, "text": "OVER IN 15", "detail": "Get ready to lift it to 108%", "say": "Over in fifteen." },
+            { "at": 0, "text": "OVER!", "detail": "108% for a minute. Lift it", "say": "Over! Lift it." },
+            { "at": 30, "text": "HOLD IT", "detail": "Breathe hard, stay seated", "say": "Hold it. Stay seated." }
+          ]
+        },
+        {
+          "type": "work", "duration": "2:00", "power": 95, "label": "Under",
+          "calls": [
+            { "at": 0, "style": "info", "text": "UNDER", "detail": "Back to 95%. Recover while you work", "say": "Settle back under." },
+            { "at": "1:00", "style": "info", "text": "CLEAR THE BURN", "detail": "Under is where you recover. Stay on it" }
+          ]
+        },
+        {
+          "type": "work", "duration": "1:00", "power": 108, "label": "Over",
+          "calls": [
+            { "before": 15, "text": "OVER IN 15", "detail": "Get ready to lift it to 108%", "say": "Over in fifteen." },
+            { "at": 0, "text": "OVER!", "detail": "108% for a minute. Lift it", "say": "Over! Lift it." },
+            { "at": 30, "text": "30 MORE", "detail": "Then back under to recover" }
+          ]
+        },
+        {
+          "type": "work", "duration": "2:00", "power": 95, "label": "Under",
+          "calls": [
+            { "at": 0, "style": "info", "text": "UNDER", "detail": "Back to 95%. Recover while you work", "say": "Settle back under." },
+            { "at": "1:00", "style": "info", "text": "ONE MORE OVER", "detail": "The last over of the set is next" }
+          ]
+        },
+        {
+          "type": "work", "duration": "1:00", "power": 108, "label": "Over",
+          "calls": [
+            { "before": 15, "text": "OVER IN 15", "detail": "Get ready to lift it to 108%", "say": "Over in fifteen." },
+            { "at": 0, "text": "OVER!", "detail": "Last over of the set. Lift it", "say": "Over! Lift it." },
+            { "at": 30, "text": "30 SECONDS", "detail": "Then four minutes easy", "say": "Thirty seconds, then four minutes easy." },
+            { "toGo": 10, "text": "10 SECONDS", "detail": "Hold it to the end" }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "rest", "duration": "4:00", "power": 50,
+      "calls": [
+        { "at": 3, "text": "SET 1 DONE", "detail": "Spin easy. Four minutes to recover", "say": "Set one done. Spin easy, four minutes." },
+        { "at": "1:10", "text": "DRINK", "detail": "Get some fluid in while it's easy" },
+        { "at": "2:30", "style": "info", "text": "RESET", "detail": "Shake out your hands. Sit up tall" }
+      ]
+    },
+    {
+      "type": "set",
+      "steps": [
+        {
+          "type": "work", "duration": "2:00", "power": 95, "label": "Under",
+          "calls": [
+            { "before": 15, "text": "SET 2 OF 3", "detail": "Same pattern. Stay patient", "say": "Set 2 in fifteen." },
+            { "at": 0, "text": "UNDER · GO!", "detail": "95%: just below your threshold", "say": "Go. Just below threshold." },
+            { "at": "1:00", "style": "info", "text": "SETTLE IN", "detail": "You know the pattern now" }
+          ]
+        },
+        {
+          "type": "work", "duration": "1:00", "power": 108, "label": "Over",
+          "calls": [
+            { "before": 15, "text": "OVER IN 15", "detail": "Get ready to lift it to 108%", "say": "Over in fifteen." },
+            { "at": 0, "text": "OVER!", "detail": "108% for a minute. Lift it", "say": "Over! Lift it." },
+            { "at": 30, "text": "HOLD IT", "detail": "Breathe hard, stay seated", "say": "Hold it. Stay seated." }
+          ]
+        },
+        {
+          "type": "work", "duration": "2:00", "power": 95, "label": "Under",
+          "calls": [
+            { "at": 0, "style": "info", "text": "UNDER", "detail": "Back to 95%. Recover while you work", "say": "Settle back under." },
+            { "at": "1:00", "style": "info", "text": "HALFWAY THERE", "detail": "Half the over-unders are done", "say": "Halfway there. Half the over-unders are done." }
+          ]
+        },
+        {
+          "type": "work", "duration": "1:00", "power": 108, "label": "Over",
+          "calls": [
+            { "before": 15, "text": "OVER IN 15", "detail": "Get ready to lift it to 108%", "say": "Over in fifteen." },
+            { "at": 0, "text": "OVER!", "detail": "108% for a minute. Lift it", "say": "Over! Lift it." },
+            { "at": 30, "text": "30 MORE", "detail": "Then back under to recover" }
+          ]
+        },
+        {
+          "type": "work", "duration": "2:00", "power": 95, "label": "Under",
+          "calls": [
+            { "at": 0, "style": "info", "text": "UNDER", "detail": "Back to 95%. Recover while you work", "say": "Settle back under." },
+            { "at": "1:00", "style": "info", "text": "RELAX UP TOP", "detail": "Loose shoulders. One more over" }
+          ]
+        },
+        {
+          "type": "work", "duration": "1:00", "power": 108, "label": "Over",
+          "calls": [
+            { "before": 15, "text": "OVER IN 15", "detail": "Get ready to lift it to 108%", "say": "Over in fifteen." },
+            { "at": 0, "text": "OVER!", "detail": "Last over of the set. Lift it", "say": "Over! Lift it." },
+            { "at": 30, "text": "30 SECONDS", "detail": "Then four minutes easy", "say": "Thirty seconds, then four minutes easy." },
+            { "toGo": 10, "text": "10 SECONDS", "detail": "Hold it to the end" }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "rest", "duration": "4:00", "power": 50,
+      "calls": [
+        { "at": 3, "text": "TWO SETS DONE", "detail": "One set left. Spin easy", "say": "Two sets done. One left." },
+        { "at": "1:10", "text": "DRINK", "detail": "Sip, breathe, reset" },
+        { "at": "2:30", "style": "info", "text": "LAST SET NEXT", "detail": "The third set finishes the job", "say": "The last set's next. It finishes the job." }
+      ]
+    },
+    {
+      "type": "set",
+      "steps": [
+        {
+          "type": "work", "duration": "2:00", "power": 95, "label": "Under",
+          "calls": [
+            { "before": 15, "text": "LAST SET", "detail": "The third set. Finish the job", "say": "Last set in fifteen. Finish the job." },
+            { "at": 0, "text": "LAST SET · GO!", "detail": "Under: 95%. The last nine minutes", "say": "Last set! The last nine minutes. Go!" },
+            { "at": "1:00", "style": "info", "text": "STAY SMOOTH", "detail": "Same as the first two. Steady" }
+          ]
+        },
+        {
+          "type": "work", "duration": "1:00", "power": 108, "label": "Over",
+          "calls": [
+            { "before": 15, "text": "OVER IN 15", "detail": "Get ready to lift it to 108%", "say": "Over in fifteen." },
+            { "at": 0, "text": "OVER!", "detail": "108% for a minute. Lift it", "say": "Over! Lift it." },
+            { "at": 30, "text": "HOLD IT", "detail": "Legs burn: that's threshold working", "say": "Hold it." }
+          ]
+        },
+        {
+          "type": "work", "duration": "2:00", "power": 95, "label": "Under",
+          "calls": [
+            { "at": 0, "style": "info", "text": "UNDER", "detail": "Back to 95%. Recover while you work", "say": "Settle back under." },
+            { "at": "1:00", "text": "HOLD IT", "detail": "Don't drift below 95%" }
+          ]
+        },
+        {
+          "type": "work", "duration": "1:00", "power": 108, "label": "Over",
+          "calls": [
+            { "before": 15, "text": "OVER IN 15", "detail": "Get ready to lift it to 108%", "say": "Over in fifteen." },
+            { "at": 0, "text": "OVER!", "detail": "108% for a minute. Lift it", "say": "Over! Lift it." },
+            { "at": 30, "text": "STAY STRONG", "detail": "One more over after this" }
+          ]
+        },
+        {
+          "type": "work", "duration": "2:00", "power": 95, "label": "Under",
+          "calls": [
+            { "at": 0, "style": "info", "text": "UNDER", "detail": "Back to 95%. Recover while you work", "say": "Settle back under." },
+            { "at": "1:00", "text": "FINAL UNDER", "detail": "One more over and the work is done", "say": "One more over and you're done." }
+          ]
+        },
+        {
+          "type": "work", "duration": "1:00", "power": 108, "label": "Over",
+          "calls": [
+            { "before": 15, "text": "LAST OVER IN 15", "detail": "One minute left of the work", "say": "Last over in fifteen. One minute left of the work." },
+            { "at": 0, "text": "LAST ONE · GO!", "detail": "Everything for one minute", "say": "Last one! Everything for one minute!" },
+            { "at": 30, "text": "30 SECONDS!", "detail": "Last 30 of the work. Dig in", "say": "Thirty seconds! Dig in!" },
+            { "toGo": 10, "text": "10 SECONDS!", "detail": "Empty the tank", "say": "Ten seconds! Empty the tank!" }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "steady", "duration": "9:00", "power": 65, "label": "Endurance",
+      "calls": [
+        { "at": 3, "style": "relax", "text": "WORK DONE", "detail": "Three sets done. 9 minutes steady", "say": "That's the work done. Three sets. Now nine minutes steady." },
+        { "at": "1:40", "text": "ENDURANCE", "detail": "Easy, steady. Let the legs flush" },
+        { "at": "3:20", "text": "DRINK", "detail": "Top up your fluids" },
+        { "at": "5:00", "text": "BREATHE", "detail": "Long, slow breaths" },
+        { "at": "6:40", "text": "STAY SMOOTH", "detail": "Even pressure, easy pace" },
+        { "at": "8:00", "text": "NEARLY HOME", "detail": "Cool-down next" }
+      ]
+    },
+    {
+      "type": "cooldown", "duration": "6:00", "from": 60, "to": 40,
+      "calls": [
+        { "at": 3, "text": "COOL DOWN", "detail": "27 minutes of over-unders. Superb", "say": "Cool down. Twenty-seven minutes of over-unders." },
+        { "at": "1:30", "text": "WHAT YOU BUILT", "detail": "Recovering while you work: race fitness", "say": "That's recovering while you work. Real race fitness." },
+        { "at": "3:00", "text": "SPIN IT OUT", "detail": "Easy gear. Let everything settle" },
+        { "toGo": "1:00", "text": "ALMOST DONE", "detail": "One minute. Sit up and breathe" }
+      ]
+    }
+  ],
+  "finish": { "text": "WORKOUT COMPLETE", "detail": "Over and Under · three sets", "say": "Workout complete. Three sets of over-unders." }
+}

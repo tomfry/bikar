@@ -1,0 +1,89 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Bikar workout",
+  "description": "One structured indoor-cycling workout for Bikar, with what the coach says through it. Power is a percentage of the rider's FTP; times are seconds or \"m:ss\".",
+  "type": "object",
+  "required": ["format", "version", "id", "name", "steps"],
+  "additionalProperties": false,
+  "properties": {
+    "format": { "const": "bikar-workout" },
+    "version": { "const": 1 },
+    "id": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$", "maxLength": 60, "description": "Unique; lowercase letters, digits and single hyphens. Not the id of a built-in workout." },
+    "name": { "type": "string", "minLength": 1, "maxLength": 60 },
+    "focus": { "enum": ["recovery", "endurance", "tempo", "sweet-spot", "threshold", "vo2", "anaerobic", "sprint", "cadence", "climbing", "mixed", "test"], "description": "The kind of session. Worked out from the steps if left out. \"test\" is a fitness test ridden like any workout (the ramp test is marked with \"test\": \"ramp\" instead)." },
+    "summary": { "type": "string", "description": "One line, like \"4 × 3 min at 110%, 3 min easy between\". Written for you if left out." },
+    "note": { "type": "string", "description": "Why you'd ride it." },
+    "order": { "type": "integer", "description": "Where it sits among workouts of the same length (built-in workouts)." },
+    "test": { "const": "ramp", "description": "Only Bikar's own ramp test. A rider's file can't be a test." },
+    "steps": { "type": "array", "minItems": 1, "items": { "oneOf": [{ "$ref": "#/$defs/step" }, { "$ref": "#/$defs/set" }] } },
+    "finish": { "$ref": "#/$defs/finish" }
+  },
+  "$defs": {
+    "time": {
+      "description": "Seconds as a number (90), or minutes and seconds as text (\"1:30\", \"1:05:00\").",
+      "oneOf": [{ "type": "number", "minimum": 0 }, { "type": "string", "pattern": "^[0-9]+:[0-5][0-9](:[0-5][0-9])?$" }]
+    },
+    "percent": { "type": "number", "minimum": 20, "maximum": 300, "description": "Percent of FTP: 95, not 0.95." },
+    "calls": { "type": "array", "items": { "$ref": "#/$defs/call" } },
+    "step": {
+      "type": "object",
+      "required": ["type", "duration"],
+      "additionalProperties": false,
+      "properties": {
+        "type": { "enum": ["warmup", "work", "rest", "steady", "cooldown", "ramp"], "description": "\"ramp\" only in Bikar's own ramp test." },
+        "duration": { "$ref": "#/$defs/time" },
+        "power": { "$ref": "#/$defs/percent" },
+        "from": { "$ref": "#/$defs/percent" },
+        "to": { "$ref": "#/$defs/percent" },
+        "cue": { "enum": ["effort", "sprint", "climb", "spin", "steady"], "description": "Default: effort for work, steady otherwise. A warmup with cue spin is an opener." },
+        "cadence": { "type": "integer", "minimum": 30, "maximum": 200, "description": "rpm to aim for." },
+        "heartZone": { "type": "integer", "minimum": 1, "maximum": 5, "description": "A heart-rate zone to ride the step in (1 to 5, by share of maximum heart rate). The power starts at the step's target and moves to keep the heart rate in the zone." },
+        "label": { "type": "string", "description": "Shown on screen. Default: Warm up, Effort, Easy, Steady, Cool down (Opener for a spin warmup)." },
+        "free": { "type": "boolean", "description": "Ride out of ERG (sprints of 30 s or less)." },
+        "calls": { "$ref": "#/$defs/calls", "description": "What the coach says in this step. Leave out for the standard lines; [] for none." },
+        "firstCalls": { "$ref": "#/$defs/calls", "description": "In a set: used instead of calls the first time round." },
+        "lastCalls": { "$ref": "#/$defs/calls", "description": "In a set: used instead of calls the last time round." }
+      },
+      "oneOf": [
+        { "required": ["power"], "not": { "anyOf": [{ "required": ["from"] }, { "required": ["to"] }] } },
+        { "required": ["from", "to"], "not": { "required": ["power"] } }
+      ]
+    },
+    "set": {
+      "type": "object",
+      "required": ["type", "steps"],
+      "additionalProperties": false,
+      "properties": {
+        "type": { "const": "set" },
+        "repeat": { "type": "integer", "minimum": 1, "maximum": 50, "default": 1 },
+        "steps": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/step" }, "description": "Ridden each time round; at least one work step." },
+        "between": { "type": "array", "items": { "$ref": "#/$defs/step" }, "description": "Ridden between the reps, not after the last." }
+      }
+    },
+    "call": {
+      "type": "object",
+      "required": ["text"],
+      "additionalProperties": false,
+      "properties": {
+        "at": { "$ref": "#/$defs/time", "description": "Seconds after the step starts." },
+        "toGo": { "$ref": "#/$defs/time", "description": "Seconds before the step ends." },
+        "before": { "$ref": "#/$defs/time", "description": "Seconds before the step starts." },
+        "text": { "type": "string", "minLength": 1, "maxLength": 22, "description": "The big words on screen." },
+        "detail": { "type": "string", "maxLength": 48, "description": "One line under them." },
+        "say": { "type": "string", "maxLength": 240, "description": "Spoken aloud when voices are on." },
+        "style": { "enum": ["go", "push", "info", "relax", "done"], "description": "Default: go as an effort starts, push in efforts, info before efforts and in warm-ups and steady riding, relax in rests and cool-downs." }
+      },
+      "oneOf": [{ "required": ["at"] }, { "required": ["toGo"] }, { "required": ["before"] }]
+    },
+    "finish": {
+      "type": "object",
+      "required": ["text"],
+      "additionalProperties": false,
+      "properties": {
+        "text": { "type": "string", "minLength": 1, "maxLength": 22 },
+        "detail": { "type": "string", "maxLength": 48 },
+        "say": { "type": "string", "maxLength": 240 }
+      }
+    }
+  }
+}

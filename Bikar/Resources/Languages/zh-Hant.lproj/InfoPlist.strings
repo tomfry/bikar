@@ -1,0 +1,21 @@
+/*
+ Bikar: Chinese, Traditional (中文（繁體）).
+ Machine-translated on 2026-11-14 from the English (en.lproj). Native speakers are welcome to improve it:
+ change the text right of = (never the key on the left), keep every %@ and %lld, and send a pull request.
+ See Bikar/Resources/Languages/README.md.
+*/
+
+/* iOS asks this when Bikar first looks for a trainer or heart-rate monitor. ERG is a trainer mode: keep it as ERG. */
+"NSBluetoothAlwaysUsageDescription" = "Bikar 會連接你的智慧訓練台和心率帶，讀取功率與踏頻，並設定 ERG 阻力。";
+
+/* iOS asks this the first time Bikar saves a ride's screenshots to Photos. */
+"NSPhotoLibraryAddUsageDescription" = "Bikar 會將每次騎乘的三張截圖加入你的照片，方便你放到 Strava 的騎乘紀錄上。";
+
+/* iOS asks this the first time you ride with others on the same Wi-Fi. */
+"NSLocalNetworkUsageDescription" = "多人騎乘會在你的 Wi-Fi 上尋找車手，讓你和同一個房間裡的人比賽。";
+
+/* iOS asks this when you turn on saving rides to Apple Health. */
+"NSHealthUpdateUsageDescription" = "Bikar 會將每次騎乘以室內自行車體能訓練存入「健康」，包含能量、距離、心率、功率與踏頻。";
+
+/* iOS asks this when you turn on Apple Health: what Bikar reads from it. */
+"NSHealthShareUsageDescription" = "Bikar 會讀取你的體重來更新個人資料，並讀取你的體能訓練，避免同一次騎乘儲存兩次。";

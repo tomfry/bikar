@@ -1,0 +1,92 @@
+{
+  "format": "bikar-workout",
+  "version": 1,
+  "id": "tempo-45-steps",
+  "name": "Tempo Steps",
+  "focus": "tempo",
+  "summary": "Tempo blocks of 6, 8 and 10 min at 78, 82 and 86%",
+  "note": "Three tempo blocks, each longer and firmer: a gentle climb in effort.",
+  "order": 50,
+  "steps": [
+    {
+      "type": "warmup", "duration": "7:00", "from": 45, "to": 72,
+      "calls": [
+        { "at": 3, "text": "WARM UP", "detail": "Three tempo steps today", "say": "Warm up easy. Three tempo steps today." },
+        { "at": "1:30", "text": "SPIN THE LEGS", "detail": "Light gear, quick and easy" },
+        { "at": "3:00", "text": "LOOSEN UP", "detail": "Drop your shoulders, soft hands" },
+        { "at": "4:30", "text": "BREATHE DEEP", "detail": "Long, slow breaths as it warms up" },
+        { "at": "5:50", "text": "THE PLAN", "detail": "6, 8, then 10 min, each a step up", "say": "Six, eight, then ten minutes, each a step up." }
+      ]
+    },
+    {
+      "type": "work", "duration": "6:00", "power": 78, "label": "Tempo",
+      "calls": [
+        { "before": 15, "text": "STEP NEXT", "detail": "6 min at 78%. The first step", "say": "Step in fifteen. Six minutes at seventy-eight percent." },
+        { "at": 0, "text": "GO!", "detail": "78% for six minutes", "say": "Go!" },
+        { "at": "3:00", "text": "HALFWAY", "detail": "Hold it right there", "say": "Halfway. Hold it." },
+        { "at": "1:00", "style": "info", "text": "SETTLE", "detail": "A few words at a time, no more" },
+        { "at": "2:30", "style": "info", "text": "DRINK", "detail": "Little and often" },
+        { "at": "4:00", "style": "info", "text": "SMOOTH", "detail": "Even pressure through every stroke" },
+        { "toGo": 30, "text": "30 SECONDS", "detail": "Hold it to the end", "say": "Thirty seconds." },
+        { "toGo": 10, "text": "10 SECONDS", "detail": "Nearly there" }
+      ]
+    },
+    {
+      "type": "rest", "duration": "2:00", "power": 55,
+      "calls": [
+        { "at": 3, "text": "STEP 1 DONE", "detail": "Two minutes easy", "say": "Step one done." },
+        { "at": "1:18", "text": "DRINK", "detail": "Sip while it's easy" }
+      ]
+    },
+    {
+      "type": "work", "duration": "8:00", "power": 82, "label": "Tempo",
+      "calls": [
+        { "before": 15, "text": "STEP NEXT", "detail": "8 min at 82%. The middle step", "say": "Step in fifteen. Eight minutes at eighty-two percent." },
+        { "at": 0, "text": "GO!", "detail": "82% for eight minutes", "say": "Go!" },
+        { "at": "4:00", "text": "HALFWAY", "detail": "Hold it right there", "say": "Halfway. Hold it." },
+        { "at": "1:00", "style": "info", "text": "RHYTHM", "detail": "Lock onto a cadence and keep it" },
+        { "at": "2:30", "style": "info", "text": "RELAX", "detail": "Unclench your jaw. Soft hands" },
+        { "at": "5:30", "text": "HOLD IT", "detail": "Same pace. No drifting" },
+        { "at": "7:00", "style": "info", "text": "STEADY", "detail": "Firm, not frantic" },
+        { "toGo": 30, "text": "30 SECONDS", "detail": "Hold it to the end", "say": "Thirty seconds." },
+        { "toGo": 10, "text": "10 SECONDS", "detail": "Nearly there" }
+      ]
+    },
+    {
+      "type": "rest", "duration": "2:00", "power": 55,
+      "calls": [
+        { "at": 3, "text": "ONE LEFT", "detail": "The longest step is next", "say": "One left. The longest is next." },
+        { "at": "1:18", "text": "SHAKE OUT", "detail": "Loose hands, relaxed shoulders" }
+      ]
+    },
+    {
+      "type": "work", "duration": "10:00", "power": 86, "label": "Tempo",
+      "calls": [
+        { "before": 15, "text": "LAST STEP", "detail": "10 min at 86%. The top step", "say": "Last one in fifteen. Make it count." },
+        { "at": 0, "text": "LAST ONE · GO!", "detail": "86% for ten minutes", "say": "Last one! Make it count." },
+        { "at": "5:00", "text": "HALFWAY", "detail": "Half of the last effort. Dig in", "say": "Halfway. Dig in." },
+        { "at": "1:00", "text": "STEADY", "detail": "Firm, not frantic" },
+        { "at": "2:30", "text": "SETTLE", "detail": "A few words at a time, no more" },
+        { "at": "4:00", "text": "DRINK", "detail": "Little and often" },
+        { "at": "5:30", "text": "LAST ONE", "detail": "Make it your best" },
+        { "at": "7:00", "text": "DIG IN", "detail": "This is where it counts" },
+        { "at": "8:30", "text": "STAY ON IT", "detail": "Don't let the power drift" },
+        { "toGo": 30, "text": "30 SECONDS!", "detail": "The last 30 of the work. Hold it", "say": "Thirty seconds! The last of the work!" },
+        { "toGo": 10, "text": "10 SECONDS!", "detail": "Empty the tank", "say": "Ten seconds! Empty the tank!" }
+      ]
+    },
+    {
+      "type": "cooldown", "duration": "10:00", "from": 60, "to": 40,
+      "calls": [
+        { "at": 3, "text": "COOL DOWN", "detail": "Three steps climbed", "say": "Cool down. Three steps climbed." },
+        { "at": "1:40", "text": "WHAT YOU BUILT", "detail": "Firmer as you tire: real strength", "say": "Getting firmer as you tire builds real strength." },
+        { "at": "3:10", "text": "SPIN IT OUT", "detail": "Easy gear. Let your heart rate fall" },
+        { "at": "4:40", "text": "STRETCH", "detail": "Sit up tall, roll your shoulders" },
+        { "at": "6:10", "text": "DRINK", "detail": "Start refuelling now" },
+        { "at": "7:40", "text": "BREATHE OUT", "detail": "Long, slow breaths" },
+        { "toGo": "1:00", "text": "ALMOST DONE", "detail": "One minute. Easy spin" }
+      ]
+    }
+  ],
+  "finish": { "text": "WORKOUT COMPLETE", "detail": "Tempo Steps · top step reached", "say": "Workout complete. Top step reached." }
+}

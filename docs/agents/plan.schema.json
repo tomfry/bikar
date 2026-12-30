@@ -1,0 +1,51 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Bikar training plan",
+  "description": "A multi-week training plan for Bikar: weeks of sessions by kind, most important first. The rider's own days and hours lay it out; Bikar picks each session's workout and adapts the plan as the weeks go by.",
+  "type": "object",
+  "required": ["format", "version", "id", "name", "goal", "weeks"],
+  "additionalProperties": false,
+  "properties": {
+    "format": { "const": "bikar-plan" },
+    "version": { "const": 1 },
+    "id": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$", "maxLength": 60, "description": "Unique; lowercase letters, digits and single hyphens. Not the id of one of Bikar's own plans." },
+    "name": { "type": "string", "minLength": 1, "maxLength": 40 },
+    "summary": { "type": "string", "maxLength": 120, "description": "One line, like \"Six weeks of sweet spot and threshold to lift your FTP\"." },
+    "note": { "type": "string", "maxLength": 600, "description": "Who it's for and how it works, a few sentences." },
+    "goal": { "enum": ["ftp", "base", "climbing", "sportive", "comeback", "race", "maintain"] },
+    "order": { "type": "integer", "description": "Where it sits among the plans (Bikar's own plans)." },
+    "hours": { "$ref": "#/$defs/pair", "description": "The weekly hours it's made for, fewest first, each 1 to 30. Default [3, 12]." },
+    "days": { "$ref": "#/$defs/pair", "description": "The riding days a week it's made for, fewest first, each 1 to 7. Default [3, 6]." },
+    "repeat": { "type": "boolean", "description": "Starts again from week 1 when it ends (a maintenance plan). Default false." },
+    "weeks": { "type": "array", "minItems": 1, "maxItems": 24, "items": { "$ref": "#/$defs/week" } }
+  },
+  "$defs": {
+    "pair": { "type": "array", "minItems": 2, "maxItems": 2, "items": { "type": "number" } },
+    "week": {
+      "type": "object",
+      "required": ["phase", "load", "sessions"],
+      "additionalProperties": false,
+      "properties": {
+        "phase": { "type": "string", "minLength": 1, "maxLength": 24, "description": "Shown on the calendar: \"Base\", \"Build\", \"Recovery\", \"Peak\", \"Taper\"." },
+        "load": { "type": "number", "minimum": 0.3, "maximum": 1.5, "description": "How much of the rider's weekly hours the week uses: 1 is all of them." },
+        "note": { "type": "string", "maxLength": 300, "description": "What the week is for." },
+        "sessions": { "type": "array", "minItems": 1, "maxItems": 7, "items": { "$ref": "#/$defs/session" }, "description": "Most important first: a rider with fewer days rides the first ones (and the test, if there is one)." }
+      }
+    },
+    "session": {
+      "type": "object",
+      "required": ["kind"],
+      "additionalProperties": false,
+      "properties": {
+        "kind": { "enum": ["recovery", "endurance", "tempo", "sweet-spot", "threshold", "vo2", "anaerobic", "sprint", "cadence", "climbing", "mixed", "test"] },
+        "share": { "type": "number", "minimum": 0.1, "maximum": 5, "description": "Its share of the week's time against the other sessions. Default 1. A test's length is its own." },
+        "long": { "type": "boolean", "description": "The week's long ride, on the rider's long-ride day. Endurance only; one a week." },
+        "minutes": { "$ref": "#/$defs/pair", "description": "Shortest and longest, in minutes, each 15 to 360. Default: the kind's own range." },
+        "workout": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$", "description": "A workout's id, to ride that one rather than one chosen by kind and length." },
+        "race": { "type": "boolean", "description": "A race on the calendar may be ridden as this session. Not for a test." },
+        "day": { "enum": ["first", "last"], "description": "Where in the week it goes. A test goes first unless this says last." },
+        "note": { "type": "string", "maxLength": 200, "description": "Why it's in the plan this week." }
+      }
+    }
+  }
+}

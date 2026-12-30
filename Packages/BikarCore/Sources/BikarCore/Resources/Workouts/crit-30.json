@@ -1,0 +1,217 @@
+{
+  "format": "bikar-workout",
+  "version": 1,
+  "id": "crit-30",
+  "name": "Bell Lap",
+  "focus": "mixed",
+  "summary": "A crit: corner sprints, a bridge to the break, the bell and a sprint",
+  "note": "Corners, attacks and a sprint: a criterium's changes of pace in half an hour.",
+  "order": 34,
+  "steps": [
+    {
+      "type": "warmup", "duration": "6:00", "from": 45, "to": 75,
+      "calls": [
+        { "at": 3, "text": "WARM UP", "detail": "A crit today: corners, a break, a sprint", "say": "Warm up easy. It's a crit today: corners, a break, the bell and a sprint." },
+        { "at": "1:20", "text": "SPIN THE LEGS", "detail": "Easy gear. Get the blood moving" },
+        { "at": "2:40", "text": "LOOSEN UP", "detail": "Shoulders down, soft hands" },
+        { "at": "4:00", "text": "RACE PLAN", "detail": "Kick out of every corner. Sit in between", "say": "The plan: kick out of every corner, and sit in between." }
+      ]
+    },
+    {
+      "type": "warmup", "duration": "0:20", "power": 95, "cue": "spin", "cadence": 100,
+      "calls": [
+        { "at": 0, "text": "OPENER", "detail": "20 s at 100 rpm. Wake the legs up", "say": "Opener. Wake the legs up." }
+      ]
+    },
+    { "type": "warmup", "duration": "0:40", "power": 60, "calls": [] },
+    {
+      "type": "set",
+      "steps": [
+        {
+          "type": "work", "duration": "0:15", "power": 150, "cue": "sprint", "label": "Corner", "free": true,
+          "calls": [
+            { "before": 15, "text": "ON THE LINE", "detail": "The gun in 15. Fight for the wheels", "say": "On the line. The gun goes in fifteen." },
+            { "at": 0, "text": "THE GUN · GO!", "detail": "15 s flat out. Get a good position", "say": "Go! Get a good position." }
+          ]
+        },
+        {
+          "type": "rest", "duration": "0:45", "power": 85, "label": "Bunch",
+          "calls": [
+            { "at": 5, "text": "IN THE BUNCH", "detail": "85%. Sit in and save it", "say": "Sit in. Save it." }
+          ]
+        },
+        {
+          "type": "work", "duration": "0:15", "power": 150, "cue": "sprint", "label": "Corner", "free": true,
+          "calls": [
+            { "at": 0, "text": "CORNER · KICK!", "detail": "15 s hard out of the bend", "say": "Corner! Kick!" }
+          ]
+        },
+        {
+          "type": "rest", "duration": "0:45", "power": 85, "label": "Bunch",
+          "calls": [
+            { "at": 5, "text": "BACK ON THE WHEEL", "detail": "Tuck in. Breathe it down" }
+          ]
+        },
+        {
+          "type": "work", "duration": "0:15", "power": 150, "cue": "sprint", "label": "Corner", "free": true,
+          "calls": [
+            { "at": 0, "text": "CORNER · KICK!", "detail": "Accelerate out of the bend", "say": "Kick!" }
+          ]
+        },
+        {
+          "type": "rest", "duration": "0:45", "power": 85, "label": "Bunch",
+          "calls": [
+            { "at": 5, "text": "STAY NEAR THE FRONT", "detail": "Fewer gaps to close up there" }
+          ]
+        },
+        {
+          "type": "work", "duration": "0:15", "power": 150, "cue": "sprint", "label": "Corner", "free": true,
+          "calls": [
+            { "at": 0, "text": "CORNER · KICK!", "detail": "Out of the saddle if you like", "say": "Kick!" }
+          ]
+        },
+        {
+          "type": "rest", "duration": "0:45", "power": 85, "label": "Bunch",
+          "calls": [
+            { "at": 5, "text": "HOLD THE WHEEL", "detail": "Don't let the gap open" }
+          ]
+        },
+        {
+          "type": "work", "duration": "0:15", "power": 150, "cue": "sprint", "label": "Corner", "free": true,
+          "calls": [
+            { "at": 0, "text": "CORNER · KICK!", "detail": "Every lap the same. Commit", "say": "Kick!" }
+          ]
+        },
+        {
+          "type": "rest", "duration": "0:45", "power": 85, "label": "Bunch",
+          "calls": [
+            { "at": 5, "text": "BREATHE", "detail": "Recovering at race pace: that's a crit" }
+          ]
+        },
+        {
+          "type": "work", "duration": "0:15", "power": 150, "cue": "sprint", "label": "Corner", "free": true,
+          "calls": [
+            { "at": 0, "text": "CORNER · KICK!", "detail": "Quick jump, then settle", "say": "Kick!" }
+          ]
+        },
+        {
+          "type": "rest", "duration": "0:45", "power": 85, "label": "Bunch",
+          "calls": [
+            { "at": 5, "text": "STAY ALERT", "detail": "The pace is rising. Be ready" }
+          ]
+        },
+        {
+          "type": "work", "duration": "0:15", "power": 150, "cue": "sprint", "label": "Corner", "free": true,
+          "calls": [
+            { "at": 0, "text": "CORNER · KICK!", "detail": "Stay with it. Don't let go", "say": "Kick!" }
+          ]
+        },
+        {
+          "type": "rest", "duration": "0:45", "power": 85, "label": "Bunch",
+          "calls": [
+            { "at": 5, "text": "WATCH THE FRONT", "detail": "A break's about to go. Be ready", "say": "Watch the front. A break's about to go." }
+          ]
+        },
+        {
+          "type": "work", "duration": "0:15", "power": 150, "cue": "sprint", "label": "Corner", "free": true,
+          "calls": [
+            { "at": 0, "text": "ATTACK · GO!", "detail": "Kick out of the bend and go clear", "say": "Attack! Go clear!" }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "work", "duration": "2:00", "power": 115, "label": "Bridge",
+      "calls": [
+        { "at": 0, "text": "BRIDGE!", "detail": "2 min at 115%. Get across to the break", "say": "Now bridge! Two minutes. Get across." },
+        { "at": 45, "text": "CLOSING IN", "detail": "Steady pressure. Don't blow up" },
+        { "at": "1:15", "text": "NEARLY ACROSS", "detail": "Hold it. The gap's coming down", "say": "The gap's coming down." },
+        { "toGo": 20, "text": "ALMOST THERE", "detail": "20 seconds and you're across" }
+      ]
+    },
+    {
+      "type": "work", "duration": "2:00", "power": 100, "label": "Break",
+      "calls": [
+        { "at": 0, "text": "IN THE BREAK", "detail": "100%. Take your turns, hold it steady", "say": "You're in the break. Take your turns." },
+        { "at": 40, "text": "TAKE A TURN", "detail": "Smooth pressure on the front" },
+        { "at": "1:20", "text": "KEEP IT GOING", "detail": "Every second away counts" },
+        { "toGo": 15, "text": "BUNCH CLOSING", "detail": "They're coming. Hold it to the end", "say": "The bunch is closing. Hold it." }
+      ]
+    },
+    {
+      "type": "steady", "duration": "1:45", "power": 75, "label": "Sit in",
+      "calls": [
+        { "at": 0, "text": "CAUGHT", "detail": "Back in the bunch. Recover while you can", "say": "Caught. Back in the bunch. Recover while you can." },
+        { "at": 50, "text": "DRINK", "detail": "Quick sip. Three laps to go" }
+      ]
+    },
+    {
+      "type": "set",
+      "steps": [
+        {
+          "type": "work", "duration": "0:15", "power": 150, "cue": "sprint", "label": "Corner", "free": true,
+          "calls": [
+            { "before": 15, "text": "THREE TO GO", "detail": "Three laps, three corners. Stay up front", "say": "Three laps to go. Stay near the front." },
+            { "at": 0, "text": "CORNER · KICK!", "detail": "15 s hard. Hold your place", "say": "Kick!" }
+          ]
+        },
+        {
+          "type": "rest", "duration": "0:45", "power": 85, "label": "Bunch",
+          "calls": [
+            { "at": 5, "text": "HOLD YOUR PLACE", "detail": "Don't drift back now" }
+          ]
+        },
+        {
+          "type": "work", "duration": "0:15", "power": 150, "cue": "sprint", "label": "Corner", "free": true,
+          "calls": [
+            { "at": 0, "text": "CORNER · KICK!", "detail": "Two to go. Fight for the wheel", "say": "Kick!" }
+          ]
+        },
+        {
+          "type": "rest", "duration": "0:45", "power": 85, "label": "Bunch",
+          "calls": [
+            { "at": 5, "text": "ONE MORE BEND", "detail": "Then the bell", "say": "One more bend, then the bell." }
+          ]
+        },
+        {
+          "type": "work", "duration": "0:15", "power": 150, "cue": "sprint", "label": "Corner", "free": true,
+          "calls": [
+            { "at": 0, "text": "CORNER · KICK!", "detail": "Last bend before the bell", "say": "Kick!" }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "rest", "duration": "0:45", "power": 85, "label": "Bunch",
+      "calls": [
+        { "at": 5, "text": "SIT IN", "detail": "Bell coming. Get ready to move up", "say": "The bell's coming." }
+      ]
+    },
+    {
+      "type": "work", "duration": "1:00", "power": 110, "label": "Bell lap",
+      "calls": [
+        { "before": 15, "text": "BELL IN 15", "detail": "Last lap: 1 min at 110%, then sprint", "say": "The bell in fifteen. One lap to go." },
+        { "at": 0, "text": "THE BELL!", "detail": "Move up. 110% for a minute", "say": "That's the bell! Move up." },
+        { "at": 30, "text": "MOVE UP", "detail": "Find a wheel near the front", "say": "Move up." }
+      ]
+    },
+    {
+      "type": "work", "duration": "0:20", "power": 170, "cue": "sprint", "label": "Sprint", "free": true,
+      "calls": [
+        { "before": 15, "text": "SPRINT IN 15", "detail": "20 s flat out to the line", "say": "Sprint in fifteen. Wait for it." },
+        { "at": 0, "text": "FINAL SPRINT!", "detail": "Everything to the line", "say": "Sprint! Everything to the line!" },
+        { "at": 12, "text": "TO THE LINE", "detail": "Throw the bike", "say": "To the line!" }
+      ]
+    },
+    {
+      "type": "cooldown", "duration": "5:40", "from": 60, "to": 40,
+      "calls": [
+        { "at": 5, "text": "RACE OVER", "detail": "17 minutes of crit racing. Well raced", "say": "Race over. Well raced." },
+        { "at": "1:30", "text": "SPIN IT OUT", "detail": "Easy gear. Let the heart rate fall" },
+        { "at": "3:00", "text": "WHAT YOU BUILT", "detail": "Recovering at race pace, between efforts", "say": "That's recovering at race pace, between efforts. Exactly what a crit asks." },
+        { "toGo": "1:00", "text": "ALMOST DONE", "detail": "One minute. Sit up and breathe" }
+      ]
+    }
+  ],
+  "finish": { "text": "RACE COMPLETE", "detail": "Bell Lap · crit raced and done", "say": "That's the race. Well ridden." }
+}

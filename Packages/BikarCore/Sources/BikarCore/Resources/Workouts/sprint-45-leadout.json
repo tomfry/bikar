@@ -1,0 +1,153 @@
+{
+  "format": "bikar-workout",
+  "version": 1,
+  "id": "sprint-45-leadout",
+  "name": "Lead-Out",
+  "focus": "sprint",
+  "summary": "5 × 1 min at 110% into a 15 s sprint",
+  "note": "A fast lead-out, then the sprint: how most races are won.",
+  "order": 83,
+  "steps": [
+    {
+      "type": "warmup", "duration": "8:00", "from": 45, "to": 72,
+      "calls": [
+        { "at": 3, "text": "WARM UP", "detail": "Five lead-outs and sprints", "say": "Warm up easy. Five lead-outs and sprints today." },
+        { "at": "1:30", "text": "SPIN THE LEGS", "detail": "Light gear, quick and easy" },
+        { "at": "3:00", "text": "LOOSEN UP", "detail": "Drop your shoulders, soft hands" },
+        { "at": "4:30", "text": "BREATHE DEEP", "detail": "Long, slow breaths as it warms up" },
+        { "at": "6:00", "text": "DRINK", "detail": "A few sips before the work starts" },
+        { "at": "6:50", "text": "THE PLAN", "detail": "1 min fast, then 15 s flat out. Five", "say": "A minute fast, then fifteen seconds flat out, five times." }
+      ]
+    },
+    {
+      "type": "warmup", "duration": "0:20", "power": 95, "cue": "spin", "cadence": 100,
+      "calls": [
+        { "at": 0, "text": "OPENER", "detail": "20 s quick at 100 rpm", "say": "Opener. Quick feet." }
+      ]
+    },
+    { "type": "warmup", "duration": "0:40", "power": 60, "calls": [] },
+    {
+      "type": "set",
+      "steps": [
+        {
+          "type": "work", "duration": "1:00", "power": 110, "label": "Lead-out",
+          "calls": [
+            { "before": 15, "text": "LEAD-OUT 1 OF 5", "detail": "1 min at 110%, then sprint", "say": "First lead-out in fifteen. A minute at a hundred and ten percent." },
+            { "at": 0, "text": "GO!", "detail": "110% for a minute", "say": "Go!" },
+            { "at": 30, "text": "HOLD IT", "detail": "It's meant to burn" }
+          ]
+        },
+        {
+          "type": "work", "duration": "0:15", "power": 170, "cue": "sprint", "label": "Sprint", "free": true,
+          "calls": [
+            { "at": 0, "text": "SPRINT!", "detail": "Everything you've got for 15 s" }
+          ]
+        },
+        {
+          "type": "rest", "duration": "4:00", "power": 50,
+          "calls": [
+            { "at": 3, "text": "LEAD-OUT 1 DONE", "detail": "Spin easy. Four minutes to recover", "say": "Lead-out one done. Spin easy." },
+            { "at": "1:18", "style": "info", "text": "RESET", "detail": "Mind on the next one" },
+            { "at": "2:33", "text": "SHAKE OUT", "detail": "Loose hands, relaxed shoulders" }
+          ]
+        },
+        {
+          "type": "work", "duration": "1:00", "power": 110, "label": "Lead-out",
+          "calls": [
+            { "before": 15, "text": "LEAD-OUT 2 OF 5", "detail": "1 min at 110%", "say": "Lead-out two in fifteen." },
+            { "at": 0, "text": "GO!", "detail": "110% for a minute", "say": "Go!" },
+            { "at": 30, "text": "BREATHE", "detail": "Big breaths. Keep turning" }
+          ]
+        },
+        {
+          "type": "work", "duration": "0:15", "power": 170, "cue": "sprint", "label": "Sprint", "free": true,
+          "calls": [
+            { "at": 0, "text": "SPRINT!", "detail": "Everything you've got for 15 s" }
+          ]
+        },
+        {
+          "type": "rest", "duration": "4:00", "power": 50,
+          "calls": [
+            { "at": 3, "text": "LEAD-OUT 2 DONE", "detail": "Spin easy. Four minutes to recover", "say": "Lead-out two done. Spin easy." },
+            { "at": "1:18", "text": "SPIN EASY", "detail": "Let the legs refill" },
+            { "at": "2:33", "text": "DRINK", "detail": "Sip while it's easy" }
+          ]
+        },
+        {
+          "type": "work", "duration": "1:00", "power": 110, "label": "Lead-out",
+          "calls": [
+            { "before": 15, "text": "LEAD-OUT 3 OF 5", "detail": "1 min at 110%", "say": "Lead-out three in fifteen." },
+            { "at": 0, "text": "GO!", "detail": "110% for a minute", "say": "Go!" },
+            { "at": 30, "text": "HOLD IT", "detail": "It's meant to burn" }
+          ]
+        },
+        {
+          "type": "work", "duration": "0:15", "power": 170, "cue": "sprint", "label": "Sprint", "free": true,
+          "calls": [
+            { "at": 0, "text": "SPRINT!", "detail": "Everything you've got for 15 s" }
+          ]
+        },
+        {
+          "type": "rest", "duration": "4:00", "power": 50,
+          "calls": [
+            { "at": 3, "text": "LEAD-OUT 3 DONE", "detail": "Spin easy. Four minutes to recover", "say": "Lead-out three done. Spin easy." },
+            { "at": "1:18", "text": "BREATHE", "detail": "Slow it right down" },
+            { "at": "2:33", "text": "STAY LOOSE", "detail": "Easy gear, quick legs" }
+          ]
+        },
+        {
+          "type": "work", "duration": "1:00", "power": 110, "label": "Lead-out",
+          "calls": [
+            { "before": 15, "text": "LEAD-OUT 4 OF 5", "detail": "1 min at 110%", "say": "Lead-out four in fifteen." },
+            { "at": 0, "text": "GO!", "detail": "110% for a minute", "say": "Go!" },
+            { "at": 30, "text": "BREATHE", "detail": "Big breaths. Keep turning" }
+          ]
+        },
+        {
+          "type": "work", "duration": "0:15", "power": 170, "cue": "sprint", "label": "Sprint", "free": true,
+          "calls": [
+            { "at": 0, "text": "SPRINT!", "detail": "Everything you've got for 15 s" }
+          ]
+        },
+        {
+          "type": "rest", "duration": "4:00", "power": 50,
+          "calls": [
+            { "at": 3, "text": "ONE LEFT", "detail": "Recover well. The last is the big one", "say": "One left. Recover well." },
+            { "at": "1:18", "style": "info", "text": "RESET", "detail": "Mind on the next one" },
+            { "at": "2:33", "text": "SHAKE OUT", "detail": "Loose hands, relaxed shoulders" }
+          ]
+        },
+        {
+          "type": "work", "duration": "1:00", "power": 110, "label": "Lead-out",
+          "calls": [
+            { "before": 15, "text": "LEAD-OUT 5 OF 5", "detail": "1 min at 110%", "say": "Lead-out five in fifteen." },
+            { "at": 0, "text": "GO!", "detail": "110% for a minute", "say": "Go!" },
+            { "at": 30, "text": "HOLD IT", "detail": "It's meant to burn" }
+          ]
+        },
+        {
+          "type": "work", "duration": "0:15", "power": 170, "cue": "sprint", "label": "Sprint", "free": true,
+          "calls": [
+            { "at": 0, "text": "LAST ONE · SPRINT!", "detail": "Everything you've got for 15 s", "say": "Last one! Make it count." }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "cooldown", "duration": "13:45", "from": 60, "to": 40,
+      "calls": [
+        { "at": 3, "text": "COOL DOWN", "detail": "Five lead-outs, five sprints", "say": "Cool down. Five lead-outs, five sprints." },
+        { "at": "1:40", "text": "WHAT YOU BUILT", "detail": "Sprinting when tired wins races", "say": "Sprinting off a fast lead-out is how races are won." },
+        { "at": "3:10", "text": "SPIN IT OUT", "detail": "Easy gear. Let your heart rate fall" },
+        { "at": "4:40", "text": "STRETCH", "detail": "Sit up tall, roll your shoulders" },
+        { "at": "6:10", "text": "DRINK", "detail": "Start refuelling now" },
+        { "at": "7:40", "text": "BREATHE OUT", "detail": "Long, slow breaths" },
+        { "at": "9:10", "text": "SPIN IT OUT", "detail": "Easy gear. Let your heart rate fall" },
+        { "at": "10:40", "text": "STRETCH", "detail": "Sit up tall, roll your shoulders" },
+        { "at": "12:10", "text": "DRINK", "detail": "Start refuelling now" },
+        { "toGo": "1:00", "text": "ALMOST DONE", "detail": "One minute. Easy spin" }
+      ]
+    }
+  ],
+  "finish": { "text": "WORKOUT COMPLETE", "detail": "Lead-Out · five sprints", "say": "Workout complete. Five sprints." }
+}

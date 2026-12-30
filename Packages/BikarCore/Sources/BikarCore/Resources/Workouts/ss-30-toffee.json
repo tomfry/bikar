@@ -1,0 +1,82 @@
+{
+  "format": "bikar-workout",
+  "version": 1,
+  "id": "ss-30-toffee",
+  "name": "Toffee",
+  "focus": "sweet-spot",
+  "summary": "4, 6 and 8 min at 90%, 2 min easy between",
+  "note": "Sweet spot that stretches: each block longer than the last, so the longest comes once you're settled.",
+  "order": 105,
+  "steps": [
+    {
+      "type": "warmup", "duration": "4:00", "from": 45, "to": 72,
+      "calls": [
+        { "at": 3, "text": "WARM UP", "detail": "Three sweet spot blocks, each longer", "say": "Warm up easy. Three sweet spot blocks today, each one longer." },
+        { "at": "1:30", "text": "SPIN THE LEGS", "detail": "Light gear, quick and easy" },
+        { "at": "2:50", "text": "THE PLAN", "detail": "4, 6, then 8 min at 90%", "say": "Four, six, then eight minutes at ninety percent." }
+      ]
+    },
+    {
+      "type": "work", "duration": "4:00", "power": 90, "label": "Sweet spot",
+      "calls": [
+        { "before": 15, "text": "BLOCK 1 OF 3", "detail": "4 min at 90%. Find the pace", "say": "First block in fifteen. Four minutes at ninety percent." },
+        { "at": 0, "text": "GO!", "detail": "90% for four minutes", "say": "Go!" },
+        { "at": "2:00", "text": "HALFWAY", "detail": "Hold it right there", "say": "Halfway. Hold it." },
+        { "at": "1:00", "style": "info", "text": "RELAX UP TOP", "detail": "Loose shoulders, still upper body" },
+        { "at": "2:30", "style": "info", "text": "SMOOTH", "detail": "Round pedal strokes, even pressure" },
+        { "toGo": 30, "text": "30 SECONDS", "detail": "Hold it to the end", "say": "Thirty seconds." },
+        { "toGo": 10, "text": "10 SECONDS", "detail": "Nearly there" }
+      ]
+    },
+    {
+      "type": "rest", "duration": "2:00", "power": 55,
+      "calls": [
+        { "at": 3, "text": "BLOCK 1 DONE", "detail": "Two minutes easy", "say": "Block one done." },
+        { "at": "1:18", "text": "DRINK", "detail": "Sip while it's easy" }
+      ]
+    },
+    {
+      "type": "work", "duration": "6:00", "power": 90, "label": "Sweet spot",
+      "calls": [
+        { "before": 15, "text": "BLOCK 2 OF 3", "detail": "6 min at 90%. Same pace, longer", "say": "Block two in fifteen. Six minutes, same pace." },
+        { "at": 0, "text": "GO!", "detail": "90% for six minutes", "say": "Go!" },
+        { "at": "3:00", "text": "HALFWAY", "detail": "Hold it right there", "say": "Halfway. Hold it." },
+        { "at": "1:00", "text": "FOCUS", "detail": "Just this minute. Then the next" },
+        { "at": "2:30", "text": "STAY PATIENT", "detail": "Sweet spot rewards the steady" },
+        { "at": "4:00", "style": "info", "text": "BREATHE", "detail": "Long breaths out, from the belly" },
+        { "toGo": 30, "text": "30 SECONDS", "detail": "Hold it to the end", "say": "Thirty seconds." },
+        { "toGo": 10, "text": "10 SECONDS", "detail": "Nearly there" }
+      ]
+    },
+    {
+      "type": "rest", "duration": "2:00", "power": 55,
+      "calls": [
+        { "at": 3, "text": "ONE LEFT", "detail": "The longest block is next", "say": "One left. The longest is next." },
+        { "at": "1:18", "text": "SHAKE OUT", "detail": "Loose hands, relaxed shoulders" }
+      ]
+    },
+    {
+      "type": "work", "duration": "8:00", "power": 90, "label": "Sweet spot",
+      "calls": [
+        { "before": 15, "text": "LAST BLOCK", "detail": "8 min at 90%. The long one", "say": "Last one in fifteen. Make it count." },
+        { "at": 0, "text": "LAST ONE · GO!", "detail": "90% for eight minutes", "say": "Last one! Make it count." },
+        { "at": "4:00", "text": "HALFWAY", "detail": "Half of the last effort. Dig in", "say": "Halfway. Dig in." },
+        { "at": "1:00", "text": "SETTLE IN", "detail": "Hard but controlled. Breathe deep" },
+        { "at": "2:30", "text": "RELAX UP TOP", "detail": "Loose shoulders, still upper body" },
+        { "at": "5:30", "text": "NEARLY THERE", "detail": "The last of the work" },
+        { "at": "7:00", "text": "LAST ONE", "detail": "Make it your best" },
+        { "toGo": 30, "text": "30 SECONDS!", "detail": "The last 30 of the work. Hold it", "say": "Thirty seconds! The last of the work!" },
+        { "toGo": 10, "text": "10 SECONDS!", "detail": "Empty the tank", "say": "Ten seconds! Empty the tank!" }
+      ]
+    },
+    {
+      "type": "cooldown", "duration": "4:00", "from": 60, "to": 40,
+      "calls": [
+        { "at": 3, "text": "COOL DOWN", "detail": "18 minutes of sweet spot, stretched", "say": "Cool down. Eighteen minutes of sweet spot." },
+        { "at": "1:40", "text": "WHAT YOU BUILT", "detail": "Longer each time builds staying power", "say": "Longer each time builds staying power." },
+        { "toGo": "1:00", "text": "ALMOST DONE", "detail": "One minute. Easy spin" }
+      ]
+    }
+  ],
+  "finish": { "text": "WORKOUT COMPLETE", "detail": "Toffee · 4, 6 and 8 at 90%", "say": "Workout complete. Sweet spot, stretched." }
+}

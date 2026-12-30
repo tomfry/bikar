@@ -1,0 +1,21 @@
+/*
+ Bikar: Polish (Polski).
+ Machine-translated on 2026-11-14 from the English (en.lproj). Native speakers are welcome to improve it:
+ change the text right of = (never the key on the left), keep every %@ and %lld, and send a pull request.
+ See Bikar/Resources/Languages/README.md.
+*/
+
+/* iOS asks this when Bikar first looks for a trainer or heart-rate monitor. ERG is a trainer mode: keep it as ERG. */
+"NSBluetoothAlwaysUsageDescription" = "Bikar łączy się z Twoim inteligentnym trenażerem i czujnikiem tętna, by odczytywać moc i kadencję oraz ustawiać opór ERG.";
+
+/* iOS asks this the first time Bikar saves a ride's screenshots to Photos. */
+"NSPhotoLibraryAddUsageDescription" = "Bikar dodaje do Twoich zdjęć trzy zrzuty ekranu z każdej jazdy, by można je było dodać do jazdy w Strava.";
+
+/* iOS asks this the first time you ride with others on the same Wi-Fi. */
+"NSLocalNetworkUsageDescription" = "Jazda z innymi wyszukuje kolarzy w Twojej sieci Wi-Fi, by można było ścigać się z osobami w tym samym pomieszczeniu.";
+
+/* iOS asks this when you turn on saving rides to Apple Health. */
+"NSHealthUpdateUsageDescription" = "Bikar zapisuje każdą jazdę w Zdrowiu jako trening jazdy na rowerze w pomieszczeniu, z energią, dystansem, tętnem, mocą i kadencją.";
+
+/* iOS asks this when you turn on Apple Health: what Bikar reads from it. */
+"NSHealthShareUsageDescription" = "Bikar odczytuje Twoją wagę, by profil był aktualny, oraz Twoje treningi, by nigdy nie zapisać tej samej jazdy dwa razy.";

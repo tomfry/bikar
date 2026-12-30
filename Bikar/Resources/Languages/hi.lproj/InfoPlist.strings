@@ -1,0 +1,21 @@
+/*
+ Bikar: Hindi (हिन्दी).
+ Machine-translated on 2026-11-14 from the English (en.lproj). Native speakers are welcome to improve it:
+ change the text right of = (never the key on the left), keep every %@ and %lld, and send a pull request.
+ See Bikar/Resources/Languages/README.md.
+*/
+
+/* iOS asks this when Bikar first looks for a trainer or heart-rate monitor. ERG is a trainer mode: keep it as ERG. */
+"NSBluetoothAlwaysUsageDescription" = "Bikar आपके स्मार्ट ट्रेनर और हार्ट रेट मॉनिटर से कनेक्ट होता है, ताकि पावर और कैडेंस पढ़ सके और ERG रेज़िस्टेंस सेट कर सके।";
+
+/* iOS asks this the first time Bikar saves a ride's screenshots to Photos. */
+"NSPhotoLibraryAddUsageDescription" = "Bikar हर राइड के तीन स्क्रीनशॉट आपकी फ़ोटो में जोड़ता है, ताकि आप उन्हें Strava में राइड पर लगा सकें।";
+
+/* iOS asks this the first time you ride with others on the same Wi-Fi. */
+"NSLocalNetworkUsageDescription" = "‘दूसरों के साथ राइड’ आपके Wi-Fi पर राइडर ढूँढती है, ताकि आप उसी कमरे में मौजूद लोगों से रेस कर सकें।";
+
+/* iOS asks this when you turn on saving rides to Apple Health. */
+"NSHealthUpdateUsageDescription" = "Bikar हर राइड को Health में इनडोर साइकलिंग वर्कआउट के रूप में सेव करता है, उसकी एनर्जी, दूरी, हार्ट रेट, पावर और कैडेंस के साथ।";
+
+/* iOS asks this when you turn on Apple Health: what Bikar reads from it. */
+"NSHealthShareUsageDescription" = "Bikar आपकी प्रोफ़ाइल अप-टू-डेट रखने के लिए आपका वज़न पढ़ता है, और आपके वर्कआउट भी, ताकि कोई राइड कभी दो बार सेव न हो।";

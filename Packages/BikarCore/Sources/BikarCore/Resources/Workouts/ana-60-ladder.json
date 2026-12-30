@@ -1,0 +1,175 @@
+{
+  "format": "bikar-workout",
+  "version": 1,
+  "id": "ana-60-ladder",
+  "name": "Lactic Ladder",
+  "focus": "anaerobic",
+  "summary": "2 ladders of 30, 45, 60 and 90 s, harder as they shorten",
+  "note": "Efforts from half a minute to a minute and a half, twice: every kind of hard.",
+  "order": 78,
+  "steps": [
+    {
+      "type": "warmup", "duration": "10:00", "from": 45, "to": 72,
+      "calls": [
+        { "at": 3, "text": "WARM UP", "detail": "Two ladders of hard efforts", "say": "Warm up easy. Two ladders of hard efforts." },
+        { "at": "1:30", "text": "SPIN THE LEGS", "detail": "Light gear, quick and easy" },
+        { "at": "3:00", "text": "LOOSEN UP", "detail": "Drop your shoulders, soft hands" },
+        { "at": "4:30", "text": "BREATHE DEEP", "detail": "Long, slow breaths as it warms up" },
+        { "at": "6:00", "text": "DRINK", "detail": "A few sips before the work starts" },
+        { "at": "7:30", "text": "FIND YOUR RHYTHM", "detail": "Smooth pedalling, 85 to 95 rpm" },
+        { "at": "8:50", "text": "THE PLAN", "detail": "30, 45, 60, then 90 s. Twice", "say": "Thirty, forty-five, sixty, then ninety seconds. Twice." }
+      ]
+    },
+    {
+      "type": "warmup", "duration": "0:20", "power": 95, "cue": "spin", "cadence": 100,
+      "calls": [
+        { "at": 0, "text": "OPENER", "detail": "20 s quick at 100 rpm", "say": "Opener. Quick feet." }
+      ]
+    },
+    { "type": "warmup", "duration": "0:40", "power": 60, "calls": [] },
+    {
+      "type": "work", "duration": "0:30", "power": 150, "label": "Anaerobic",
+      "calls": [
+        { "before": 15, "text": "RUNG NEXT", "detail": "30 s at 150%. The first rung", "say": "Rung in fifteen. Thirty seconds at a hundred and fifty percent." },
+        { "at": 0, "text": "GO!", "detail": "150% for thirty seconds", "say": "Go!" },
+        { "at": 15, "text": "BREATHE", "detail": "Big breaths. Keep turning" }
+      ]
+    },
+    {
+      "type": "rest", "duration": "2:00", "power": 50,
+      "calls": [
+        { "at": 3, "text": "RUNG 1 DONE", "detail": "Two minutes easy", "say": "Rung one done." },
+        { "at": "1:18", "text": "DRINK", "detail": "Sip while it's easy" }
+      ]
+    },
+    {
+      "type": "work", "duration": "0:45", "power": 140, "label": "Anaerobic",
+      "calls": [
+        { "before": 15, "text": "RUNG NEXT", "detail": "45 s at 140%", "say": "Rung in fifteen. Forty-five seconds at a hundred and forty percent." },
+        { "at": 0, "text": "GO!", "detail": "140% for forty-five seconds", "say": "Go!" },
+        { "at": 22, "text": "STAY ON IT", "detail": "Don't back off now" }
+      ]
+    },
+    {
+      "type": "rest", "duration": "2:30", "power": 50,
+      "calls": [
+        { "at": 3, "text": "RUNG 2 DONE", "detail": "Two and a half minutes easy", "say": "Rung two done." },
+        { "at": "1:18", "text": "SHAKE OUT", "detail": "Loose hands, relaxed shoulders" }
+      ]
+    },
+    {
+      "type": "work", "duration": "1:00", "power": 130, "label": "Anaerobic",
+      "calls": [
+        { "before": 15, "text": "RUNG NEXT", "detail": "1 min at 130%", "say": "Rung in fifteen. A minute at a hundred and thirty percent." },
+        { "at": 0, "text": "GO!", "detail": "130% for a minute", "say": "Go!" },
+        { "at": 30, "text": "HOLD IT", "detail": "It's meant to burn" },
+        { "toGo": 10, "text": "10 SECONDS", "detail": "Nearly there" }
+      ]
+    },
+    {
+      "type": "rest", "duration": "3:00", "power": 50,
+      "calls": [
+        { "at": 3, "text": "RUNG 3 DONE", "detail": "Three minutes easy", "say": "Rung three done." },
+        { "at": "1:18", "text": "STAY LOOSE", "detail": "Easy gear, quick legs" }
+      ]
+    },
+    {
+      "type": "work", "duration": "1:30", "power": 122, "label": "Anaerobic",
+      "calls": [
+        { "before": 15, "text": "RUNG NEXT", "detail": "90 s at 122%. Top of the ladder", "say": "Rung in fifteen. A minute and a half at a hundred and twenty-two percent." },
+        { "at": 0, "text": "GO!", "detail": "122% for a minute and a half", "say": "Go!" },
+        { "at": 30, "text": "DRIVE", "detail": "Quick feet, big power" },
+        { "toGo": 10, "text": "10 SECONDS", "detail": "Nearly there" }
+      ]
+    },
+    {
+      "type": "rest", "duration": "6:00", "power": 50,
+      "calls": [
+        { "at": 3, "text": "LADDER DONE", "detail": "Six minutes easy. Then again", "say": "First ladder done. Six minutes easy." },
+        { "at": "1:18", "text": "DRINK", "detail": "Sip while it's easy" },
+        { "at": "2:33", "style": "info", "text": "RESET", "detail": "Mind on the next one" },
+        { "at": "3:48", "text": "SHAKE OUT", "detail": "Loose hands, relaxed shoulders" },
+        { "at": "5:03", "text": "BREATHE", "detail": "Slow it right down" }
+      ]
+    },
+    {
+      "type": "work", "duration": "0:30", "power": 150, "label": "Anaerobic",
+      "calls": [
+        { "before": 15, "text": "RUNG NEXT", "detail": "30 s at 150%. Second ladder", "say": "Rung in fifteen. Thirty seconds at a hundred and fifty percent." },
+        { "at": 0, "text": "GO!", "detail": "150% for thirty seconds", "say": "Go!" },
+        { "at": 15, "text": "STAY ON IT", "detail": "Don't back off now" }
+      ]
+    },
+    {
+      "type": "rest", "duration": "2:00", "power": 50,
+      "calls": [
+        { "at": 3, "text": "RUNG 1 DONE", "detail": "Two minutes easy", "say": "Rung one done." },
+        { "at": "1:18", "text": "SPIN EASY", "detail": "Let the legs refill" }
+      ]
+    },
+    {
+      "type": "work", "duration": "0:45", "power": 140, "label": "Anaerobic",
+      "calls": [
+        { "before": 15, "text": "RUNG NEXT", "detail": "45 s at 140%", "say": "Rung in fifteen. Forty-five seconds at a hundred and forty percent." },
+        { "at": 0, "text": "GO!", "detail": "140% for forty-five seconds", "say": "Go!" },
+        { "at": 22, "text": "HOLD IT", "detail": "It's meant to burn" }
+      ]
+    },
+    {
+      "type": "rest", "duration": "2:30", "power": 50,
+      "calls": [
+        { "at": 3, "text": "RUNG 2 DONE", "detail": "Two and a half minutes easy", "say": "Rung two done." },
+        { "at": "1:18", "style": "info", "text": "RESET", "detail": "Mind on the next one" }
+      ]
+    },
+    {
+      "type": "work", "duration": "1:00", "power": 130, "label": "Anaerobic",
+      "calls": [
+        { "before": 15, "text": "RUNG NEXT", "detail": "1 min at 130%", "say": "Rung in fifteen. A minute at a hundred and thirty percent." },
+        { "at": 0, "text": "GO!", "detail": "130% for a minute", "say": "Go!" },
+        { "at": 30, "text": "DRIVE", "detail": "Quick feet, big power" },
+        { "toGo": 10, "text": "10 SECONDS", "detail": "Nearly there" }
+      ]
+    },
+    {
+      "type": "rest", "duration": "3:00", "power": 50,
+      "calls": [
+        { "at": 3, "text": "ONE LEFT", "detail": "The top rung is next", "say": "One left. The top rung." },
+        { "at": "1:18", "text": "BREATHE", "detail": "Slow it right down" }
+      ]
+    },
+    {
+      "type": "work", "duration": "1:30", "power": 122, "label": "Anaerobic",
+      "calls": [
+        { "before": 15, "text": "LAST RUNG", "detail": "90 s at 122%. Top rung", "say": "Last one in fifteen. Make it count." },
+        { "at": 0, "text": "LAST ONE · GO!", "detail": "122% for a minute and a half", "say": "Last one! Make it count." },
+        { "at": 30, "text": "DIG IN", "detail": "This is where it counts", "say": "Dig in!" },
+        { "toGo": 10, "text": "10 SECONDS!", "detail": "Empty the tank", "say": "Ten seconds! Empty the tank!" }
+      ]
+    },
+    {
+      "type": "steady", "duration": "12:00", "power": 65, "label": "Endurance",
+      "calls": [
+        { "at": 3, "text": "ENDURANCE", "detail": "65%: steady to the end", "say": "Endurance now. Steady to the end." },
+        { "at": "1:40", "text": "FIND A RHYTHM", "detail": "Smooth, even pedalling" },
+        { "at": "3:20", "text": "RELAX", "detail": "Loose hands, soft elbows" },
+        { "at": "5:00", "text": "DRINK", "detail": "Little and often" },
+        { "at": "6:40", "text": "BREATHE", "detail": "Calm and steady. You could chat" },
+        { "at": "8:20", "text": "FORM CHECK", "detail": "Knees in line, smooth circles" },
+        { "at": "10:00", "text": "STAY SMOOTH", "detail": "Even pressure through every stroke" }
+      ]
+    },
+    {
+      "type": "cooldown", "duration": "8:30", "from": 60, "to": 40,
+      "calls": [
+        { "at": 3, "text": "COOL DOWN", "detail": "Two ladders climbed", "say": "Cool down. Two ladders climbed." },
+        { "at": "1:40", "text": "WHAT YOU BUILT", "detail": "Every length of hard, trained", "say": "Every length of hard effort, trained." },
+        { "at": "3:10", "text": "SPIN IT OUT", "detail": "Easy gear. Let your heart rate fall" },
+        { "at": "4:40", "text": "STRETCH", "detail": "Sit up tall, roll your shoulders" },
+        { "at": "6:10", "text": "DRINK", "detail": "Start refuelling now" },
+        { "toGo": "1:00", "text": "ALMOST DONE", "detail": "One minute. Easy spin" }
+      ]
+    }
+  ],
+  "finish": { "text": "WORKOUT COMPLETE", "detail": "Lactic Ladder · two ladders", "say": "Workout complete. Two ladders." }
+}

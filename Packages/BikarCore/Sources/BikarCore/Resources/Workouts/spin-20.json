@@ -1,0 +1,97 @@
+{
+  "format": "bikar-workout",
+  "version": 1,
+  "id": "spin-20",
+  "name": "Leg Spinner",
+  "focus": "recovery",
+  "summary": "Easy spinning with four quick-feet spin-ups",
+  "note": "Twenty minutes of easy spinning to loosen the legs after a hard day.",
+  "order": 1,
+  "steps": [
+    {
+      "type": "warmup", "duration": "5:00", "from": 45, "to": 60,
+      "calls": [
+        { "at": 3, "text": "EASY DOES IT", "detail": "A recovery spin. Nothing hard at all", "say": "Easy does it. This is a recovery spin, nothing hard at all." },
+        { "at": "1:15", "text": "SPIN THE LEGS", "detail": "Light gear. Let them turn over freely", "say": "Just spin the legs. Let them turn over freely." },
+        { "at": "2:30", "text": "LOOSEN UP", "detail": "Drop your shoulders, soft grip on the bars", "say": "Loosen up. Drop your shoulders and soften your grip." },
+        { "at": "3:45", "text": "BREATHE EASY", "detail": "If you can't chat, it's too hard", "say": "Breathe easy. If you can't chat, it's too hard." }
+      ]
+    },
+    {
+      "type": "steady", "duration": "4:00", "power": 55, "cadence": 95, "label": "Easy spin",
+      "calls": [
+        { "at": 0, "text": "QUICKER FEET", "detail": "Up to 95 rpm, keep the effort tiny", "say": "Quicker feet now. Up to ninety-five, but keep the effort tiny." },
+        { "at": "1:20", "text": "SMOOTH CIRCLES", "detail": "Pedal round, not down. No bouncing", "say": "Smooth circles. Pedal round, not down." },
+        { "at": "2:40", "text": "SPIN-UPS NEXT", "detail": "Four 30 s bursts of quick feet", "say": "Spin-ups next. Four short bursts of quick feet." }
+      ]
+    },
+    {
+      "type": "set",
+      "steps": [
+        {
+          "type": "work", "duration": "0:30", "power": 65, "cue": "spin", "cadence": 115, "label": "Spin-up",
+          "calls": [
+            { "before": 15, "text": "SPIN-UP 1 OF 4", "detail": "Quick feet, not more power: 115 rpm", "say": "Spin-up in fifteen. Quick feet." },
+            { "at": 0, "text": "SPIN IT UP!", "detail": "115 rpm · fast legs, light pressure", "say": "Spin it up! Quick feet." },
+            { "at": 15, "text": "STAY SMOOTH", "detail": "No bouncing in the saddle", "say": "Stay smooth. No bouncing." }
+          ]
+        },
+        {
+          "type": "rest", "duration": "1:30", "power": 55,
+          "calls": [
+            { "at": 3, "text": "EASE BACK", "detail": "Normal cadence. Breathe out", "say": "Ease back. Let the cadence settle." },
+            { "at": 50, "style": "info", "text": "THAT'S THE IDEA", "detail": "Speed from the legs, not force" }
+          ]
+        },
+        {
+          "type": "work", "duration": "0:30", "power": 65, "cue": "spin", "cadence": 115, "label": "Spin-up",
+          "calls": [
+            { "before": 15, "text": "SPIN-UP 2 OF 4", "detail": "Light pressure. Let the legs fly", "say": "Spin-up in fifteen. Quick feet." },
+            { "at": 0, "text": "SPIN IT UP!", "detail": "115 rpm · fast legs, light pressure", "say": "Spin it up! Quick feet." },
+            { "at": 15, "text": "PEDAL CIRCLES", "detail": "Pull through the bottom of the stroke", "say": "Pedal circles." }
+          ]
+        },
+        {
+          "type": "rest", "duration": "1:30", "power": 55,
+          "calls": [
+            { "at": 3, "text": "EASE BACK", "detail": "Normal cadence. Breathe out", "say": "Ease back. Let the cadence settle." },
+            { "at": 50, "style": "info", "text": "DRINK", "detail": "A sip of water while it's easy" }
+          ]
+        },
+        {
+          "type": "work", "duration": "0:30", "power": 65, "cue": "spin", "cadence": 115, "label": "Spin-up",
+          "calls": [
+            { "before": 15, "text": "SPIN-UP 3 OF 4", "detail": "Stay seated, keep your hips still", "say": "Spin-up in fifteen. Quick feet." },
+            { "at": 0, "text": "SPIN IT UP!", "detail": "115 rpm · fast legs, light pressure", "say": "Spin it up! Quick feet." },
+            { "at": 15, "text": "RELAX", "detail": "Loose upper body, quick feet", "say": "Relax. Quick feet." }
+          ]
+        },
+        {
+          "type": "rest", "duration": "1:30", "power": 55,
+          "calls": [
+            { "at": 3, "text": "EASE BACK", "detail": "Normal cadence. Breathe out", "say": "Ease back. Let the cadence settle." },
+            { "at": 50, "style": "info", "text": "ONE MORE", "detail": "The last spin-up is next", "say": "One more spin-up to go." }
+          ]
+        },
+        {
+          "type": "work", "duration": "0:30", "power": 65, "cue": "spin", "cadence": 115, "label": "Spin-up",
+          "calls": [
+            { "before": 15, "text": "LAST SPIN-UP", "detail": "Make it your smoothest of the four", "say": "Last spin-up in fifteen. Make it your smoothest." },
+            { "at": 0, "text": "LAST ONE · SPIN IT UP!", "detail": "115 rpm, smooth as silk", "say": "Last one! Spin it up!" },
+            { "at": 15, "text": "FAST AND SMOOTH", "detail": "Hold the speed to the end", "say": "Fast and smooth, all the way." }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "cooldown", "duration": "4:30", "from": 60, "to": 40,
+      "calls": [
+        { "at": 3, "text": "COOL DOWN", "detail": "Four spin-ups done. Legs feel lighter?", "say": "Cool down. Four spin-ups done. Your legs should feel lighter." },
+        { "at": "1:30", "text": "JUST ROLL", "detail": "Let the cadence fall where it wants" },
+        { "at": "3:00", "text": "THAT'S RECOVERY", "detail": "Easy days make the hard days count", "say": "Easy days are what make the hard days count." },
+        { "toGo": "1:00", "text": "ALMOST DONE", "detail": "One minute. Stretch out on the bike" }
+      ]
+    }
+  ],
+  "finish": { "text": "WORKOUT COMPLETE", "detail": "Leg Spinner · fresh legs for tomorrow", "say": "That's it. Fresh legs for tomorrow." }
+}

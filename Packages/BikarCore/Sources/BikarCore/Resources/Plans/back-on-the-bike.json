@@ -1,0 +1,57 @@
+{
+  "format": "bikar-plan",
+  "version": 1,
+  "id": "back-on-the-bike",
+  "name": "Back on the Bike",
+  "summary": "Four gentle weeks to return after a break",
+  "note": "After illness, injury, a holiday or a busy spell. The first week is all easy riding, so there's no test until the second, once your legs remember the bike: a threshold set before the break would make every target too hard. Then tempo and a little sweet spot bring you back to where you were.",
+  "goal": "comeback",
+  "order": 4,
+  "hours": [2, 8],
+  "days": [2, 5],
+  "weeks": [
+    {
+      "phase": "Easy", "load": 0.6,
+      "note": "Nothing hard: just get the legs turning again.",
+      "sessions": [
+        { "kind": "endurance", "long": true, "share": 1.5 },
+        { "kind": "endurance" },
+        { "kind": "cadence", "share": 0.8, "note": "Quick, light pedalling brings the feel back." },
+        { "kind": "recovery", "share": 0.6 },
+        { "kind": "endurance" }
+      ]
+    },
+    {
+      "phase": "Base", "load": 0.75,
+      "note": "A test, now you're riding again, then a little tempo.",
+      "sessions": [
+        { "kind": "test", "note": "Your threshold as it is now, so every target fits." },
+        { "kind": "endurance", "long": true, "share": 1.5 },
+        { "kind": "tempo" },
+        { "kind": "endurance" },
+        { "kind": "cadence", "share": 0.8 }
+      ]
+    },
+    {
+      "phase": "Base", "load": 0.9,
+      "sessions": [
+        { "kind": "endurance", "long": true, "share": 1.6 },
+        { "kind": "sweet-spot", "note": "The first sweet spot back: hard but under control." },
+        { "kind": "tempo" },
+        { "kind": "endurance" },
+        { "kind": "recovery", "share": 0.6 }
+      ]
+    },
+    {
+      "phase": "Base", "load": 0.75,
+      "note": "Steady, and ready for a plan of your choice.",
+      "sessions": [
+        { "kind": "endurance", "long": true, "share": 1.5 },
+        { "kind": "sweet-spot" },
+        { "kind": "tempo", "minutes": [30, 60] },
+        { "kind": "endurance" },
+        { "kind": "recovery", "share": 0.6 }
+      ]
+    }
+  ]
+}
