@@ -15,7 +15,7 @@ enum SlopeSeating {
 
     static func lean(_ ref: String, at p: SIMD2<Float>, yaw: Float, scale: Float, lift: Float, ground: (Float, Float) -> Float) -> simd_float4x4 {
         let level = simd_float4x4.place(SIMD3(p.x, ground(p.x, p.y) + lift, p.y), yaw: yaw, scale: scale)
-        guard let box = ModelLibrary.model(ref)?.bounds else { return level }
+        guard let box = ModelLibrary.box(ref) else { return level }
         /// The ground under a point of the model's own frame.
         func under(_ x: Float, _ z: Float) -> SIMD3<Float> {
             let q = level * SIMD4(x, 0, z, 1)
